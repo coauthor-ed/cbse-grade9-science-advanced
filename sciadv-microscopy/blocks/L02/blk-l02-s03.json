@@ -1,0 +1,53 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "simulation": {
+    "src": "simulations/L02/RayDiagramScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why can a frosted screen catch the objective's image inside the tube, yet never catch the eyepiece's final image?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Real rays truly cross at the objective's image, whereas only dashed back-extensions meet at the virtual image."
+          },
+          "reply": {
+            "en": "Right. Light actually meets inside the tube so a screen can catch it, while the virtual image only lies where diverging rays appear to come from."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The eyepiece's final image is too bright and large to fit on a paper screen."
+          },
+          "reply": {
+            "en": "Size and brightness are not the barrier; no light rays actually cross at the virtual image's position, so any screen placed there stays blank."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The body tube blocks rays after the objective, so no light ever passes through the eyepiece."
+          },
+          "reply": {
+            "en": "Rays do pass straight through the eyepiece into your eye, but they leave diverging and never cross again to land on a screen."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "Thin-lens two-stage ray diagram in 3 beats with closing ask after Beat 2.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

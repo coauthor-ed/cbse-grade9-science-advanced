@@ -1,0 +1,105 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L02): column chromatography — two bands prove a mixture; weakly adsorbed part reaches flask first. Tags mixture-is-compound (a), stronger-grip-moves-faster (b), adsorption-is-absorption (d). No probe/whatIf (assess mode).",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "A sample is placed on top of a packed silica gel column and washed down with clean solvent. Two separate bands form, and the lower band drips into the flask first. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The sample is a single pure compound whose identical particles split into two separate bands because the column is packed tightly."
+      },
+      "isCorrect": false,
+      "misconception": "mixture-is-compound",
+      "feedback": {
+        "en": "Identical particles of one pure compound travel together as a single band; forming two separate bands proves the sample is a mixture of at least two substances."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The sample is a mixture, and the band gripped most strongly by the silica gel surface travels fastest and reaches the flask first."
+      },
+      "isCorrect": false,
+      "misconception": "stronger-grip-moves-faster",
+      "feedback": {
+        "en": "A stronger grip on the stationary solid holds a component back near the top; the more weakly adsorbed band moves faster and reaches the flask first."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sample is a mixture, and the weakly adsorbed band is carried faster by the solvent to reach the flask first."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Two separate bands prove a mixture, and the component adsorbed more weakly on the silica surface travels faster with the solvent into the flask first."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The sample is a mixture whose parts soak right inside the silica beads by absorption before dripping out."
+      },
+      "isCorrect": false,
+      "misconception": "adsorption-is-absorption",
+      "feedback": {
+        "en": "Column chromatography depends on adsorption — sticking to the outer surface of the silica particles — not absorption, which is soaking throughout the inside."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A stronger surface grip pulls a component downward faster, while weakly held components stay stuck near the top of the column."
+      },
+      "feedback": {
+        "en": "That reverses the order: stronger grip slows a band down on the stationary solid, whereas weaker grip lets the moving solvent carry it down faster."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Components soak through the interior of each silica bead by absorption, which is the same as adsorption."
+      },
+      "feedback": {
+        "en": "Adsorption holds particles only on the outer surface of the silica gel; soaking throughout the bulk is absorption, a different process."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two bands prove at least two substances, and weaker surface adsorption lets the moving solvent wash a band out first."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In column chromatography, a single pure compound travels as one band, so two separate bands prove the sample is a mixture of at least two substances. Each component clings to the surface of the packed solid by adsorption (not bulk absorption). The component adsorbed more weakly is carried faster by the moving solvent and reaches the collecting flask first, while the more strongly adsorbed component lags behind."
+  },
+  "hints": [
+    {
+      "en": "Ask two things: can one pure substance split into two bands, and does a tighter grip on the stationary solid speed a band up or hold it back?"
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "column-chromatography",
+    "adsorption",
+    "elution-order",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

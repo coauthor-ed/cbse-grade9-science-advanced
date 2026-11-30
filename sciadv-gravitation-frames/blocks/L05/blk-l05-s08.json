@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s08",
+  "type": "mini-game@1",
+  "_comment": "The lesson's challenge game: launch a satellite from a tall tower above Earth, pick tower height (km) and launch speed (km/s), close one full orbit. Tie level L3: height-speed relation (higher tower needs slower orbital speed) is discovered by experiment, never printed.",
+  "src": "simulations/L05/OrbitLaunchGameScene.js",
+  "objective": {
+    "en": "Pick tower height (km) and launch speed (km/s) to close one full orbit around Earth."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

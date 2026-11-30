@@ -1,0 +1,10 @@
+{
+  "id": "L02-d-doubling-trap",
+  "type": "detour@1",
+  "kind": "whatif",
+  "blocks": [
+    { "blockRef": "blocks/L02/blk-l02-d01.json" },
+    { "blockRef": "questions/L02/q-l02-r01.json" }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

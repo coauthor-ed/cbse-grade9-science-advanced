@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Frits Zernike won the 1953 Nobel Prize in Physics for the phase-contrast microscope. What key advantage does it give?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Brighter light shows clear cells"
+      },
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "Turning up the lamp brightens the background and the transparent cell together, so the cell still blends in."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Views live cells without stain"
+      },
+      "feedback": {
+        "en": "Correct. Phase-contrast optics enhance contrast in transparent living cells without adding stains that kill them."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stains show natural cell colours"
+      },
+      "misconception": "stains-show-true-colour",
+      "feedback": {
+        "en": "Chemical stains add artificial colour and kill cells; phase contrast avoids stains altogether."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Makes dyed parts glow on black"
+      },
+      "feedback": {
+        "en": "Making specialised dyes glow brightly against a dark background is fluorescence microscopy, not phase contrast."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Stronger lamp brightness makes unstained cells stand out sharply against the water around them."
+      },
+      "feedback": {
+        "en": "Extra lamp light passes through both water and clear cytoplasm equally, leaving contrast low."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Optical contrast replaces chemical dyes, keeping transparent cells alive."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "High-intensity light excites fluorescent dyes so specific internal cell structures shine on a dark field."
+      },
+      "feedback": {
+        "en": "That describes fluorescence microscopy rather than Zernike's phase-contrast method."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Frits Zernike received the 1953 Nobel Prize in Physics for inventing phase-contrast microscopy. It raises contrast optically so living, transparent cells can be observed clearly without chemical stains that would kill them."
+  },
+  "hints": [
+    {
+      "en": "Ask what usually happens to a living cell when you add chemical stains to make it visible."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "phase-contrast",
+    "contrast",
+    "living-cells"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

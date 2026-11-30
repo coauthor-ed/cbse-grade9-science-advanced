@@ -1,0 +1,105 @@
+{
+  "id": "q-l03-t02",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier stain colour vs artificial dye check with confidence, Fork 1 trigger (stains-show-true-colour) on opt a, and probe on opt b.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "A student adds a drop of methylene blue to a cheek-cell smear, and the nuclei turn deep blue under the microscope. What is methylene blue doing?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It brings out the cheek cell's true natural blue colour while leaving the cell alive in water."
+      },
+      "isCorrect": false,
+      "misconception": "stains-show-true-colour",
+      "feedback": {
+        "en": "Cheek cells are naturally colourless, not blue; methylene blue is an artificial chemical dye that adds contrast and kills the cell."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It acts like an extra glass lens, boosting total magnification so tiny nuclei grow big enough to see."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Does a drop of blue dye change the power of the objective or eyepiece lenses, or does it change how much light the cell parts absorb?"
+      },
+      "feedback": {
+        "en": "Stains do not magnify anything; the nuclei were already large enough to see at 400×, and methylene blue only absorbs light to create contrast."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is an artificial dye that binds to cell parts for contrast, and it kills the living cell."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Methylene blue is an artificial dye that binds strongly to cell parts like the nucleus so they absorb light and stand out, at the cost of killing the cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It clears away water around the slide so the lamp shines brighter through clear cells."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Methylene blue does not clear water away or brighten the lamp; it darkens cell parts by absorbing light so they stand out from the bright field."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Stains supply artificial colour to create contrast, and fixing or staining kills the cell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Living human cheek cells naturally carry blue pigment inside their nuclei that water washes out."
+      },
+      "feedback": {
+        "en": "Human cheek cells contain no blue pigment; the same cell looks colourless in phase contrast and turns pink in safranin."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Liquid dyes bend light rays more strongly than glass objective lenses inside the tube."
+      },
+      "feedback": {
+        "en": "Stains change light absorption (contrast), not refraction or magnification."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Unstained cheek cells are transparent and colourless. Methylene blue is an artificial dye that binds strongly to the nucleus and lightly to the cytoplasm so those parts absorb light and stand out against the bright field — gaining contrast while killing the living cell."
+  },
+  "hints": [
+    {
+      "en": "Ask what colour the same cheek cell has under phase contrast with no chemical added, and what happens to its living tag once dye touches it."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "staining",
+    "contrast",
+    "methylene-blue",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

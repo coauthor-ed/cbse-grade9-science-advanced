@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-019",
+  "type": "statement-judgment@1",
+  "_comment": "L02 olympiad: parity and electron-budget generalisations across odd-electron, incomplete-octet, and expanded-octet covalent molecules (pattern FFTT).",
+  "difficulty": "olympiad",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Test each general rule about electron counts in covalent molecules and mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A molecule with an odd total of valence electrons can still give every atom a complete octet by forming double bonds."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Every bonding pair and lone pair uses $2$ electrons, so an odd total always leaves an unpaired electron and at least one incomplete octet."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Two atoms that each bring an odd number of valence electrons must always form an odd-electron molecule."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Adding two odd counts always gives an even total, as in $\\text{HF}$ ($1 + 7 = 8$) or $\\text{F}_2$ ($7 + 7 = 14$), so every electron can sit in a pair."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "An atom with $3$ outer electrons that forms $3$ single bonds with no lone pairs ends with an incomplete octet of $6$ electrons."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "In $\\text{ClF}_3$, row-3 chlorine ($7$ outer electrons) forms $3$ single bonds and keeps $2$ lone pairs, holding $10$ electrons."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statements 1 and 2 are false: double bonds still use even pairs so an odd total can never give every atom an octet, and adding two odd valence counts produces an even total (such as $\\text{F}_2$ with $7 + 7 = 14$). Statements 3 and 4 are true: three single bonds with no lone pairs give $3 \\times 2 = 6$ electrons (incomplete octet), and row-3 chlorine in $\\text{ClF}_3$ counts $3 \\times 2 + 2 \\times 2 = 10$ electrons (expanded octet)."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-019-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-019-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-019-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-019-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Test the first two statements with even-and-odd arithmetic, and count shared plus lone pairs around each central atom for the last two."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "odd-electron-molecule",
+    "incomplete-octet",
+    "expanded-octet",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

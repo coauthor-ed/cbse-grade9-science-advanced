@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L05-d-plasmid-inside: 1 beat, no asks, mounts L01/BacteriumBlueprintScene (position: right) showing that plasmids are small extra loops of DNA enclosed inside the bacterium separate from the main chromosome, never floating outside in the broth.",
+  "markdownRef": "blocks/L05/blk-l05-d01.md",
+  "simulation": {
+    "src": "simulations/L01/BacteriumBlueprintScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

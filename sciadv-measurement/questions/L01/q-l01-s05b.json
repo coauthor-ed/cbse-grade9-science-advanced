@@ -1,0 +1,30 @@
+{
+  "id": "q-l01-s05b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Group 2 found the classroom floor 15 stick-lengths long and 10 stick-lengths wide, using stick 2. What is the area of the floor, in square units of stick 2?"
+  },
+  "expectedValue": 150,
+  "tolerance": 0,
+  "unit": "square units",
+  "explanation": {
+    "en": "Area = length × breadth = 15 × 10 = 150 square units of stick 2. Group 1, with the stick half as long, gets 30 × 20 = 600 square units: four times as many, because one square of stick 2 holds four squares of stick 1."
+  },
+  "hints": [
+    {
+      "en": "Area of a rectangle = length × breadth. Use group 2's two numbers."
+    }
+  ],
+  "tags": [
+    "measurement",
+    "unit",
+    "area"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

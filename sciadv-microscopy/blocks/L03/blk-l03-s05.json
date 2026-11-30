@@ -1,0 +1,53 @@
+{
+  "id": "blk-l03-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s05.md",
+  "simulation": {
+    "src": "simulations/L03/PeelCompareScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Which guard-cell shape and arrangement identifies a monocot leaf peel?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Dumbbell-shaped guard cells lined up in neat parallel rows."
+          },
+          "reply": {
+            "en": "Right. Monocot peels such as maize or lily have dumbbell-shaped guard cells arranged in parallel rows among rectangular epidermal cells."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Bean-shaped guard cells scattered at random angles across the peel."
+          },
+          "reply": {
+            "en": "Bean-shaped, scattered guard cells among wavy epidermal cells are the signature of a dicot leaf peel such as balsam."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Round guard cells found only on the upper surface of the leaf."
+          },
+          "reply": {
+            "en": "Monocot guard cells are dumbbell-shaped in parallel rows, and monocot leaves carry stomata on both upper and lower surfaces."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "Activities 9.4 and 9.5: monocot vs dicot epidermal peels across five recording rows, low/high power, upper/lower surfaces, and mount types; closing ask after beat 2.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

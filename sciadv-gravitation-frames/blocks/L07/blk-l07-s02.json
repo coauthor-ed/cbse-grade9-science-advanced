@@ -1,0 +1,99 @@
+{
+  "id": "blk-l07-s02",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l07-s01 (deferVerdict): 7.74 m/s² at 800 km (source worked value, using R²/(R+h)²), formally names acceleration due to gravity (g), 3 beats + 2 inline asks (5 host steps), world lever (surface, tower_800, one_radius_up).",
+  "markdownRef": "blocks/L07/blk-l07-s02.md",
+  "simulation": {
+    "src": "simulations/L07/HeightGravityScene.js",
+    "position": "right",
+    "world": "tower_800",
+    "worlds": [
+      "surface",
+      "tower_800",
+      "one_radius_up"
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "Which distance decides how much g drops at the top of the 800 km tower?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Only the tower height h = 800 km above the ground"
+          },
+          "reply": {
+            "en": "If h alone mattered, climbing 800 km would change g dramatically — we must measure from Earth's centre."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Distance from Earth's centre, R + h = 7200 km"
+          },
+          "reply": {
+            "en": "Yes — Earth's gravity acts from its centre, so distance grows only from 6400 km to 7200 km."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Only the height above Earth's air layer"
+          },
+          "reply": {
+            "en": "Air does not create gravity — distance from Earth's centre decides g."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 1,
+      "ask": {
+        "en": "Suppose the probe climbed to one full Earth radius above the surface (h = 6400 km, so R + h = 2R). What would g be there?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Half of 9.8, so 4.90 m/s²"
+          },
+          "reply": {
+            "en": "Because distance is squared, doubling distance cuts g by 2² = 4, not 2."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "One quarter of 9.8, so 2.45 m/s²"
+          },
+          "reply": {
+            "en": "Correct — doubling distance from Earth's centre divides g by 2² = 4, giving 2.45 m/s²."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Zero, because it is one full radius into space"
+          },
+          "reply": {
+            "en": "The ratio R²/(R + h)² gets smaller as h grows, but never reaches zero."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

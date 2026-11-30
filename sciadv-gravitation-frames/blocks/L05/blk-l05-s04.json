@@ -1,0 +1,19 @@
+{
+  "id": "blk-l05-s04",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "3-beat explanation of closed orbit, Newton's law of gravitation F = G(Mm)/r^2 with all four symbols named plainly, and the rotating Earth-riding frame showing centrifugal force as a pseudo force.",
+  "markdownRef": "blocks/L05/blk-l05-s04.md",
+  "simulation": {
+    "src": "simulations/L05/OrbitBalanceScene.js",
+    "position": "right",
+    "config": {
+      "mode": "explain"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

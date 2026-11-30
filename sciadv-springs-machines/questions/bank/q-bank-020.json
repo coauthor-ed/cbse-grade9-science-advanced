@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-020",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "Every real machine has an efficiency below 100%."
+  },
+  "reason": {
+    "en": "Friction turns part of the input work into heat that cannot be recovered, while oiling lowers this loss."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and friction turning input work into heat directly explains why useful output work is always smaller than input work."
+    },
+    "c": {
+      "en": "The Reason is true: friction inside moving parts converts some input work into heat, and lubrication reduces that loss."
+    },
+    "d": {
+      "en": "The Assertion is true: in practice every real machine loses some input work to friction, so its efficiency stays below 100%."
+    }
+  },
+  "explanation": {
+    "en": "Both Assertion and Reason are true, and the Reason explains the Assertion. Friction turns part of the input work into heat that cannot be recovered. So useful output work is always less than total input work, keeping efficiency below 100%."
+  },
+  "hints": [
+    {
+      "en": "Test each statement separately first, then ask whether friction's heat loss causes efficiency to stay below 100%."
+    }
+  ],
+  "tags": [
+    "efficiency",
+    "friction",
+    "non-conservative-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

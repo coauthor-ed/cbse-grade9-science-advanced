@@ -1,0 +1,79 @@
+{
+  "bundleId": "sciadv-measurement",
+  "title": {
+    "en": "Measurement: The Foundation of Science"
+  },
+  "subject": "science",
+  "simSetting": "lab",
+  "grade": 9,
+  "modules": [
+    "modules/sciadv-measurement.json"
+  ],
+  "lessons": [
+    "lessons/les-01.json",
+    "lessons/les-02.json",
+    "lessons/les-03.json",
+    "lessons/les-04.json"
+  ],
+  "tests": [],
+  "banks": [
+    "banks/bank-sciadv-measurement.json"
+  ],
+  "glossary": "glossary.json",
+  "generatedAt": "2026-11-12T00:00:00.000Z",
+  "schemaVersion": 1,
+  "audience": "school",
+  "board": "CBSE",
+  "subjects": [
+    "science"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": {
+    "url": "https://github.com/coauthor-ed/cbse-grade9-science-advanced",
+    "issues": "https://github.com/coauthor-ed/cbse-grade9-science-advanced/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "features": {
+    "story": false,
+    "games": true,
+    "practice": true
+  },
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "sciadv-measurement",
+        "title": "Measurement: The Foundation of Science",
+        "lessons": [
+          {
+            "ref": "lessons/les-01.json",
+            "title": "One wall, three sticks, three answers"
+          },
+          {
+            "ref": "lessons/les-02.json",
+            "title": "Whose foot? Three systems of units"
+          },
+          {
+            "ref": "lessons/les-03.json",
+            "title": "Seven quantities, seven units"
+          },
+          {
+            "ref": "lessons/les-04.json",
+            "title": "Same journey, different number: converting units"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 4,
+    "narrated": false,
+    "chapterIds": [
+      null
+    ]
+  },
+  "sizeMB": 0.5,
+  "estHours": 1.5
+}

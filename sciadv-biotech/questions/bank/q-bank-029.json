@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Which enzyme acts like biological glue to seal the human insulin gene into an opened bacterial plasmid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Restriction enzyme"
+      },
+      "feedback": {
+        "en": "A restriction enzyme acts like biological scissors that cut DNA; a different enzyme joins the cut ends together."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Digestive amylase"
+      },
+      "feedback": {
+        "en": "Amylase breaks down starch chains into sugars; it does not join DNA strands."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "DNA ligase"
+      },
+      "feedback": {
+        "en": "Correct. DNA ligase acts as biological glue, sealing the human insulin gene and opened plasmid into a recombinant plasmid."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stain-cutting lipase"
+      },
+      "feedback": {
+        "en": "Lipase splits fats and oils in household cleaners; it does not seal DNA pieces."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "DNA ligase acts as biological glue during ligation, sealing the human insulin gene into the opened bacterial plasmid to form a closed recombinant plasmid."
+  },
+  "hints": [
+    {
+      "en": "Separate the two DNA tools: one enzyme cuts the strands, and a second enzyme joins them together."
+    }
+  ],
+  "tags": [
+    "dna-ligase",
+    "recombinant-dna",
+    "plasmid",
+    "insulin"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

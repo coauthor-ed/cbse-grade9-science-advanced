@@ -1,0 +1,16 @@
+{
+  "id": "blk-l03-d01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-d01.md",
+  "simulation": {
+    "src": "simulations/L03/ContrastModesScene.js",
+    "position": "below",
+    "world": "stain"
+  },
+  "_comment": "Refutation detour block for stains-show-true-colour: same cheek cell changes colour across dyes and turns clear in phase contrast while stain kills it; 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

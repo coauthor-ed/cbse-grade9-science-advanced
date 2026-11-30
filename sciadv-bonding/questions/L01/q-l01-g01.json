@@ -1,0 +1,134 @@
+{
+  "id": "q-l01-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship predict-grid across H2, HF, and F2 worlds of LewisDotScene: left atom count, right atom count, and total lone-pair electrons.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Hydrogen brings 1 outer electron and fluorine brings 7. For each single-bonded molecule below, predict the electron count around the left atom, the count around the right atom, and the total lone-pair electrons in the whole molecule."
+  },
+  "columns": [
+    {
+      "id": "h2",
+      "label": {
+        "en": "H₂"
+      },
+      "world": "h2"
+    },
+    {
+      "id": "hf",
+      "label": {
+        "en": "HF"
+      },
+      "world": "hf"
+    },
+    {
+      "id": "f2",
+      "label": {
+        "en": "F₂"
+      },
+      "world": "f2"
+    }
+  ],
+  "rows": [
+    {
+      "id": "r-left",
+      "text": {
+        "en": "Count around left atom"
+      }
+    },
+    {
+      "id": "r-right",
+      "text": {
+        "en": "Count around right atom"
+      }
+    },
+    {
+      "id": "r-lone",
+      "text": {
+        "en": "Total lone-pair electrons in the molecule"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "n0",
+      "text": {
+        "en": "0"
+      }
+    },
+    {
+      "id": "n2",
+      "text": {
+        "en": "2"
+      }
+    },
+    {
+      "id": "n6",
+      "text": {
+        "en": "6"
+      }
+    },
+    {
+      "id": "n8",
+      "text": {
+        "en": "8"
+      }
+    },
+    {
+      "id": "n12",
+      "text": {
+        "en": "12"
+      }
+    }
+  ],
+  "answers": {
+    "h2": {
+      "r-left": "n2",
+      "r-right": "n2",
+      "r-lone": "n0"
+    },
+    "hf": {
+      "r-left": "n2",
+      "r-right": "n8",
+      "r-lone": "n6"
+    },
+    "f2": {
+      "r-left": "n8",
+      "r-right": "n8",
+      "r-lone": "n12"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "h2": {
+      "en": "In H₂, both outer electrons form the single shared pair, so each hydrogen counts 2 and 0 lone-pair electrons remain."
+    },
+    "hf": {
+      "en": "In HF, one shared pair gives H = 2 and F = 8, leaving 6 lone-pair electrons (three lone pairs) on fluorine."
+    },
+    "f2": {
+      "en": "In F₂, one shared pair lets each fluorine reach 8, leaving 6 lone-pair electrons on each atom for 12 in total."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L01/LewisDotScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Each molecule shares one bonding pair (2 electrons) counted by both atoms: H₂ reaches 2 and 2 with 0 lone-pair electrons, HF reaches 2 and 8 with 6 lone-pair electrons, and F₂ reaches 8 and 8 with 12 lone-pair electrons."
+  },
+  "tags": [
+    "lewis-formula",
+    "bonding-pair",
+    "lone-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

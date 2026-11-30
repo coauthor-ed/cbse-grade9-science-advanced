@@ -1,0 +1,100 @@
+{
+  "id": "q-l04-d01",
+  "type": "mcq-single@2",
+  "_comment": "Detour 1 check after blk-l04-d01: distinguishes enlarging an unresolved smudge from splitting two points; tags more-mag-more-detail on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Under visible light (waves ~550 nm apart), each tiny point spreads into a blurred spot, so two dots 100 nm apart merge into one blur at 1,000×. A student zooms the image to 5,000× with the same light. What changes on the screen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The merged blur splits cleanly into two sharp dots because five times more magnification reveals finer detail."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Higher magnification under the same 550 nm light waves never opens a gap between points closer than 0.2 µm; both overlapping blurred spots simply scale up together."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The wave spacing (wavelength) of visible light shortens five times inside the stronger glass lens."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glass lenses bend light rays to enlarge an image, but they cannot shrink visible light's 550 nm wave spacing past the 0.2 µm barrier."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The two dots shrink to a tiny pinpoint because extra magnification narrows the lamp beam."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Zooming from 1,000× to 5,000× makes the image five times wider, not smaller, while leaving the two overlapping blurred spots fused."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The same single smudge grows five times wider, with both overlapping blurred spots still fused together."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. With visible light's wave spacing still at 550 nm, raising magnification from 1,000× to 5,000× only enlarges the overlapping blurred spots without separating the two dots."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Zooming under 550 nm waves scales both overlapping blurred spots together; only shorter waves open a gap."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Stronger glass lenses always pull overlapping blurred spots apart once total magnification passes 5,000× on the dial."
+      },
+      "feedback": {
+        "en": "No magnification dial setting splits points closer than light's 0.2 µm limit; it only enlarges the same unresolved smudge."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two 100 nm dots already split at 1,000× in light, so 5,000× merges them back."
+      },
+      "feedback": {
+        "en": "A 100 nm gap sits below visible light's 0.2 µm (200 nm) limit, so it stays unresolved at both 1,000× and 5,000×."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Under visible light (wave spacing ~550 nm), each tiny point spreads into a blurred spot (blur disc). At 100 nm apart, the two dots sit below light's 0.2 µm (200 nm) resolution limit, so their blurred spots overlap into one smudge. Raising magnification from 1,000× to 5,000× scales both spots up equally without opening a gap; only a shorter wavelength splits them."
+  },
+  "hints": [
+    {
+      "en": "Did visible light's 550 nm wave spacing (wavelength) change when zoom moved from 1,000× to 5,000×?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "empty-magnification",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

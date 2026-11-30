@@ -1,0 +1,83 @@
+{
+  "id": "q-l07-s05",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "People argue about a new biotechnology in four ways. Sort each argument under the principle it appeals to."
+  },
+  "categories": [
+    { "id": "bene", "label": { "en": "Beneficence (doing good)" } },
+    { "id": "mal", "label": { "en": "Non-maleficence (do no harm)" } },
+    { "id": "auto", "label": { "en": "Autonomy (freedom to choose)" } },
+    { "id": "just", "label": { "en": "Justice (fairness)" } }
+  ],
+  "chips": [
+    {
+      "id": "chip-rice",
+      "text": {
+        "en": "Golden Rice is worth growing because its extra beta-carotene can protect children's eyesight."
+      },
+      "correctCategoryId": "bene"
+    },
+    {
+      "id": "chip-insulin",
+      "text": {
+        "en": "Growing insulin in bacteria gives patients a steadier supply than animal pancreases ever could."
+      },
+      "correctCategoryId": "bene"
+    },
+    {
+      "id": "chip-weed",
+      "text": {
+        "en": "Before a new GM crop is approved, someone must show it cannot breed a super-weed at its own field's edge."
+      },
+      "correctCategoryId": "mal"
+    },
+    {
+      "id": "chip-bee",
+      "text": {
+        "en": "A pest-control trait must be tested on helpful butterflies and field insects it was never meant to harm."
+      },
+      "correctCategoryId": "mal"
+    },
+    {
+      "id": "chip-family",
+      "text": {
+        "en": "A family must be free to refuse a genetic test and still receive normal medical care."
+      },
+      "correctCategoryId": "auto"
+    },
+    {
+      "id": "chip-farmer",
+      "text": {
+        "en": "A farmer deserves the facts in hand, and the freedom to choose between a patented seed and the older one."
+      },
+      "correctCategoryId": "auto"
+    },
+    {
+      "id": "chip-price",
+      "text": {
+        "en": "A medicine grown in bacteria should be priced so that middle-income patients can actually buy it."
+      },
+      "correctCategoryId": "just"
+    },
+    {
+      "id": "chip-community",
+      "text": {
+        "en": "A community whose native plant supplied a gene to a company deserves a fair share of the profit."
+      },
+      "correctCategoryId": "just"
+    }
+  ],
+  "explanation": {
+    "en": "Doing good points at the benefit itself: better eyesight, a steadier insulin supply. Doing no harm points at damage the technology might cause elsewhere: a super-weed, or harm to helpful butterflies and field insects. Freedom to choose asks whether the affected people — the family, the farmer — can decide for themselves with the facts in hand. Fairness asks who gets the good and who carries the cost: the price of a medicine, and payment for a community's plant."
+  },
+  "hints": [
+    {
+      "en": "Two questions per chip: does it speak of a benefit, a possible harm, someone's freedom to decide, or who gets what? Match that to the principle."
+    }
+  ],
+  "tags": ["beneficence", "non-maleficence", "autonomy", "justice"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

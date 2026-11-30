@@ -1,0 +1,54 @@
+{
+  "id": "blk-l04-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L04/ResolutionLadderScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Which instrument has higher resolving power — one with a resolution of 0.2 µm or one with 0.2 nm?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The 0.2 nm instrument, because it separates gaps a thousand times smaller."
+          },
+          "reply": {
+            "en": "Right. Smaller resolution length means finer separation, so 0.2 nm gives 1,000× higher resolving power than 0.2 µm."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The 0.2 µm instrument, because a larger length means a stronger lens."
+          },
+          "reply": {
+            "en": "A larger resolution length means tiny gaps blur together sooner; higher resolving power belongs to the smaller length (0.2 nm)."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Both have equal resolving power whenever they are set to the same magnification."
+          },
+          "reply": {
+            "en": "Magnification and resolution are separate: 0.2 nm separates gaps 1,000× smaller than 0.2 µm regardless of magnification."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "POE explain: recalls prediction, separates magnification from resolution/resolving power, shows descending 4-row ladder with metre notation and 100 nm virus between Light and Electron, introduces Ernst Abbe (1873) and wavelength; closing ask after beat 2.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

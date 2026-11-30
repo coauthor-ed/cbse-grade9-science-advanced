@@ -1,0 +1,95 @@
+{
+  "id": "q-d03-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A puck slides across smooth ice at 3 m/s. On this ice its acceleration is 0 m/s². How fast is the puck moving 2 seconds later?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It has slowed to a stop."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Slowing down is a velocity change, and with 0 m/s² acceleration nothing on this ice changes the puck's velocity."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It has sped up to 6 m/s."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gaining 3 m/s each second would be an acceleration of 3 m/s², but this ice gives 0 m/s²."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It still moves at 3 m/s."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — with 0 m/s² acceleration the velocity cannot change, so the puck keeps its 3 m/s. Now try the earlier question again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It depends on how hard the puck was pushed at the start."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The starting push is over; from here only acceleration can change the speed, and the acceleration is 0 m/s²."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Moving things always slow down and stop unless something keeps pushing them along."
+      },
+      "feedback": {
+        "en": "On this ice nothing slows the puck — with 0 m/s² acceleration its velocity stays exactly as it is."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With 0 m/s² acceleration its velocity cannot change, so the 3 m/s simply keeps going."
+      },
+      "feedback": {
+        "en": "Right — acceleration is the only thing that changes velocity, so 0 m/s² keeps the puck moving at 3 m/s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The puck gains 3 m/s of speed during every second it slides."
+      },
+      "feedback": {
+        "en": "Gaining 3 m/s per second is an acceleration of 3 m/s² — but this ice gives 0 m/s²."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Acceleration is how much the velocity changes each second. With an acceleration of 0 m/s², the puck's velocity cannot change at all, so it keeps moving at its 3 m/s — 2 seconds later and every second after that."
+  },
+  "hints": [],
+  "tags": [
+    "zero-acceleration",
+    "constant-velocity",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

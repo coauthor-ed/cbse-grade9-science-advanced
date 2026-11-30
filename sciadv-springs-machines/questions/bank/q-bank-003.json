@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-003",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about an ideal wheel and axle as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The wheel rotates faster than the axle fixed at its centre."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The wheel and axle are fixed together on one shaft, so both rotate together."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Mechanical advantage equals the wheel radius divided by the axle radius."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Making the wheel smaller than the axle lowers the effort needed."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "When the wheel is smaller than the axle, mechanical advantage is below $1$, so effort increases."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A push farther from the shaft produces greater torque."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Because the wheel and axle are fixed together, both rotate at the same rate. Mechanical advantage equals wheel radius divided by axle radius, so a larger wheel reduces effort and gives greater torque farther from the shaft."
+  },
+  "hints": [
+    {
+      "en": "Check whether the wheel and axle can turn separately, and how the ratio $R / r$ sets effort."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "torque",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

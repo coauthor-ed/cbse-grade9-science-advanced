@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-025",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Farmers growing Bt cotton must spray Bt toxin onto the crop leaves every week to stop caterpillars."
+  },
+  "reason": {
+    "en": "The inserted bacterial gene lets Bt cotton cells produce the Bt toxin protein inside its own leaves and stems."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Look closely at the Assertion: Bt cotton is engineered to be self-protecting, so farmers do not spray Bt toxin onto it every week."
+    },
+    "b": {
+      "en": "Only one statement is true here. Check whether farmers actually spray Bt toxin onto Bt cotton leaves every week."
+    },
+    "c": {
+      "en": "You reversed which statement is true. The Assertion is false because Bt cotton is not sprayed weekly, while the Reason accurately explains how Bt cotton makes its own toxin protein."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is false, and Reason R is true. Bt cotton is not sprayed with Bt toxin every week; instead, the transferred *Bacillus thuringiensis* gene lets the cotton plant build the Bt toxin protein inside its own leaves and stems."
+  },
+  "hints": [
+    {
+      "en": "Ask where the Bt toxin protein comes from in a transgenic Bt cotton plant: an outside spray bottle, or the plant's own cells?"
+    }
+  ],
+  "tags": [
+    "bt-cotton",
+    "bt-toxin",
+    "transgenic-crops"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

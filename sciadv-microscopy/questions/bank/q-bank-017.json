@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-017",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Mark each statement about image formation in a compound microscope true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The specimen is placed just outside the objective lens's focal point."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The objective lens has a shorter focal length than the eyepiece."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The intermediate image formed inside the body tube by the objective is virtual."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The intermediate image formed inside the body tube by the objective lens is real and inverted, not virtual."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The final virtual image seen through the eyepiece is inverted compared with the original specimen."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The short-focus objective sits with the specimen just outside its focal point and forms a real, inverted intermediate image inside the tube. The longer-focus eyepiece magnifies that intermediate image into a final virtual image that remains inverted compared with the original specimen."
+  },
+  "hints": [
+    {
+      "en": "Trace the two image stages in order: first the real image inside the tube, then the virtual image built from it."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "ray-optics",
+    "real-image",
+    "virtual-image",
+    "statement-judgment"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "q-l04-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A non-target beetle with an acidic gut and no Bt docking receptor nibbles a fresh Bt cotton leaf. What happens to the Bt toxin crystals it swallows?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The beetle dies quickly because Bt leaves carry an all-insect poison that kills every insect eating them."
+      },
+      "feedback": {
+        "en": "Bt toxin is not an all-insect poison. Without an alkaline gut and a matching gut-wall receptor, the crystals cannot open pores."
+      },
+      "misconception": "bt-sprayed-or-harms-all",
+      "probe": {
+        "en": "In the gut view you just tested, did Bt crystals open pores when the gut was acidic and lacked the matching docking spot?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The crystals stay inactive and pass harmlessly, since the gut is acidic and lacks the Bt receptor."
+      },
+      "feedback": {
+        "en": "Correct. Because this beetle has an acidic gut and no matching receptor, the Bt protein crystals stay inactive and leave the gut wall sealed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The beetle dies as soon as its feet touch the Bt leaf, even without swallowing any leaf tissue."
+      },
+      "feedback": {
+        "en": "Bt toxin is made inside leaf cells, not coated on the surface as a contact poison; merely walking on a Bt leaf does not activate it."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose simply touching a Bt leaf killed insects on contact. Why would bees and ladybirds still visit and survive in Bt cotton fields?"
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The crystals turn the beetle's acidic gut alkaline on contact and then punch pores through its wall."
+      },
+      "feedback": {
+        "en": "Bt crystals cannot change an animal's gut pH or build missing receptors. They rely on the host gut already being alkaline with a matching receptor."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every insect that bites or touches a Bt cotton plant receives a fatal dose of all-insect leaf poison."
+      },
+      "feedback": {
+        "en": "Bt toxin is selective, not an all-insect poison; it activates only when specific gut conditions are met."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bt crystals open gut pores only when both an alkaline gut and a matching gut-wall receptor are present."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bt crystals carry their own alkaline chemical coating that dissolves any insect gut wall upon contact."
+      },
+      "feedback": {
+        "en": "The crystal has no alkaline coating; it needs the caterpillar's own alkaline midgut fluid to dissolve and a matching receptor to bind."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Bt toxin crystals are built inside plant cells and stay inactive unless swallowed into an alkaline midgut that also carries the matching gut-wall receptor. In a beetle with an acidic gut and no Bt receptor, the crystals pass harmlessly without opening pores."
+  },
+  "hints": [
+    {
+      "en": "Check both requirements for Bt toxin to open pores: does this beetle have an alkaline gut, and does it have the matching receptor?"
+    }
+  ],
+  "tags": ["Bt toxin", "receptor", "gut pH", "detour-check"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

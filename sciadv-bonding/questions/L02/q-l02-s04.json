@@ -1,0 +1,102 @@
+{
+  "id": "q-l02-s04",
+  "type": "mcq-single@2",
+  "_comment": "Checks the odd-electron consequence from s04: 11 is odd, so one electron cannot pair; N ends at 7 with one unpaired electron, O reaches 8.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Nitric oxide, NO, has 11 outer electrons in total — 5 from nitrogen and 6 from oxygen. Which statement about its Lewis structure is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "All 11 electrons form neat pairs, giving both atoms 8 around them."
+      },
+      "feedback": {
+        "en": "Eleven is an odd number, so it cannot divide completely into pairs. One electron must stay unpaired."
+      },
+      "misconception": "octet-is-hard-ceiling",
+      "probe": {
+        "en": "Try dividing 11 electrons into pairs of two. Can an odd number ever split evenly with zero electrons left over?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oxygen ends one electron short at 7 because it sits second in the formula."
+      },
+      "feedback": {
+        "en": "Formula order does not decide electron counts. In NO, oxygen completes 8 with two lone pairs while nitrogen ends at 7."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A triple bond joins N and O so that both atoms count 8 electrons around them."
+      },
+      "feedback": {
+        "en": "Using 6 electrons for a triple bond leaves 5 electrons from 11, which is still odd and cannot give both atoms a full octet."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose N and O shared a triple bond (6 electrons). Only 5 electrons would remain from the 11-electron budget — still an odd number, so both atoms could not pair up to 8."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One electron stays unpaired on nitrogen (count 7), while oxygen reaches 8."
+      },
+      "feedback": {
+        "en": "Correct. With 11 electrons, ten form the double bond and lone pairs while the eleventh sits unpaired on nitrogen, leaving N at 7 and O at 8."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An odd total of 11 cannot split into pairs, so 10 pair up and the 11th leaves N at 7."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Adding a third shared bond between N and O turns the 11-electron total into an even 12."
+      },
+      "feedback": {
+        "en": "Adding a bond only moves electrons from the same 11-electron budget; it never creates a 12th electron."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The first atom in a formula always reaches 8 while the second atom stops at 7."
+      },
+      "feedback": {
+        "en": "Symbol order in a formula does not decide electron counts. Oxygen reaches 8 and nitrogen holds the unpaired dot at 7."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Eleven is an odd number, so the electrons cannot all sit in pairs. Ten electrons form the double bond and lone pairs, and the eleventh stays unpaired on nitrogen: nitrogen counts 7 while oxygen counts 8."
+  },
+  "hints": [
+    {
+      "en": "An odd total can never split completely into pairs — one electron is left over. Check which atom holds that leftover dot."
+    }
+  ],
+  "tags": [
+    "odd-electron-molecule",
+    "unpaired-electron"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

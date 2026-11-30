@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-035",
+  "type": "assertion-reason@1",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "The Sun and Earth pull each other with equal gravitational force, yet Earth orbits widely while the Sun barely shifts."
+  },
+  "reason": {
+    "en": "The Sun's inward gravitational pull supplies the centripetal force that bends Earth's path into an orbit."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but the Reason does not explain why Earth moves far more than the Sun — that happens because the Sun's mass is far greater than Earth's mass."
+    },
+    "c": {
+      "en": "The Reason is also true: the Sun's inward gravitational pull supplies the centripetal force for Earth's orbit."
+    },
+    "d": {
+      "en": "The Assertion is true: by Newton's law of gravitation, both bodies attract each other with equal force while Earth has much larger acceleration."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is true: both bodies exert equal gravitational force, yet Earth accelerates far more because its mass is tiny beside the Sun's mass. Reason R is also true, since the Sun's gravity supplies Earth's centripetal force. However, R does not mention the mass difference that explains why the Sun barely shifts."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then ask if the Reason mentions the huge mass difference between the Sun and Earth."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "gravitation",
+    "third-law"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

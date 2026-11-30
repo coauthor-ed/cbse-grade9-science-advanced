@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "_comment": "Worked example: match protease/amylase/lipase to egg white, rice starch, and curry grease on cloth; explain why fruit juice uses none of these three before q-l03-s02b; drop wash heater to 30 C to show energy savings and safe drain-clog cleaning.",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "simulation": {
+    "src": "simulations/L03/ThreeStainsBoardScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

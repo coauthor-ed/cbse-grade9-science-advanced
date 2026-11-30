@@ -1,0 +1,435 @@
+{
+  "terms": [
+    {
+      "id": "valence-shell",
+      "term": "valence shell",
+      "match": [
+        "outer shell",
+        "outer shells"
+      ],
+      "plain": {
+        "en": "the outermost shell"
+      },
+      "roots": [
+        {
+          "part": "valence",
+          "means": {
+            "en": "combining power"
+          }
+        }
+      ],
+      "means": {
+        "en": "The outermost electron shell of an atom. Its electrons are the ones that take part in bonding."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "valence-electrons",
+      "term": "valence electrons",
+      "match": [
+        "valence electron",
+        "valence",
+        "outer electrons",
+        "outer electron"
+      ],
+      "plain": {
+        "en": "outer-shell electrons"
+      },
+      "roots": [
+        {
+          "part": "valence",
+          "means": {
+            "en": "combining power"
+          }
+        }
+      ],
+      "means": {
+        "en": "The electrons in an atom's outermost shell. Fluorine has 7 and hydrogen has 1; only these are drawn as dots in a Lewis symbol."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "octet-rule",
+      "term": "octet rule",
+      "match": [
+        "octet"
+      ],
+      "plain": {
+        "en": "the rule of eight"
+      },
+      "roots": [
+        {
+          "part": "octet",
+          "means": {
+            "en": "a group of eight"
+          }
+        }
+      ],
+      "means": {
+        "en": "A guide stating that most atoms reach eight electrons in their outer shell when they bond (hydrogen stops at two). It works for simple molecules such as HF and F2, but it is a guide, not a law."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "duplet",
+      "term": "duplet",
+      "plain": {
+        "en": "a full count of two"
+      },
+      "roots": [
+        {
+          "part": "dup",
+          "means": {
+            "en": "two"
+          }
+        }
+      ],
+      "means": {
+        "en": "Two electrons around an atom: hydrogen's full outer shell, matching helium's arrangement."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "lewis-symbol",
+      "term": "Lewis symbol",
+      "match": [
+        "Lewis symbols",
+        "Lewis formula",
+        "Lewis diagram"
+      ],
+      "cs": true,
+      "plain": {
+        "en": "the dot diagram of an atom"
+      },
+      "means": {
+        "en": "An atom's outer (valence) electrons drawn as dots around its letter, leaving inner electrons hidden. Named after chemist Gilbert N. Lewis."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "bonding-pair",
+      "term": "bonding pair",
+      "match": [
+        "bonding pairs",
+        "bonding electrons"
+      ],
+      "plain": {
+        "en": "the shared pair"
+      },
+      "means": {
+        "en": "A pair of electrons shared between two atoms. Both atoms count the pair, so one pair helps complete two outer shells at once."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "lone-pair",
+      "term": "lone pair",
+      "match": [
+        "lone pairs",
+        "lone-pair",
+        "non-bonding electrons",
+        "non-bonding electron"
+      ],
+      "plain": {
+        "en": "an unshared pair"
+      },
+      "means": {
+        "en": "A pair of outer electrons that stays on one atom and is not shared in a bond. Fluorine keeps three lone pairs (six unshared dots) in HF."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "covalent-bond",
+      "term": "covalent bond",
+      "match": [
+        "covalent bonds",
+        "covalent bonding",
+        "covalent"
+      ],
+      "plain": {
+        "en": "a shared-pair bond"
+      },
+      "roots": [
+        {
+          "part": "co",
+          "means": {
+            "en": "together"
+          }
+        },
+        {
+          "part": "valent",
+          "means": {
+            "en": "strength"
+          }
+        }
+      ],
+      "means": {
+        "en": "A bond formed when two atoms share a pair of outer electrons, such as the single shared pair holding HF together."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "incomplete-octet",
+      "term": "incomplete octet",
+      "match": [
+        "incomplete octets"
+      ],
+      "plain": {
+        "en": "a count that stops short of eight"
+      },
+      "means": {
+        "en": "A stable outer-shell count below eight when an atom brings too few outer electrons to reach eight by sharing. Lithium, beryllium, and boron stop at 2, 4, and 6; boron in BF3 holds 6."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "expanded-octet",
+      "term": "expanded octet",
+      "match": [
+        "expanded octets"
+      ],
+      "plain": {
+        "en": "a count that goes past eight"
+      },
+      "means": {
+        "en": "A stable outer-shell count above eight on a central atom with more than four outer electrons from row 3 onward (such as S, P, or Cl). Sulfur in SF6 holds 12, while row-2 atoms such as O stop at 8."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "double-bond",
+      "term": "double bond",
+      "match": [
+        "double bonds"
+      ],
+      "plain": {
+        "en": "two shared pairs between the same two atoms"
+      },
+      "means": {
+        "en": "Two pairs of electrons (four electrons in total) shared between the same two atoms, as between nitrogen and oxygen in NO."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "odd-electron-molecule",
+      "term": "odd-electron molecule",
+      "match": [
+        "odd-electron molecules"
+      ],
+      "plain": {
+        "en": "a molecule with an odd electron budget"
+      },
+      "means": {
+        "en": "A molecule whose total outer-electron count is odd, so the electrons cannot all sit in pairs. Nitric oxide (NO) holds 5 + 6 = 11 outer electrons, leaving one unpaired."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "unpaired-electron",
+      "term": "unpaired electron",
+      "match": [
+        "unpaired electrons"
+      ],
+      "plain": {
+        "en": "an electron with no partner"
+      },
+      "means": {
+        "en": "A single outer electron left with no partner to form a pair. In NO, nitrogen counts 4 shared + 2 lone + 1 unpaired = 7 electrons."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "cation",
+      "term": "cation",
+      "match": [
+        "cations"
+      ],
+      "plain": {
+        "en": "a positive ion"
+      },
+      "means": {
+        "en": "An atom that has lost one or more electrons and carries a positive charge. In a solid metal, each atom releases an outer electron to become a fixed positive ion (+) in the lattice."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "lattice",
+      "term": "lattice",
+      "match": [
+        "lattices"
+      ],
+      "plain": {
+        "en": "a regular grid of particles"
+      },
+      "means": {
+        "en": "A regular, repeating arrangement of particles in a solid. In a solid metal, the positive ions stay fixed in their lattice places while free electrons move around them."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "electron-sea",
+      "term": "electron sea",
+      "match": [
+        "sea of electrons",
+        "electron sea model",
+        "the sea"
+      ],
+      "plain": {
+        "en": "the shared cloud of free electrons"
+      },
+      "means": {
+        "en": "The outer electrons released by metal atoms so they move freely through the whole solid. They belong to no single ion and wander in every direction at once."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "ionic-bonding",
+      "term": "ionic bonding",
+      "match": [
+        "ionic bond",
+        "ionic bonds"
+      ],
+      "plain": {
+        "en": "bonding by electron transfer"
+      },
+      "means": {
+        "en": "Bonding in which electrons transfer from one atom to another to form opposite ions, unlike covalent pair-sharing or the shared electron sea in metals."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "metallic-bonding",
+      "term": "metallic bonding",
+      "match": [
+        "metallic bond",
+        "metallic bonds"
+      ],
+      "plain": {
+        "en": "the bond that holds a metal together"
+      },
+      "means": {
+        "en": "The attraction between the fixed positive ions of a metal and the shared sea of delocalised electrons around them. This attraction holds the whole lattice together in every direction."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "non-directional",
+      "term": "non-directional",
+      "match": [],
+      "plain": {
+        "en": "holding from every direction"
+      },
+      "means": {
+        "en": "Not held along one line between two specific atoms. Because metallic bonding is non-directional, the electron sea holds every ion from all sides so layers can slide without breaking the bond."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "delocalised",
+      "term": "delocalised",
+      "match": [
+        "delocalised electrons",
+        "delocalised electron"
+      ],
+      "plain": {
+        "en": "free from any fixed place"
+      },
+      "roots": [
+        {
+          "part": "de",
+          "means": {
+            "en": "away from"
+          }
+        },
+        {
+          "part": "localis",
+          "means": {
+            "en": "of a place"
+          }
+        }
+      ],
+      "face": {
+        "art": "pond",
+        "tone": 2
+      },
+      "means": {
+        "en": "No longer tied to one atom or one fixed place. In a metal, the outer electrons are delocalised: they leave their own atoms and move freely through the whole lattice."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "malleability",
+      "term": "malleability",
+      "match": [
+        "malleable"
+      ],
+      "plain": {
+        "en": "can be beaten into sheets"
+      },
+      "roots": [
+        {
+          "part": "malle",
+          "means": {
+            "en": "hammer (from malleus)"
+          }
+        }
+      ],
+      "face": {
+        "art": "cyano",
+        "tone": 4
+      },
+      "means": {
+        "en": "The ability of a metal to be hammered into thin sheets without breaking. Ion layers slide sideways while the electron sea keeps holding every ion."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "ductility",
+      "term": "ductility",
+      "match": [
+        "ductile"
+      ],
+      "plain": {
+        "en": "can be drawn into wires"
+      },
+      "roots": [
+        {
+          "part": "duct",
+          "means": {
+            "en": "to lead, to draw out (from ducere)"
+          }
+        }
+      ],
+      "face": {
+        "art": "spirogyra",
+        "tone": 6
+      },
+      "means": {
+        "en": "The ability of a metal to be stretched into thin wires without snapping. Ion layers slide along the metal's length while the electron sea keeps holding them together."
+      },
+      "lesson": 3,
+      "group": "concept"
+    }
+  ]
+}

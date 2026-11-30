@@ -1,0 +1,64 @@
+{
+  "id": "les-08",
+  "lessonId": "les-08",
+  "type": "lesson",
+  "chapterId": "gravitation-frames",
+  "title": {
+    "en": "A push that turns"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L08/blk-l08-s01.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s03b-smallest-push.json"
+    },
+    {
+      "blockRef": "questions/L08/q01-whatif-along-door.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "b": "detours/L08-d-along-door.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s04.json",
+      "compressible": true,
+      "challenge": "questions/L08/qc-l08-s04.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s05.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L08/q02-seesaw-pivot-explain.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s06.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s07.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s08.json",
+      "core": true
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

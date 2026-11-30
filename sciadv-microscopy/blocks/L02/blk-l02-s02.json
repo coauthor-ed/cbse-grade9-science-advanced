@@ -1,0 +1,54 @@
+{
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L02/MicroscopePartsScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why does partly closing the diaphragm make a cell's edge look clearer?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It narrows the light cone so less stray glare washes across the cell edge."
+          },
+          "reply": {
+            "en": "Right. Trimming wide stray rays stops glare from flooding the rim, so the cell boundary looks sharper."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It adds a third curved glass lens inside the body tube to raise magnification."
+          },
+          "reply": {
+            "en": "The diaphragm is a ring of thin blades under the stage, not a lens, so it shapes the light cone without changing magnification."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It turns up lamp brightness so extra light passes through the thin slide."
+          },
+          "reply": {
+            "en": "Closing the diaphragm cuts stray rays rather than raising lamp brightness; flooding the slide with wide rays increases glare."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "POE explain: recalls prediction, defines real image and ocular lens, tours compound microscope parts and light cone without forward-referencing L03.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE wager for L04: neutral setup with caterpillar on cotton leaf, knapsack sprayer, and unlabeled Bt cotton seed packet. Balanced plain-string options (a:76, b:77, c:72 key, d:71), true feedback per option, options[a] misconception bt-sprayed-or-harms-all, confidence + balanced reasons (key r2), deferVerdict: true, side-by-side right mount.",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The farmer sprays bacterial Bt toxin onto the leaves so caterpillars eat it.",
+      "misconception": "bt-sprayed-or-harms-all",
+      "feedback": {
+        "en": "Bt cotton reduces chemical spraying because the farmer does not spray Bt toxin onto the field; the plant builds it inside its own cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Bacterial toxin waits in field soil and the roots drink it up with rainwater.",
+      "feedback": {
+        "en": "Cotton roots absorb water and minerals from soil, not ready-made Bt toxin protein; the plant's own cells make the toxin from an added gene."
+      }
+    },
+    {
+      "id": "c",
+      "text": "The plant carries a bacterial gene and makes Bt toxin inside its leaves.",
+      "feedback": {
+        "en": "Right. Scientists inserted one bacterial toxin gene into cotton DNA, so the plant's own leaves and stems build the Bt toxin protein."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Dry white cotton fibre turns toxic naturally as each mature boll opens.",
+      "feedback": {
+        "en": "Cotton fibre is harmless cellulose, not a poison; what kills leaf-eating caterpillars is the Bt toxin protein built inside green leaves and stems."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A gene is a DNA recipe for one protein, so cotton cells with the Bt gene build Bt toxin themselves."
+      },
+      "feedback": {
+        "en": "Right. Because every plant cell reads its DNA recipes, adding the bacterial toxin gene lets the cotton plant build Bt toxin itself."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Insect-killing proteins can only enter a crop from outside sprays or soil water, never from inside plant cells."
+      },
+      "feedback": {
+        "en": "Plant cells can follow an inserted bacterial gene to build the Bt toxin protein directly inside their own leaves and stems."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Mature cotton bolls naturally make dry chemical poisons in their white fibre to stop pests."
+      },
+      "feedback": {
+        "en": "Ordinary cotton fibre is plain cellulose and never poisons pests; unprotected bolls get hollowed out by bollworms."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/CottonFieldScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

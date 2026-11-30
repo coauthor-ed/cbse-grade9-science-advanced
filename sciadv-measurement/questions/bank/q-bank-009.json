@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "A rectangular school courtyard measures 48 units long and 30 units wide with rod A. With a longer rod C, the same courtyard's area is 90 square units of rod C. Using $Q = n_1 u_1 = n_2 u_2$ on both length and breadth, find how many times longer rod C is than rod A."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "unit": "times",
+  "wrongValues": [
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "16 is the ratio of the two area numbers ($1440 \\div 90$), which equals $k^2$. Both length and breadth scale by $k$, so take the square root."
+      }
+    },
+    {
+      "value": 2,
+      "tol": 0,
+      "feedback": {
+        "en": "If rod C were 2 times longer, the area would drop by $2^2 = 4$ to $360$ square units, not 90."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First calculate the courtyard's area in square units of rod A."
+    },
+    {
+      "en": "If rod C is $k$ times as long as rod A, both the length reading and the breadth reading become $k$ times smaller."
+    }
+  ],
+  "explanation": {
+    "en": "In rod A units, the courtyard's area is $48 \\times 30 = 1440$ square units. Making the rod $k$ times longer divides both length and breadth by $k$, so area divides by $k^2$. Thus $k^2 = 1440 \\div 90 = 16$, giving $k = 4$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-03.json"
+      }
+    ]
+  },
+  "estimatedTimeSec": 90,
+  "tags": [
+    "measurement",
+    "magnitude",
+    "inversely-proportional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

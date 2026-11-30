@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-013",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each compound microscope part into the job it performs."
+  },
+  "categories": [
+    {
+      "id": "illumination",
+      "label": {
+        "en": "Illumination control"
+      }
+    },
+    {
+      "id": "magnification",
+      "label": {
+        "en": "Image magnification"
+      }
+    },
+    {
+      "id": "focus-support",
+      "label": {
+        "en": "Focusing and support"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-condenser",
+      "text": {
+        "en": "Condenser lens"
+      },
+      "correctCategoryId": "illumination"
+    },
+    {
+      "id": "chip-diaphragm",
+      "text": {
+        "en": "Substage diaphragm"
+      },
+      "correctCategoryId": "illumination"
+    },
+    {
+      "id": "chip-objective",
+      "text": {
+        "en": "Objective lens"
+      },
+      "correctCategoryId": "magnification"
+    },
+    {
+      "id": "chip-ocular",
+      "text": {
+        "en": "Ocular lens"
+      },
+      "correctCategoryId": "magnification"
+    },
+    {
+      "id": "chip-coarse",
+      "text": {
+        "en": "Coarse adjustment knob"
+      },
+      "correctCategoryId": "focus-support"
+    },
+    {
+      "id": "chip-arm-base",
+      "text": {
+        "en": "Arm and base"
+      },
+      "correctCategoryId": "focus-support"
+    }
+  ],
+  "explanation": {
+    "en": "The condenser lens focuses light onto the specimen and the substage diaphragm controls the amount of light reaching the slide. The objective lens and ocular lens (eyepiece) magnify the image in two steps, while the coarse adjustment knob focuses roughly and the arm and base support the instrument."
+  },
+  "hints": [
+    {
+      "en": "Separate the parts that shape the light beam below the stage, the two lenses that enlarge the image, and the parts that focus or hold the microscope."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "microscope-parts",
+    "classification"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

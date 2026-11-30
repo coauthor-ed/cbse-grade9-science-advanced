@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-a01.md",
+  "_comment": "Arcade practice: UnitKindSortScene (ArcadeSort, sky) drills the chapter's repaired match-the-columns deck; the deck file MeasurementDeck.js is the stub's shared helper.",
+  "simulation": {
+    "src": "simulations/L03/UnitKindSortScene.js",
+    "position": "below"
+  },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

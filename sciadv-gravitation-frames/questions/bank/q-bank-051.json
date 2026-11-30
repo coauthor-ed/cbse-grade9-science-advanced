@@ -1,0 +1,235 @@
+{
+  "id": "q-bank-051",
+  "type": "semantic-descriptive@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 150,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Explain why acceleration due to gravity $g$ decreases both above Earth's surface and below the surface of a uniform-density Earth. State the value of $g$ at Earth's centre."
+  },
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "cause",
+      "label": {
+        "en": "Climbing to height h above the surface increases distance from Earth's centre to R + h, so g_h = gR²/(R + h)² decreases with altitude"
+      },
+      "level1": {
+        "en": "Explain what happens to your distance from Earth's centre as you climb to height $h$ above the surface."
+      },
+      "clue": {
+        "en": "Above the surface, distance from Earth's centre grows to $R + h$, so $g_h = gR^2/(R + h)^2$ becomes smaller than $g$."
+      },
+      "level2Template": {
+        "en": "Above Earth's surface at altitude $h$, gravity weakens because ___."
+      },
+      "accepted": [
+        "distance from Earth's centre increases to R + h so g drops as R squared over R + h squared",
+        "your distance from Earth's centre grows to R + h and gravity weakens inversely with distance squared",
+        "the centre distance becomes R + h making g_h smaller than surface g",
+        "greater distance R + h from the centre reduces gravity by the inverse-square law"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "air-causes-gravity",
+          "anchors": [
+            "Gravity gets weaker above Earth because the air becomes thinner at high altitudes.",
+            "Above the atmosphere there is no air pressure so gravity drops to zero.",
+            "Thinner air higher up pushes down less strongly so acceleration due to gravity decreases."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does gravity come from air pushing down, or from Earth's mass pulling across the distance $R + h$ from its centre?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name the distance from Earth's centre at altitude $h$ and write how $g_h$ depends on it."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "Inside a uniform-density Earth at depth d, Newton's shell theorem shows the outer shell cancels out, leaving only the smaller inner sphere of radius R - d pulling inward"
+      },
+      "level1": {
+        "en": "Inside a uniform-density Earth at depth $d$, which part of Earth still produces a net gravitational pull?"
+      },
+      "clue": {
+        "en": "By Newton's shell theorem, the outer spherical shell of thickness $d$ exerts zero net pull, so only the inner sphere of radius $R - d$ attracts the object."
+      },
+      "level2Template": {
+        "en": "Below the surface of a uniform-density Earth at depth $d$, gravity decreases because ___."
+      },
+      "accepted": [
+        "the outer spherical shell cancels out and only the smaller inner sphere of radius R - d pulls inward",
+        "Newton's shell theorem removes the outer shell leaving only the inner sphere of radius R - d",
+        "the outer shell gives zero net pull so less inner mass below depth d attracts the object",
+        "only the smaller inner sphere of radius R - d contributes to gravity while the outer shell cancels"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "deeper-stronger",
+          "anchors": [
+            "Gravity grows stronger underground because you get closer to the centre of Earth.",
+            "Moving below the surface makes g larger than 9.8 m/s² since the distance is smaller.",
+            "Going deeper increases gravity because the core pulls harder when you are near it."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "You are closer to the centre at depth $d$, yes — what happens to the mass of the inner sphere still pulling from below you?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "State what happens to the pull of the outer shell of thickness $d$ and name the radius of the inner sphere left below."
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "equation",
+      "label": {
+        "en": "Under uniform density, g_d = g(1 - d/R) drops linearly with depth and reaches 0 m/s² at Earth's centre (d = R)"
+      },
+      "level1": {
+        "en": "Write the depth formula $g_d = g(1 - d/R)$ and substitute $d = R$ for Earth's centre."
+      },
+      "clue": {
+        "en": "Using $g_d = g(1 - d/R)$, setting $d = R$ at Earth's centre leaves no inner sphere and gives $g = 0\\text{ m/s}^2$."
+      },
+      "level2Template": {
+        "en": "Following $g_d = g(1 - d/R)$, acceleration due to gravity at Earth's centre ($d = R$) becomes ___."
+      },
+      "accepted": [
+        "zero metres per second squared because no inner sphere remains",
+        "0 m/s² since surrounding layers cancel in all directions",
+        "exactly zero because d equals R leaves no inner mass",
+        "zero at the centre where all pulls cancel out"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Use $g_d = g(1 - d/R)$ at $d = R$ to give the exact value of $g$ at Earth's centre."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Two directions from the surface"
+      },
+      "text": {
+        "en": "For a uniform-density Earth, acceleration due to gravity is largest on the surface and falls whether you travel upward or downward."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Moving above the surface"
+      },
+      "text": {
+        "en": "Above Earth's surface at altitude $h$, gravity weakens because ___."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Moving below the surface"
+      },
+      "text": {
+        "en": "Below the surface of a uniform-density Earth at depth $d$, gravity decreases because ___."
+      },
+      "rubricId": "p2"
+    },
+    {
+      "eyebrow": {
+        "en": "At Earth's centre"
+      },
+      "text": {
+        "en": "Following $g_d = g(1 - d/R)$, acceleration due to gravity at Earth's centre ($d = R$) becomes ___."
+      },
+      "rubricId": "p3"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-increases-underground",
+      "label": {
+        "en": "Does not claim that gravity increases below the surface"
+      },
+      "mustNot": true,
+      "point": "p2",
+      "pattern": "(gravity|g)\\s+(increases|grows|becomes\\s+stronger|gets\\s+larger)\\s+(underground|with\\s+depth|below)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that gravity increases underground. Recall that only the smaller inner sphere of radius $R - d$ pulls inward."
+        }
+      }
+    },
+    {
+      "id": "no-air-causes-g",
+      "label": {
+        "en": "Does not attribute decreasing gravity with height to thinner air"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "(thinner\\s+air|less\\s+air|no\\s+air)\\s+(causes|makes|weakens|reduces)\\s+(gravity|g)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You linked weaker gravity to thinner air. Check what actually changes in $g_h = GM/(R + h)^2$ when height $h$ increases."
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Above Earth's surface at height $h$, your distance from Earth's centre grows to $R + h$, so $g_h = gR^2/(R + h)^2$ drops with altitude. Below the surface of a uniform-density Earth at depth $d$, Newton's shell theorem shows the outer shell cancels out, leaving only the smaller inner sphere of radius $R - d$ so $g_d = g(1 - d/R)$ drops linearly. At Earth's centre ($d = R$), no inner sphere remains and $g = 0\\text{ m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "Think separately about what happens to the distance from the centre and to the mass that pulls."
+    },
+    {
+      "en": "For the centre, think about how the pulls from all sides compare."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "shell-theorem",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

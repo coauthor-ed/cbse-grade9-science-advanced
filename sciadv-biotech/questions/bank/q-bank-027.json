@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-027",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange these four stages in the exact order that Bt toxin kills a chewing bollworm caterpillar."
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The caterpillar chews Bt cotton leaves and swallows Bt toxin protein crystals."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "In the alkaline midgut, the activated toxin binds a gut-wall receptor and stops feeding within minutes."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Within hours, the gut wall forms pores and breaks down, letting gut bacteria enter the body cavity."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Bacteria multiply inside the caterpillar's body fluid, killing the pest within 1 to 2 days."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "explanation": {
+    "en": "First, the caterpillar eats Bt leaves and swallows the toxin protein. Next, the alkaline midgut activates the toxin, which binds specific gut-wall receptors and halts feeding within minutes. Within hours, pores break down the gut wall so gut bacteria enter the body cavity, multiplying and killing the caterpillar within 1 to 2 days."
+  },
+  "hints": [
+    {
+      "en": "Follow the timeline from the first bite: eating the leaf, stopping feeding within minutes, gut breakdown within hours, and death in 1 to 2 days."
+    }
+  ],
+  "tags": [
+    "bt-toxin",
+    "bollworm",
+    "receptor",
+    "alkaline-midgut"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

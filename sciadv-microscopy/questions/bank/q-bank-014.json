@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Which process bends light entering glass from air due to a speed change, and what does a convex lens do to the rays?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Reflection; focuses to a point"
+      },
+      "feedback": {
+        "en": "A convex glass lens brings rays to a point by refraction as light passes through glass, not by reflection off its surface."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Refraction; spreads rays outward"
+      },
+      "feedback": {
+        "en": "Refraction is right, but a convex (converging) lens bends light rays inward to meet at a point rather than spreading them outward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Reflection; spreads rays"
+      },
+      "feedback": {
+        "en": "Light bends on entering glass because of refraction, and a convex lens converges rays to a point instead of spreading them."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Refraction; bends to a point"
+      },
+      "feedback": {
+        "en": "Correct. Refraction bends light as its speed changes between air and glass, and a convex lens converges the rays to a point."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Glass blocks light from passing through and bounces every ray straight back toward the lamp."
+      },
+      "feedback": {
+        "en": "Glass lenses are clear: light passes through them and bends by refraction rather than bouncing straight back."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Changing speed from air to glass refracts light, and a convex lens converges rays to a point."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Light slows down inside glass by refraction, which forces every convex lens to spread rays apart."
+      },
+      "feedback": {
+        "en": "A convex lens is a converging lens: its curved surfaces bend refracted rays inward to meet at a focus, not outward."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Refraction is the bending of light as it moves between air and glass due to a change in speed. A convex (converging) lens uses refraction to bend light rays inward so they meet at a point."
+  },
+  "hints": [
+    {
+      "en": "Name the bending of light passing from air into glass, and recall what a converging (convex) lens does to rays."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "refraction",
+    "convex-lens"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "q-l03-g01",
+  "type": "predict-grid@1",
+  "_comment": "Head-to-head model showdown between the electron sea model and the fixed shared-pair model across hammer, wire-pull, and layer-shift attraction tests.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Two models compete to explain what happens when a solid metal is hammered or pulled into a wire. Predict what each model says for all three tests, then check both models against real copper."
+  },
+  "columns": [
+    {
+      "id": "sea-model",
+      "label": {
+        "en": "Electron sea model"
+      },
+      "world": "sea-model"
+    },
+    {
+      "id": "pair-model",
+      "label": {
+        "en": "Fixed shared-pair model"
+      },
+      "world": "pair-model"
+    }
+  ],
+  "rows": [
+    {
+      "id": "r-hammer",
+      "text": {
+        "en": "Hammer pushes top layer sideways"
+      },
+      "outcomes": [
+        "holds",
+        "cracks"
+      ]
+    },
+    {
+      "id": "r-pull",
+      "text": {
+        "en": "Pull draws metal into a wire"
+      },
+      "outcomes": [
+        "holds",
+        "cracks"
+      ]
+    },
+    {
+      "id": "r-bond",
+      "text": {
+        "en": "Attraction after the layer shifts"
+      },
+      "outcomes": [
+        "stays",
+        "lost"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "holds",
+      "text": {
+        "en": "Slides and holds"
+      }
+    },
+    {
+      "id": "cracks",
+      "text": {
+        "en": "Snaps and cracks"
+      }
+    },
+    {
+      "id": "stays",
+      "text": {
+        "en": "Holds in all directions"
+      }
+    },
+    {
+      "id": "lost",
+      "text": {
+        "en": "Breaks between shifted neighbours"
+      }
+    }
+  ],
+  "answers": {
+    "sea-model": {
+      "r-hammer": "holds",
+      "r-pull": "holds",
+      "r-bond": "stays"
+    },
+    "pair-model": {
+      "r-hammer": "cracks",
+      "r-pull": "cracks",
+      "r-bond": "lost"
+    }
+  },
+  "observed": {
+    "r-hammer": "holds",
+    "r-pull": "holds",
+    "r-bond": "stays"
+  },
+  "skin": "showdown",
+  "showdownCopy": "models",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "sea-model": {
+      "en": "In the electron sea model, delocalised electrons attract positive ions in every direction, so sliding layers under a hammer or wire pull stay held together."
+    },
+    "pair-model": {
+      "en": "In the fixed shared-pair model, directional shared pairs link specific neighbours; pushing or pulling a layer snaps those bonds and cracks the lattice."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L03/LayerSlideScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Real metals flatten under a hammer and draw into thin wires because the shared electron sea attracts positive ions in every direction even after layers slide. Fixed neighbour pairs would snap as soon as one layer shifted past the next."
+  },
+  "tags": [
+    "malleability",
+    "ductility",
+    "non-directional",
+    "model-showdown"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

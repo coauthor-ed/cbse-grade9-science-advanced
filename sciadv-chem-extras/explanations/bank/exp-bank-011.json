@@ -1,0 +1,12 @@
+{
+  "id": "exp-bank-011",
+  "type": "content-block@1",
+  "_comment": "Step-by-step worked explanation for q-bank-011 counting all distinct emission lines from hydrogen atoms excited to n=5.",
+  "markdownRef": "explanations/bank/exp-bank-011.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

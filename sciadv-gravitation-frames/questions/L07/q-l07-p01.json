@@ -1,0 +1,572 @@
+{
+  "id": "q-l07-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "gravitation-frames",
+  "topicId": "gravity-altitude-depth",
+  "bloomLevel": "apply",
+  "title": {
+    "en": "The probe and its gauge, up and down"
+  },
+  "hero": {
+    "en": "probe"
+  },
+  "stem": {
+    "en": "Earth's radius is $R = {{p.R}}$ km and $g$ at the surface is ${{p.g}}\\ \\text{m/s}^2$. A small probe carries a gravity gauge, an instrument that reads $g$ where it is. The probe is lifted to {{p.h}} km above the surface, then lowered to {{p.d}} km below it. Find (a) the gauge reading at the height, in $\\text{m/s}^2$, (b) the gauge reading at the depth, in $\\text{m/s}^2$, (c) the depth below the surface at which the gauge reads the same as in (a), in km."
+  },
+  "params": {
+    "R": 6400,
+    "g": 9.8,
+    "h": 1600,
+    "d": 1600
+  },
+  "simulation": {
+    "src": "simulations/L07/GravityRatioScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The probe is {{p.h}} km above the surface. Earth's radius is {{p.R}} km, and the gauge reads ${{p.g}}\\ \\text{m/s}^2$ at the surface."
+      },
+      "ask": {
+        "en": "How do you find the gauge reading at the height?"
+      },
+      "options": [
+        {
+          "id": "linearAbove",
+          "method": "linearAbove",
+          "kind": "trap",
+          "misconception": "gravity-proportional-to-distance-from-surface",
+          "proveWith": {
+            "h": 6400
+          },
+          "label": {
+            "en": "Take off the same fraction of $g$ as the height is of the radius: $g \\times (R - h)/R$"
+          },
+          "work": [
+            {
+              "en": "Height as a fraction of the radius: $h/R = {{p.h}} \\div {{p.R}} = {{truth.hFrac}}$"
+            },
+            {
+              "when": "hWithinR",
+              "en": "Take that fraction off $g$: $g \\times (R - h)/R = {{p.g}} \\times {{claim.factor}}$"
+            },
+            {
+              "when": "hWithinR",
+              "en": "Gauge reading $= {{p.g}} \\times {{claim.factor}} = {{claim.gAbove}}\\ \\text{m/s}^2$"
+            },
+            {
+              "when": "!hWithinR",
+              "en": "At this height $(R - h)/R = {{claim.factor}}$, which is negative, so the rule gives a reading below zero. A probe high above the ground cannot be pushed away by Earth, so the rule has no sensible reading here"
+            }
+          ],
+          "result": {
+            "en": "It says the gauge reads ${{claim.gAbove}}\\ \\text{m/s}^2$ at that height."
+          },
+          "contradiction": {
+            "en": "Up there the probe is $R + h = {{truth.rTop}}$ km from the centre, so its distance from the centre is $R/(R+h) = {{truth.ratio}}$ of the surface distance. Above the ground, $g$ falls with the square of that ratio: $({{truth.ratio}})^2 = {{truth.factor}}$, so the gauge reads ${{p.g}} \\times {{truth.factor}} = {{truth.gAbove}}\\ \\text{m/s}^2$, not ${{claim.gAbove}}$. The rule $g \\times (R - d)/R$ is for below the surface, where the rock outside the probe cancels itself out. Take the probe {{w.h}} km up instead: this rule gives ${{wclaim.gAbove}}\\ \\text{m/s}^2$ there, no pull at all, while the gauge really reads ${{wtruth.gAbove}}\\ \\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "inverseSquare",
+          "method": "inverseSquare",
+          "kind": "right",
+          "label": {
+            "en": "Square the ratio $R/(R+h)$ and multiply $g$ by it"
+          },
+          "work": [
+            {
+              "en": "Distance from the centre: $R + h = {{p.R}} + {{p.h}} = {{truth.rTop}}$ km"
+            },
+            {
+              "en": "Ratio of the distances from the centre: $R/(R+h) = {{p.R}} \\div {{truth.rTop}} = {{truth.ratio}}$"
+            },
+            {
+              "en": "Gravity falls with the square of that ratio: $({{truth.ratio}})^2 = {{truth.factor}}$"
+            },
+            {
+              "en": "Gauge reading $= {{p.g}} \\times {{truth.factor}} = {{truth.gAbove}}\\ \\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The gauge reads ${{truth.gAbove}}\\ \\text{m/s}^2$ at the height, which is {{truth.factor}} of its surface reading."
+          }
+        },
+        {
+          "id": "ratioOnce",
+          "method": "ratioOnce",
+          "kind": "trap",
+          "methodMark": true,
+          "label": {
+            "en": "Multiply $g$ by the ratio $R/(R+h)$"
+          },
+          "work": [
+            {
+              "en": "Distance from the centre: $R + h = {{p.R}} + {{p.h}} = {{truth.rTop}}$ km"
+            },
+            {
+              "en": "Ratio of the distances from the centre: $R/(R+h) = {{p.R}} \\div {{truth.rTop}} = {{truth.ratio}}$"
+            },
+            {
+              "en": "Gauge reading $= {{p.g}} \\times {{truth.ratio}} = {{claim.gAbove}}\\ \\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says the gauge reads ${{claim.gAbove}}\\ \\text{m/s}^2$ at that height."
+          },
+          "contradiction": {
+            "en": "The distance ratio is right: $R/(R+h) = {{truth.ratio}}$. But above the ground $g$ falls with the square of the distance ratio, not with the ratio itself. So the factor is $({{truth.ratio}})^2 = {{truth.factor}}$, not ${{truth.ratio}}$, and the gauge reads ${{p.g}} \\times {{truth.factor}} = {{truth.gAbove}}\\ \\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "shellCancel",
+          "method": "shellCancel",
+          "kind": "dead",
+          "label": {
+            "en": "Cancel the rock outside the probe and keep only the sphere of rock beneath it"
+          },
+          "work": [
+            {
+              "en": "Look for rock outside the probe, between it and the sky, whose pull could cancel: the probe is {{p.h}} km above the surface, so there is none"
+            },
+            {
+              "en": "This rule needs a depth $d$ below the surface to take from $R$, and the probe has no depth. The method stops here"
+            }
+          ],
+          "contradiction": {
+            "en": "That rule is for inside the Earth, at a depth below the surface, where the rock outside the probe cancels itself out and only the sphere beneath it pulls. Above the surface the whole Earth is beneath the probe, and its pull weakens with the square of the distance ratio $R/(R+h)$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now the probe is {{p.d}} km below the surface, inside the Earth. The radius is still {{p.R}} km."
+      },
+      "ask": {
+        "en": "How do you find the gauge reading at the depth?"
+      },
+      "options": [
+        {
+          "id": "inverseSquareBelow",
+          "method": "inverseSquareBelow",
+          "kind": "trap",
+          "proveWith": {
+            "d": 3200
+          },
+          "label": {
+            "en": "Use the distance left to the centre: $g \\times (R/(R-d))^2$"
+          },
+          "work": [
+            {
+              "en": "Distance from the centre: $R - d = {{p.R}} - {{p.d}} = {{truth.dLeft}}$ km"
+            },
+            {
+              "when": "inGround",
+              "en": "Ratio of the distances: $R/(R-d) = {{p.R}} \\div {{truth.rLeft}} = {{claim.ratioLeft}}$"
+            },
+            {
+              "when": "inGround",
+              "en": "Gauge reading $= {{p.g}} \\times ({{claim.ratioLeft}})^2 = {{p.g}} \\times {{claim.factor}} = {{claim.gBelow}}\\ \\text{m/s}^2$"
+            },
+            {
+              "when": "inGround",
+              "en": "Really the gauge reads ${{truth.gBelow}}\\ \\text{m/s}^2$ down there, the dashed tick on the gauge"
+            },
+            {
+              "when": "atCentre",
+              "en": "At the centre $R - d$ is zero, and dividing by zero has no answer. This rule gives no reading there"
+            },
+            {
+              "when": "!hasBelow",
+              "en": "A depth of {{p.d}} km is past the centre, so $R - d = {{truth.dLeft}}$ km is negative. There is no distance to put into the rule and no reading"
+            }
+          ],
+          "result": {
+            "en": "It treats the probe as if it stood outside a smaller Earth of radius $R - d$, so the reading grows as the probe goes deeper."
+          },
+          "contradiction": {
+            "en": "Inside the Earth the rock outside the probe, the shell between the probe and the surface, cancels itself out. Only the sphere of rock beneath the probe pulls, and that sphere shrinks as the probe goes deeper, so the reading falls in a straight line to zero at the centre. It never grows. Take the probe {{w.d}} km down instead: this rule gives ${{wclaim.gBelow}}\\ \\text{m/s}^2$ there, four times the surface pull, while the gauge really reads ${{wtruth.gBelow}}\\ \\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "ratioOnceBelow",
+          "method": "ratioOnceBelow",
+          "kind": "trap",
+          "proveWith": {
+            "d": 3200
+          },
+          "label": {
+            "en": "Multiply $g$ by the ratio $R/(R-d)$"
+          },
+          "work": [
+            {
+              "en": "Distance from the centre: $R - d = {{p.R}} - {{p.d}} = {{truth.dLeft}}$ km"
+            },
+            {
+              "when": "inGround",
+              "en": "Ratio of the distances: $R/(R-d) = {{p.R}} \\div {{truth.rLeft}} = {{claim.ratioLeft}}$"
+            },
+            {
+              "when": "inGround",
+              "en": "Gauge reading $= {{p.g}} \\times {{claim.ratioLeft}} = {{claim.gBelow}}\\ \\text{m/s}^2$"
+            },
+            {
+              "when": "inGround",
+              "en": "Really the gauge reads ${{truth.gBelow}}\\ \\text{m/s}^2$ down there, the dashed tick on the gauge"
+            },
+            {
+              "when": "atCentre",
+              "en": "At the centre $R - d$ is zero, and dividing by zero has no answer. This rule gives no reading there"
+            },
+            {
+              "when": "!hasBelow",
+              "en": "A depth of {{p.d}} km is past the centre, so $R - d = {{truth.dLeft}}$ km is negative. There is no distance to put into the rule and no reading"
+            }
+          ],
+          "result": {
+            "en": "It treats the probe as if it stood outside a smaller Earth of radius $R - d$, so the reading grows as the probe goes deeper."
+          },
+          "contradiction": {
+            "en": "Inside the Earth the rock outside the probe, the shell between the probe and the surface, cancels itself out. Only the sphere of rock beneath the probe pulls, and that sphere shrinks as the probe goes deeper, so the reading falls in a straight line to zero at the centre. It never grows. Take the probe {{w.d}} km down instead: this rule gives ${{wclaim.gBelow}}\\ \\text{m/s}^2$ there, twice the surface pull, while the gauge really reads ${{wtruth.gBelow}}\\ \\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "linearInside",
+          "method": "linearInside",
+          "kind": "right",
+          "label": {
+            "en": "Take off the same fraction of $g$ as the depth is of the radius: $g \\times (R - d)/R$"
+          },
+          "work": [
+            {
+              "en": "Depth as a fraction of the radius: $d/R = {{p.d}} \\div {{p.R}} = {{truth.dFrac}}$"
+            },
+            {
+              "when": "!hasBelow",
+              "en": "A depth of {{p.d}} km is past the centre, because Earth is only {{p.R}} km deep. No depth rule reaches beyond the centre, so (b) has no value here. That is not zero: there is no reading to find"
+            },
+            {
+              "when": "hasBelow",
+              "en": "The rock outside the probe cancels itself out. Only the sphere of rock beneath it, of radius $R - d = {{truth.rLeft}}$ km, pulls. Its smaller mass and the probe's shorter distance to its centre together scale $g$ by $(R - d)/R = {{truth.belowFactor}}$"
+            },
+            {
+              "when": "atCentre",
+              "en": "At the centre that sphere has shrunk to nothing, so nothing is left to pull the probe"
+            },
+            {
+              "when": "hasBelow",
+              "en": "Gauge reading $= {{p.g}} \\times {{truth.belowFactor}} = {{truth.gBelow}}\\ \\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "Down there only the sphere of rock beneath the probe pulls, so the reading is a fraction of its surface value."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The probe is back at the surface. The reading from (a) is to be found again, this time below the surface. Earth's radius is {{p.R}} km."
+      },
+      "ask": {
+        "en": "How do you find the depth at which the gauge reads the same as in (a)?"
+      },
+      "options": [
+        {
+          "id": "solveLinear",
+          "method": "solveLinear",
+          "kind": "right",
+          "label": {
+            "en": "Set $g \\times (R - d)/R$ equal to the reading from (a) and solve for $d$"
+          },
+          "work": [
+            {
+              "en": "Reading to match: ${{truth.target}}\\ \\text{m/s}^2$ from (a), which is ${{truth.target}} \\div {{p.g}} = {{truth.factor}}$ of the surface $g$"
+            },
+            {
+              "when": "hasTwin",
+              "en": "Below the surface the rule is $g \\times (R - d)/R$. Put the reading in: ${{p.g}} \\times (R - d)/R = {{truth.target}}$, so $(R - d)/R = {{truth.factor}}$"
+            },
+            {
+              "when": "hasTwin",
+              "en": "The rest of the radius is the depth: $d/R = {{truth.twinFrac}}$"
+            },
+            {
+              "when": "hasTwin",
+              "en": "Depth $= {{truth.twinFrac}} \\times {{p.R}} = {{truth.dTwin}}$ km"
+            },
+            {
+              "when": "!hasTwin",
+              "en": "The depth rule gives readings from ${{p.g}}$ down to zero, so a reading of ${{truth.target}}\\ \\text{m/s}^2$ is not found anywhere below the surface. There is no depth to find"
+            }
+          ],
+          "result": {
+            "en": "The gauge reads the same at {{truth.dTwin}} km below the surface."
+          }
+        },
+        {
+          "id": "sameDistance",
+          "method": "sameDistance",
+          "kind": "trap",
+          "misconception": "gravity-proportional-to-distance-from-surface",
+          "proveWith": {
+            "h": 6400
+          },
+          "label": {
+            "en": "Go the same distance below the surface as the probe was above it: $d = h$"
+          },
+          "work": [
+            {
+              "en": "Reading to match: ${{truth.target}}\\ \\text{m/s}^2$ from (a)"
+            },
+            {
+              "en": "Take the same distance as the height, below the surface: $d = h = {{p.h}}$ km"
+            },
+            {
+              "when": "hWithinR",
+              "en": "At ${{claim.dTwin}}$ km down the gauge would read ${{claim.gAtClaim}}\\ \\text{m/s}^2$"
+            },
+            {
+              "when": "!hWithinR",
+              "en": "{{claim.dTwin}} km down is past the centre, so no reading is found there at all"
+            }
+          ],
+          "result": {
+            "en": "It puts the matching reading at {{claim.dTwin}} km down, the same distance as the probe was up."
+          },
+          "contradiction": {
+            "en": "Up and down are not the same curve. Below the surface the reading falls in a straight line to zero at the centre; above it, the reading falls with the square of the distance ratio and never reaches zero. So the reading ${{truth.target}}\\ \\text{m/s}^2$ is found at {{truth.dTwin}} km down, not at {{claim.dTwin}} km. Take the probe {{w.h}} km up instead: the gauge reads ${{wtruth.gAbove}}\\ \\text{m/s}^2$ there, and that reading is found at {{wtruth.dTwin}} km down, not {{wclaim.dTwin}} km."
+          }
+        },
+        {
+          "id": "solveInverseSquare",
+          "method": "solveInverseSquare",
+          "kind": "trap",
+          "label": {
+            "en": "Set $g \\times (R/(R-d))^2$ equal to the reading from (a) and solve for $d$"
+          },
+          "work": [
+            {
+              "en": "Reading to match: ${{truth.target}}\\ \\text{m/s}^2$ from (a), which is ${{truth.factor}}$ of the surface $g$"
+            },
+            {
+              "en": "Put it into the height rule with the distance left to the centre: ${{p.g}} \\times (R/(R-d))^2 = {{truth.target}}$, so $(R/(R-d))^2 = {{truth.factor}}$"
+            },
+            {
+              "en": "Take the square root: $R/(R-d) = {{claim.rootFrac}}$"
+            },
+            {
+              "en": "So $R - d = {{p.R}} \\div {{claim.rootFrac}} = {{claim.rMinus}}$ km, and $d = {{p.R}} - {{claim.rMinus}} = {{claim.dTwin}}$ km"
+            }
+          ],
+          "result": {
+            "en": "It gives a depth of {{claim.dTwin}} km. A negative depth means going up, not down: this is the height the probe started from."
+          },
+          "contradiction": {
+            "en": "The height rule only gives readings below the surface value when the probe is outside the Earth. With $R - d$ in place of $R + h$ it simply sends the probe back up to the height it came from, {{p.h}} km, written as a negative depth. Below the surface the rule is $g \\times (R - d)/R$: put the reading in, and $d = {{truth.dTwin}}$ km."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "h": 9600,
+      "d": 4800
+    },
+    "stem": {
+      "en": "New numbers. The same Earth, with radius $R = {{p.R}}$ km and surface gravity ${{p.g}}\\ \\text{m/s}^2$. This time the probe is lifted to {{p.h}} km above the surface, then lowered to {{p.d}} km below it. Find (a) the gauge reading at the height, in $\\text{m/s}^2$, (b) the gauge reading at the depth, in $\\text{m/s}^2$, (c) the depth below the surface at which the gauge reads the same as in (a), in km. Use the methods that worked."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "gAbove",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.005,
+        "label": {
+          "en": "(a) gauge reading at the height, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "Above the surface, measure from the centre: the probe is $R + h$ km from it, and $g$ scales with the square of $R/(R+h)$."
+          },
+          {
+            "en": "First the ratio $R/(R+h)$, then its square, then multiply by $g$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Distance from the centre: $R + h = {{p.R}} + {{p.h}} = {{truth.rTop}}$ km"
+          },
+          {
+            "en": "Ratio of the distances from the centre: $R/(R+h) = {{p.R}} \\div {{truth.rTop}} = {{truth.ratio}}$"
+          },
+          {
+            "en": "Gravity falls with the square of that ratio: $({{truth.ratio}})^2 = {{truth.factor}}$"
+          },
+          {
+            "en": "Gauge reading $= {{p.g}} \\times {{truth.factor}} = {{truth.gAbove}}\\ \\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "gBelow",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.005,
+        "label": {
+          "en": "(b) gauge reading at the depth, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "Below the surface the reading falls in a straight line: take off the depth as a fraction of the radius."
+          },
+          {
+            "en": "$g \\times (R - d)/R$, with $d/R = {{p.d}} \\div {{p.R}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Depth as a fraction of the radius: $d/R = {{p.d}} \\div {{p.R}} = {{truth.dFrac}}$"
+          },
+          {
+            "when": "!hasBelow",
+            "en": "A depth of {{p.d}} km is past the centre, because Earth is only {{p.R}} km deep. No depth rule reaches beyond the centre, so (b) has no value here. That is not zero: there is no reading to find"
+          },
+          {
+            "when": "hasBelow",
+            "en": "The rock outside the probe cancels itself out. Only the sphere of rock beneath it, of radius $R - d = {{truth.rLeft}}$ km, pulls. Its smaller mass and the probe's shorter distance to its centre together scale $g$ by $(R - d)/R = {{truth.belowFactor}}$"
+          },
+          {
+            "when": "atCentre",
+            "en": "At the centre that sphere has shrunk to nothing, so nothing is left to pull the probe"
+          },
+          {
+            "when": "hasBelow",
+            "en": "Gauge reading $= {{p.g}} \\times {{truth.belowFactor}} = {{truth.gBelow}}\\ \\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "dTwin",
+        "unit": "km",
+        "units": [
+          "km"
+        ],
+        "tol": 5,
+        "label": {
+          "en": "(c) depth where the gauge reads the same as (a), in km"
+        },
+        "hints": [
+          {
+            "en": "The matching depth is below the surface, so use the depth rule with the reading from (a) put in."
+          },
+          {
+            "en": "$(R - d)/R$ is the fraction of $g$ left. The rest of the whole, $d/R$, is the depth as a fraction of the radius; multiply it by $R$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Reading to match: ${{truth.target}}\\ \\text{m/s}^2$ from (a), which is ${{truth.target}} \\div {{p.g}} = {{truth.factor}}$ of the surface $g$"
+          },
+          {
+            "when": "hasTwin",
+            "en": "Below the surface the rule is $g \\times (R - d)/R$. Put the reading in: ${{p.g}} \\times (R - d)/R = {{truth.target}}$, so $(R - d)/R = {{truth.factor}}$"
+          },
+          {
+            "when": "hasTwin",
+            "en": "The rest of the radius is the depth: $d/R = {{truth.twinFrac}}$"
+          },
+          {
+            "when": "hasTwin",
+            "en": "Depth $= {{truth.twinFrac}} \\times {{p.R}} = {{truth.dTwin}}$ km"
+          },
+          {
+            "when": "!hasTwin",
+            "en": "The depth rule gives readings from ${{p.g}}$ down to zero, so a reading of ${{truth.target}}\\ \\text{m/s}^2$ is not found anywhere below the surface. There is no depth to find"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s^2",
+      "km"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "h",
+        "param": "h",
+        "values": [
+          6400,
+          19200,
+          25600
+        ],
+        "unit": "km",
+        "label": {
+          "en": "Height above the surface"
+        }
+      },
+      {
+        "id": "d",
+        "param": "d",
+        "values": [
+          3200,
+          5600,
+          6400
+        ],
+        "unit": "km",
+        "label": {
+          "en": "Depth below the surface"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "ratio",
+      "factor"
+    ],
+    "rows": [
+      "gAbove",
+      "gBelow",
+      "dTwin"
+    ]
+  },
+  "method": {
+    "en": "Above the surface, square the ratio $R/(R+h)$ and multiply $g$ by it. Below the surface, take off the depth as a fraction of the radius: $g \\times (R - d)/R$. To find where a reading is matched below ground, put it into the depth rule and solve for $d$."
+  },
+  "explanation": {
+    "en": "(a) Above the surface $g$ falls with the square of $R/(R+h)$: find the ratio, square it, multiply by $g$. (b) Below the surface $g$ falls in a straight line: $g \\times (R - d)/R$. (c) Put the reading from (a) into the depth rule, $g \\times (R - d)/R$, and solve for $d$."
+  },
+  "tags": [
+    "gravity-altitude-depth",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "GLM-5.4",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

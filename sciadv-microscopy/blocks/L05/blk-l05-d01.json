@@ -1,0 +1,16 @@
+{
+  "id": "blk-l05-d01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-d01.md",
+  "simulation": {
+    "src": "simulations/L05/TwoLabsScene.js",
+    "position": "right",
+    "world": "tem-route"
+  },
+  "_comment": "Refutation detour block for em-always-better-choice: sends an urgent malaria smear down the 300 km TEM route (₹50 lakh+, vacuum, slicing, 3 days) beside the ₹30,000 hospital light microscope (15 min); 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

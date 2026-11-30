@@ -1,0 +1,7 @@
+{
+  "id": "blk-l07-s06",
+  "type": "content-block@1",
+  "_comment": "Briefing for the seed-deal challenge game (1 beat, text-only): 3 parties (Farmer, Company, Community), 4 deal controls (seed price, royalty, community share, seed-saving toggle), and 3 passing meters; no timer, free retries.",
+  "markdownRef": "blocks/L07/blk-l07-s06.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

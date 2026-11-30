@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-027",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Read each statement about slide mounts and contrast. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "In a permanent slide, dehydration removes water before sealing the specimen in mounting resin."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Basic stains such as methylene blue keep cheek cells alive while colouring their nuclei."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Chemical stains kill cells; viewing living transparent cells without stains requires phase-contrast microscopy."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A temporary water mount of an onion peel stays fresh and bubble-free for several weeks."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A temporary water mount dries within hours, leaving air bubbles, dried stain crystals, and distorted cells."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Guard-cell shape stays consistent between temporary and permanent slides of the same leaf peel."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Dehydration precedes resin sealing in permanent mounts, and basic leaf-peel anatomy such as guard-cell shape stays consistent across temporary and permanent slides. By contrast, chemical stains kill cells, and temporary mounts dry out within hours."
+  },
+  "hints": [
+    {
+      "en": "Separate short-term wet mounts from sealed permanent slides, and recall what chemical stains do to living cells."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "temporary-mount",
+    "permanent-slide",
+    "leaf-peel"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "q-bank-012",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "remember",
+  "template": {
+    "en": "The {a} links eyepiece and objective. The {b} switches objectives. Use the {c} at low power and the {d} at high power."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "body tube"
+      ],
+      "options": [
+        {
+          "value": "stage",
+          "label": {
+            "en": "stage"
+          }
+        },
+        {
+          "value": "body tube",
+          "label": {
+            "en": "body tube"
+          }
+        },
+        {
+          "value": "condenser",
+          "label": {
+            "en": "condenser"
+          }
+        },
+        {
+          "value": "base",
+          "label": {
+            "en": "base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "revolving nosepiece"
+      ],
+      "options": [
+        {
+          "value": "arm",
+          "label": {
+            "en": "arm"
+          }
+        },
+        {
+          "value": "slide clip",
+          "label": {
+            "en": "slide clip"
+          }
+        },
+        {
+          "value": "revolving nosepiece",
+          "label": {
+            "en": "revolving nosepiece"
+          }
+        },
+        {
+          "value": "substage diaphragm",
+          "label": {
+            "en": "substage diaphragm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "coarse adjustment knob"
+      ],
+      "options": [
+        {
+          "value": "coarse adjustment knob",
+          "label": {
+            "en": "coarse adjustment knob"
+          }
+        },
+        {
+          "value": "fine adjustment knob",
+          "label": {
+            "en": "fine adjustment knob"
+          }
+        },
+        {
+          "value": "condenser lens",
+          "label": {
+            "en": "condenser lens"
+          }
+        },
+        {
+          "value": "mirror",
+          "label": {
+            "en": "mirror"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "expected": [
+        "fine adjustment knob"
+      ],
+      "options": [
+        {
+          "value": "coarse adjustment knob",
+          "label": {
+            "en": "coarse adjustment knob"
+          }
+        },
+        {
+          "value": "body tube",
+          "label": {
+            "en": "body tube"
+          }
+        },
+        {
+          "value": "revolving nosepiece",
+          "label": {
+            "en": "revolving nosepiece"
+          }
+        },
+        {
+          "value": "fine adjustment knob",
+          "label": {
+            "en": "fine adjustment knob"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The hollow body tube holds the eyepiece and objective at opposite ends, and the revolving nosepiece turns to switch objectives. Use the large coarse adjustment knob for rough focus at low power and the small fine adjustment knob for sharp focus at high power."
+  },
+  "hints": [
+    {
+      "en": "Match each job to the microscope part: hollow tube, rotating turret, large rough-focus knob, and small sharp-focus knob."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "microscope-parts",
+    "focusing"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

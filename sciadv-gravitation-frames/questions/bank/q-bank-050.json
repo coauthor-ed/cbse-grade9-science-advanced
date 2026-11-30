@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-050",
+  "type": "statement-judgment@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Consider a uniform-density Earth of radius $R = 6400\\text{ km}$. Decide whether each statement about how $g$ varies with centre distance $r$ is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Inside a uniform-density Earth, $g$ rises in a straight line from $0\\text{ m/s}^2$ at the centre ($r = 0$) to $9.8\\text{ m/s}^2$ at the surface ($r = R$)."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Acceleration due to gravity reaches its maximum value right at Earth's surface ($r = R$)."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Every non-zero gravity value below $9.8\\text{ m/s}^2$ occurs at two places: one inside Earth and one above Earth's surface."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Above Earth's surface, acceleration due to gravity drops to exactly $0\\text{ m/s}^2$ at an altitude of $6400\\text{ km}$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Above Earth's surface, $g_h = gR^2/(R + h)^2$ weakens with altitude but never reaches zero at any finite height."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Inside a uniform-density Earth, $g$ rises linearly from $0\\text{ m/s}^2$ at the centre to $9.8\\text{ m/s}^2$ at $r = R$. Above the surface it follows $gR^2/(R + h)^2$, so every lower non-zero value appears twice and gravity never hits zero at any finite altitude."
+  },
+  "hints": [
+    {
+      "en": "Check whether $gR^2/(R + h)^2$ can ever equal zero when $h$ is a finite number like $6400\\text{ km}$."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "gravity-profile",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

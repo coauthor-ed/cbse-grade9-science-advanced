@@ -1,0 +1,71 @@
+{
+  "id": "exp-q-bank-015-01",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-015-01.md",
+  "graph": {
+    "xLabel": "East (km)",
+    "yLabel": "North (km)",
+    "xDomain": [
+      0,
+      12
+    ],
+    "yDomain": [
+      0,
+      9
+    ],
+    "xStep": 2,
+    "yStep": 1,
+    "functions": [
+      {
+        "points": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "label": "Total path = 20 km",
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 1,
+        "label": "D(2, 1)"
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "label": "S(2, 7)"
+      },
+      {
+        "x": 10,
+        "y": 7,
+        "label": "W(10, 7)"
+      },
+      {
+        "x": 10,
+        "y": 1,
+        "label": "K(10, 1)"
+      }
+    ],
+    "a11yCaption": "The van's three road segments along the grid: 6 km north, 8 km east, and 6 km south, totalling 20 km."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

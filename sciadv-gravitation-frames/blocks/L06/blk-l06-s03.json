@@ -1,0 +1,98 @@
+{
+  "id": "blk-l06-s03",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l06-s02 on ForcesOnFallScene: recalls prediction, explicitly introduces air resistance and cross-sectional area, pairs 3 prose beats with 2 inline asks (5 host steps), and exposes world lever (in_air, in_vacuum).",
+  "markdownRef": "blocks/L06/blk-l06-s03.md",
+  "simulation": {
+    "src": "simulations/L06/ForcesOnFallScene.js",
+    "position": "right",
+    "world": "in_vacuum",
+    "worlds": [
+      "in_air",
+      "in_vacuum"
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "Now put air back in both tubes. The flat sheet and crumpled ball have the exact same mass. How does Earth's downward pull on the sheet compare with its pull on the ball?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Earth pulls the crumpled ball slightly harder."
+          },
+          "reply": {
+            "en": "Shape does not change Earth's pull — equal masses receive equal downward pull."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Earth pulls both downward with the exact same force."
+          },
+          "reply": {
+            "en": "Right — equal mass means Earth pulls both downward equally, flat or crumpled."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Earth pulls the flat paper sheet harder because it is wider."
+          },
+          "reply": {
+            "en": "Width changes how much air it meets, not Earth's pull. Equal masses get equal pull."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 1,
+      "ask": {
+        "en": "Now pump all the air out of both tubes. Which force arrows disappear?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Only the crumpled ball's downward pull disappears."
+          },
+          "reply": {
+            "en": "Earth pulls on both masses equally whether air is present or not."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Both Earth's downward pull and upward air resistance disappear together."
+          },
+          "reply": {
+            "en": "Removing air takes away only the air — Earth's gravity still pulls through empty space."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Only the upward air-resistance arrows disappear; pulls stay."
+          },
+          "reply": {
+            "en": "Exactly — with zero air resistance, both objects keep the exact same net downward force."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

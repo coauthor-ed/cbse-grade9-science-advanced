@@ -1,0 +1,557 @@
+{
+  "id": "bank-sciadv-biotech",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": 9,
+  "title": {
+    "en": "Engineering Life: Miracles in Biotechnology - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "mcq-single@2",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "fill-blank@2",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "match-categorize@1",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "assertion-reason@1",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "statement-judgment@1",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "mcq-single@2",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "traditional-vs-modern-biotech",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "mcq-single@2",
+      "topicId": "microbes-as-tools",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "fill-blank@2",
+      "topicId": "microbes-as-tools",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "numeric-value@1",
+      "topicId": "microbes-as-tools",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "mcq-single@2",
+      "topicId": "microbes-as-tools",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "assertion-reason@1",
+      "topicId": "microbes-as-tools",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "statement-judgment@1",
+      "topicId": "microbes-as-tools",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "mcq-single@2",
+      "topicId": "microbes-as-tools",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-050.json",
+      "type": "numeric-value@1",
+      "topicId": "microbes-as-tools",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "fill-blank@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "match-categorize@1",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "assertion-reason@1",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "statement-judgment@1",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-051.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "mcq-single@2",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "fill-blank@2",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-024.json",
+      "type": "match-categorize@1",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-025.json",
+      "type": "assertion-reason@1",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-026.json",
+      "type": "statement-judgment@1",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-027.json",
+      "type": "sequence-order@1",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-028.json",
+      "type": "mcq-single@2",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-029.json",
+      "type": "mcq-single@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-030.json",
+      "type": "fill-blank@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-031.json",
+      "type": "mcq-single@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-032.json",
+      "type": "assertion-reason@1",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-033.json",
+      "type": "statement-judgment@1",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-034.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-035.json",
+      "type": "mcq-single@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-053.json",
+      "type": "mcq-single@2",
+      "topicId": "recombinant-dna-insulin",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-036.json",
+      "type": "mcq-single@2",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-037.json",
+      "type": "mcq-single@2",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-038.json",
+      "type": "match-categorize@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-039.json",
+      "type": "assertion-reason@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-040.json",
+      "type": "statement-judgment@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-041.json",
+      "type": "sequence-order@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-042.json",
+      "type": "comprehension-set@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "medium",
+      "weight": 4,
+      "estimatedTimeSec": 300,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-054.json",
+      "type": "numeric-value@1",
+      "topicId": "fermenters-and-growth",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-043.json",
+      "type": "mcq-single@2",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-044.json",
+      "type": "mcq-single@2",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-045.json",
+      "type": "match-categorize@1",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-046.json",
+      "type": "assertion-reason@1",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-047.json",
+      "type": "statement-judgment@1",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-048.json",
+      "type": "sequence-order@1",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-049.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "biosafety-equity-ethics",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-052.json",
+      "type": "mcq-single@2",
+      "topicId": "gm-crops-bt-golden-rice",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-07.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

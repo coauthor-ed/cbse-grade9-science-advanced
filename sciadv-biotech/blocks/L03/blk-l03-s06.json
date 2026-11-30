@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-s06",
+  "type": "content-block@1",
+  "_comment": "Section 10.4.5 biofuels loop: Q-63b split keeps biodiesel strictly on the oil press + chemical step branch (separate from fermentation tank for ethanol/biogas); renewable algae carbon loop contrasted with one-way fossil fuel.",
+  "markdownRef": "blocks/L03/blk-l03-s06.md",
+  "simulation": {
+    "src": "simulations/L03/BiofuelLoopScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

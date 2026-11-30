@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-025",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Heat enters the bottom of an aluminium pan on a stove. Order the four steps showing how heat reaches the cool rim, leaving out two decoys."
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Heat from the stove enters the bottom of the aluminium pan, giving energy to the electrons and ions there."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Free electrons near the hot bottom move faster while the fixed aluminium ions there vibrate more strongly."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Faster electrons carry energy through the sea, and vibrating ions pass energy to neighbouring ions."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Energy reaches the cooler rim of the pan, so its electrons move faster and its temperature rises."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Heated positive aluminium ions leave their lattice sites and travel up the pan wall to the rim."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "Heat creates an electric field that forces all free electrons to drift one way as electric current."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First, heat enters the bottom of the pan and supplies energy to the particles there. Next, free electrons in that heated region move faster while fixed aluminium ions vibrate more strongly. Both carriers then transfer energy toward cooler regions—faster electrons moving through the sea and vibrating ions passing energy to neighbours—until energy reaches the cool rim and warms it. Positive ions stay fixed in the solid lattice, and heat does not create an electric field."
+  },
+  "hints": [
+    {
+      "en": "Trace heat from the stove bottom to the cool rim using both real carriers (faster free electrons and vibrating fixed ions), and reject any card that moves cations out of the lattice or invents an electric field."
+    }
+  ],
+  "tags": [
+    "thermal-conductivity",
+    "electron-sea",
+    "heat-carriers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "At $25\\text{ cm}$, the eye separates $0.1\\text{ mm}$ ($100\\ \\mu\\text{m}$). A student views a ruler from $75\\text{ cm}$, then views a $20\\ \\mu\\text{m}$ dust grain through a lens at $25\\text{ cm}$. Which pair gives the new smallest separable gap at $75\\text{ cm}$ and the least magnification needed at $25\\text{ cm}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$0.3\\text{ mm}$ gap and $5\\times$ lens"
+      },
+      "feedback": {
+        "en": "Correct. Tripling the distance to $75\\text{ cm}$ triples the separable gap to $0.3\\text{ mm}$, and lifting $20\\ \\mu\\text{m}$ to $100\\ \\mu\\text{m}$ at $25\\text{ cm}$ needs $5\\times$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$0.1\\text{ mm}$ gap and $5\\times$ lens"
+      },
+      "misconception": "eye-limit-fixed-length",
+      "feedback": {
+        "en": "The $5\\times$ lens value is right, but $0.1\\text{ mm}$ is the limit only at $25\\text{ cm}$. At $75\\text{ cm}$ (triple distance), the smallest separable gap triples to $0.3\\text{ mm}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$0.3\\text{ mm}$ gap and $20\\times$ lens"
+      },
+      "feedback": {
+        "en": "The $0.3\\text{ mm}$ gap at $75\\text{ cm}$ is right, but a $20\\ \\mu\\text{m}$ grain needs $100\\ \\mu\\text{m} \\div 20\\ \\mu\\text{m} = 5\\times$, not $20\\times$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$3\\text{ mm}$ gap and $5\\times$ lens"
+      },
+      "feedback": {
+        "en": "Tripling $0.1\\text{ mm}$ gives $0.3\\text{ mm}$, not $3\\text{ mm}$ (watch the decimal place)."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The eye's $0.1\\text{ mm}$ limit stays fixed at any distance, and $100\\ \\mu\\text{m} \\div 20\\ \\mu\\text{m} = 5\\times$."
+      },
+      "feedback": {
+        "en": "The eye's limit is a fixed angle, not a fixed length: tripling the distance to $75\\text{ cm}$ triples the smallest separable gap."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Tripling distance triples the gap to $0.3\\text{ mm}$, and $100\\ \\mu\\text{m} \\div 20\\ \\mu\\text{m} = 5\\times$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Moving farther divides $0.1\\text{ mm}$ by three, and a $20\\ \\mu\\text{m}$ dust grain needs $20\\times$ magnification."
+      },
+      "feedback": {
+        "en": "Moving farther makes two dots harder to split (multiplying the limit by $3$), and $100 \\div 20 = 5$, not $20$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because the eye's resolution limit is set by a fixed angle, moving from $25\\text{ cm}$ to $75\\text{ cm}$ (triple distance) triples the smallest separable gap from $0.1\\text{ mm}$ to $0.3\\text{ mm}$. At $25\\text{ cm}$, lifting a $20\\ \\mu\\text{m}$ dust grain to $100\\ \\mu\\text{m}$ requires $100 \\div 20 = 5\\times$ magnification."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Scale the $0.1\\text{ mm}$ limit by the distance ratio $75\\text{ cm} \\div 25\\text{ cm}$, then divide $100\\ \\mu\\text{m}$ by $20\\ \\mu\\text{m}$."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "eye-limit",
+    "visual-angle",
+    "magnification",
+    "misconception"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

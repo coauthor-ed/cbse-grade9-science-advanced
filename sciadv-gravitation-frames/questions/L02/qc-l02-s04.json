@@ -1,0 +1,67 @@
+{
+  "id": "qc-l02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a city grid, Kiran walks 2 km east from home to a bus stop, then rides a bus 8 km north and 4 km east to his school. What are his total distance travelled and the size of his displacement from home to school?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Distance 14 km, and displacement 14 km as well."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "14 km is the total road length, but the bus turned north so the straight shortcut is shorter than 14 km."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Distance 10 km, and displacement 14 km."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those two numbers are swapped — displacement can never be longer than distance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Distance 14 km, and displacement 10 km."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — total road distance is 2 + 8 + 4 = 14 km, while net shift is 6 km east and 8 km north, giving a straight displacement of √(6² + 8²) = 10 km."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Distance 12 km, and displacement 8 km."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Add all three road legs (2 + 8 + 4 = 14 km), and combine both the 6 km east and 8 km north shifts for displacement."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Kiran covers 2 km + 8 km + 4 km = 14 km along the road. His net shift from home to school is 2 + 4 = 6 km east and 8 km north, so his straight-line displacement has size √(6² + 8²) = √100 = 10 km."
+  },
+  "hints": [],
+  "tags": [
+    "distance",
+    "displacement",
+    "vector-addition",
+    "compression-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

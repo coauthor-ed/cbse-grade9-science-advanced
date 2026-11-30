@@ -1,0 +1,114 @@
+{
+  "id": "q-l05-s06",
+  "type": "mcq-single@2",
+  "_comment": "Hard two-tier synthesis MCQ keeping explanationSlide exp-q-l05-s06, with whatIf + misconception more-mag-more-detail on opt a; key b mid-length, reason r1 mid-length.",
+  "difficulty": "hard",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "An advertisement promises a school microscope with 'ordinary light, no preparation, and 10,000,000× magnification'. Using this chapter's rule, what is wrong with the promise?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nothing is wrong: at 10,000,000× magnification, even a tiny 100 nm virus becomes crisp on a school bench."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "whatIf": {
+        "text": {
+          "en": "Magnifying a 0.2 µm-limited light image ten million times only stretches the same blur — a 100 nm virus still shows zero fine detail."
+        }
+      },
+      "feedback": {
+        "en": "Stretching an ordinary-light image to 10,000,000× cannot cross light's 0.2 µm limit; a 100 nm virus stays an unresolved smudge no matter how large it is drawn."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Magnification beyond resolution is empty: ordinary light stops at 0.2 µm, so huge zoom only enlarges a blur."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Resolution is set by wavelength, not magnification; ordinary light stops near 0.2 µm, so magnifying to 10,000,000× only creates empty magnification of a blur."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The promise fails only because a 10,000,000× microscope would cost too many lakhs for a school budget."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Price is not the optical flaw — even with an unlimited budget, ordinary visible light cannot separate points closer than about 0.2 µm."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The promise fails because no microscope of any kind can ever be built to reach 10,000,000× magnification in a real lab."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Transmission electron microscopes already reach up to 50,000,000× by using short-wavelength electrons — the flaw is claiming ordinary light can deliver useful detail at 10,000,000×."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Magnification only enlarges what the beam separates; visible light's 0.2 µm limit cannot be crossed by zoom."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Raising magnification high enough overcomes light's 0.2 µm barrier and splits any 100 nm virus cleanly into crisp parts."
+      },
+      "feedback": {
+        "en": "Magnification never changes wavelength or resolving power; beyond light's 0.2 µm limit, extra zoom only enlarges blur."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "No optical or electron instrument can magnify past 1,000,000× under any lab setup."
+      },
+      "feedback": {
+        "en": "SEM reaches up to 2,000,000× and TEM reaches up to 50,000,000×; what fails here is using ordinary light at 10,000,000×."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Magnification only scales whatever detail an instrument already separates; it cannot cross the separation limit itself. Ordinary visible light stops at about 0.2 µm, so pushing magnification to 10,000,000× produces empty magnification — a giant blur with no new detail."
+  },
+  "hints": [
+    {
+      "en": "Separate the two properties: magnification scales size, while resolution sets the smallest gap still seen as two points."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "resolution",
+    "empty-magnification",
+    "misconception"
+  ],
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L05/exp-q-l05-s06.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-036",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Read each statement about electron microscopy. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Glass convex lenses focus the electron beam inside a transmission electron microscope."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Glass cannot focus electrons; electron microscopes use electromagnetic coils to focus the beam."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "An SEM coats specimens with a thin layer of gold or palladium to provide conductivity."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Heavy-metal TEM stains such as uranyl acetate and lead citrate dissolve in embedding resins."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Uranyl acetate and lead citrate raise electron density for contrast without dissolving in embedding resins."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A TEM achieves finer resolution than an SEM, reaching about $0.1\\text{ nm}$."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Electron microscopes focus beams with electromagnetic coils rather than glass, and TEM heavy-metal stains do not dissolve in embedding resins. SEM uses conductive gold or palladium coatings, and TEM reaches finer resolution ($\\sim 0.1\\text{ nm}$) than SEM (a few nanometres)."
+  },
+  "hints": [
+    {
+      "en": "Check how electrons are focused, how SEM and TEM prepare samples, and which electron microscope gives finer resolution."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "electron-microscope",
+    "tem",
+    "sem"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

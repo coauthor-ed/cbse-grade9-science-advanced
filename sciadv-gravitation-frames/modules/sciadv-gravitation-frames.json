@@ -1,0 +1,104 @@
+{
+  "id": "sciadv-gravitation-frames",
+  "moduleId": "sciadv-gravitation-frames",
+  "type": "module",
+  "authorId": "sciadv-gravitation-frames",
+  "title": {
+    "en": "Frames of Reference, Gravitation and Torque"
+  },
+  "curriculumAlignment": "core",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "frames-of-reference",
+      "relative-velocity",
+      "vectors",
+      "equations-of-motion",
+      "pseudo-forces",
+      "orbits",
+      "air-resistance",
+      "gravitation",
+      "torque"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "Who says you're moving?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Path walked, straight line from home"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "The speedometer never sits still"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "The force that isn't there"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Why the Moon doesn't fall"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "A sheet, a ball, and no air"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "Gravity has a shape"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-08.json",
+      "title": {
+        "en": "A push that turns"
+      }
+    }
+  ],
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01-frames-vectors.json",
+      "questions/entry/q-entry-02-pseudo-orbits.json",
+      "questions/entry/q-entry-03-gravity-torque.json"
+    ],
+    "compress": {
+      "lessons/les-01.json": [
+        "blocks/L01/blk-l01-s04.json"
+      ],
+      "lessons/les-02.json": [
+        "blocks/L02/blk-l02-s04.json"
+      ],
+      "lessons/les-03.json": [
+        "blocks/L03/blk-l03-s04.json"
+      ],
+      "lessons/les-04.json": [
+        "blocks/L04/blk-l04-s05.json"
+      ],
+      "lessons/les-07.json": [
+        "blocks/L07/blk-l07-s05.json"
+      ],
+      "lessons/les-08.json": [
+        "blocks/L08/blk-l08-s04.json"
+      ]
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

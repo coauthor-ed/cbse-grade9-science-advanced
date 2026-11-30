@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-038",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about stretching or compressing a spring within its elastic limit as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The pulling force stays constant from start to finish as a spring stretches from $0$ to $x$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The force starts at $0$ and grows linearly to $kx$ as the spring stretches, so it is not constant."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The average force during a stretch from $0$ to $x$ is $kx$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Because the force grows linearly from $0$ to $kx$, the average force is $\\frac{0 + kx}{2} = \\frac{kx}{2}$."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The area under the force-extension graph up to $x$ equals the work done on the spring."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Compressing a spring by $x$ within its elastic limit also stores $\\frac{1}{2}kx^2$ as elastic potential energy."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "When a spring stretches from $0$ to $x$, the force rises linearly from $0$ to $kx$, giving an average force of $\\frac{kx}{2}$. The triangular area under the force-extension graph equals the work $\\frac{1}{2}kx^2$, which is stored as elastic potential energy in both stretching and compression."
+  },
+  "hints": [
+    {
+      "en": "Think about how the spring force changes from natural length to extension $x$, and how average force relates to the final force."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "average-force",
+    "force-extension-graph"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

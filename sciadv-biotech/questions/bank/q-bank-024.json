@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-024",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each genetically modified crop feature into Bt crops or Golden Rice."
+  },
+  "categories": [
+    {
+      "id": "bt",
+      "label": {
+        "en": "Pest-resistant Bt crops"
+      }
+    },
+    {
+      "id": "golden",
+      "label": {
+        "en": "Bio-fortified Golden Rice"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Carries a toxin gene from *Bacillus thuringiensis*"
+      },
+      "correctCategoryId": "bt"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Carries genes from maize and a soil bacterium"
+      },
+      "correctCategoryId": "golden"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Protects cotton, corn, potato, and tomato from larvae"
+      },
+      "correctCategoryId": "bt"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Packs yellow beta-carotene pigment into white grains"
+      },
+      "correctCategoryId": "golden"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Cuts down the need for chemical pesticide sprays"
+      },
+      "correctCategoryId": "bt"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Helps fight blindness in children in rice-eating areas"
+      },
+      "correctCategoryId": "golden"
+    }
+  ],
+  "explanation": {
+    "en": "Pest-resistant Bt crops (cotton, corn, potato, tomato) use the *Bacillus thuringiensis* toxin gene to protect against caterpillar larvae and cut chemical pesticide sprays. Bio-fortified Golden Rice uses genes from maize and a soil bacterium to build beta-carotene in white grains and help fight Vitamin A Deficiency."
+  },
+  "hints": [
+    {
+      "en": "Decide whether each feature is about protecting plants from insect pests or boosting vitamin A nutrition in rice grains."
+    }
+  ],
+  "tags": [
+    "bt-crops",
+    "golden-rice",
+    "biofortification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

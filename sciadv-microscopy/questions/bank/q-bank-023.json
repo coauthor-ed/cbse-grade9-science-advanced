@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-023",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each slide feature into Temporary mount or Permanent mount."
+  },
+  "categories": [
+    {
+      "id": "temporary",
+      "label": {
+        "en": "Temporary mount"
+      }
+    },
+    {
+      "id": "permanent",
+      "label": {
+        "en": "Permanent mount"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-evap",
+      "text": {
+        "en": "Water dries up within hours"
+      },
+      "correctCategoryId": "temporary"
+    },
+    {
+      "id": "chip-crystals",
+      "text": {
+        "en": "Dried stain crystals form later"
+      },
+      "correctCategoryId": "temporary"
+    },
+    {
+      "id": "chip-alive",
+      "text": {
+        "en": "Cells stay alive briefly"
+      },
+      "correctCategoryId": "temporary"
+    },
+    {
+      "id": "chip-fixed",
+      "text": {
+        "en": "Specimen fixed and dehydrated"
+      },
+      "correctCategoryId": "permanent"
+    },
+    {
+      "id": "chip-resin",
+      "text": {
+        "en": "Sealed in Canada balsam or DPX"
+      },
+      "correctCategoryId": "permanent"
+    },
+    {
+      "id": "chip-reuse",
+      "text": {
+        "en": "Reusable by future classes"
+      },
+      "correctCategoryId": "permanent"
+    }
+  ],
+  "explanation": {
+    "en": "Temporary mounts keep cells alive in water for short-term viewing, so they dry out within hours and leave dried stain crystals. Permanent mounts are fixed, stained, dehydrated, and sealed in Canada balsam or DPX for years of repeated classroom use."
+  },
+  "hints": [
+    {
+      "en": "Check whether each feature belongs to a fresh wet slide or a resin-sealed laboratory slide."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "temporary-mount",
+    "permanent-slide"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

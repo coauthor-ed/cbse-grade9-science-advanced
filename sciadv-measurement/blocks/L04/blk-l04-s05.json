@@ -1,0 +1,14 @@
+{
+  "id": "blk-l04-s05",
+  "type": "mini-game@1",
+  "src": "simulations/L04/ConvertBalanceScene.js",
+  "_comment": "Challenge-slot game: the beam levels only when both pans hold the same magnitude, so the equality of magnitudes is the win condition (tie L2). Fresh values, not s04's four tasks.",
+  "objective": {
+    "en": "Level all four beams by writing each amount in its new unit."
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

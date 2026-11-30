@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-019",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Simple distillation can separate two miscible liquids that boil without decomposition at 62 °C and 97 °C."
+  },
+  "reason": {
+    "en": "Silica gel and alumina are solid materials commonly used as stationary phases in column chromatography."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but column chromatography stationary phases do not explain why simple distillation separates these two liquids."
+    },
+    "c": {
+      "en": "The Reason is true as well: silica gel and alumina really are common stationary phases in column chromatography."
+    },
+    "d": {
+      "en": "The Assertion is true: the boiling-point difference is 97 - 62 = 35 °C, which is at least 25 °C, so simple distillation applies."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, but the Reason does not explain the Assertion. Simple distillation works because the two miscible liquids boil without decomposition and differ in boiling point by 97 - 62 = 35 °C (at least 25 °C), whereas silica gel and alumina belong to column chromatography."
+  },
+  "hints": [
+    {
+      "en": "First calculate 97 - 62 °C and test the 25 °C rule; then ask whether the Reason actually explains that rule."
+    }
+  ],
+  "tags": [
+    "simple-distillation",
+    "boiling-point-rule",
+    "column-chromatography"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

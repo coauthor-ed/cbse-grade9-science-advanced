@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-020",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about chromatography and distillation as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Chromatography is used to separate mixtures, purify compounds, and test the purity of compounds."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Fractional distillation is used when two miscible liquids differ in boiling point by less than 25 °C."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Distillation separates liquids reliably even when one liquid breaks down by decomposition before boiling."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Distillation applies only to liquids that boil without decomposition."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A laboratory chromatography column suits small samples, whereas litre-scale miscible liquid batches require distillation."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Chromatography handles separation, purification, and purity testing of small samples, while distillation separates larger batches of miscible liquids that boil without decomposition (simple distillation for a gap of at least 25 °C, fractional distillation for less than 25 °C)."
+  },
+  "hints": [
+    {
+      "en": "Check the condition on heating liquids during distillation: what must NOT happen when the liquid boils?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "distillation",
+    "decomposition",
+    "scale"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

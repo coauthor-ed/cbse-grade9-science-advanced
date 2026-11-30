@@ -1,0 +1,81 @@
+{
+  "id": "blk-l02-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE predict with deferred verdict (caught by blk-l02-s03). Setup mount of LeafPigmentScene shows ONLY a single unseparated green band at the top plus three grip-strength cards (zero spoiler). Plain-string balanced options (key b middle length), opt a tagged stronger-grip-moves-faster, confidence + balanced reasons.",
+  "promptRef": "blocks/L02/blk-l02-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Part a, because the white solid grips it most strongly and carries it fastest.",
+      "misconception": "stronger-grip-moves-faster",
+      "feedback": {
+        "en": "A stronger grip on the stationary solid holds a pigment back rather than pushing it down, so part a moves slowest."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Part c, because the solid grips it least, so solvent washes it down fastest.",
+      "feedback": {
+        "en": "Right. Because the solid grips part c least, the downward-flowing solvent carries part c fastest into the flask."
+      }
+    },
+    {
+      "id": "c",
+      "text": "All three at once, because one flowing solvent washes all parts equally.",
+      "feedback": {
+        "en": "One solvent flows past all three pigments, yet each pigment grips the solid with a different strength, so they travel at different speeds."
+      }
+    },
+    {
+      "id": "d",
+      "text": "None of them, because the packed solid holds every pigment back in place.",
+      "feedback": {
+        "en": "Clean solvent keeps washing past the packing and slowly moves even strongly gripped pigments downward, so they do not stay trapped forever."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Stronger surface grip on the white solid pulls a pigment downward faster into the flask."
+      },
+      "feedback": {
+        "en": "Surface grip acts like a brake against the moving solvent, so stronger grip slows a pigment down instead of speeding it up."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Weaker grip on the solid lets the moving solvent wash a pigment downward fastest."
+      },
+      "feedback": {
+        "en": "Right. The solid slows each pigment according to its grip, so the least-gripped part moves fastest with the solvent."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every pigment in the same solvent must travel downward at the exact same speed."
+      },
+      "feedback": {
+        "en": "All three share the same solvent, yet their different grips on the white solid make them move at three different speeds."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/LeafPigmentScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

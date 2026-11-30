@@ -1,0 +1,95 @@
+{
+  "id": "q-l02-r01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check for detours/L02-d-period3-only.json: confirms row-2 N stops at 8 while row-3 P expands to 10 in PCl5.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Nitrogen (row 2) and phosphorus (row 3) both bring 5 outer electrons. Why can phosphorus form 5 bonds in PCl5 while nitrogen stops at 8 electrons around it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nitrogen brings fewer outer electrons than phosphorus before bonding."
+      },
+      "feedback": {
+        "en": "Both nitrogen and phosphorus bring 5 outer electrons. The difference is which row of the periodic table each atom sits in."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Any atom with 5 outer electrons can reach 10 electrons, nitrogen included."
+      },
+      "feedback": {
+        "en": "Bringing 5 outer electrons is not enough on its own. Row-2 nitrogen cannot hold more than 8 electrons, so it cannot form NCl5."
+      },
+      "misconception": "expanded-octet-any-atom"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only atoms from row 3 onward can hold more than 8 electrons around them."
+      },
+      "feedback": {
+        "en": "Correct. Phosphorus sits in row 3 and can hold 10 electrons across five bonds in PCl5, while row-2 nitrogen stops at 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Chlorine atoms always force any partner atom to hold 10 electrons."
+      },
+      "feedback": {
+        "en": "Chlorine does not force 10 electrons — row-2 atoms bonded to chlorine stay at 8 electrons."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Row-2 shells stop at 8 electrons, whereas row-3 phosphorus can expand to 10 in PCl5."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Five outer electrons always let an atom form five bonds no matter which row it sits in."
+      },
+      "feedback": {
+        "en": "Row-2 nitrogen also brings 5 outer electrons, yet its outer shell cannot hold more than 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Chlorine gives two electrons to any partner atom, raising every molecule to ten."
+      },
+      "feedback": {
+        "en": "Chlorine shares one electron per single bond and does not push row-2 atoms past 8."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both nitrogen and phosphorus bring 5 outer electrons, but nitrogen sits in row 2 where outer shells stop at 8 electrons. Phosphorus sits in row 3, so it can hold 10 electrons across five single bonds in PCl5."
+  },
+  "hints": [
+    {
+      "en": "Both atoms start with 5 outer electrons, so check which condition for an expanded octet differs between N and P."
+    }
+  ],
+  "tags": [
+    "expanded-octet",
+    "periodic-table",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

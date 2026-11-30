@@ -1,0 +1,58 @@
+{
+  "id": "les-01",
+  "lessonId": "les-01",
+  "type": "lesson",
+  "title": {
+    "en": "The smallest thing you can see"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-s01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-t01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "eye-limit-fixed-length": "detours/L01-d-near-point.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s02.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s03.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s04.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s04.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05-brief.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s06.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

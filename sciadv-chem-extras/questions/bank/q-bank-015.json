@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A red-and-blue dye mixture runs down a silica gel column, and the blue dye drips out first. How strongly is the blue dye adsorbed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "More strongly than the red dye"
+      },
+      "isCorrect": false,
+      "misconception": "stronger-grip-moves-faster",
+      "feedback": {
+        "en": "Stronger adsorption holds a dye back on the silica gel surface, so it lags behind instead of dripping out first."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Just as strongly as the red dye"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If both dyes were adsorbed equally strongly, they would move at the same rate and leave together."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Less strongly than the red dye"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because the blue dye is adsorbed less strongly on the silica gel, the moving eluent washes it downward faster."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "By boiling faster than red dye"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Column chromatography separates substances by differences in adsorption on the stationary phase, not by boiling."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The moving eluent washes weakly adsorbed substances down the column faster."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Substances gripped tightly by silica gel are pulled straight into the collecting flask first."
+      },
+      "feedback": {
+        "en": "A tighter grip slows a component down on the stationary solid rather than speeding it up."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both dyes cling equally to silica gel, so only dye colour decides which flask fills first."
+      },
+      "feedback": {
+        "en": "Separation happens because the two dyes have different adsorption strengths, not because of their colour."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In column chromatography, the component adsorbed less strongly on the stationary phase moves faster with the eluent and reaches the collecting flask first, while the more strongly adsorbed component lags behind."
+  },
+  "hints": [
+    {
+      "en": "Does a stronger grip on the stationary solid speed a dye up or hold it back?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "adsorption",
+    "dyes",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

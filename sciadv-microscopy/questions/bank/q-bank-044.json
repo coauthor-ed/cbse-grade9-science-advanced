@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "A mobile-phone factory engineer needs a 3D view of tiny surface defects on an electronic chip. Which microscope fits best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "SEM, scanning the chip surface"
+      },
+      "feedback": {
+        "en": "Correct. An SEM sweeps a focused electron beam across a solid surface to produce detailed 3D-like views of microchip flaws."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "TEM, giving finer $0.1\\ \\text{nm}$ detail"
+      },
+      "misconception": "em-always-better-choice",
+      "feedback": {
+        "en": "Even though a TEM has finer resolution, its beam must pass through a $50\\text{-}90\\ \\text{nm}$ slice and produces a flat 2D view rather than a 3D surface view of a solid chip."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "School compound light microscope"
+      },
+      "feedback": {
+        "en": "A standard compound light microscope transmits light through thin specimens and stops near $0.2\\ \\mu\\text{m}$, so it cannot map tiny 3D chip surface defects."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Simple single-lens hand glass"
+      },
+      "feedback": {
+        "en": "A single-lens magnifier has far too little magnification and resolution to inspect microscopic flaws on an electronic chip."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "TEM's $0.1\\ \\text{nm}$ resolution makes it best for every industrial check."
+      },
+      "feedback": {
+        "en": "The finest resolution is not always the right match: TEM needs an ultra-thin slice and builds a 2D interior view, not a 3D exterior scan."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Visible light passes straight through a solid chip to show 3D defects."
+      },
+      "feedback": {
+        "en": "Visible light cannot pass through a solid opaque chip and stops near $0.2\\ \\mu\\text{m}$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "SEM scans reflected electrons across a surface to build a 3D view."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Inspecting microscopic 3D surface flaws on a solid electronic chip requires a scanning electron microscope (SEM). Its focused beam scans the exterior and collects reflected electrons, whereas a TEM requires a $50\\text{-}90\\ \\text{nm}$ transmitted slice and yields a 2D interior view."
+  },
+  "hints": [
+    {
+      "en": "Notice the engineer needs a 3D exterior surface view of a solid chip, not a 2D slice through the inside."
+    }
+  ],
+  "tags": [
+    "sem",
+    "industry",
+    "choosing-instruments",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

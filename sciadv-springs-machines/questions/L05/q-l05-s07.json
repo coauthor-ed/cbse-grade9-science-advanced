@@ -1,0 +1,61 @@
+{
+  "id": "q-l05-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a spring launcher, a stiff spring with k = 200 N/m, pulled back 5 cm, lands its shot in a zone that needs 0.25 J stored. A soft spring with k = 50 N/m must store the same 0.25 J to fire the same shot. How far must the soft spring be pulled back?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "5 cm, because the target fixes the pull-back, and the spring constant does not enter."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "20 cm, because the soft spring is four times weaker, so it needs four times the pull-back."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 cm: a quarter of the k needs twice the pull-back."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be done, because a spring that soft cannot hold 0.25 J at any pull-back."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The stiff spring stores 1/2 x 200 x 0.05^2 = 0.25 J. The soft spring must store the same: 1/2 x 50 x x^2 = 0.25 gives x^2 = 0.01, so x = 10 cm. A quarter of the spring constant needs twice the pull-back, because x = sqrt(2U/k)."
+  },
+  "hints": [
+    {
+      "en": "Work out the stiff spring's store first: 1/2 x 200 x 0.05^2."
+    },
+    {
+      "en": "Then solve 1/2 x 50 x x^2 = 0.25 for x, and remember the square root."
+    }
+  ],
+  "tags": [
+    "elastic potential energy",
+    "spring constant",
+    "energy conservation"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

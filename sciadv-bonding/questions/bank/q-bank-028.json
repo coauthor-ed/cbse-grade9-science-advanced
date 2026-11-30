@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-028",
+  "type": "assertion-reason@1",
+  "_comment": "L03 olympiad: tests marching-ion misconception (Assertion false) against accurate electron-sea metallic bonding definition (Reason true) -> CBSE option d.",
+  "difficulty": "olympiad",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "assertion": {
+    "en": "When an electric field is applied across a solid copper wire, positive copper cations travel along the wire to carry electric current."
+  },
+  "reason": {
+    "en": "Metallic bonding is the attraction between fixed positive metal cations in a regular lattice and a mobile sea of delocalised outer electrons."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Look closely at the Assertion: in a solid metal wire, positive copper cations stay fixed in the lattice and do not travel along the wire."
+    },
+    "b": {
+      "en": "The Assertion is false, not true. Drifting delocalised electrons carry electric current through a solid copper wire while the cations stay fixed."
+    },
+    "c": {
+      "en": "Both truth values are reversed here: the Assertion is false because cations stay fixed, while the Reason correctly defines metallic bonding."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false: in a solid copper wire, positive copper cations remain fixed in their lattice sites and only vibrate in place, while delocalised outer electrons drift in one direction under an electric field to produce electric current. The Reason is true and accurately defines metallic bonding (and directly contradicts the Assertion), so option D is correct."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-028-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-028-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-028-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check whether the Assertion and the Reason agree on which particles stay fixed in a solid metal and which particles move freely."
+    }
+  ],
+  "tags": [
+    "metallic-bonding",
+    "electron-sea",
+    "electrical-conductivity",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

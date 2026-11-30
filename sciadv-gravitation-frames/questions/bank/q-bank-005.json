@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-005",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Two passengers seated in a steady train appear at rest to each other, yet move past a platform post."
+  },
+  "reason": {
+    "en": "Their distance apart stays fixed, while their positions change relative to the stationary platform post."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and the fixed separation versus changing platform position directly explains the Assertion."
+    },
+    "c": {
+      "en": "The Reason is true: seated passengers stay the same distance apart while passing the platform post."
+    },
+    "d": {
+      "en": "The Assertion is true: motion depends on which observer is watching."
+    }
+  },
+  "explanation": {
+    "en": "Both the Assertion and the Reason are true, and the Reason explains the Assertion. An object is in motion only when its position changes relative to the chosen reference point."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then see if the second explains the first."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "relative-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "id": "q-bank-045",
+  "type": "semantic-descriptive@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A flat sheet of chart paper and a tightly crumpled ball of identical paper have equal mass. Explain why they land at different times in classroom air even though Earth pulls both equally. Also explain why pumping out the air makes them land together."
+  },
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "cause",
+      "label": {
+        "en": "In air, the flat sheet has a larger cross-sectional area, so it faces greater upward air resistance and has a smaller net downward force than the crumpled ball"
+      },
+      "level1": {
+        "en": "Compare the cross-sectional areas of the two shapes and how upward air resistance affects the net downward force."
+      },
+      "clue": {
+        "en": "The flat sheet exposes a larger cross-sectional area to the air, so greater upward air resistance leaves it with a smaller net downward force than the compact ball."
+      },
+      "level2Template": {
+        "en": "In classroom air, the flat sheet lands later because its larger cross-sectional area meets ___."
+      },
+      "accepted": [
+        "greater upward air resistance, leaving a smaller net downward force",
+        "more upward air resistance and a smaller net downward force",
+        "stronger upward air drag that reduces its net downward force",
+        "larger upward air resistance, so it falls slower than the compact ball"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "crumpled-is-heavier",
+          "tag": "heavier-falls-faster",
+          "anchors": [
+            "The crumpled paper ball is heavier than the flat sheet, so Earth pulls it harder.",
+            "Crumpling the paper increases its mass and weight, making it fall faster.",
+            "Compact shapes feel a stronger gravitational pull from Earth than flat shapes."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Both pieces come from identical paper of equal mass. Does crumpling change the mass, or does it change the area pushing against air?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Link the flat sheet's larger cross-sectional area to upward air resistance and the net downward force."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "effect",
+      "label": {
+        "en": "When the air is pumped out, air resistance vanishes completely, so only Earth's equal gravitational pull acts on both pieces and they land together"
+      },
+      "level1": {
+        "en": "Ask which force disappears in a vacuum and which force remains acting on both pieces."
+      },
+      "clue": {
+        "en": "With all air removed, upward air resistance disappears, so only gravity pulls both equal-mass pieces downward and they land together."
+      },
+      "level2Template": {
+        "en": "When the air is pumped out, air resistance disappears, so ___."
+      },
+      "accepted": [
+        "only gravity pulls both pieces down and they land together",
+        "both shapes fall under gravity alone and reach the bottom together",
+        "neither shape faces air drag, so both fall at the same rate and land together",
+        "gravity acts alone on both pieces and they hit the bottom at the same time"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "vacuum-no-gravity",
+          "anchors": [
+            "Pumping out the air removes gravity inside the tube so both pieces float.",
+            "There is no gravity in a vacuum, so both paper shapes drift down together.",
+            "Without air, Earth stops pulling on the sheet and the crumpled ball."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does pumping air out of a tube switch off Earth's gravity, or does it remove only air resistance?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "State which force vanishes when air is pumped out and what that means for how both pieces fall."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Equal pull from Earth"
+      },
+      "text": {
+        "en": "Because both pieces of paper have the same mass, Earth pulls them downward with the same gravitational force."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Falling through air"
+      },
+      "text": {
+        "en": "In classroom air, the flat sheet lands later because its larger cross-sectional area meets ___."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Falling in a vacuum"
+      },
+      "text": {
+        "en": "When the air is pumped out, air resistance disappears, so ___."
+      },
+      "rubricId": "p2"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-more-gravity-on-ball",
+      "label": {
+        "en": "Does not claim the crumpled ball is heavier or gets stronger gravity"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "crumpled\\s+(paper\\s+)?ball\\s+(is\\s+heavier|has\\s+more\\s+(mass|weight|gravity))",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that the crumpled ball is heavier or gets more gravity. Both pieces have equal mass — what actually differs between them?"
+        }
+      }
+    },
+    {
+      "id": "no-zero-gravity-in-vacuum",
+      "label": {
+        "en": "Does not claim gravity disappears in a vacuum"
+      },
+      "mustNot": true,
+      "point": "p2",
+      "pattern": "(no|zero)\\s+gravity\\s+in\\s+(a\\s+|the\\s+)?vacuum",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Does a vacuum remove Earth's gravity, or does it remove only air resistance?"
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Because both paper shapes have the same mass, Earth pulls them downward equally. In air, the flat sheet has a larger cross-sectional area and meets stronger upward air resistance. That leaves a smaller net downward force, so it lands later. Pumping out the air removes air resistance completely, so both fall under gravity alone and land together."
+  },
+  "hints": [
+    {
+      "en": "Ask which other force acts on each sheet besides Earth's pull, and how its size depends on shape."
+    },
+    {
+      "en": "What changes when the air is removed?"
+    }
+  ],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "vacuum",
+    "free-fall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

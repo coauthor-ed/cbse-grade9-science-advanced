@@ -1,0 +1,203 @@
+{
+  "id": "q-bank-037",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 240,
+  "passageTitle": {
+    "en": "Comparing Resolution and Practical Limits"
+  },
+  "passage": {
+    "en": "This reference table summarises resolution, living-cell viewing, and sample preparation time for four viewing tools.\n\n| Instrument | Resolution | Living cells? | Prep time |\n|---|---|---|---|\n| Human eye | $\\sim 0.1\\text{ mm}$ | Yes | None |\n| Light microscope | $\\sim 0.2\\ \\mu\\text{m}$ | Yes | Minutes |\n| SEM | $\\sim 1\\text{-}10\\text{ nm}$ | No | Hours |\n| TEM | $\\sim 0.1\\text{ nm}$ | No | Hours–days |\n\nMetric ladder: $1\\text{ mm} = 1000\\ \\mu\\text{m}$ and $1\\ \\mu\\text{m} = 1000\\text{ nm}$."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-037-i1",
+        "type": "numeric-value@1",
+        "difficulty": "medium",
+        "bloomLevel": "apply",
+        "stem": {
+          "en": "Using the table, how many times finer is the light microscope's resolution than the human eye's resolution?"
+        },
+        "expectedValue": 500,
+        "tolerance": 0,
+        "unit": "times",
+        "wrongValues": [
+          {
+            "value": 0.5,
+            "tol": 0.05,
+            "feedback": {
+              "en": "Convert both values to the same unit first: $0.1\\text{ mm} = 100\\ \\mu\\text{m}$, then divide $100 / 0.2 = 500$."
+            }
+          },
+          {
+            "value": 50,
+            "tol": 1,
+            "feedback": {
+              "en": "Check the decimal division: $100 / 0.2 = 1000 / 2 = 500$, not $50$."
+            }
+          },
+          {
+            "value": 1000,
+            "tol": 1,
+            "feedback": {
+              "en": "$1000$ compares a light microscope ($0.2\\ \\mu\\text{m}$) with a general electron microscope ($0.2\\text{ nm}$). Comparing the eye ($100\\ \\mu\\text{m}$) with light ($0.2\\ \\mu\\text{m}$) gives $500$."
+            }
+          },
+          {
+            "value": 5000,
+            "tol": 1,
+            "feedback": {
+              "en": "Check the millimetre conversion: $0.1\\text{ mm} = 100\\ \\mu\\text{m}$ (not $1000\\ \\mu\\text{m}$), so $100 / 0.2 = 500$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Convert $0.1\\text{ mm}$ to micrometres: $0.1 \\times 1000 = 100\\ \\mu\\text{m}$. Dividing $100\\ \\mu\\text{m}$ by $0.2\\ \\mu\\text{m}$ gives $500$, so a light microscope's resolution is $500$ times finer than the human eye's."
+        },
+        "hints": [
+          {
+            "en": "Convert $0.1\\text{ mm}$ to micrometres using $1\\text{ mm} = 1000\\ \\mu\\text{m}$, then divide by $0.2\\ \\mu\\text{m}$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-037-i2",
+        "type": "mcq-single@2",
+        "difficulty": "medium",
+        "bloomLevel": "apply",
+        "stem": {
+          "en": "A lab has two jobs: (1) view an internal particle smaller than $0.1\\ \\mu\\text{m}$, and (2) watch living cilia beat. Which pair fits?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "SEM, then TEM"
+            },
+            "feedback": {
+              "en": "SEM images outer surfaces rather than cell interiors, and TEM cannot view living cilia inside a vacuum."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Light first, then TEM"
+            },
+            "feedback": {
+              "en": "A light microscope ($0.2\\ \\mu\\text{m}$ limit) cannot resolve a particle smaller than $0.1\\ \\mu\\text{m}$, and TEM kills living cilia."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "TEM first, then SEM"
+            },
+            "misconception": "em-sees-living-cells",
+            "feedback": {
+              "en": "SEM needs a vacuum and metal coating, which kill living cells, so it cannot watch cilia beat."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "TEM, then light"
+            },
+            "feedback": {
+              "en": "Correct. TEM resolves internal particles far below $0.1\\ \\mu\\text{m}$ ($100\\text{ nm}$), while a light microscope can observe living beating cilia."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": {
+          "en": "An internal particle smaller than $0.1\\ \\mu\\text{m}$ ($100\\text{ nm}$) lies below the light microscope's $0.2\\ \\mu\\text{m}$ ($200\\text{ nm}$) limit and needs a TEM. Watching living cilia beat requires a light microscope because electron microscopes kill living cells."
+        },
+        "hints": [
+          {
+            "en": "Compare $0.1\\ \\mu\\text{m}$ with the light microscope's $0.2\\ \\mu\\text{m}$ limit, and check which column allows living cells."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-037-i3",
+        "type": "mcq-single@2",
+        "difficulty": "medium",
+        "bloomLevel": "evaluate",
+        "stem": {
+          "en": "A lab must inspect a $10\\ \\mu\\text{m}$ tissue slice within 10 minutes. Which choice fits both time and resolution?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Light microscope"
+            },
+            "feedback": {
+              "en": "Correct. A light microscope resolves down to $0.2\\ \\mu\\text{m}$ (easily showing $10\\ \\mu\\text{m}$ features) and needs only minutes to prepare."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Human eye only"
+            },
+            "feedback": {
+              "en": "The human eye's limit is $0.1\\text{ mm}$ ($100\\ \\mu\\text{m}$), which is ten times too coarse for a $10\\ \\mu\\text{m}$ slice."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "TEM after slicing"
+            },
+            "misconception": "em-always-better-choice",
+            "feedback": {
+              "en": "TEM takes hours to days of preparation and requires $50\\text{-}90\\text{ nm}$ slices, so it misses the 10-minute deadline."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "SEM with coating"
+            },
+            "feedback": {
+              "en": "SEM takes hours for dehydration and coating, missing the 10-minute deadline."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A $10\\ \\mu\\text{m}$ slice is too small for the naked eye ($100\\ \\mu\\text{m}$ limit) but well above the light microscope's $0.2\\ \\mu\\text{m}$ limit. Only the light microscope prepares in minutes to meet the 10-minute limit."
+        },
+        "hints": [
+          {
+            "en": "Check both the Resolution column (can it resolve $10\\ \\mu\\text{m}$?) and the Prep time column (fits 10 minutes?)."
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "tem",
+    "sem",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "q-bank-027",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "hard",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 180,
+  "prompt": {
+    "en": "Using the electron sea model, compare solid copper with a solid whose outer electrons remain held in localised covalent pairs between fixed neighbours. In your answer, explain:\n\n1. the arrangement of positive ions and outer electrons in solid copper,\n2. why copper conducts electricity while the covalent solid does not, and\n3. why copper can be drawn into thin wires while the covalent solid breaks."
+  },
+  "rubric": [
+    {
+      "id": "lattice-and-sea",
+      "label": {
+        "en": "Fixed positive copper ions in a regular lattice surrounded by a delocalised electron sea"
+      },
+      "level1": {
+        "en": "Describe which particles stay in fixed lattice positions in copper and which particles move freely across the whole metal."
+      },
+      "clue": {
+        "en": "In the electron sea model, copper atoms form positive metal ions arranged in a regular fixed pattern, held together by a collectively shared sea of delocalised outer electrons."
+      },
+      "level2Template": {
+        "en": "In solid copper, metallic bonding is the attraction between ___."
+      },
+      "accepted": [
+        "fixed positive metal ions in a regular lattice and a shared sea of delocalised electrons",
+        "positive copper ions fixed in a regular pattern and a mobile sea of free outer electrons",
+        "fixed metal cations arranged in a lattice and delocalised valence electrons shared by all atoms"
+      ]
+    },
+    {
+      "id": "electrical-drift",
+      "label": {
+        "en": "Delocalised electrons drift under an electric field to carry current, whereas localised covalent pairs cannot"
+      },
+      "level1": {
+        "en": "Explain what moves to carry electric current in copper when an electric field is applied, and why the covalent solid cannot do the same."
+      },
+      "clue": {
+        "en": "Copper conducts because its delocalised electrons drift in one direction under an electric field, while the covalent solid has no free electrons because they stay held between specific atoms."
+      },
+      "level2Template": {
+        "en": "When an electric field is applied, copper conducts electricity because ___."
+      },
+      "accepted": [
+        "its delocalised electrons drift in one direction to form current, whereas localised covalent electron pairs cannot move freely",
+        "free outer electrons move in a particular direction as electric current, while the covalent solid has no mobile electrons",
+        "the mobile electron sea drifts through the fixed lattice, whereas electrons held between specific atoms stay in place"
+      ]
+    },
+    {
+      "id": "non-directional-ductility",
+      "label": {
+        "en": "Cation layers slide under non-directional metallic attraction without breaking, whereas directional covalent pairs break"
+      },
+      "level1": {
+        "en": "Explain what happens to the ion layers and bonding when copper is stretched into a wire, compared with a solid held by directional covalent pairs."
+      },
+      "clue": {
+        "en": "Because metallic bonding is non-directional, layers of positive copper ions slide past one another while the electron sea keeps holding them; shifting layers in the covalent solid breaks fixed neighbour pairs."
+      },
+      "level2Template": {
+        "en": "Copper stretches into thin wires without breaking because ___."
+      },
+      "accepted": [
+        "layers of positive ions slide past each other while the non-directional electron sea keeps holding them, whereas directional covalent bonds break",
+        "positive metal ions can shift positions without losing attraction to the mobile electron sea, while localised covalent pairs between neighbours break",
+        "non-directional metallic bonding adjusts as ion layers slide, whereas fixed covalent pairs between specific atoms break when shifted"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Comparing the two solids"
+      },
+      "text": {
+        "en": "Solid copper and a covalent solid behave differently because copper has a mobile sea of outer electrons rather than localised pairs between specific neighbours."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Structure of solid copper"
+      },
+      "text": {
+        "en": "In solid copper, metallic bonding is the attraction between ___."
+      },
+      "rubricId": "lattice-and-sea"
+    },
+    {
+      "eyebrow": {
+        "en": "Electrical conductivity"
+      },
+      "text": {
+        "en": "When an electric field is applied, copper conducts electricity because ___."
+      },
+      "rubricId": "electrical-drift"
+    },
+    {
+      "eyebrow": {
+        "en": "Ductility and layer sliding"
+      },
+      "text": {
+        "en": "Copper stretches into thin wires without breaking because ___."
+      },
+      "rubricId": "non-directional-ductility"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "In solid copper, fixed positive ions sit in a regular lattice surrounded by a shared sea of delocalised outer electrons. Under an electric field, those free electrons drift in one direction to carry electric current, and under stretching, layers of positive ions slide past each other while the non-directional electron sea continues to hold them together. A solid whose electrons stay held in localised covalent pairs between specific neighbours has no free electrons to drift and breaks when layers shift."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-027-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-027-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-027-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "In copper, which particles stay fixed and which can move through the whole metal?"
+    },
+    {
+      "en": "Is metallic bonding the same in every direction? Think about what happens when layers shift."
+    }
+  ],
+  "tags": [
+    "electron-sea",
+    "electrical-conductivity",
+    "ductility",
+    "non-directional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

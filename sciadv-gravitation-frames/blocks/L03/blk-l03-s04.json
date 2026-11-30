@@ -1,0 +1,17 @@
+{
+  "id": "blk-l03-s04",
+  "type": "content-block@1",
+  "compressible": true,
+  "challenge": "questions/L03/qc-l03-s04.json",
+  "_comment": "Worked numerical on a school bus (u = 5 m/s, a = 2 m/s², 4th second): compares subtracting two totals (36 - 24 = 12 m) with the folded 4th equation s_n = u + (a/2)(2n - 1). Compressible via qc-l03-s04.",
+  "markdownRef": "blocks/L03/blk-l03-s04.md",
+  "simulation": {
+    "src": "simulations/L03/KinematicsStepsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

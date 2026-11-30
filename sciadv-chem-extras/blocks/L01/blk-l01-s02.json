@@ -1,0 +1,80 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE predict with deferred verdict (caught by blk-l01-s03). Setup mount of CanalRayScene: plates switched off, straight beam for every gas, zero spoiler. Plain-string balanced options (key b is middle length), confidence + reasons two-tier.",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Toward the positive plate, by the exact same amount for every gas.",
+      "feedback": {
+        "en": "Negative electrons bend toward a positive plate by the same amount, but this opposite-way glow carries positive charge from the gas atoms."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Toward the negative plate, by an amount that depends on the gas.",
+      "feedback": {
+        "en": "Right. Opposite charges attract, so positive gas ions bend toward the negative plate, and heavier gas ions bend less than lighter ones."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Toward the negative plate, by the same amount for every gas.",
+      "feedback": {
+        "en": "The glow bends toward the negative plate, yet different gases have ions of different masses, so the size of the bend changes with the gas."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Straight ahead with zero bend, because the glow is only light.",
+      "feedback": {
+        "en": "Uncharged light travels straight between charged plates, whereas this glow bends strongly, showing it is made of charged particles."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every atom contains identical electrons, so every gas should form the same rays."
+      },
+      "feedback": {
+        "en": "Electrons are identical across all gases, yet the positive ions left behind after losing electrons have different masses in each gas."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Losing electrons leaves positive gas ions whose masses vary from gas to gas."
+      },
+      "feedback": {
+        "en": "Right. Positive ions are pulled toward the negative plate, and a heavier gas ion bends less than a lighter one."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Glowing beams are uncharged light, so charged plates cannot bend them."
+      },
+      "feedback": {
+        "en": "Electric plates do bend this beam, proving the glow is a stream of charged particles rather than pure light."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/CanalRayScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

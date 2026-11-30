@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A light crane cable lifts a $6\\text{ kg}$ mortar pail upward at $1.5\\text{ m/s}^2$ (no air drag, $g = 9.8\\text{ m/s}^2$). Find cable tension in N."
+  },
+  "expectedValue": 67.8,
+  "tolerance": 0.05,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 49.8,
+      "feedback": {
+        "en": "You used $m(g - a) = 49.8\\text{ N}$. Because the pail accelerates upward, tension exceeds weight: $T = m(g + a)$."
+      }
+    },
+    {
+      "value": 58.8,
+      "feedback": {
+        "en": "$58.8\\text{ N}$ is only the pail's weight $mg$ at rest; upward acceleration adds $ma = 9\\text{ N}$ to the cable tension."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "$9\\text{ N}$ is the net upward force $ma$ alone. Add the downward weight $mg = 58.8\\text{ N}$ to get the tension."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "By Newton's second law for upward acceleration, $T - mg = ma$. Thus $T = m(g + a) = 6(9.8 + 1.5) = 6 \\times 11.3 = 67.8\\text{ N}$."
+  },
+  "hints": [
+    {
+      "en": "Write $T - mg = ma$ for the upward-accelerating pail, then solve for $T$."
+    }
+  ],
+  "tags": [
+    "tension",
+    "acceleration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

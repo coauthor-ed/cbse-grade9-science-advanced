@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-s05",
+  "type": "content-block@1",
+  "_comment": "Decode puzzle for the lesson's four core lab terms (restriction enzyme, DNA ligase, plasmid, recombinant DNA) via RecombinantNamesDecodeScene (side-by-side right mount, stripped fullWidth). Prose deliberately withholds root translations so the learner decodes them in the puzzle; cues focus.cards and focus.tray.",
+  "markdownRef": "blocks/L05/blk-l05-s05.md",
+  "simulation": {
+    "src": "simulations/L05/RecombinantNamesDecodeScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

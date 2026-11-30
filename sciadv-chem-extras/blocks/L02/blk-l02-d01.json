@@ -1,0 +1,17 @@
+{
+  "id": "blk-l02-d01",
+  "type": "content-block@1",
+  "_comment": "L02 refutation detour block (L02-d-column-litre): 1 beat, 0 asks, GapRuleScene world: litre-close. Tests using a lab column on 1 L of miscible liquids (80 C and 88 C, 8 C gap) and shows why fractional distillation is needed.",
+  "markdownRef": "blocks/L02/blk-l02-d01.md",
+  "simulation": {
+    "src": "simulations/L02/GapRuleScene.js",
+    "position": "right",
+    "world": "litre-close"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

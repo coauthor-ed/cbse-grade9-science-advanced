@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-015",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Use the rules for incomplete and expanded octets to mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "In $\\text{BeCl}_2$, beryllium ($2$ outer electrons) forms two single bonds and holds $4$ valence electrons."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "In $\\text{AlCl}_3$, aluminium ($3$ outer electrons) reaches an octet because chlorine shares extra lone pairs."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "In $\\text{AlCl}_3$, aluminium forms three single bonds and stops at $6$ valence electrons, an incomplete octet."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Row-2 oxygen ($6$ outer electrons) expands past eight in $\\text{OF}_2$ because it has over four outer electrons."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Oxygen sits in row 2 and stops at $8$ electrons in $\\text{OF}_2$; only row-3 and lower atoms expand past eight."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Row-3 phosphorus ($5$ outer electrons) holds $10$ valence electrons across five single bonds in $\\text{PF}_5$."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Beryllium ($2$ outer electrons) holds $4$ electrons in $\\text{BeCl}_2$ (true), and row-3 phosphorus holds $10$ electrons across five single bonds in $\\text{PF}_5$ (true). Aluminium ($3$ outer electrons) stops at $6$ in $\\text{AlCl}_3$ (false), and row-2 oxygen cannot exceed $8$ in $\\text{OF}_2$ even though it has $6$ outer electrons (false)."
+  },
+  "hints": [
+    {
+      "en": "Remember both boundaries: atoms with fewer than $4$ outer electrons stop short of $8$, and only row-3 or lower atoms expand past $8$."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "incomplete-octet",
+    "expanded-octet"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

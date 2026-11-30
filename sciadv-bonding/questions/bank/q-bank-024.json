@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-024",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A solid iron bar rests on a wooden desk at room temperature with no battery connected. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Because no electric field is applied, the delocalised electrons sit completely still around the iron ions."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Even with no electric field applied, the delocalised electrons move continuously and randomly in all directions around the ions."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The positive iron ions remain in fixed positions arranged in a regular pattern inside the bar."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "All atoms in the iron bar share the sea of outer electrons collectively rather than in fixed pairs."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Metallic bonding holds the bar together because iron atoms transfer electrons completely as in ionic bonding."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Metallic bonding is the force of attraction between fixed positive metal ions and the collectively shared sea of delocalised electrons, not complete ionic transfer."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In a solid iron bar at rest, the positive iron ions stay fixed in a regular lattice while delocalised electrons move continuously and randomly in all directions. These outer electrons are shared collectively by all iron atoms, and the attraction between the positive ions and the electron sea is metallic bonding."
+  },
+  "hints": [
+    {
+      "en": "Check whether free electrons stop moving when no battery is connected, and recall how metallic bonding differs from ionic electron transfer."
+    }
+  ],
+  "tags": [
+    "electron-sea",
+    "metallic-bonding",
+    "random-motion",
+    "lattice"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

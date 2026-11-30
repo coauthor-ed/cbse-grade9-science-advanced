@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-s06",
+  "type": "mini-game@1",
+  "_comment": "Three-round challenge game on DropTuneGameScene: match the flat sheet and crumpled ball landing times within 0.05 s by shrinking cross-sectional area, pumping air out, or combining both. Equal mass alone never matches them.",
+  "src": "simulations/L06/DropTuneGameScene.js",
+  "objective": {
+    "en": "Land the sheet and ball within 0.05 s across 3 rounds using the area and air sliders."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Golden Rice is a bio-fortified crop designed as a medicinal food. Which major nutritional deficiency does it help fight?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Severe lack of starch energy"
+      },
+      "feedback": {
+        "en": "Normal white rice is already a strong source of starch energy; what it lacks is beta-carotene for vitamin A."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Lack of natural plant sugar"
+      },
+      "feedback": {
+        "en": "Golden Rice was not engineered for extra sugar. It adds beta-carotene pigment so the body can make vitamin A."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Lack of insect-killing protein"
+      },
+      "feedback": {
+        "en": "Insect-killing protein belongs to pest-resistant Bt crops, not to bio-fortified Golden Rice."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Vitamin A Deficiency"
+      },
+      "feedback": {
+        "en": "Correct. Golden Rice carries beta-carotene, which our bodies convert into vitamin A to fight Vitamin A Deficiency and blindness in children."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Normal white rice supplies energy but lacks vitamin A. Bio-fortified Golden Rice is packed with beta-carotene, a yellow-orange pigment that our bodies convert into vitamin A to fight Vitamin A Deficiency, a major cause of blindness in millions of children."
+  },
+  "hints": [
+    {
+      "en": "Think about the nutrient that beta-carotene turns into inside the human body and the condition that causes blindness in children."
+    }
+  ],
+  "tags": [
+    "golden-rice",
+    "biofortification",
+    "vitamin-a-deficiency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

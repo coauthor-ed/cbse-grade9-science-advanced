@@ -1,0 +1,98 @@
+{
+  "id": "q-l05-review",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "In a transformed *E. coli* culture, where does the human insulin gene sit, and why does every daughter cell keep making insulin after division?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is spliced into the main bacterial chromosome, and that entire chromosome copies itself during every division."
+      },
+      "feedback": {
+        "en": "Scientists do not splice the insulin gene into *E. coli*'s main chromosome. They seal it into a plasmid—a small extra loop of DNA separate from the main chromosome."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose you cut open *E. coli*'s main chromosome to insert the insulin gene. What could happen to the essential survival genes already packed on that chromosome?"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It sits on a plasmid, a small extra DNA loop separate from the main chromosome, copied before each division."
+      },
+      "feedback": {
+        "en": "Correct. The insulin gene rides on a plasmid—a small extra loop of DNA inside *E. coli*, separate from the main chromosome—that copies itself before every division."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is stored inside the first insulin protein the cell makes, and each daughter gets half when the cell splits up."
+      },
+      "feedback": {
+        "en": "Insulin is a protein product, not DNA. Daughter cells keep building fresh insulin because they inherit a copied DNA plasmid carrying the gene."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It floats free in the culture medium around the cells, and each dividing bacterium picks up a copy as it grows."
+      },
+      "feedback": {
+        "en": "Plasmids do not float outside in the culture broth. The recombinant plasmid sits inside the *E. coli* cell so the cell can read the gene and pass copies on."
+      },
+      "misconception": "plasmid-is-outside-cell",
+      "probe": {
+        "en": "Protein-building machinery sits inside the cell. If a plasmid floated outside in the broth, how could *E. coli* read the gene or copy it when it divides?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Plasmids sit inside *E. coli* separate from the main chromosome and copy before each division."
+      },
+      "feedback": {
+        "en": "Right. Because the plasmid lives inside the cell and copies itself before division, every daughter *E. coli* inherits the insulin gene."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bacterial cells can read any gene floating outside in the liquid broth without taking the DNA inside."
+      },
+      "feedback": {
+        "en": "Bacteria cannot read DNA floating outside in the broth; the recombinant plasmid must sit inside the cell to be read and copied."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Splitting an insulin protein in half gives each daughter cell the DNA recipe to build more insulin."
+      },
+      "feedback": {
+        "en": "Proteins do not store genetic instructions; DNA on the copied plasmid carries the recipe for making new insulin."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The human insulin gene is sealed into a plasmid—a small extra loop of DNA inside *E. coli*, separate from the main chromosome. Because the plasmid sits inside the cell and copies itself before every division, every daughter cell inherits a copy and keeps building human insulin."
+  },
+  "hints": [
+    {
+      "en": "Think about where the gene was placed: inside the bacterium, not in the main chromosome, on a small extra loop that copies itself."
+    }
+  ],
+  "tags": ["transformation", "plasmid", "E. coli", "review"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

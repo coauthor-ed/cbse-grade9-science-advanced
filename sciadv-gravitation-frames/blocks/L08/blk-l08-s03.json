@@ -1,0 +1,99 @@
+{
+  "id": "blk-l08-s03",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l08-s02 (deferVerdict + {{recall}}): covers all four book p.25 door cases including 180°, names moment of force (torque) and pivot, formula tau = F * d * sin(theta), 3 beats + 2 inline asks (5 host steps), worlds max_90/half_30/zero_along.",
+  "markdownRef": "blocks/L08/blk-l08-s03.md",
+  "simulation": {
+    "src": "simulations/L08/DoorTorqueScene.js",
+    "position": "right",
+    "world": "max_90",
+    "worlds": [
+      "max_90",
+      "half_30",
+      "zero_along"
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "If you push with 20 N directly on the hinge pin (d = 0 m), how much turning effect do you get?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Maximum turning, because you are pushing straight on the strong anchor."
+          },
+          "reply": {
+            "en": "Being right on the anchor gives zero distance to turn around it."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Zero turning, because the distance from the hinge is zero."
+          },
+          "reply": {
+            "en": "Right — with d = 0 m, the door cannot turn no matter how hard you push."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Half the turning of pushing at the far edge."
+          },
+          "reply": {
+            "en": "Half turning happens halfway out (0.5 m), not at d = 0 m."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 1,
+      "ask": {
+        "en": "Now aim the same 20 N push straight along the door into the hinge (θ = 180°). What happens to the torque?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It stays 20 N m, because you are still pushing at the far edge."
+          },
+          "reply": {
+            "en": "Distance is 1.0 m, but none of the push acts across the door."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It drops to 10 N m, half of the 90° value."
+          },
+          "reply": {
+            "en": "Half torque happens at 30° (sin 30° = 0.5), not 180°."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It drops to 0 N m, because nothing pushes across the door."
+          },
+          "reply": {
+            "en": "Correct — pushing straight toward or away from the pivot (180° or 0°) gives zero turning."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

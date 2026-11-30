@@ -1,0 +1,127 @@
+{
+  "id": "q-bank-042",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 75,
+  "template": {
+    "en": "Ordinary light microscopes cannot resolve gaps under $0.2\\ \\mu\\text{m}$ because of the {a} limit of light. Hospital {b} labs inspect blood, sputum, and tissue biopsies for disease. Police {c} teams examine fibres, hair, and glass fragments from crime scenes."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "diffraction"
+      ],
+      "options": [
+        {
+          "value": "refraction",
+          "label": {
+            "en": "refraction"
+          }
+        },
+        {
+          "value": "diffraction",
+          "label": {
+            "en": "diffraction"
+          }
+        },
+        {
+          "value": "reflection",
+          "label": {
+            "en": "reflection"
+          }
+        },
+        {
+          "value": "magnification",
+          "label": {
+            "en": "magnification"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "pathology"
+      ],
+      "options": [
+        {
+          "value": "pathology",
+          "label": {
+            "en": "pathology"
+          }
+        },
+        {
+          "value": "industry",
+          "label": {
+            "en": "industry"
+          }
+        },
+        {
+          "value": "forensics",
+          "label": {
+            "en": "forensics"
+          }
+        },
+        {
+          "value": "environment",
+          "label": {
+            "en": "environment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "forensics"
+      ],
+      "options": [
+        {
+          "value": "pathology",
+          "label": {
+            "en": "pathology"
+          }
+        },
+        {
+          "value": "environment",
+          "label": {
+            "en": "environment"
+          }
+        },
+        {
+          "value": "forensics",
+          "label": {
+            "en": "forensics"
+          }
+        },
+        {
+          "value": "industry",
+          "label": {
+            "en": "industry"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Diffraction caps ordinary light microscopes near $0.2\\ \\mu\\text{m}$. Pathology laboratories check blood, sputum, and biopsies for diseases, while police forensics teams study crime-scene fibres, hair, and glass fragments."
+  },
+  "hints": [
+    {
+      "en": "Match each blank to light's wave limit, medical disease labs, and crime-scene evidence teams."
+    }
+  ],
+  "tags": [
+    "diffraction",
+    "pathology",
+    "forensics"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

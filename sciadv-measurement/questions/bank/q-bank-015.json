@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-015",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about unit systems and prefixes as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The FPS system developed into the modern SI system."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The MKS system, not FPS, developed into the modern SI system."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The prefix centi- means one hundredth, so a centimetre is one hundredth of a metre."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The prefix kilo- means one thousand, so a kilogram equals one thousand grams."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The CGS system uses the metre for length and the pound for mass."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The CGS system uses the centimetre for length and the gram for mass."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check which older system grew into SI, recall what the prefixes centi- and kilo- stand for, and match the first two letters of CGS to its units."
+    }
+  ],
+  "explanation": {
+    "en": "MKS developed into SI, not FPS. Centi- means one hundredth and kilo- means one thousand, while CGS uses the centimetre and the gram."
+  },
+  "tags": [
+    "unit-systems",
+    "prefixes",
+    "SI",
+    "CGS",
+    "MKS"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

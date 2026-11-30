@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-026",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A worker pushes a crate of weight $mg$ slowly up a rough ramp of efficiency $75\\%$ to height $h$. He then slides it slowly back down the same ramp against the same friction magnitude. Ignoring air drag, find gravity's net work and the total heat produced over the round trip."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Gravity: $0$; heat: $\\frac{1}{3}mgh$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$\\frac{1}{3}mgh$ is the heat lost on the upward trip alone. Sliding down the same rough ramp creates another $\\frac{1}{3}mgh$ of heat."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Gravity: $0$; heat: $\\frac{1}{2}mgh$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$25\\%$ of the input work $\\frac{4}{3}mgh$ is $\\frac{1}{3}mgh$ per leg, not $25\\%$ of $mgh$. Over both legs the heat is $\\frac{2}{3}mgh$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gravity: $2mgh$; heat: $\\frac{2}{3}mgh$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity's work is $-mgh$ going up and $+mgh$ coming down, so its signed net work on the closed trip is $0$, not $2mgh$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Gravity: $0$; heat: $\\frac{2}{3}mgh$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Gravity's closed-path net work is $0$, and friction turns $\\frac{1}{3}mgh$ into heat on each leg, giving $\\frac{2}{3}mgh$ in total."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Over the closed round trip, conservative gravity nets $-mgh + mgh = 0$. Upward input work at $75\\%$ efficiency is $\\frac{mgh}{0.75} = \\frac{4}{3}mgh$, so friction generates $\\frac{1}{3}mgh$ of heat going up and another $\\frac{1}{3}mgh$ coming down, giving $\\frac{2}{3}mgh$ total."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-026-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-026-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-026-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the input work going up from $\\eta = mgh / W_{\\text{in}} = 0.75$, then subtract $mgh$ to get one leg's friction heat."
+    },
+    {
+      "en": "Remember that friction opposes motion on the downward return leg too, and gravity is conservative over the closed loop."
+    }
+  ],
+  "tags": [
+    "conservative-force",
+    "non-conservative-force",
+    "efficiency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

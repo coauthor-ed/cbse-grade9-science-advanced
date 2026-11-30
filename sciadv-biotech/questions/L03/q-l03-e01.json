@@ -1,0 +1,77 @@
+{
+  "id": "q-l03-e01",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "simulation": {
+    "src": "simulations/L03/OilSpillScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Put the four true steps in order to explain how *Pseudomonas* bacteria clean up an oil spill, and set aside the two decoy cards that do not belong."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how well can you explain how *Pseudomonas* bacteria clean up an oil spill?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain, how well can you explain bioremediation of an oil spill?"
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A dark crude oil slick spreads across the surface of the river water."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Oil-eating *Pseudomonas* bacteria are sprayed onto the floating oil slick."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Bacterial enzymes cut long oil molecules (hydrocarbons) into simpler harmless substances."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Over several weeks the oil slick shrinks while aquatic life stays safer."
+      }
+    }
+  ],
+  "correctOrder": ["s1", "s2", "s3", "s4"],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Chemical dispersants completely destroy the oil molecules in one hour."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "Sea water is boiled to 100 °C to speed up the bacteria."
+      }
+    }
+  ],
+  "cardBeat": {
+    "s1": 0,
+    "s2": 1,
+    "s3": 2,
+    "s4": 2
+  },
+  "explanation": {
+    "en": "First, crude oil spreads into a slick on the water. Spraying *Pseudomonas* puts oil-eating bacteria onto the slick, where their enzymes break oil molecules (hydrocarbons) into simpler harmless substances such as carbon dioxide and water. Over several weeks the slick shrinks while aquatic life stays safer. Chemical dispersants only scatter droplets without destroying the oil molecules, and boiling water to 100 °C would unfold enzymes and kill the bacteria."
+  },
+  "hints": [
+    {
+      "en": "Trace the spill from start to clean-up: what forms first, what living workers are added, what their enzymes break down, and what happens over weeks."
+    }
+  ],
+  "tags": ["bioremediation", "pseudomonas", "oil-spill", "explain-the-chain"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

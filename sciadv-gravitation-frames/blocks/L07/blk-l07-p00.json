@@ -1,0 +1,16 @@
+{
+  "id": "blk-l07-p00",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "gravitation-frames",
+  "topicId": "gravity-altitude-depth",
+  "board": "CBSE",
+  "_comment": "Intro to q-l07-p01 (decision-problem@1): the probe, its gauge and the three parts; how a step, a wrong pick, the method mark, What if? and the final answer work. Sits between blk-l07-s05 and the s06 mini-game.",
+  "markdownRef": "blocks/L07/blk-l07-p00.md",
+  "authoring": {
+    "status": "human-approved",
+    "model": "GLM-5.4",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

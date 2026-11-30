@@ -1,0 +1,17 @@
+{
+  "id": "blk-l01-s11",
+  "type": "content-block@1",
+  "_comment": "Closing hook (HydrogenOnlyScene world: overview): hydrogen card filled, He/Li/Na blank; leaf extract spotted ABOVE clean alcohol on paper strip separates into 3 green/yellow bands; never says prism separates liquids; withholds the word 'chromatography' until L02.",
+  "markdownRef": "blocks/L01/blk-l01-s11.md",
+  "simulation": {
+    "src": "simulations/L01/HydrogenOnlyScene.js",
+    "position": "below",
+    "world": "overview"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

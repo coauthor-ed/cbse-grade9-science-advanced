@@ -1,0 +1,52 @@
+{
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l02-s01: settles the wager with recall, shows 24 doublings in 8 hours (1.68 crore / ~16.8 million) in a compact 2-row table, names the 5 microbial factory properties, exposes warm-bact and no-limit worlds, and closes with an ask after Beat 2.",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L02/DoublingRaceScene.js",
+    "position": "right",
+    "worlds": ["warm-bact", "no-limit"]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Switch to No limit. What happens if 20-minute doubling keeps running without food or space running out?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The count grows by the same fixed number every hour, climbing in a straight line."
+          },
+          "reply": {
+            "en": "Because every cell splits into two, the whole crowd doubles each 20 minutes—so growth accelerates sharply instead of rising in a straight line."
+          },
+          "tag": "doubling-grows-linearly"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The count explodes into astronomical numbers because each round doubles the entire crowd."
+          },
+          "reply": {
+            "en": "Right. Every 20 minutes multiplies the whole population by 2, so just one extra day produces more than a billion trillion cells."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The count levels off near 16.8 million even when food and space stay unlimited."
+          },
+          "reply": {
+            "en": "Real tanks level off only when food runs low or waste builds up; with no limits at all, doubling keeps multiplying without bound."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

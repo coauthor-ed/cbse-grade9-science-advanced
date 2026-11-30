@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "Two classes measure the same auditorium stage with their own wooden rods and record 18 units and 24 units respectively. Using $n_1 u_1 = n_2 u_2$, what is the exact ratio $u_1 : u_2$ of the two rods' lengths?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$3 : 4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This reverses the inverse rule: the class with the smaller count (18) used the longer rod."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$4 : 3$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$2 : 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Check your simplification: dividing 24 and 18 by 6 gives 4 and 3, not 2 and 3."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6 : 1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting $24 - 18 = 6$ does not give the ratio of rod lengths; divide $n_2$ by $n_1$ instead."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The rod giving the smaller reading (18) is longer in the ratio $24 : 18$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The rod giving the smaller reading (18) is shorter in the ratio $18 : 24$."
+      },
+      "feedback": {
+        "en": "A shorter rod fits more times along the stage, so it produces the larger reading (24), not 18."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both rods are equal because both measured the same stage."
+      },
+      "feedback": {
+        "en": "Equal rods would produce the exact same reading for the same stage."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Set $n_1 u_1 = n_2 u_2$ with $n_1 = 18$ and $n_2 = 24$."
+    },
+    {
+      "en": "Divide both sides of $18 u_1 = 24 u_2$ by $18 u_2$ to find $\\frac{u_1}{u_2}$."
+    }
+  ],
+  "explanation": {
+    "en": "Because the stage length $Q = n_1 u_1 = n_2 u_2$ is constant, $18 u_1 = 24 u_2$, so $u_1 : u_2 = 24 : 18 = 4 : 3$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-007-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-007-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-007-03.json"
+      }
+    ]
+  },
+  "estimatedTimeSec": 90,
+  "tags": [
+    "measurement",
+    "magnitude",
+    "inversely-proportional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

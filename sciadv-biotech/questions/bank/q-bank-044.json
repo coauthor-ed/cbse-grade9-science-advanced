@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "People ask for clear GM food labels and freedom to refuse identity testing. Which ethical principle centres on freedom of choice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Autonomy"
+      },
+      "feedback": {
+        "en": "Correct. Autonomy centres on freedom of choice, such as deciding freely about identity testing or labelled GM foods."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Beneficence"
+      },
+      "feedback": {
+        "en": "Beneficence means doing good, such as improving health or food quality, rather than focusing on personal freedom of choice."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Non-maleficence"
+      },
+      "feedback": {
+        "en": "Non-maleficence means doing no harm, such as preventing dangerous ecological or biological damage."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Justice/Fairness"
+      },
+      "feedback": {
+        "en": "Justice/Fairness focuses on who receives benefits and carries costs fairly, rather than individual freedom of choice."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Autonomy is the ethical principle centred on freedom of choice, covering issues such as informed GM food labelling and deciding whether to take identity tests. Beneficence means doing good, Non-maleficence means doing no harm, and Justice/Fairness focuses on fair sharing of benefits and costs."
+  },
+  "hints": [
+    {
+      "en": "Match each principle to its plain meaning: doing good, do not harm, freedom of choice, and fairness."
+    }
+  ],
+  "tags": [
+    "bioethics",
+    "autonomy",
+    "ethical-principles",
+    "identity-testing"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "q-bank-047",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A student compares pond water and RO-purified water using a school light microscope. Explain why a temporary water mount with a light microscope suits this check, and state the difference expected between the two samples."
+  },
+  "rubric": [
+    {
+      "id": "instrument-and-mount-fit",
+      "label": {
+        "en": "Explains why a temporary water mount and light microscope fit this check (organisms exceed 0.2 µm, rapid low-cost prep, no vacuum so live microbes stay visible in water)"
+      },
+      "level1": {
+        "en": "Think about the size of pond algae and protozoa, how quickly a wet drop slide is prepared, and whether a vacuum is needed."
+      },
+      "clue": {
+        "en": "Algae and protozoa are far larger than $0.2\\ \\mu\\text{m}$, a temporary drop-and-coverslip mount takes minutes at low school cost, and visible light needs no vacuum so moving microbes stay intact in water."
+      },
+      "level2Template": {
+        "en": "A school light microscope with a temporary water mount fits this comparison because ___."
+      },
+      "accepted": [
+        "pond algae and protozoa exceed the light resolution limit and are viewed quickly at low cost in live water drops",
+        "microorganisms are much larger than 0.2 µm so a wet temporary mount shows them fast at low cost without vacuum",
+        "a drop under a coverslip takes minutes at low cost and lets moving microbes be seen clearly in water"
+      ]
+    },
+    {
+      "id": "expected-water-difference",
+      "label": {
+        "en": "Contrasts expected observations: pond water shows algae, protozoa, and suspended particles, whereas RO-purified water looks clear with few or no visible microbes"
+      },
+      "level1": {
+        "en": "Compare what you expect to see moving or floating in pond water versus filtered RO drinking water."
+      },
+      "clue": {
+        "en": "Pond water contains algae, protozoa, and tiny suspended particles, while RO-purified water appears clear with almost no visible microorganisms or particles."
+      },
+      "level2Template": {
+        "en": "Under the microscope, pond water shows ___, whereas RO-purified water looks clear with almost no visible microbes or particles."
+      },
+      "accepted": [
+        "many moving algae, protozoa, and suspended particles",
+        "living microorganisms such as algae and protozoa along with tiny particles",
+        "numerous algae, moving protozoa, and tiny suspended particles"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Slide preparation"
+      },
+      "text": {
+        "en": "Place one drop of pond water and one drop of RO-purified water on separate clean slides, lowering each coverslip gently at an angle to avoid air bubbles."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why the setup fits"
+      },
+      "text": {
+        "en": "A school light microscope with a temporary water mount fits this comparison because ___."
+      },
+      "rubricId": "instrument-and-mount-fit"
+    },
+    {
+      "eyebrow": {
+        "en": "Expected observations"
+      },
+      "text": {
+        "en": "When both slides are viewed at the same magnification, pond water reveals ___, whereas RO-purified water looks clear with almost no visible microbes or particles."
+      },
+      "rubricId": "expected-water-difference"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "A temporary water mount under a school light microscope takes minutes at low cost, resolves algae and protozoa far above $0.2\\ \\mu\\text{m}$, and requires no vacuum so live organisms can be seen moving in water. Pond water shows algae, protozoa, and suspended particles, while RO-purified water looks clear with few or no visible microorganisms."
+  },
+  "hints": [
+    {
+      "en": "Cover two points: (1) why a temporary water mount on a light microscope works well here, and (2) what differs between pond water and RO-purified water."
+    }
+  ],
+  "tags": [
+    "water-purity",
+    "temporary-mount",
+    "environment",
+    "choosing-instruments"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

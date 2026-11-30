@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-s07",
+  "type": "content-block@1",
+  "_comment": "Closing bridge into L02: zoomed-in bacterium showing coiled main chromosome, two small extra DNA loops inside the cell (never naming plasmid), and 20-minute doubling into two daughter cells.",
+  "markdownRef": "blocks/L01/blk-l01-s07.md",
+  "simulation": {
+    "src": "simulations/L01/BacteriumBlueprintScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

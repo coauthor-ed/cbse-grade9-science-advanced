@@ -1,0 +1,117 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier elution-order check with confidence, ColumnRunScene setup (short-high), stronger-grip-moves-faster + whatIf (tall-high) on opt a, and equal-speed probe on opt c.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L02/ColumnRunScene.js",
+    "position": "right",
+    "role": "setup",
+    "world": "short-high"
+  },
+  "stem": {
+    "en": "A column run is paused with band a near the top, band b halfway down, and band c already collected in the flask. Which statement matches this run?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The solid packing grips band c most strongly, which is why band c reached the flask first."
+      },
+      "isCorrect": false,
+      "misconception": "stronger-grip-moves-faster",
+      "whatIf": {
+        "text": {
+          "en": "Suppose stronger grip moved a band faster. Then the most tightly stuck pigment would race into the flask first, reversing the band order."
+        },
+        "world": "tall-high"
+      },
+      "feedback": {
+        "en": "Stronger grip holds a component back on the stationary solid; the weakly held band leaves first."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The solid grips band b less than band a and more than band c, so band b leaves next."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Band c is gripped least and leaves first, band b has medium grip and leaves next, and band a is gripped most strongly."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The moving solvent carries all three bands at the same speed, so bands a and b leave together."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "If the solvent moved every band at the same speed, why is band a still near the top while band b is already halfway down?"
+      },
+      "feedback": {
+        "en": "The solvent flows past all bands, but each band moves at a different speed because the solid grips each one differently."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Band a stays near the top because its particles weigh more than band c."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Column chromatography separates by surface grip on the solid, not by particle weight."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The stationary solid holds onto each component with a stronger force the faster that component travels downward."
+      },
+      "feedback": {
+        "en": "That reverses the rule: a stronger grip slows a band down, while a weaker grip lets the solvent wash it down faster."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A weaker grip lets the solvent carry a band down faster, so travel order follows grip order."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "After the first band leaves, the remaining bands always mix and drip out together."
+      },
+      "feedback": {
+        "en": "The remaining bands still have different grips on the solid, so band b keeps moving ahead of band a."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The order of travel is set by how strongly the stationary solid grips each component. Band c is gripped least and reaches the flask first, band b has a medium grip and leaves next, and band a is gripped most strongly and lags near the top. Stronger grip slows a band down rather than speeding it up, the solvent cannot move bands with different grips at equal speeds, and particle weight does not set the order."
+  },
+  "hints": [
+    {
+      "en": "Use the rule from the column run: the component held least strongly by the solid travels fastest. Where does band b sit between a and c?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "adsorption",
+    "elution-order",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

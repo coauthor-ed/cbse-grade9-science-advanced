@@ -1,0 +1,113 @@
+{
+  "id": "q-l01-s04",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier mixed-lamp spectrum check with gas-spectrum-is-continuous probe on opt a and whatIf on opt c; uses light and wavelengths only.",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A sodium vapour lamp and a mercury lamp glow side by side, and light from both passes through one prism onto a single screen. What appears on the screen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One continuous fan of colours, because light from two gas lamps blends into white light."
+      },
+      "isCorrect": false,
+      "misconception": "gas-spectrum-is-continuous",
+      "probe": {
+        "en": "Does a glowing gas produce every colour in between like white light, or only its own separate wavelengths?"
+      },
+      "feedback": {
+        "en": "Each glowing gas emits only its own thin wavelengths, so putting two gas lamps together still leaves dark gaps instead of a continuous rainbow."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sodium's two yellow lines together with mercury's own separate set of lines."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Each element produces its own fixed lines, so both patterns appear together on the same screen."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Two identical sets of lines, because every glowing gas gives the exact same wavelengths."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose every glowing element gave the exact same lines. Then starlight could never tell astronomers whether a distant star contains hydrogen, sodium, or mercury."
+        }
+      },
+      "feedback": {
+        "en": "Different elements have distinct line patterns — sodium gives two close yellow lines, while mercury gives its own lines in violet, blue, green, and yellow."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No lines at all, because a line spectrum appears only when a single lamp glows alone."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Light from one lamp does not erase light from another; the prism spreads every arriving wavelength onto its own position on the screen."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each glowing gas emits its own fixed wavelengths, so the prism places both sets of lines on the same screen."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Mixing light from two different gas lamps fills all the dark gaps between lines and turns the screen into a smooth rainbow."
+      },
+      "feedback": {
+        "en": "Two gas lamps only add their separate thin lines together; the dark regions where neither element emits stay dark."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The glass prism creates the coloured lines itself, so any glowing gas gives the same line pattern."
+      },
+      "feedback": {
+        "en": "A prism only separates wavelengths that already arrive in the light; changing the glowing element changes which lines appear."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Each glowing element emits only its own fixed wavelengths, so two lamps glowing together place both sets of lines onto the same screen — the same idea astronomers use to identify elements in distant stars. A prism only separates the wavelengths arriving from the lamps; it never turns two gas lamps into a continuous white-light fan."
+  },
+  "hints": [
+    {
+      "en": "Remember that each element's line positions stay fixed wherever that element glows."
+    },
+    {
+      "en": "Compare what appears on the screen for a sodium lamp alone versus a mercury lamp alone through the same prism."
+    }
+  ],
+  "tags": [
+    "line-spectrum",
+    "elements",
+    "prism",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

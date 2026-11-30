@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-057",
+  "type": "statement-judgment@1",
+  "topicId": "torque-and-moments",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Decide whether each statement about the moment of force (torque), $\\tau = F \\times d \\times \\sin\\theta$, is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "For a given force and distance from the pivot, applying the force at $90^\\circ$ to the lever arm gives the largest turning effect."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Pulling straight along a door at $0^\\circ$ or $180^\\circ$ produces the same turning effect as pushing at $90^\\circ$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "At $0^\\circ$ or $180^\\circ$, $\\sin\\theta = 0$, so a force acting straight away from or toward the hinge produces zero torque."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Two equal opposite moments acting on a centre-pivoted bar cause the bar to spin steadily."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Equal opposite moments balance each other out, so the pivoted bar remains in rotational balance without turning."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Because $\\tau = F \\times d \\times \\sin\\theta$, torque reaches its maximum at $90^\\circ$ ($\\sin 90^\\circ = 1$) and drops to zero at $0^\\circ$ or $180^\\circ$ ($\\sin\\theta = 0$). When two equal moments try to turn a pivoted bar in opposite directions, they balance out and the bar does not rotate."
+  },
+  "hints": [
+    {
+      "en": "Check the values of $\\sin 90^\\circ$, $\\sin 0^\\circ$, and $\\sin 180^\\circ$, and recall how opposite moments balance."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "angle-sine",
+    "equilibrium"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

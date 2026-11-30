@@ -1,0 +1,17 @@
+{
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l01-s02: wide station view brings a fixed pillar at 0 m into view, reveals your train rolling 2.0 m to 6.0 m while the other stays parked at 3.0 m, and defines reference point and frame of reference.",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "simulation": {
+    "src": "simulations/L01/TwoTrainsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

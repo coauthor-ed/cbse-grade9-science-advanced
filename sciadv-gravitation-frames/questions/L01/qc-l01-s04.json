@@ -1,0 +1,66 @@
+{
+  "id": "qc-l01-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An airport moving walkway moves forward at 1.5 m/s. Ravi walks forward on the walkway at 1.5 m/s relative to the belt. What speeds do the belt's frame and the station floor's frame report for Ravi?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "1.5 m/s on the belt and 3.0 m/s on the floor."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — Ravi walks 1.5 m/s along the belt, and the moving belt adds another 1.5 m/s past the floor, giving 3.0 m/s."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "3.0 m/s on both the moving belt and the floor."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the belt's frame the belt is at rest, so the belt measures only Ravi's own 1.5 m/s walking pace."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "1.5 m/s on the belt and 0 m/s on the floor."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both motions are in the same forward direction, so they add to 3.0 m/s on the floor instead of cancelling."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0 m/s on the belt and 1.5 m/s on the floor."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ravi is walking across the belt rather than standing still on it, so his belt-frame speed is 1.5 m/s, not 0 m/s."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Relative to the belt, Ravi covers 1.5 m every second, so the belt's frame reports 1.5 m/s. Because the moving belt carries him forward another 1.5 m every second past the station floor, the floor's frame reports 1.5 m/s + 1.5 m/s = 3.0 m/s."
+  },
+  "hints": [],
+  "tags": [
+    "frame-of-reference",
+    "relative-speed",
+    "compression-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

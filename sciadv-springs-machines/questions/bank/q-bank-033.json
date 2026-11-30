@@ -1,0 +1,139 @@
+{
+  "id": "q-bank-033",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 180,
+  "prompt": {
+    "en": "State Hooke's law. Explain how the spring constant $k$ (with its SI unit) distinguishes a stiff spring from a soft spring. State what happens past the elastic limit."
+  },
+  "rubric": [
+    {
+      "id": "hookes-law-statement",
+      "label": {
+        "en": "Within the elastic limit, the extension is directly proportional to the applied force (and the restoring force $F = -kx$ opposes displacement)."
+      },
+      "level1": {
+        "en": "State how force relates to extension, and mention the condition under which the law holds."
+      },
+      "clue": {
+        "en": "Hooke's law links force and extension directly, provided the elastic limit is not exceeded."
+      },
+      "level2Template": {
+        "en": "Hooke's law states that within the elastic limit, ___."
+      },
+      "accepted": [
+        "the extension of a spring is directly proportional to the applied force",
+        "the restoring force is directly proportional to the displacement and opposes it",
+        "force is directly proportional to extension as F = kx or F = -kx",
+        "applied force is proportional to the extension produced"
+      ]
+    },
+    {
+      "id": "spring-constant-stiffness",
+      "label": {
+        "en": "The spring constant $k$ is measured in $\\text{N/m}$; a large $k$ indicates a stiff spring and a small $k$ indicates a soft spring."
+      },
+      "level1": {
+        "en": "Give the SI unit of $k$ and compare what large and small values of $k$ mean for stiffness."
+      },
+      "clue": {
+        "en": "State the unit $\\text{N/m}$ (or $\\text{N m}^{-1}$), then match large $k$ to stiff and small $k$ to soft."
+      },
+      "level2Template": {
+        "en": "The spring constant $k$ has SI unit $\\text{N/m}$, and ___."
+      },
+      "accepted": [
+        "a large k indicates a stiff spring while a small k indicates a soft spring",
+        "a larger value of k means a stiffer spring and a smaller value means a softer spring",
+        "higher k means the spring is stiff and lower k means it is soft",
+        "a stiff spring has a large spring constant while a soft spring has a small spring constant"
+      ]
+    },
+    {
+      "id": "beyond-elastic-limit",
+      "label": {
+        "en": "Beyond the elastic limit, Hooke's law no longer holds and the spring does not return to its original length."
+      },
+      "level1": {
+        "en": "Think about what happens to proportionality and the spring's shape after unloading once it is stretched too far."
+      },
+      "clue": {
+        "en": "Past the elastic limit, the spring is permanently stretched and no longer obeys $F = kx$."
+      },
+      "level2Template": {
+        "en": "When a spring is pulled past its elastic limit, ___."
+      },
+      "accepted": [
+        "Hooke's law no longer holds and the spring does not return to its original length",
+        "it stays partly stretched and fails to regain its natural length when unloaded",
+        "proportionality breaks down and the spring cannot return to its original shape",
+        "the spring loses its elasticity and stays permanently deformed"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A helical spring responds predictably to a load only up to a certain limit."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Hooke's law"
+      },
+      "text": {
+        "en": "Hooke's law states that within the elastic limit, ___."
+      },
+      "rubricId": "hookes-law-statement"
+    },
+    {
+      "eyebrow": {
+        "en": "Spring constant"
+      },
+      "text": {
+        "en": "The spring constant $k$ has SI unit $\\text{N/m}$, and ___."
+      },
+      "rubricId": "spring-constant-stiffness"
+    },
+    {
+      "eyebrow": {
+        "en": "Past the elastic limit"
+      },
+      "text": {
+        "en": "When a spring is pulled past its elastic limit, ___."
+      },
+      "rubricId": "beyond-elastic-limit"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Cover all three parts: the proportionality condition, the unit and stiffness meaning of $k$, and what happens past the elastic limit."
+    }
+  ],
+  "explanation": {
+    "en": "Within the elastic limit, extension is directly proportional to applied force ($F = -kx$ for the restoring force). The spring constant $k$ is measured in $\\text{N/m}$ (large $k$ is stiff, small $k$ is soft). Past the elastic limit, Hooke's law fails and the spring stays partly stretched."
+  },
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "elastic-limit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

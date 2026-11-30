@@ -1,0 +1,96 @@
+{
+  "id": "q-l07-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A company studies a medicinal plant that communities in one region have used and preserved for generations, extracts its useful compound, patents a medicine built on it and sells the medicine worldwide - without paying those communities. Which issue does this case centre on, and what exactly is missing?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Health access, because local people cannot afford the clinic price and need a cheaper medicine bottle."
+      },
+      "probe": {
+        "en": "A lower clinic price addresses who can buy finished medicine — but did the wrong here begin at the pharmacy counter, or when the plant was taken without compensation?"
+      },
+      "feedback": {
+        "en": "Health access is about who can afford finished medicines, whereas this case centres on taking a community's preserved plant and knowledge without fair payment."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Biopiracy, because a native plant was commercialised without fair payment to its local guardians."
+      },
+      "feedback": {
+        "en": "Right. Taking a native biological resource that local communities preserved for generations and patenting a commercial product without fair payment is biopiracy."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gene flow, because taking plant genes into a factory medicine requires written consent from growers."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose this were gene flow. Would the plant's genes be drifting on wind-borne pollen into wild relatives, or being extracted inside a company lab?"
+        }
+      },
+      "feedback": {
+        "en": "Gene flow is pollen carrying engineered crop genes into wild relatives in open fields, not a company extracting and patenting a native medicinal plant."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Seed-saving ban, because the patent stops villagers from planting saved crops without buying new stock."
+      },
+      "feedback": {
+        "en": "A seed-saving ban stops farmers from replanting patented crop seed; here the core wrong is taking a community's traditional medicinal plant without fair compensation."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The wrong begins at the source: commercialising a native plant without paying its guardians."
+      },
+      "feedback": {
+        "en": "Right. Biopiracy is defined by taking native biological resources and traditional knowledge without fair sharing."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The only problem is high retail pricing; paying the preserving communities would not fix access."
+      },
+      "feedback": {
+        "en": "Pricing is a health-access issue, whereas here the communities were never compensated for the native plant they preserved."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any commercial patent built from living plants counts as pollen gene flow across field borders."
+      },
+      "feedback": {
+        "en": "Gene flow happens outdoors via cross-pollination; patenting a community's traditional plant without payment is biopiracy."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Taking a region's native biological material — here a medicinal plant that communities preserved for generations — and building a patented commercial product on it without fair payment is biopiracy. A lower price would address health access, but the wrong in this case happens at the taking, not at the price tag: the communities never received compensation for the material and knowledge they maintained."
+  },
+  "hints": [
+    {
+      "en": "Ask where in the story the wrong happens: at the price of the finished medicine, or at the taking of the native plant and its traditional use?"
+    }
+  ],
+  "tags": ["biopiracy", "equity", "patent"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

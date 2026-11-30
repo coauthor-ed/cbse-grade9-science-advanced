@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-016",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A $3\\text{ kg}$ brick stack and a $7\\text{ kg}$ cement bag hang on opposite ends of a light string over a frictionless pulley. Taking $g = 9.8\\text{ m/s}^2$ and ignoring air drag, find the tension in the string while they move, in N."
+  },
+  "expectedValue": 41.16,
+  "tolerance": 0.01,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 3.92,
+      "feedback": {
+        "en": "$3.92\\text{ m/s}^2$ is the acceleration $a$ of the two loads, not the tension $T$. Substitute $a$ into $T = 3(g + a)$."
+      }
+    },
+    {
+      "value": 29.4,
+      "feedback": {
+        "en": "$29.4\\text{ N}$ is the weight of the $3\\text{ kg}$ stack alone; since it accelerates upward, $T$ is larger than $29.4\\text{ N}$."
+      }
+    },
+    {
+      "value": 68.6,
+      "feedback": {
+        "en": "$68.6\\text{ N}$ is the weight of the $7\\text{ kg}$ bag alone; since it accelerates downward, $T$ is smaller than $68.6\\text{ N}$."
+      }
+    },
+    {
+      "value": 49,
+      "feedback": {
+        "en": "$49\\text{ N}$ is the simple average of the two weights. Because both objects accelerate together, solve $7g - T = 7a$ and $T - 3g = 3a$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Writing $7g - T = 7a$ and $T - 3g = 3a$ and adding gives $4g = 10a$, so $a = 3.92\\text{ m/s}^2$. Substituting back gives $T = 3(9.8 + 3.92) = 41.16\\text{ N}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Write one Newton's second law equation for each hanging mass using the same tension $T$ and acceleration $a$."
+    },
+    {
+      "en": "Add the two equations to cancel $T$ and find $a$, then substitute $a$ back to get $T$."
+    }
+  ],
+  "tags": [
+    "tension",
+    "pulley",
+    "atwood"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

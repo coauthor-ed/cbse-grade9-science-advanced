@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-006",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A metro train moves east at 14 m/s. A checker walks west at 2 m/s relative to it. Find his platform speed in m/s."
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "East and west are opposite directions, so subtract 2 m/s from 14 m/s instead of adding."
+      }
+    },
+    {
+      "value": 2,
+      "tol": 0,
+      "feedback": {
+        "en": "That is the checker's speed relative to the train, not relative to the stationary platform."
+      }
+    },
+    {
+      "value": 14,
+      "tol": 0,
+      "feedback": {
+        "en": "That is the train's speed alone. Subtract the checker's westward walk of 2 m/s."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In the stationary platform frame, the train carries the checker $14\\text{ m/s}$ east while he walks $2\\text{ m/s}$ west. Because those motions oppose each other, his speed from the platform is $14 - 2 = 12\\text{ m/s}$."
+  },
+  "hints": [
+    {
+      "en": "Compare the directions of the train and the checker: opposite motions subtract."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "relative-velocity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

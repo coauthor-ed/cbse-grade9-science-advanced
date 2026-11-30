@@ -1,0 +1,103 @@
+{
+  "id": "q-l02-s02",
+  "type": "mcq-single@2",
+  "_comment": "Checks the incomplete-octet count from s02's Li/Be/B table: Be brings 2, forms 2 bonds, count around Be = 4.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Beryllium brings two outer electrons and forms two single bonds in beryllium fluoride, BeF2. How many electrons are counted around the beryllium atom?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Eight — every bonded atom reaches a full octet as soon as it shares pairs with fluorine."
+      },
+      "feedback": {
+        "en": "Not every atom reaches eight. Beryllium brings only two outer electrons, so forming two single bonds gives four around it."
+      },
+      "misconception": "octet-is-hard-ceiling",
+      "probe": {
+        "en": "Beryllium starts with only two outer electrons to share. Where would six extra electrons around beryllium come from?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Two — only the two outer electrons beryllium started with count inside both bonds."
+      },
+      "feedback": {
+        "en": "A shared pair counts toward both bonded atoms. Each bond adds one fluorine electron alongside beryllium's own electron."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose shared electrons were not counted by both atoms. Then in HF hydrogen would count only 1 electron and never reach 2."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Four — two shared pairs join beryllium to fluorine, giving four electrons around Be."
+      },
+      "feedback": {
+        "en": "Correct. Beryllium shares its two outer electrons in two bonds, and each shared pair counts two electrons around beryllium."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Six — the same valence count as boron, because both atoms sit side by side in row 2."
+      },
+      "feedback": {
+        "en": "Boron reaches six because it brings three outer electrons and forms three bonds. Beryllium brings only two, so it stops at four."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two single bonds place two shared pairs around beryllium, giving 2 x 2 = 4 electrons."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Every covalent bond adds four electrons to the central atom, bringing beryllium up to 8."
+      },
+      "feedback": {
+        "en": "One single bond is one shared pair — 2 electrons, not 4. Two single bonds give 4 electrons around beryllium."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Shared pairs count only on fluorine, leaving beryllium with just its own 2 electrons."
+      },
+      "feedback": {
+        "en": "Both bonded atoms count every electron in a shared pair, so beryllium counts 2 electrons from each bond."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Beryllium brings two outer electrons and shares one in each of its two single bonds with fluorine. Each shared pair counts two electrons toward both atoms, so the count around beryllium reads 2 x 2 = 4 — an incomplete octet."
+  },
+  "hints": [
+    {
+      "en": "Each shared pair puts two electrons around both atoms it joins, so count two electrons per single bond."
+    }
+  ],
+  "tags": [
+    "incomplete-octet",
+    "electron-counting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A trolley starts from rest with uniform acceleration $6\\text{ m/s}^2$ on a straight track. Find its distance in the 6th second, in m."
+  },
+  "expectedValue": 33,
+  "tolerance": 0,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 108,
+      "feedback": {
+        "en": "That is the total distance in all $6\\text{ s}$ ($\\frac{1}{2}at^2 = 108\\text{ m}$), not the 6th second alone."
+      }
+    },
+    {
+      "value": 36,
+      "feedback": {
+        "en": "That is the speed at $6\\text{ s}$ ($u + at = 36\\text{ m/s}$), not the distance covered during the 6th second."
+      }
+    },
+    {
+      "value": 30,
+      "feedback": {
+        "en": "Check the odd factor $(2n - 1)$ for $n = 6$: it is $11$, not $10$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Use the fourth equation of motion, $s_n = u + \\frac{a}{2}(2n - 1)$. Here $u = 0\\text{ m/s}$, $a = 6\\text{ m/s}^2$, and $n = 6$. Substituting gives $s_6 = 0 + \\frac{6}{2}(12 - 1) = 3 \\times 11 = 33\\text{ m}$."
+  },
+  "hints": [
+    {
+      "en": "Substitute $u = 0\\text{ m/s}$, $a = 6\\text{ m/s}^2$, and $n = 6$ into $s_n = u + \\frac{a}{2}(2n - 1)$."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "nth-second"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

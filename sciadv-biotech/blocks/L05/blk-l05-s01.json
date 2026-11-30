@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-s01",
+  "type": "content-block@1",
+  "_comment": "Opening hook: daily lifelong diabetes insulin demand outstrips fixed pig/cattle pancreas supply, and pig insulin differs slightly from the human molecule. Bridges to DNA moving between cells without spoiling the s02 predict. Side-by-side right mount (stripped below/fullWidth).",
+  "markdownRef": "blocks/L05/blk-l05-s01.md",
+  "simulation": {
+    "src": "simulations/L05/InsulinSupplyScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

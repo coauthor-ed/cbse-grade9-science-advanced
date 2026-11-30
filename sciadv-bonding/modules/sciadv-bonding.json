@@ -1,0 +1,57 @@
+{
+  "id": "sciadv-bonding",
+  "moduleId": "sciadv-bonding",
+  "type": "module",
+  "authorId": "sciadv-bonding",
+  "title": {
+    "en": "Chemical Bonding"
+  },
+  "curriculumAlignment": "core",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "chemical-bonding",
+      "octet-rule",
+      "lewis-symbols",
+      "covalent-bonding",
+      "octet-exceptions",
+      "metallic-bonding",
+      "electron-sea"
+    ]
+  },
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01.json",
+      "questions/entry/q-entry-02.json",
+      "questions/entry/q-entry-03.json"
+    ],
+    "compress": {
+      "lessons/les-03.json": [
+        "blocks/L03/blk-l03-s07.json"
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "One electron short: the octet rule and the dot diagram"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "When eight is out of reach: three exceptions"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "A sea of electrons: metallic bonding"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

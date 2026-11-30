@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-s07",
+  "type": "content-block@1",
+  "_comment": "Closing hook into L06: proportional insulin math (1 cell -> 0.001 ug, 512 cells -> 0.512 ug vs 1,000,000 ug = 1 g patient supply, collected from the culture and purified) motivating L06 large tanks without naming tank parts. Side-by-side right mount.",
+  "markdownRef": "blocks/L05/blk-l05-s07.md",
+  "simulation": {
+    "src": "simulations/L05/OneCellToTankScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,94 @@
+{
+  "bundleId": "sciadv-biotech",
+  "title": {
+    "en": "Engineering Life: Miracles in Biotechnology"
+  },
+  "subject": "science",
+  "simSetting": "lab",
+  "grade": 9,
+  "modules": [
+    "modules/sciadv-biotech.json"
+  ],
+  "lessons": [
+    "lessons/les-01.json",
+    "lessons/les-02.json",
+    "lessons/les-03.json",
+    "lessons/les-04.json",
+    "lessons/les-05.json",
+    "lessons/les-06.json",
+    "lessons/les-07.json"
+  ],
+  "tests": [],
+  "banks": [
+    "banks/bank-sciadv-biotech.json"
+  ],
+  "glossary": "glossary.json",
+  "generatedAt": "2026-11-24T17:56:00.000Z",
+  "schemaVersion": 1,
+  "audience": "school",
+  "board": "CBSE",
+  "subjects": [
+    "science"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": {
+    "url": "https://github.com/coauthor-ed/cbse-grade9-science-advanced",
+    "issues": "https://github.com/coauthor-ed/cbse-grade9-science-advanced/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "features": {
+    "story": false,
+    "games": true,
+    "practice": true
+  },
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "sciadv-biotech",
+        "title": "Engineering Life: Miracles in Biotechnology",
+        "lessons": [
+          {
+            "ref": "lessons/les-01.json",
+            "title": "From curd to recombinant DNA"
+          },
+          {
+            "ref": "lessons/les-02.json",
+            "title": "The perfect factory: why microbes"
+          },
+          {
+            "ref": "lessons/les-03.json",
+            "title": "Curd, detergent and oil spills"
+          },
+          {
+            "ref": "lessons/les-04.json",
+            "title": "Engineering the field: Bt cotton and Golden Rice"
+          },
+          {
+            "ref": "lessons/les-05.json",
+            "title": "The medicine factory: insulin from bacteria"
+          },
+          {
+            "ref": "lessons/les-06.json",
+            "title": "Growing by the tonne: fermenters"
+          },
+          {
+            "ref": "lessons/les-07.json",
+            "title": "Who pays, who decides: the ethics of biotechnology"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7,
+    "narrated": false,
+    "chapterIds": [
+      null
+    ]
+  },
+  "sizeMB": 1.5,
+  "estHours": 2.5
+}

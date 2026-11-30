@@ -1,0 +1,103 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L01): atomic line spectra and limits of Bohr's model — glowing gas gives sharp element-specific lines; Bohr fails on multi-electron atoms. No probe/whatIf (assess mode).",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Light from a glowing gas lamp passes through a prism, and we use Bohr's orbit model to explain the result. What does the prism show, and where does Bohr's model fall short?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A glowing gas produces an unbroken rainbow smear of colours like white light, and Bohr's model explains every element equally well."
+      },
+      "isCorrect": false,
+      "misconception": "gas-spectrum-is-continuous",
+      "feedback": {
+        "en": "Only white light from a hot solid gives a continuous rainbow smear; a glowing gas gives thin separate lines, and Bohr's model fails on atoms with more than one electron."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A glowing gas gives thin separate lines at fixed wavelengths, and Bohr's formula predicts neutral helium and all heavier atoms."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A glowing gas does give thin separate lines, but Bohr's formula works for one-electron hydrogen and fails on neutral helium and other multi-electron atoms."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Every glowing gas gives the exact same set of thin lines, so spectra cannot tell one element from another."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each element produces its own set of line wavelengths, which is why a line spectrum acts as a fingerprint for identifying elements."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A glowing gas gives thin element-specific lines, and Bohr's model fails on atoms with more than one electron."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. A glowing gas produces sharp separate lines unique to each element, and Bohr's orbit model explains hydrogen's main series but fails on multi-electron atoms like neutral helium."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each element emits only specific wavelengths, and Bohr's simple orbits cannot handle two or more interacting electrons."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A hot glowing gas sends out every colour smoothly across the prism, just like sunlight or a hot solid lamp filament does."
+      },
+      "feedback": {
+        "en": "A hot solid gives a continuous band of colours, whereas a glowing gas emits only separate sharp lines with dark gaps between them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bohr's single-electron equation works for every element once you plug in the atomic number."
+      },
+      "feedback": {
+        "en": "Plugging in a larger atomic number does not account for repulsion between two or more electrons, so neutral helium already breaks Bohr's simple formula."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Unlike white light from a hot solid, light from a glowing gas splits through a prism into thin separate lines at fixed wavelengths that are unique to each element. Bohr's allowed-orbit model explains hydrogen's stability and five main series, but it fails for atoms with more than one electron (such as neutral helium) and cannot explain magnetic or electric line splitting."
+  },
+  "hints": [
+    {
+      "en": "Contrast white light from a hot filament with light from a gas lamp, and recall whether neutral helium obeys Bohr's single-electron formula."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "line-spectrum",
+    "bohr-model",
+    "limits-of-bohr",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

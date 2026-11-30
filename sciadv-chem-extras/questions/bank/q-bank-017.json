@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-017",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Each 1-litre pair below is miscible and boils without decomposition. Sort all six separation tasks into the best method."
+  },
+  "categories": [
+    {
+      "id": "col-chrom",
+      "label": {
+        "en": "Column chromatography"
+      }
+    },
+    {
+      "id": "simple-dist",
+      "label": {
+        "en": "Simple distillation"
+      }
+    },
+    {
+      "id": "frac-dist",
+      "label": {
+        "en": "Fractional distillation"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-dyes",
+      "text": {
+        "en": "2 mL of red and blue dyes"
+      },
+      "correctCategoryId": "col-chrom"
+    },
+    {
+      "id": "chip-pigment",
+      "text": {
+        "en": "Purity test on a tiny plant-pigment sample"
+      },
+      "correctCategoryId": "col-chrom"
+    },
+    {
+      "id": "chip-56-98",
+      "text": {
+        "en": "1 L liquids boiling at 56 °C and 98 °C"
+      },
+      "correctCategoryId": "simple-dist"
+    },
+    {
+      "id": "chip-77-118",
+      "text": {
+        "en": "1 L liquids boiling at 77 °C and 118 °C"
+      },
+      "correctCategoryId": "simple-dist"
+    },
+    {
+      "id": "chip-65-82",
+      "text": {
+        "en": "1 L liquids boiling at 65 °C and 82 °C"
+      },
+      "correctCategoryId": "frac-dist"
+    },
+    {
+      "id": "chip-90-105",
+      "text": {
+        "en": "1 L liquids boiling at 90 °C and 105 °C"
+      },
+      "correctCategoryId": "frac-dist"
+    }
+  ],
+  "explanation": {
+    "en": "Column chromatography handles small dye and plant-pigment samples. For 1-litre miscible liquid pairs boiling without decomposition, use simple distillation when the gap is at least 25 °C (42 °C and 41 °C) and fractional distillation when it is under 25 °C (17 °C and 15 °C)."
+  },
+  "hints": [
+    {
+      "en": "Subtract the two boiling points for each 1-litre liquid pair and compare the difference with 25 °C."
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "simple-distillation",
+    "fractional-distillation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

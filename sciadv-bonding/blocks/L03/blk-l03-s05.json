@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s05",
+  "type": "content-block@1",
+  "_comment": "Thermal conductivity: heated-end electrons speed up and hand energy on while fixed ions vibrate harder and pass energy to neighbours; contrasts with non-metals lacking free electrons. Second mount of SeaUnderLoadScene (config.mode = heat).",
+  "markdownRef": "blocks/L03/blk-l03-s05.md",
+  "simulation": {
+    "src": "simulations/L03/SeaHeatScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

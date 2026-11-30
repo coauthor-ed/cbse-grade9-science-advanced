@@ -1,0 +1,1341 @@
+{
+  "terms": [
+    {
+      "id": "biotechnology",
+      "term": "Biotechnology",
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life (Greek: bios)"
+          }
+        },
+        {
+          "part": "techno",
+          "means": {
+            "en": "skill (Greek: techne)"
+          }
+        },
+        {
+          "part": "logy",
+          "means": {
+            "en": "study of (Greek: logia)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The use of living organisms, or parts of them, to make products useful to humans."
+      },
+      "lesson": 1,
+      "group": "concept",
+      "face": {
+        "art": "sprout",
+        "tone": 3
+      },
+      "plain": {
+        "en": "using living things as tools"
+      }
+    },
+    {
+      "id": "microbe",
+      "term": "Microbe",
+      "match": [
+        "microbes",
+        "microbial"
+      ],
+      "means": {
+        "en": "A living thing too small to see without a microscope. Bacteria, yeasts and fungi are all microbes."
+      },
+      "lesson": 1,
+      "group": "concept",
+      "roots": [
+        {
+          "part": "micro",
+          "means": {
+            "en": "tiny (Greek: mikros)"
+          }
+        },
+        {
+          "part": "be",
+          "means": {
+            "en": "life (Greek: bios)"
+          }
+        }
+      ],
+      "face": {
+        "art": "bacterium",
+        "tone": 2
+      },
+      "plain": {
+        "en": "tiny living worker"
+      }
+    },
+    {
+      "id": "bacteria",
+      "term": "Bacteria",
+      "match": [
+        "bacterium",
+        "bacterial"
+      ],
+      "means": {
+        "en": "The smallest microbes. Each one is a single cell, and many kinds can copy themselves in minutes."
+      },
+      "lesson": 1,
+      "group": "organism"
+    },
+    {
+      "id": "gene",
+      "term": "Gene",
+      "means": {
+        "en": "One stretch of DNA that carries one instruction a cell follows. A gene can be moved from one organism into another."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "traditional-biotechnology",
+      "term": "Traditional biotechnology",
+      "means": {
+        "en": "Ways that put the microbes they already have to work: warmth, salt and time steer them, and no gene is ever moved."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "modern-biotechnology",
+      "term": "Modern biotechnology",
+      "means": {
+        "en": "Ways that first move a chosen gene into an organism and then let the organism work. Deliberate gene transfer is what marks them."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "recombinant-dna",
+      "term": "Recombinant DNA",
+      "match": [
+        "recombinant dna technology",
+        "rdna"
+      ],
+      "roots": [
+        {
+          "part": "re",
+          "means": {
+            "en": "again"
+          }
+        },
+        {
+          "part": "combin",
+          "means": {
+            "en": "join together"
+          }
+        },
+        {
+          "part": "ant",
+          "means": {
+            "en": "thing doing it"
+          }
+        }
+      ],
+      "means": {
+        "en": "DNA joined together again from two sources, such as a human gene cut and sealed into a bacterial plasmid. Making it is also called genetic engineering."
+      },
+      "face": {
+        "art": "spirogyra",
+        "tone": 1
+      },
+      "lesson": 1,
+      "group": "concept",
+      "plain": {
+        "en": "combined DNA"
+      }
+    },
+    {
+      "id": "transgenic",
+      "term": "Transgenic",
+      "match": [
+        "transgenic plant",
+        "transgenic plants"
+      ],
+      "roots": [
+        {
+          "part": "trans",
+          "means": {
+            "en": "across"
+          }
+        },
+        {
+          "part": "genic",
+          "means": {
+            "en": "to do with genes"
+          }
+        }
+      ],
+      "means": {
+        "en": "Carrying a gene moved in from another organism. A transgenic plant holds a gene from a different organism."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "bollworm",
+      "term": "Bollworm",
+      "plain": {
+        "en": "the cotton-boll caterpillar"
+      },
+      "means": {
+        "en": "A caterpillar that feeds on cotton bolls and ruins the crop. Farmers fight it with sprays - or with a cotton plant that fights back."
+      },
+      "lesson": 1,
+      "group": "organism"
+    },
+    {
+      "id": "fermentation",
+      "term": "Fermentation",
+      "match": [
+        "ferment",
+        "fermenting"
+      ],
+      "roots": [
+        {
+          "part": "ferment",
+          "means": {
+            "en": "to boil (Latin: fervere)"
+          }
+        },
+        {
+          "part": "ation",
+          "means": {
+            "en": "the process of (-ation)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The work microbes do on sugars: they break sugar down and give off carbon dioxide or ethanol. The froth on kanji and bubbles in bread dough are fermentation."
+      },
+      "face": {
+        "art": "yeast",
+        "tone": 4
+      },
+      "lesson": 2,
+      "group": "concept",
+      "plain": {
+        "en": "bubbling work on sugar"
+      }
+    },
+    {
+      "id": "yeast",
+      "term": "Yeast",
+      "match": [
+        "yeasts"
+      ],
+      "means": {
+        "en": "A single-celled fungus that lives in drops of liquid. It raises dough and turns sugar into carbon dioxide and ethanol."
+      },
+      "lesson": 2,
+      "group": "organism"
+    },
+    {
+      "id": "fungus",
+      "term": "Fungus",
+      "match": [
+        "fungi",
+        "fungal"
+      ],
+      "means": {
+        "en": "A living thing that grows either as single cells, like yeast, or as mats of fine threads, like moulds. Mushrooms are its most visible kind."
+      },
+      "lesson": 2,
+      "group": "organism"
+    },
+    {
+      "id": "enzyme",
+      "term": "Enzyme",
+      "match": [
+        "enzymes"
+      ],
+      "roots": [
+        {
+          "part": "en",
+          "means": {
+            "en": "in - the old word en"
+          }
+        },
+        {
+          "part": "zyme",
+          "means": {
+            "en": "yeast, the thing that makes dough rise - the old word zyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "A protein made by living cells that speeds up one particular reaction without being used up itself. Its shape decides which reaction it can touch."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "protease",
+      "term": "Protease",
+      "match": [
+        "proteases"
+      ],
+      "roots": [
+        {
+          "part": "prote",
+          "means": {
+            "en": "protein"
+          }
+        },
+        {
+          "part": "ase",
+          "means": {
+            "en": "the ending that names an enzyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "An enzyme that cuts protein chains into pieces small enough to rinse away."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "amylase",
+      "term": "Amylase",
+      "match": [
+        "amylases"
+      ],
+      "roots": [
+        {
+          "part": "amyl",
+          "means": {
+            "en": "starch - the old word amylum"
+          }
+        },
+        {
+          "part": "ase",
+          "means": {
+            "en": "the ending that names an enzyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "An enzyme that breaks starch chains into sugars."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "lipase",
+      "term": "Lipase",
+      "match": [
+        "lipases"
+      ],
+      "roots": [
+        {
+          "part": "lip",
+          "means": {
+            "en": "fat - the old word lipos"
+          }
+        },
+        {
+          "part": "ase",
+          "means": {
+            "en": "the ending that names an enzyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "An enzyme that splits fats and oils into smaller pieces that the wash can carry off."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "bio-enzyme",
+      "term": "Bio-enzyme",
+      "match": [
+        "bio-enzymes",
+        "bioenzyme"
+      ],
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "enzyme",
+          "means": {
+            "en": "a protein that speeds up one reaction"
+          }
+        }
+      ],
+      "means": {
+        "en": "An enzyme taken from microbes and packed into everyday cleaners such as washing powders and drain openers."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "bioremediation",
+      "term": "Bioremediation",
+      "match": [
+        "bioremediate"
+      ],
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "remedi",
+          "means": {
+            "en": "to heal (Latin: remederi)"
+          }
+        },
+        {
+          "part": "ation",
+          "means": {
+            "en": "the process of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Cleaning polluted soil or water by letting microbes or fungi break the pollutant down, instead of washing it away with harsh chemicals."
+      },
+      "face": {
+        "art": "sprout",
+        "tone": 1
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "biofuel",
+      "term": "Biofuel",
+      "match": [
+        "biofuels"
+      ],
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "fuel",
+          "means": {
+            "en": "material for burning"
+          }
+        }
+      ],
+      "means": {
+        "en": "A fuel made from plant matter: ethanol and biogas are made by microbes, and biodiesel is made from plant oil by a chemical step."
+      },
+      "face": {
+        "art": "cyano",
+        "tone": 4
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "lactobacillus",
+      "term": "Lactobacillus",
+      "plain": {
+        "en": "the curd bacterium"
+      },
+      "roots": [
+        {
+          "part": "Lacto",
+          "means": {
+            "en": "milk - the old word lactis"
+          }
+        },
+        {
+          "part": "bacillus",
+          "means": {
+            "en": "little rod"
+          }
+        }
+      ],
+      "means": {
+        "en": "A rod-shaped bacterium that ferments milk sugar and thickens milk into curd; it also helps make cheese and buttermilk."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 5
+      },
+      "lesson": 3,
+      "group": "genus"
+    },
+    {
+      "id": "pseudomonas",
+      "term": "Pseudomonas",
+      "plain": {
+        "en": "the oil-eating soil bacterium"
+      },
+      "roots": [
+        {
+          "part": "Pseudo",
+          "means": {
+            "en": "false - the old word pseudes"
+          }
+        },
+        {
+          "part": "monas",
+          "means": {
+            "en": "a single little unit"
+          }
+        }
+      ],
+      "means": {
+        "en": "A soil bacterium whose enzymes break down hydrocarbons, so sprays of it help eat oil spills."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 8
+      },
+      "lesson": 3,
+      "group": "genus"
+    },
+    {
+      "id": "bt-toxin",
+      "term": "Bt toxin",
+      "match": [
+        "Bt toxins",
+        "Bt protein",
+        "Bt gene"
+      ],
+      "plain": {
+        "en": "the caterpillar-killing protein from a soil bacterium"
+      },
+      "means": {
+        "en": "A protein made by the soil bacterium Bacillus thuringiensis. It wakes up only inside certain caterpillar guts and kills them, while a human gut offers it nothing to bind to."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "receptor",
+      "term": "Receptor",
+      "match": [
+        "receptors"
+      ],
+      "plain": {
+        "en": "a matching docking spot on a cell"
+      },
+      "means": {
+        "en": "A shaped docking spot on a cell surface that only a matching molecule fits, like one lock for one key. Activated Bt toxin binds a receptor on caterpillar gut cells that human gut cells lack."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "bacillus-thuringiensis",
+      "term": "Bacillus thuringiensis",
+      "match": [
+        "thuringiensis"
+      ],
+      "plain": {
+        "en": "a common soil bacterium"
+      },
+      "roots": [
+        {
+          "part": "Bacillus",
+          "means": {
+            "en": "a little rod - the bacterium's shape"
+          }
+        },
+        {
+          "part": "thuringiensis",
+          "means": {
+            "en": "of Thuringia - the German region the bacterium is named after"
+          }
+        }
+      ],
+      "means": {
+        "en": "A rod-shaped bacterium that lives in soil and makes a crystal protein that kills certain caterpillars. Crop scientists use its toxin gene to protect cotton and corn."
+      },
+      "lesson": 4,
+      "group": "genus"
+    },
+    {
+      "id": "beta-carotene",
+      "term": "beta-carotene",
+      "match": [
+        "Beta-carotene"
+      ],
+      "plain": {
+        "en": "the yellow-orange colour inside a carrot"
+      },
+      "roots": [
+        {
+          "part": "beta",
+          "means": {
+            "en": "the Greek letter used to name one form of a substance"
+          }
+        },
+        {
+          "part": "carotene",
+          "means": {
+            "en": "from carota, the Latin name for carrot"
+          }
+        }
+      ],
+      "means": {
+        "en": "A yellow-orange plant colour that the body converts into vitamin A. Golden Rice grains carry it, which is why they look golden."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "biofortification",
+      "term": "biofortification",
+      "match": [
+        "biofortified",
+        "biofortify"
+      ],
+      "plain": {
+        "en": "a crop raised to carry extra nutrients"
+      },
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "fortification",
+          "means": {
+            "en": "strengthening"
+          }
+        }
+      ],
+      "means": {
+        "en": "Making a crop more nutritious while it grows, by breeding or engineering the plant to build a vitamin precursor or absorb and store more minerals. Golden Rice is rice biofortified with beta-carotene."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "restriction-enzyme",
+      "term": "Restriction enzyme",
+      "match": [
+        "restriction enzymes"
+      ],
+      "plain": {
+        "en": "DNA cutter"
+      },
+      "roots": [
+        {
+          "part": "restrict",
+          "means": {
+            "en": "cut at a specific site"
+          }
+        },
+        {
+          "part": "enzyme",
+          "means": {
+            "en": "working protein"
+          }
+        }
+      ],
+      "means": {
+        "en": "A working protein that cuts a DNA strand only at one exact short sequence of letters - molecular scissors that cut only where they fit."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 6
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "dna-ligase",
+      "term": "DNA ligase",
+      "match": [
+        "ligase"
+      ],
+      "plain": {
+        "en": "DNA joiner"
+      },
+      "roots": [
+        {
+          "part": "lig",
+          "means": {
+            "en": "bind (Latin: ligare)"
+          }
+        },
+        {
+          "part": "ase",
+          "means": {
+            "en": "enzyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "An enzyme that binds matching DNA ends together and seals the backbone closed into a circle."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "sticky-ends",
+      "term": "Sticky ends",
+      "match": [
+        "sticky end"
+      ],
+      "means": {
+        "en": "The short overhanging ends a restriction enzyme leaves after a cut; two ends whose loose letters match can settle together and be sealed."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "plasmid",
+      "term": "Plasmid",
+      "match": [
+        "plasmids"
+      ],
+      "plain": {
+        "en": "extra DNA loop inside a cell"
+      },
+      "roots": [
+        {
+          "part": "plasm",
+          "means": {
+            "en": "formed body"
+          }
+        },
+        {
+          "part": "id",
+          "means": {
+            "en": "small unit"
+          }
+        }
+      ],
+      "means": {
+        "en": "A small extra circular loop of DNA inside a bacterium, separate from its main chromosome; it carries spare genes and copies itself before every division."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 2
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "transformation",
+      "term": "Transformation",
+      "match": [
+        "transformed",
+        "transform"
+      ],
+      "roots": [
+        {
+          "part": "trans",
+          "means": {
+            "en": "across"
+          }
+        },
+        {
+          "part": "form",
+          "means": {
+            "en": "shape, kind"
+          }
+        },
+        {
+          "part": "ation",
+          "means": {
+            "en": "the process of"
+          }
+        }
+      ],
+      "means": {
+        "en": "A cell taking in new DNA from outside and starting to follow its instructions."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "e-coli",
+      "term": "E. coli",
+      "match": [
+        "Escherichia coli"
+      ],
+      "cs": true,
+      "plain": {
+        "en": "the gut bacterium"
+      },
+      "means": {
+        "en": "A common bacterium that lives in the human gut; the species most often given a new gene."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 4
+      },
+      "lesson": 5,
+      "group": "genus"
+    },
+    {
+      "id": "insulin",
+      "term": "Insulin",
+      "means": {
+        "en": "The protein message that moves sugar from the blood into the body's cells; people with diabetes take it as medicine."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "fermenter",
+      "term": "Fermenter",
+      "match": [
+        "fermenters",
+        "bioreactor",
+        "bioreactors"
+      ],
+      "plain": {
+        "en": "the big steel growing tank"
+      },
+      "means": {
+        "en": "A large sealed vessel, up to 100,000 litres, in which microbes are grown under controlled conditions to make a product."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "inoculum",
+      "term": "Inoculum",
+      "match": [
+        "inoculums",
+        "inocula"
+      ],
+      "plain": {
+        "en": "the starter culture"
+      },
+      "means": {
+        "en": "The small sample of microbes used to start a culture in a fresh vessel."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "stirrer",
+      "term": "Stirrer",
+      "match": [
+        "stirrers",
+        "impeller",
+        "impellers"
+      ],
+      "plain": {
+        "en": "the mixing shaft"
+      },
+      "means": {
+        "en": "The shaft and blades that mix the broth so every cell reaches nutrients and oxygen; the blades are called the impeller."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "sparger",
+      "term": "Sparger",
+      "match": [
+        "spargers"
+      ],
+      "plain": {
+        "en": "the air-bubble ring"
+      },
+      "means": {
+        "en": "The ring of small holes near the tank's bottom that releases sterile air into the broth as fine bubbles."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "cooling-jacket",
+      "term": "Cooling jacket",
+      "match": [
+        "cooling jackets"
+      ],
+      "plain": {
+        "en": "the cold-water shell"
+      },
+      "means": {
+        "en": "A double wall around the tank with cold water running through the gap, carrying away the heat the growing cells release."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "ph-sensor",
+      "term": "pH sensor",
+      "match": [
+        "pH sensors"
+      ],
+      "plain": {
+        "en": "the acidity meter"
+      },
+      "means": {
+        "en": "A probe dipped in the broth that measures how acidic it is, so the system can dose a little base when the broth turns sour."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "sterile",
+      "term": "Sterile",
+      "match": [
+        "sterilise",
+        "sterilised",
+        "sterilises",
+        "sterilize",
+        "sterilized",
+        "sterilisation",
+        "sterilization"
+      ],
+      "plain": {
+        "en": "completely microbe-free"
+      },
+      "means": {
+        "en": "Free of every living microbe. A fermenter is sterilised before the starter culture enters, so no stray microbe competes for the food."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "batch-culture",
+      "term": "Batch culture",
+      "match": [
+        "batch cultures"
+      ],
+      "plain": {
+        "en": "fill once, harvest once"
+      },
+      "means": {
+        "en": "A culture grown in a sealed vessel filled once at the start and harvested once at the end, so it walks the whole growth curve and ends in decline."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "continuous-culture",
+      "term": "Continuous culture",
+      "match": [
+        "continuous cultures"
+      ],
+      "plain": {
+        "en": "feed while it runs"
+      },
+      "means": {
+        "en": "A culture held in its log phase by adding fresh medium and removing an equal volume of spent broth while it runs."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "lag-phase",
+      "term": "Lag phase",
+      "match": [
+        "lag phases"
+      ],
+      "plain": {
+        "en": "the settling-in hours"
+      },
+      "means": {
+        "en": "The first stretch of a culture, when cells adjust to the new medium and build the enzymes they need, and the population hardly rises."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "log-phase",
+      "term": "Log phase",
+      "match": [
+        "log phases",
+        "exponential phase",
+        "exponential phases"
+      ],
+      "plain": {
+        "en": "the doubling hours"
+      },
+      "means": {
+        "en": "The stretch when cells divide at their fastest and the population doubles again and again; also called the exponential phase."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "stationary-phase",
+      "term": "Stationary phase",
+      "match": [
+        "stationary phases"
+      ],
+      "plain": {
+        "en": "the level top"
+      },
+      "means": {
+        "en": "The stretch when nutrients run short and waste builds up, so the number of new cells balances the number dying and the curve flattens."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "decline-phase",
+      "term": "Decline phase",
+      "match": [
+        "decline phases",
+        "death phase",
+        "death phases"
+      ],
+      "plain": {
+        "en": "the crash"
+      },
+      "means": {
+        "en": "The final stretch, when waste has built up so much that the population falls."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "herbicide",
+      "term": "Herbicide",
+      "match": [
+        "herbicides"
+      ],
+      "plain": {
+        "en": "weed-killer"
+      },
+      "roots": [
+        {
+          "part": "herbi",
+          "means": {
+            "en": "plant, grass (Latin: herba)"
+          }
+        },
+        {
+          "part": "cide",
+          "means": {
+            "en": "killer (Latin: caedere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A chemical sprayed on fields to kill weeds. Herbicide-tolerant GM crops survive the spray while ordinary edge weeds die."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "biosafety",
+      "term": "Biosafety",
+      "plain": {
+        "en": "keeping engineered organisms safe outdoors"
+      },
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "safety",
+          "means": {
+            "en": "protection from harm"
+          }
+        }
+      ],
+      "means": {
+        "en": "Rules and field steps that limit risks from engineered organisms, such as border bands to catch drifting pollen and refuge strips to slow pest resistance."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "gene-flow",
+      "term": "Gene flow",
+      "match": [
+        "gene flows"
+      ],
+      "roots": [
+        {
+          "part": "gene",
+          "means": {
+            "en": "a stretch of DNA that carries one instruction"
+          }
+        },
+        {
+          "part": "flow",
+          "means": {
+            "en": "to move along, like water"
+          }
+        }
+      ],
+      "means": {
+        "en": "An engineered gene escaping into wild plants: pollen from a modified crop pollinates a wild relative, and the wild plant inherits the new gene. The first step of a super-weed."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "non-target-organism",
+      "term": "Non-target organism",
+      "match": [
+        "non-target organisms"
+      ],
+      "plain": {
+        "en": "living things the crop trait or spray was never aimed at"
+      },
+      "means": {
+        "en": "A living thing harmed even though it was never the target of a crop trait or chemical spray, such as butterfly caterpillars or soil life. Harm can climb the food web as other animals eat them."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "resistance",
+      "term": "Resistance",
+      "match": [
+        "resistant"
+      ],
+      "plain": {
+        "en": "the inherited ability to survive a spray or toxin"
+      },
+      "means": {
+        "en": "After seasons of meeting the same herbicide or Bt toxin, the few weeds or pests already carrying an inherited survival trait pass it to their offspring, so more of the population survives each year. Super-bugs and super-weeds grow this way."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "patent",
+      "term": "Patent",
+      "means": {
+        "en": "A legal claim that says only its holder may make, use or sell an invention, and anyone else must pay. Companies patent the seeds and processes they invent."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "biopiracy",
+      "term": "Biopiracy",
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "piracy",
+          "means": {
+            "en": "robbery - here, taking what communities preserved"
+          }
+        }
+      ],
+      "means": {
+        "en": "Taking a country's native biological material, such as a medicinal plant, and building a commercial product on it without fair payment to the people who preserved and knew that material."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "beneficence",
+      "term": "Beneficence",
+      "roots": [
+        {
+          "part": "bene",
+          "means": {
+            "en": "good"
+          }
+        },
+        {
+          "part": "fic",
+          "means": {
+            "en": "to do, to make"
+          }
+        },
+        {
+          "part": "ence",
+          "means": {
+            "en": "the state of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Doing good: what benefit does this technology really deliver, and to whom? One of the four principles for judging a new biotechnology."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "non-maleficence",
+      "term": "Non-maleficence",
+      "match": [
+        "nonmaleficence"
+      ],
+      "roots": [
+        {
+          "part": "non",
+          "means": {
+            "en": "not"
+          }
+        },
+        {
+          "part": "mal",
+          "means": {
+            "en": "bad"
+          }
+        },
+        {
+          "part": "fic",
+          "means": {
+            "en": "to do, to make"
+          }
+        },
+        {
+          "part": "ence",
+          "means": {
+            "en": "the state of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Doing no harm: what damage can this technology do to people, fields or wild things? One of the four principles for judging a new biotechnology."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "autonomy",
+      "term": "Autonomy",
+      "roots": [
+        {
+          "part": "auto",
+          "means": {
+            "en": "self"
+          }
+        },
+        {
+          "part": "nomy",
+          "means": {
+            "en": "law - from the old Greek word nomos"
+          }
+        }
+      ],
+      "means": {
+        "en": "Freedom to choose: can the people affected decide for themselves, with the facts in hand and no pressure on them? One of the four principles."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "justice",
+      "term": "Justice",
+      "match": [
+        "justice and fairness"
+      ],
+      "plain": {
+        "en": "fairness"
+      },
+      "means": {
+        "en": "Fairness: who gets the benefit and who carries the cost? One of the four principles for judging a new biotechnology."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "gene-drive",
+      "term": "Gene drive",
+      "match": [
+        "gene drives",
+        "gene-drive",
+        "gene-drives"
+      ],
+      "plain": {
+        "en": "a fast-spreading engineered gene"
+      },
+      "roots": [
+        {
+          "part": "gene",
+          "means": {
+            "en": "a stretch of DNA carrying one instruction"
+          }
+        },
+        {
+          "part": "drive",
+          "means": {
+            "en": "push rapidly through a population"
+          }
+        }
+      ],
+      "means": {
+        "en": "An engineered gene built to be inherited by nearly all offspring so it spreads rapidly through a wild population, raising non-maleficence and ecological concerns."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "xenotransplant",
+      "term": "Xenotransplant",
+      "match": [
+        "xenotransplants",
+        "xenotransplantation"
+      ],
+      "plain": {
+        "en": "an organ moved from another species"
+      },
+      "roots": [
+        {
+          "part": "xeno",
+          "means": {
+            "en": "foreign, different species (Greek: xenos)"
+          }
+        },
+        {
+          "part": "transplant",
+          "means": {
+            "en": "move across into another body"
+          }
+        }
+      ],
+      "means": {
+        "en": "Placing an organ or tissue grown in an engineered animal into a human patient, raising questions of beneficence, safety, and fair access."
+      },
+      "lesson": 7,
+      "group": "concept"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-020",
+  "type": "sequence-order@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange the four steps in order to derive the distance covered in the $n$th second from $s = ut + \\frac{1}{2}at^2$."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": {
+        "en": "Write total distance in $n$ seconds: $S_n = un + \\frac{1}{2}an^2$."
+      }
+    },
+    {
+      "id": "i2",
+      "text": {
+        "en": "Write total distance in $(n - 1)$ seconds: $S_{n-1} = u(n - 1) + \\frac{1}{2}a(n - 1)^2$."
+      }
+    },
+    {
+      "id": "i3",
+      "text": {
+        "en": "Subtract the two totals to isolate the $n$th second: $s_n = S_n - S_{n-1}$."
+      }
+    },
+    {
+      "id": "i4",
+      "text": {
+        "en": "Expand $(n - 1)^2 = n^2 - 2n + 1$ and simplify to get $s_n = u + \\frac{a}{2}(2n - 1)$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+  ],
+  "explanation": {
+    "en": "Start by writing the cumulative distances $S_n$ and $S_{n-1}$ from $s = ut + \\frac{1}{2}at^2$. Next subtract $S_{n-1}$ from $S_n$ to isolate the $n$th second alone. Finally expand $(n - 1)^2$ and cancel matching terms to reach $s_n = u + \\frac{a}{2}(2n - 1)$."
+  },
+  "hints": [
+    {
+      "en": "You need both cumulative distances before you can subtract them and simplify."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "nth-second",
+    "derivation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "q-l02-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 2 kg mass and a 6 kg mass hang on one light string over a smooth pulley. Using g = 9.8 m/s^2, find the acceleration of the two masses."
+  },
+  "expectedValue": 4.9,
+  "tolerance": 0.05,
+  "unit": "m/s^2",
+  "explanation": {
+    "en": "Heavier side: 6g - T = 6a. Lighter side: T - 2g = 2a. Adding cancels T: 4g = 8a, so a = 4 x 9.8 / 8 = 4.9 m/s^2. (Then T = 2 x (9.8 + 4.9) = 29.4 N.)"
+  },
+  "hints": [
+    {
+      "en": "Write one equation for each mass: weight minus tension for the heavier one, tension minus weight for the lighter one."
+    },
+    {
+      "en": "Add the two equations so that T cancels."
+    }
+  ],
+  "tags": [
+    "tension",
+    "atwood"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

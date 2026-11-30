@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-042",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A released pencil floats beside an astronaut inside an orbiting space lab. What does \"weightless\" mean here?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Earth's gravity becomes zero"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Earth's gravity is still strong at orbit height — it is the pull keeping the space lab in orbit."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The pencil has lost its mass"
+      },
+      "isCorrect": false,
+      "misconception": "mass-and-weight-same",
+      "feedback": {
+        "en": "The pencil's mass stays completely unchanged in orbit; weightlessness is about zero supporting push, not lost mass."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cabin air holds it up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cabin air does not support the pencil; the pencil floats because it falls around Earth together with the lab."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing pushes back on it"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — weightlessness means no floor or hand pushes back (zero normal reaction) while lab and pencil fall together."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Earth still pulls lab and pencil into orbit, so they fall together with zero normal reaction."
+      },
+      "feedback": {
+        "en": "Correct — both remain under Earth's pull in continuous free fall, so no surface presses back on the pencil."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Above the atmosphere Earth stops pulling objects downward, so neither the pencil nor the lab feels gravity."
+      },
+      "feedback": {
+        "en": "Earth's gravity reaches far beyond the atmosphere; without it, the lab would fly off straight instead of orbiting."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Zero weight means the pencil's matter disappears in space."
+      },
+      "feedback": {
+        "en": "Mass is the amount of matter in the pencil and stays the same everywhere."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Weightlessness means nothing is pushing back on the object, so the normal reaction is zero. Earth's gravity still pulls both the space lab and the pencil around Earth together in continuous free fall."
+  },
+  "hints": [
+    {
+      "en": "Think about whether Earth's pull vanished or whether the lab and pencil are falling around Earth together."
+    }
+  ],
+  "tags": [
+    "weightlessness",
+    "free-fall",
+    "normal-reaction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

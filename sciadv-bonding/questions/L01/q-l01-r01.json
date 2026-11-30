@@ -1,0 +1,96 @@
+{
+  "id": "q-l01-r01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check for detours/L01-d-shared-pair.json: confirms both fluorine atoms count the shared bonding pair in F2 and rejects the stick-bond idea.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In an F₂ (F–F) molecule, two fluorine atoms share one bonding pair (also drawn as a dash) between them, and each keeps six lone-pair electrons outside. How do the two atoms count that shared pair?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only one fluorine counts the pair, so one reads 8 and the other reads 6."
+      },
+      "feedback": {
+        "en": "A shared bonding pair does not belong to just one atom. Both fluorines count it so both reach a full octet of 8."
+      },
+      "misconception": "shared-pair-belongs-to-one"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both fluorines count the shared pair, so each atom reads 6 + 2 = 8."
+      },
+      "feedback": {
+        "en": "Correct. Each fluorine counts its 6 lone-pair electrons plus the 2 electrons in the shared bonding pair, reaching 8."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The dash is a solid stick with no electrons, so each F reads 6."
+      },
+      "feedback": {
+        "en": "The dash is not a solid stick — it stands for the shared bonding pair of two electrons counted by both fluorine atoms."
+      },
+      "misconception": "bond-is-a-stick"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither fluorine counts the shared pair, so each reads only 6 electrons."
+      },
+      "feedback": {
+        "en": "Sharing a pair lets each fluorine count both electrons in the gap together with its 6 lone-pair electrons, reaching 8."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A shared bonding pair sits between both atoms and counts toward both outer shells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only one atom at a time can own a shared pair, while the partner counts its lone pairs."
+      },
+      "feedback": {
+        "en": "If only one fluorine counted the pair, the other would stay at 6 instead of reaching 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The dash between the two Fs is a solid rod rather than a pair of electrons."
+      },
+      "feedback": {
+        "en": "In a Lewis diagram, a single dash always represents one shared pair of two electrons."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In F₂, the single bonding pair sits between both fluorine atoms and counts toward both outer shells. Each fluorine adds those 2 shared electrons to its 6 lone-pair electrons to reach 6 + 2 = 8."
+  },
+  "hints": [
+    {
+      "en": "Add the 2 electrons in the shared pair to each fluorine's 6 lone-pair dots."
+    }
+  ],
+  "tags": [
+    "bonding-pair",
+    "lewis-formula",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

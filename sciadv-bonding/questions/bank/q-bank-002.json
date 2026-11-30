@@ -1,0 +1,38 @@
+{
+  "id": "q-bank-002",
+  "type": "fill-blank@2",
+  "_comment": "L01 bank: recalls the one-word term 'duplet' for hydrogen's stable two-electron outer configuration.",
+  "difficulty": "easy",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "When hydrogen shares an electron pair in a covalent bond, its outer shell reaches a stable two-electron configuration called a {a}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "duplet"
+      ],
+      "ignoreCase": true
+    }
+  ],
+  "explanation": {
+    "en": "Hydrogen has only one shell, which is full with two electrons like helium. That stable two-electron arrangement is called a duplet."
+  },
+  "hints": [
+    {
+      "en": "Name the one-word term for two outer electrons, parallel to how octet means eight."
+    }
+  ],
+  "tags": [
+    "duplet",
+    "octet-rule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

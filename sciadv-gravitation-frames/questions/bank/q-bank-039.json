@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Two equal-mass paper sheets fall in classroom air: one stays flat, one is folded compact. Which force differs between them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Earth's gravity pull"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both sheets have the exact same mass, so Earth pulls both downward with equal gravitational force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Upward push from the floor"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Neither sheet touches the floor while falling, so the floor exerts zero force on either one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Upward air resistance"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — the flat sheet has a larger cross-sectional area, so it faces greater upward air resistance."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Greater weight on folded paper"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Folding changes the sheet's shape and area, not its mass or weight."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Because both sheets have identical mass, Earth pulls them downward with the same gravitational force. Folding shrinks the cross-sectional area facing the air, so only the upward air resistance differs between them."
+  },
+  "hints": [
+    {
+      "en": "Compare their masses first to check gravity's pull, then compare how much surface faces the air."
+    }
+  ],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "equal-mass"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

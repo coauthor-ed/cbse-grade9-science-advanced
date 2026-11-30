@@ -1,0 +1,12 @@
+{
+  "id": "blk-l06-s06",
+  "type": "content-block@1",
+  "_comment": "Real 8-point fermenter growth dataset (0h:10 to 14h:90): plotted on a linear count axis, labelled with four phase chips, then switched to a log y-axis so the 2-8 h doubling stretch straightens.",
+  "markdownRef": "blocks/L06/blk-l06-s06.md",
+  "simulation": {
+    "src": "simulations/L06/GrowthDataScene.js",
+    "position": "right",
+    "fullWidth": true
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "blk-l01-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: fluorine's 8-seat outer ring (2,7 -> 7 valence dots) beside hydrogen's 2-seat ring (1 dot). Learner taps the empty seat on beat 2; closes with problem-first 4-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s01.md",
+  "simulation": {
+    "src": "simulations/L01/ValenceShellScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Hydrogen and fluorine are each one electron short of a full outer shell: what happens when they meet?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "They share one pair of electrons so both atoms count a full outer shell."
+          },
+          "reply": {
+            "en": "Right. Sharing one pair between H and F lets hydrogen count 2 and fluorine count 8 at the same time."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Fluorine takes hydrogen's only electron, leaving hydrogen completely empty."
+          },
+          "reply": {
+            "en": "If fluorine took that electron away, hydrogen would drop to 0 instead of reaching its full shell of 2."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Both atoms drop outer electrons into space until their shells match."
+          },
+          "reply": {
+            "en": "Dropping outer electrons moves both atoms further from full shells; sharing one pair brings both up to full."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Nothing happens at all because neither atom has a spare electron to give."
+          },
+          "reply": {
+            "en": "Neither atom has to give an electron away completely—by sharing one pair, both atoms count a full shell."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

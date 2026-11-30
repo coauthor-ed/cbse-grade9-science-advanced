@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-s09",
+  "type": "content-block@1",
+  "_comment": "Closing hook (prose-only per D09): connects Newton's universal gravitational pull (planet-Sun and apple-Earth) to the next lesson's flat paper sheet vs crumpled ball puzzle without forward-referencing L06/L07 terms.",
+  "markdownRef": "blocks/L05/blk-l05-s09.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "q-bank-053",
+  "type": "comprehension-set@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 240,
+  "passageTitle": {
+    "en": "Illustrative Gravity-Probe Log for a Uniform-Density Earth"
+  },
+  "passage": {
+    "en": "This illustrative table records readings from a gravity probe at four stations for a uniform-density Earth of radius $R = 6400\\text{ km}$ and surface gravity $g = 9.80\\text{ m/s}^2$. Two missing readings are marked `a` and `b`.\n\n| Probe station | Location from surface | Distance from Earth's centre (km) | Measured $g$ ($\\text{m/s}^2$) |\n| --- | --- | --- | --- |\n| Ground base | At the surface | 6400 | 9.80 |\n| Satellite relay | $1600\\text{ km}$ above surface | 8000 | a |\n| Deep shaft | $1600\\text{ km}$ below surface | 4800 | b |\n| Core marker | $6400\\text{ km}$ below surface | 0 | 0.00 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-053-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Calculate the missing reading `a` at height $1600\\text{ km}$ above the surface, in $\\text{m/s}^2$, rounded to 2 decimal places."
+        },
+        "expectedValue": 6.27,
+        "tolerance": 0.01,
+        "unit": "m/s²",
+        "wrongValues": [
+          {
+            "value": 7.84,
+            "feedback": {
+              "en": "Remember to square the ratio $6400/8000 = 0.8$: squaring gives $0.64$, not $0.8$."
+            }
+          },
+          {
+            "value": 7.35,
+            "feedback": {
+              "en": "That is the underground value at depth $1600\\text{ km}$; above the surface use $g(R/(R + h))^2$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Above Earth's surface, $g_h = g(R/(R + h))^2$. Substituting $R = 6400\\text{ km}$ and $R + h = 8000\\text{ km}$ gives $9.80 \\times (4/5)^2 = 9.80 \\times 0.64 = 6.272$, which rounds to $6.27\\text{ m/s}^2$."
+        },
+        "hints": [
+          {
+            "en": "Simplify $6400 / 8000$ to $4/5$, square it, and multiply by $9.80\\text{ m/s}^2$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-053-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Calculate the missing reading `b` at depth $1600\\text{ km}$ below the surface of this uniform-density Earth, in $\\text{m/s}^2$, rounded to 2 decimal places."
+        },
+        "expectedValue": 7.35,
+        "tolerance": 0.01,
+        "unit": "m/s²",
+        "wrongValues": [
+          {
+            "value": 2.45,
+            "feedback": {
+              "en": "You used $d/R = 1/4$ instead of $1 - d/R = 3/4$; at depth $1600\\text{ km}$, three quarters of surface gravity remains."
+            }
+          },
+          {
+            "value": 5.51,
+            "feedback": {
+              "en": "Inside a uniform-density Earth, $g_d$ drops linearly as $g(1 - d/R)$, without squaring the ratio."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Inside a uniform-density Earth, $g_d = g(1 - d/R) = g(4800/6400)$. Multiplying $9.80\\text{ m/s}^2$ by $3/4 = 0.75$ gives $7.35\\text{ m/s}^2$."
+        },
+        "hints": [
+          {
+            "en": "Use $g_d = g(1 - d/R)$ with $d = 1600\\text{ km}$ and $R = 6400\\text{ km}$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-053-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Why does $g$ fall more over $1600\\text{ km}$ upward than over $1600\\text{ km}$ downward from the surface of this uniform-density Earth?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Earth's total mass disappears above the surface, while underground rock adds extra mass"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Earth's full mass still pulls on the satellite above the surface, while underground only a smaller inner sphere pulls."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Thinner air weakens the satellite's gravity reading, whereas rock inside the shaft boosts gravity"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Gravity does not depend on air; both values come purely from Earth's mass and distance from its centre."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Moving downward doubles the distance from the centre, so depth reduces gravity much more slowly"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Moving downward decreases distance from the centre to $4800\\text{ km}$, rather than doubling it."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Above the surface $g$ falls by an inverse-square ratio, while inside it falls linearly"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes — climbing $1600\\text{ km}$ multiplies $g$ by $(4/5)^2 = 0.64$, whereas descending $1600\\text{ km}$ multiplies $g$ by $3/4 = 0.75$."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": {
+          "en": "Above the surface, $g_h = g(R/(R + h))^2$ shrinks by the square of the distance ratio, giving $0.64g$ at $h = 1600\\text{ km}$. Below the surface of a uniform-density Earth, $g_d = g(1 - d/R)$ drops linearly, leaving $0.75g$ at $d = 1600\\text{ km}$."
+        },
+        "hints": [
+          {
+            "en": "Compare the altitude factor $(R/(R + h))^2$ with the depth factor $(1 - d/R)$ at $1600\\text{ km}$."
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "probe-table",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

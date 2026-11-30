@@ -1,0 +1,112 @@
+{
+  "id": "blk-l03-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s04.md",
+  "simulation": {
+    "src": "simulations/L03/SlideBenchScene.js",
+    "position": "below",
+    "world": "water-today",
+    "worlds": [
+      "water-today",
+      "water-6mo",
+      "sealed-6mo"
+    ],
+    "whatIf": {
+      "id": "slide-mount-whatif",
+      "ask": {
+        "en": "From a fresh water mount, pick a change:"
+      },
+      "pick": "learner",
+      "params": {
+        "mount": "water",
+        "months": 0
+      },
+      "levers": [
+        {
+          "id": "wait-6mo",
+          "label": {
+            "en": "Water · 6 mo"
+          },
+          "world": "water-6mo",
+          "set": {
+            "mount": "water",
+            "months": 6
+          },
+          "why": {
+            "en": "The water evaporates within hours, leaving air bubbles, dried salt crystals, shrunken dead cells, and microbial rot, so the slide is neither alive nor readable."
+          }
+        },
+        {
+          "id": "make-permanent",
+          "label": {
+            "en": "Sealed · 6 mo"
+          },
+          "world": "sealed-6mo",
+          "set": {
+            "mount": "permanent",
+            "months": 6
+          },
+          "why": {
+            "en": "Fixing and sealing preserve cell structure clearly for years, but the fixative and stain kill the cells on day one."
+          },
+          "misconceptions": [
+            {
+              "output": "alive",
+              "misconception": "stains-show-true-colour"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "alive",
+          "label": {
+            "en": "Cells alive?"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "yes",
+              "label": {
+                "en": "Yes (alive)"
+              }
+            },
+            {
+              "id": "no",
+              "label": {
+                "en": "No (not alive)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "readable",
+          "label": {
+            "en": "Slide still clear?"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "clear",
+              "label": {
+                "en": "Clear"
+              }
+            },
+            {
+              "id": "ruined",
+              "label": {
+                "en": "Dried / ruined"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_comment": "Temporary water mount vs permanent slide (fix, stain, dehydrate, seal in Canada balsam/DPX, coverslip at angle); carries world lever and spine simulation.whatIf (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

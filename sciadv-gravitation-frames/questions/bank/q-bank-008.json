@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-008",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each measurement into a scalar quantity or a vector quantity."
+  },
+  "categories": [
+    {
+      "id": "scalar",
+      "label": {
+        "en": "Scalar"
+      }
+    },
+    {
+      "id": "vector",
+      "label": {
+        "en": "Vector"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-road",
+      "text": {
+        "en": "18 km winding hill road"
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "chip-north",
+      "text": {
+        "en": "40 m straight north from gate"
+      },
+      "correctCategoryId": "vector"
+    },
+    {
+      "id": "chip-rice",
+      "text": {
+        "en": "2 kg packet of rice"
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "chip-pune",
+      "text": {
+        "en": "12 m/s toward Pune"
+      },
+      "correctCategoryId": "vector"
+    },
+    {
+      "id": "chip-watch",
+      "text": {
+        "en": "45 s on a stopwatch"
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "chip-pull",
+      "text": {
+        "en": "25 N pull eastward"
+      },
+      "correctCategoryId": "vector"
+    }
+  ],
+  "explanation": {
+    "en": "Scalars have magnitude only: road distance, mass, and time need no direction. Vectors have both magnitude and direction: displacement, velocity, and force each specify a direction."
+  },
+  "hints": [
+    {
+      "en": "Check which items include a specific direction alongside a size."
+    }
+  ],
+  "tags": [
+    "scalars-and-vectors",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

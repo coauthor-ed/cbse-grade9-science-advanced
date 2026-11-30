@@ -1,0 +1,58 @@
+{
+  "id": "blk-l07-s01",
+  "type": "content-block@1",
+  "_comment": "Opening hook (3 beats): pure pollen gene flow (zero s02 spoiler). Year 0 herbicide clears 100% of ordinary edge weeds, Year 1 drifting pollen passes tolerance to a wild relative, Year 5 super-weed cuts kill rate 100%->28% and raises spray passes 1x->4x. Perspective Pair 1 BEFORE ask after Beat 2.",
+  "markdownRef": "blocks/L07/blk-l07-s01.md",
+  "simulation": {
+    "src": "simulations/L07/SuperWeedScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "How far do you agree: if a lab test shows a GM crop works, it is ready to plant across every farm?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Strongly agree"
+          },
+          "reply": {
+            "en": "Noted. Controlled laboratory tests show clearly that the engineered trait works in the crop."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Mostly agree"
+          },
+          "reply": {
+            "en": "Noted. Laboratory proof is a strong base, though people weigh how much extra field testing is needed."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Mostly disagree"
+          },
+          "reply": {
+            "en": "Noted. Open farms include wind, wild plants, and insects that a closed laboratory cannot fully match."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Strongly disagree"
+          },
+          "reply": {
+            "en": "Noted. Moving from a closed laboratory to open farmland adds outdoor ecological effects that need separate checks."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

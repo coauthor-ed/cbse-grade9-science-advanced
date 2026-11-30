@@ -1,0 +1,260 @@
+{
+  "id": "q-bank-042",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 300,
+  "passageTitle": {
+    "en": "Microbial Counts During a 12-Hour Fermenter Run"
+  },
+  "passage": {
+    "en": "A sealed batch fermenter is sampled every two hours to track the number of microorganisms over a 12-hour run.\n\n| Time (hours) | Number of Microorganisms |\n|---:|---:|\n| 0 | 20 |\n| 2 | 30 |\n| 4 | 70 |\n| 6 | 140 |\n| 8 | 145 |\n| 10 | 140 |\n| 12 | 90 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-042-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "During the rapid-growth log phase from hour 2 to hour 6, find the average rate of increase in microbes/hour, correct to 1 decimal place."
+        },
+        "expectedValue": 27.5,
+        "tolerance": 0.1,
+        "unit": "microbes/hour",
+        "wrongValues": [
+          {
+            "value": 110,
+            "tol": 0.1,
+            "feedback": {
+              "en": "$110$ is the total increase from hour $2$ to hour $6$. Divide by $4\\text{ hours}$ to get the average rate per hour."
+            }
+          },
+          {
+            "value": 35,
+            "tol": 0.1,
+            "feedback": {
+              "en": "$35$ microbes/hour is the rate from hour $4$ to hour $6$ only. Use the full $4$-hour span from hour $2$ ($30$) to hour $6$ ($140$)."
+            }
+          },
+          {
+            "value": 23.3,
+            "tol": 0.1,
+            "feedback": {
+              "en": "Check the interval: from hour $2$ to hour $6$ is $4\\text{ hours}$, and the rise is $140 - 30 = 110$ microorganisms."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "From hour $2$ to hour $6$, the count rises by $140 - 30 = 110$ microorganisms in $6 - 2 = 4\\text{ hours}$. Average rate $= 110 \\div 4 = 27.5$ microbes/hour."
+        },
+        "hints": [
+          {
+            "en": "Subtract the count at hour 2 from the count at hour 6, then divide by the 4-hour time difference."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-042-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the net decrease in the number of microorganisms from the peak at hour 8 to the end at hour 12."
+        },
+        "expectedValue": 55,
+        "tolerance": 0,
+        "unit": "microorganisms",
+        "wrongValues": [
+          {
+            "value": 50,
+            "tol": 0,
+            "feedback": {
+              "en": "$50$ is the drop from hour $10$ ($140$) to hour $12$ ($90$). Subtract from the peak at hour $8$ ($145$) instead."
+            }
+          },
+          {
+            "value": 90,
+            "tol": 0,
+            "feedback": {
+              "en": "$90$ is the remaining count at hour $12$, not the net decrease from the peak of $145$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "The count peaks at $145$ microorganisms at hour $8$ and falls to $90$ at hour $12$. Net decrease $= 145 - 90 = 55$ microorganisms."
+        },
+        "hints": [
+          {
+            "en": "Read the counts at hour 8 and hour 12, then subtract the smaller number from the peak."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-042-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which time interval represents the stationary phase, where new cells balance dying cells and the count stays nearly flat?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0 to 2 hours, where cells first adapt slowly"
+            },
+            "feedback": {
+              "en": "Hours 0 to 2 show the initial lag phase as the inoculum adapts to fresh medium."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6 to 10 hours, around 140 to 145 cells"
+            },
+            "feedback": {
+              "en": "Correct. Between hours 6 and 10 the count plateaus near 140 to 145 microorganisms, marking the stationary phase."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2 to 6 hours, where numbers surge rapidly"
+            },
+            "feedback": {
+              "en": "Hours 2 to 6 show the rapid-growth log phase, where the count jumps from 30 to 140."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "10 to 12 hours, where counts drop sharply"
+            },
+            "feedback": {
+              "en": "Hours 10 to 12 show the decline phase, where toxic waste drives the count down from 140 to 90."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "Between hours 6 and 10, the population stays nearly level at 140, 145, and 140 microorganisms, showing the stationary phase where cell division balances cell death."
+        },
+        "hints": [
+          {
+            "en": "Look down the table for the span where the count barely changes near its peak."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-042-i4",
+        "type": "mcq-single@2",
+        "confidence": true,
+        "stem": {
+          "en": "Why does the microorganism count crash from 140 to 90 after hour 10, and how does continuous culture avoid this drop?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nutrients deplete and toxic waste rises; matched fresh feed and spent-broth harvest hold cells in the log band."
+            },
+            "feedback": {
+              "en": "Correct. Depleted nutrients and toxic waste trigger the decline phase; continuous fresh nutrient feed paired with equal spent-broth removal keeps waste low and cells dividing actively in the log band."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Microbes freeze and stop dividing forever after hour 6; sealing every valve keeps every living cell safely inside."
+            },
+            "feedback": {
+              "en": "Cells do not freeze in stationary phase, and sealing the vessel traps toxic waste that forces the population into decline."
+            },
+            "misconception": "stationary-means-no-division"
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The cooling water jacket makes the broth too hot; shutting down the stirrer lets surviving cells rest at the bottom."
+            },
+            "feedback": {
+              "en": "The cooling jacket removes heat rather than heating the broth, and turning off the stirrer starves cells of mixed nutrients and oxygen."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The air sparger supplies too much sterile oxygen; adding extra acid brings broth conditions back into safe balance."
+            },
+            "feedback": {
+              "en": "Aerobic microbes need sparger oxygen, and acidic broth needs a base — not extra acid — while waste buildup requires spent-broth removal."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "reasons": [
+          {
+            "id": "r1",
+            "text": {
+              "en": "Sealing all valves prevents deaths once cells stop dividing completely after reaching peak count."
+            },
+            "feedback": {
+              "en": "Sealing the tank traps toxic waste and starves the culture, driving it straight into the decline phase."
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "en": "Continuous fresh feed and equal spent-broth removal keep food high, deaths low, and division active."
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "en": "Stopping the stirrer and dosing extra acid slows waste release without needing fresh medium."
+            },
+            "feedback": {
+              "en": "Stopping agitation and adding acid worsens broth conditions instead of replenishing nutrients or removing waste."
+            }
+          }
+        ],
+        "correctReasonId": "r2",
+        "explanation": {
+          "en": "After hour 10, depleted nutrients and high toxic waste trigger the decline phase, dropping the count from 140 to 90. Continuous culture avoids this crash by continuously adding fresh nutrient medium and removing an equal volume of spent broth, keeping deaths low and holding microbes in the active log band."
+        },
+        "hints": [
+          {
+            "en": "Identify what poisons a sealed batch culture late in the run, then pick the pair of matched flows that keeps food fresh and waste low."
+          }
+        ]
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The table walks through all four batch growth phases: lag (0 to 2 h), rapid log growth (2 to 6 h, averaging 27.5 microbes/hour), stationary plateau (6 to 10 h around 140 to 145), and decline (dropping 55 microorganisms from the peak at hour 8 to hour 12 as nutrients run out and toxic waste builds up). Continuous culture avoids that decline by matching fresh nutrient feed with spent-broth removal to hold microbes in the active log band."
+  },
+  "tags": [
+    "growth-curve",
+    "continuous-culture",
+    "log-phase",
+    "stationary-phase",
+    "decline-phase"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

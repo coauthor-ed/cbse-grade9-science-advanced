@@ -1,0 +1,30 @@
+{
+  "id": "q-l02-s05",
+  "type": "numeric-value@1",
+  "_comment": "Checks the SF6 central-atom electron count right after building SF6 in the electron-budget game: 6 shared S-F pairs = 12 electrons around S.",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In the electron-budget game, SF6 uses 48 outer electrons: six shared S-F pairs and 36 lone-pair electrons on the six fluorines. How many electrons are counted around the sulfur atom?"
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "electrons",
+  "explanation": {
+    "en": "Sulfur brings 6 outer electrons and shares all six in six S-F bonds, leaving no lone pairs on sulfur. Each shared pair counts two electrons around sulfur, so the count reads 6 x 2 = 12 — an expanded octet."
+  },
+  "hints": [
+    {
+      "en": "Sulfur has no lone dots left, so every electron counted around it comes from the six shared S-F pairs — two electrons per pair."
+    }
+  ],
+  "tags": [
+    "expanded-octet",
+    "electron-budget"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

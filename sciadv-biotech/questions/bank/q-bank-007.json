@@ -1,0 +1,146 @@
+{
+  "id": "q-bank-007",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Differentiate traditional biotechnology from modern biotechnology on two criteria: technique used and level of control. Give one example of each."
+  },
+  "rubric": [
+    {
+      "id": "p-technique-control",
+      "kind": "definition",
+      "label": {
+        "en": "Traditional biotechnology relies on natural microbial activity without gene transfer and offers limited control, whereas modern biotechnology uses deliberate gene transfer (recombinant DNA) for greater control"
+      },
+      "level1": {
+        "en": "Compare both how each method works (natural microbes versus moving a chosen gene) and how much control each gives."
+      },
+      "clue": {
+        "en": "Traditional biotechnology steers natural microbes from outside with no gene transfer and limited control; modern biotechnology deliberately transfers a chosen gene for greater control."
+      },
+      "level2Template": {
+        "en": "Traditional biotechnology relies on natural microbial activity with limited control and no gene transfer, whereas modern biotechnology ___."
+      },
+      "accepted": [
+        "uses deliberate gene transfer between organisms for greater control",
+        "moves a chosen gene into another organism for greater control",
+        "uses recombinant DNA techniques to transfer specific genes with greater control",
+        "deliberately modifies genetic material by gene transfer for greater control"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-lab-only",
+          "tag": "biotech-means-lab-only",
+          "anchors": [
+            "Traditional biotechnology is only kitchen cooking and is not real biotechnology.",
+            "Only modern laboratory processes count as biotechnology.",
+            "Traditional methods do not use living organisms."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Both traditional and modern biotechnology use living organisms for human benefit. Does the building separate them, or deliberate gene transfer?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Check that you contrasted both the technique (natural microbes versus deliberate gene transfer) and the level of control (limited versus greater)."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-examples",
+      "kind": "example",
+      "label": {
+        "en": "Gives one valid traditional example (such as cheese, wine, bread, curd, or kanji) and one valid modern example (such as human insulin from bacteria, disease-resistant transgenic crops, or antibiotics)"
+      },
+      "level1": {
+        "en": "Add one concrete example of traditional biotechnology and one concrete example of modern biotechnology."
+      },
+      "clue": {
+        "en": "Traditional examples include making cheese, wine, bread, curd, or kanji; modern examples include disease-resistant transgenic crops, antibiotics, or bacterial human insulin."
+      },
+      "level2Template": {
+        "en": "Examples include ___."
+      },
+      "accepted": [
+        "making cheese or wine in traditional biotechnology, and producing antibiotics or disease-resistant transgenic crops in modern biotechnology",
+        "making curd, bread, or kanji in traditional biotechnology, and producing human insulin using bacteria in modern biotechnology",
+        "making wine or cheese as traditional biotechnology, and growing disease-resistant transgenic plants in modern biotechnology",
+        "making cheese, wine, or kanji traditionally, and manufacturing human insulin or transgenic crops in modern biotechnology"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Make sure you include one example for traditional biotechnology (like cheese, wine, or kanji) and one for modern biotechnology (like transgenic crops or bacterial human insulin)."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Shared foundation"
+      },
+      "text": {
+        "en": "Both traditional and modern biotechnology use living organisms to make products useful to humans, but they differ in method and control."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Technique and level of control"
+      },
+      "text": {
+        "en": "Traditional biotechnology relies on natural microbial activity with limited control and no gene transfer, whereas modern biotechnology ___."
+      },
+      "rubricId": "p-technique-control"
+    },
+    {
+      "eyebrow": {
+        "en": "One example of each"
+      },
+      "text": {
+        "en": "Examples include ___."
+      },
+      "rubricId": "p-examples"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Traditional biotechnology uses natural microbial activity or selective breeding without gene transfer, giving limited control; examples include cheese, wine, bread, curd, and kanji. Modern biotechnology uses recombinant DNA techniques to move a chosen gene deliberately into another organism, giving greater control; examples include disease-resistant transgenic crops, antibiotics, and human insulin made using bacteria."
+  },
+  "hints": [
+    {
+      "en": "Compare how each method works: natural microbes, or a chosen gene moved on purpose. Then compare how much control you get."
+    }
+  ],
+  "tags": [
+    "traditional-vs-modern",
+    "gene-transfer",
+    "control",
+    "examples"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

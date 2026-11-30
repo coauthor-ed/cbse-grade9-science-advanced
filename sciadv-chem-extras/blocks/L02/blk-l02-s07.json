@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "_comment": "Challenge slot mini-game: choose packing height and solvent pour, run the three-dye mixture downward, and swap flasks cleanly in unified speed order (yellow-green fastest -> blue medium -> red slowest).",
+  "src": "simulations/L02/SeparateDyeChallengeScene.js",
+  "objective": {
+    "en": "Choose the right packing height and solvent pour, run the three-dye mixture downward, and swap flasks at the right moments so yellow-green, blue, and red are each collected as a clean fraction."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

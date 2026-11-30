@@ -1,0 +1,59 @@
+{
+  "id": "q-l04-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "1 N = 10⁵ dyne. A push of 2 N, written in dynes, is:"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "2 × 10⁵ dyne"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "10⁵ dyne"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2 × 10³ dyne"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2 × 10⁶ dyne"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "1 N = 10⁵ dyne, so 2 N = 2 × 10⁵ dyne. Twice the force, twice the dynes."
+  },
+  "hints": [
+    {
+      "en": "Each newton is 10⁵ dyne. How many newtons are there?"
+    }
+  ],
+  "tags": [
+    "dyne",
+    "force",
+    "conversion",
+    "CGS"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

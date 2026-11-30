@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An $8\\text{ kg}$ brass lantern hangs still from a single fixed pulley on a light rope. Using $g = 9.8\\text{ m/s}^2$, find tension in N."
+  },
+  "expectedValue": 78.4,
+  "tolerance": 0.05,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 8,
+      "feedback": {
+        "en": "$8\\text{ kg}$ is the lantern's mass, not a force. Multiply mass by $g = 9.8\\text{ m/s}^2$ to find tension in newtons."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "Use $g = 9.8\\text{ m/s}^2$ as given, not $10\\text{ m/s}^2$: $8 \\times 9.8 = 78.4\\text{ N}$."
+      }
+    },
+    {
+      "value": 39.2,
+      "feedback": {
+        "en": "A single fixed pulley only changes the pull's direction; it does not halve the tension needed to hold $8\\text{ kg}$."
+      }
+    },
+    {
+      "value": 156.8,
+      "feedback": {
+        "en": "Do not double the weight: in equilibrium, upward tension equals the lantern's weight $mg = 78.4\\text{ N}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Because the lantern hangs at rest, it is in equilibrium and upward tension balances downward weight: $T = mg = 8 \\times 9.8 = 78.4\\text{ N}$."
+  },
+  "hints": [
+    {
+      "en": "When an object hangs stationary, the upward tension equals its downward weight $mg$."
+    }
+  ],
+  "tags": [
+    "tension",
+    "equilibrium",
+    "weight"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

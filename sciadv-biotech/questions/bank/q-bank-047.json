@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-047",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Decide whether each statement about the four ethical principles in biotechnology is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "GMO crops raise ethical questions across three principles: Beneficence, Autonomy, and Justice/Fairness."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Gene drives and synthetic biology (SynBio) are grouped under Non-maleficence, meaning do not harm."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Xenotransplants and biopiracy are placed under Justice/Fairness in the four ethical principles."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Each modern biotechnology raises ethical concerns under only one single ethical principle."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Several biotechnologies span multiple principles; for instance, both GMO crops and designer babies appear under Beneficence, Autonomy, and Justice/Fairness."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The four ethical principles are Beneficence, Non-maleficence (do not harm), Autonomy, and Justice/Fairness. Gene drives and synthetic biology sit under Non-maleficence, while xenotransplants and biopiracy sit under Justice/Fairness. A single technology can raise concerns under several principles at once, as GMO crops and designer babies do across Beneficence, Autonomy, and Justice/Fairness."
+  },
+  "hints": [
+    {
+      "en": "Check whether controversial technologies like GMO crops and designer babies appear in just one quadrant or several."
+    }
+  ],
+  "tags": [
+    "bioethics",
+    "beneficence",
+    "non-maleficence",
+    "autonomy",
+    "justice"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

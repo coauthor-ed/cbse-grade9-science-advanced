@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-003",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each biotechnology application into Blue Biotechnology, Green Biotechnology, or Red Biotechnology."
+  },
+  "categories": [
+    {
+      "id": "blue",
+      "label": {
+        "en": "Blue Biotechnology"
+      }
+    },
+    {
+      "id": "green",
+      "label": {
+        "en": "Green Biotechnology"
+      }
+    },
+    {
+      "id": "red",
+      "label": {
+        "en": "Red Biotechnology"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-seafood",
+      "text": {
+        "en": "Increasing the seafood supply"
+      },
+      "correctCategoryId": "blue"
+    },
+    {
+      "id": "chip-water-disease",
+      "text": {
+        "en": "Controlling water-borne diseases"
+      },
+      "correctCategoryId": "blue"
+    },
+    {
+      "id": "chip-transgenic",
+      "text": {
+        "en": "Developing disease-resistant transgenic crops"
+      },
+      "correctCategoryId": "green"
+    },
+    {
+      "id": "chip-ecofriendly",
+      "text": {
+        "en": "Eco-friendly crop productivity"
+      },
+      "correctCategoryId": "green"
+    },
+    {
+      "id": "chip-vaccines",
+      "text": {
+        "en": "Manufacturing vaccines"
+      },
+      "correctCategoryId": "red"
+    },
+    {
+      "id": "chip-antibiotics",
+      "text": {
+        "en": "Producing antibiotics"
+      },
+      "correctCategoryId": "red"
+    }
+  ],
+  "explanation": {
+    "en": "Blue Biotechnology covers marine and freshwater uses such as seafood supply and water-borne disease control. Green Biotechnology improves crop quality, productivity, and transgenic disease resistance. Red Biotechnology covers medical products such as vaccines, antibiotics, and insulin."
+  },
+  "hints": [
+    {
+      "en": "Match water and marine work to Blue, farm crops to Green, and medicines to Red."
+    }
+  ],
+  "tags": [
+    "blue-biotechnology",
+    "green-biotechnology",
+    "red-biotechnology"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

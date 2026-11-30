@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-062",
+  "type": "numeric-value@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A train moves along a straight track with constant acceleration. It covers $19\\text{ m}$ during the 4th second and $31\\text{ m}$ during the 8th second of its timed run. Using the fourth equation of motion, find the combined distance, in m, that it covers during the 10th and 11th seconds."
+  },
+  "expectedValue": 77,
+  "tolerance": 0,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 37,
+      "feedback": {
+        "en": "That is only the distance covered during the 10th second. Add the $40\\text{ m}$ covered during the 11th second as well."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "That is only the distance covered during the 11th second. Add the $37\\text{ m}$ covered during the 10th second as well."
+      }
+    },
+    {
+      "value": 74,
+      "feedback": {
+        "en": "The train keeps accelerating, so the 11th second covers $3\\text{ m}$ more than the 10th second ($37\\text{ m} + 40\\text{ m}$, not $37\\text{ m} + 37\\text{ m}$)."
+      }
+    },
+    {
+      "value": 71,
+      "feedback": {
+        "en": "That adds the 9th and 10th seconds ($34\\text{ m} + 37\\text{ m}$) instead of the 10th and 11th seconds."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Apply $s_n = u + \\frac{a}{2}(2n - 1)$ for $n = 4$ and $n = 8$. Subtracting gives $4a = 12$, so $a = 3\\text{ m/s}^2$ and $u = 8.5\\text{ m/s}$. The 10th and 11th seconds cover $37\\text{ m}$ and $40\\text{ m}$, giving $77\\text{ m}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Write $s_n = u + \\frac{a}{2}(2n - 1)$ for $n = 4$ and $n = 8$, then subtract to eliminate $u$."
+    },
+    {
+      "en": "Once you find $a$ and $u$, compute $s_{10}$ and $s_{11}$ separately and add them."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "nth-second",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

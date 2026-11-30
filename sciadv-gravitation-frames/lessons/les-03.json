@@ -1,0 +1,67 @@
+{
+  "id": "les-03",
+  "lessonId": "les-03",
+  "type": "lesson",
+  "chapterId": "gravitation-frames",
+  "title": {
+    "en": "The speedometer never sits still"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L03/blk-l03-s01.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s04.json",
+      "compressible": true,
+      "challenge": "questions/L03/qc-l03-s04.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s05.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s06.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L03/q01-strobe-chain.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s07.json"
+    },
+    {
+      "blockRef": "questions/L03/q02-whatif-apex.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L03-d-still-falls.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s08.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s09.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-s10.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

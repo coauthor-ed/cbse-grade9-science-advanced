@@ -1,0 +1,21 @@
+{
+  "id": "q-l01-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A model gear train has two stages: the first slows its driven gear 10 times, and the second slows its driven gear 20 times more. Each driven gear's radius grows by the same factor as its slowing. The motor gear has a radius of 4 mm. Find the radius of the final driven gear."
+  },
+  "expectedValue": 0.8,
+  "tolerance": 0.01,
+  "unit": "m",
+  "explanation": {
+    "en": "First stage: 4 mm x 10 = 40 mm. Second stage: 40 mm x 20 = 800 mm = 0.8 m."
+  },
+  "hints": [
+    { "en": "Grow the radius by the first factor, then by the second." },
+    { "en": "1000 mm = 1 m, so divide your millimetre answer by 1000." }
+  ],
+  "tags": ["gear-train", "ratio"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

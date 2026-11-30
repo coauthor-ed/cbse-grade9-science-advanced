@@ -1,0 +1,105 @@
+{
+  "id": "q-l01-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier check on bonding pair vs lone pairs in HF. Lesson entry in les-01.json carries the fork on shared-pair-belongs-to-one.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "In hydrogen fluoride (H–F), fluorine has eight dots around it: two between H and F (often drawn as a dash), and six on its other sides. Are all eight dots around fluorine the same kind?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes — all eight dots belong only to fluorine once the bond forms."
+      },
+      "feedback": {
+        "en": "Not all eight belong to fluorine alone. The two dots between H and F are shared with hydrogen so both atoms reach full outer shells."
+      },
+      "misconception": "shared-pair-belongs-to-one",
+      "probe": {
+        "en": "If the shared pair belonged only to fluorine, how many electrons would hydrogen count around itself?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No — two form a shared bonding pair; six are lone pairs on F alone."
+      },
+      "feedback": {
+        "en": "Correct. The two dots between H and F form one bonding pair counted by both atoms, while the other six stay on fluorine as three lone pairs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No — the six outer dots are shared with H, while two stay on fluorine."
+      },
+      "feedback": {
+        "en": "It is the other way round. Only the two dots between H and F are shared; the six dots on fluorine's other sides are lone pairs."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose those six outer dots were shared with hydrogen instead. Then hydrogen would count 6 electrons around itself, far past its duplet of 2."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No — the six outer dots are electrons, while the dash is a solid stick."
+      },
+      "feedback": {
+        "en": "The dash between H and F is not a solid stick. It stands for the shared bonding pair of two electrons counted by both atoms."
+      },
+      "misconception": "bond-is-a-stick"
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Once the bond forms, fluorine owns all eight electrons alone while hydrogen counts none."
+      },
+      "feedback": {
+        "en": "Hydrogen must reach its duplet of 2, so the pair between H and F counts toward both shells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the six outer dots sit between both atoms, while two stay on fluorine."
+      },
+      "feedback": {
+        "en": "The bonding pair sits between H and F; the six lone-pair dots stay on fluorine's outer sides."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The pair between H and F counts for both atoms, while six dots belong only to F."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The eight dots around fluorine are two different kinds: the two dots between H and F form one shared bonding pair counted by both hydrogen (giving 2) and fluorine (giving 8), while the other six dots belong only to fluorine as three lone pairs."
+  },
+  "hints": [
+    {
+      "en": "Ask which two dots sit between H and F so hydrogen can count them too, and which six sit only on fluorine."
+    }
+  ],
+  "tags": [
+    "bonding-pair",
+    "lone-pairs",
+    "lewis-formula"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

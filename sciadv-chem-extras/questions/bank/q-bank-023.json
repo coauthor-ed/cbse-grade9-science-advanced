@@ -1,0 +1,110 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "_comment": "L02 olympiad test: multi-stage separation plan for 1 L miscible liquids J(58 C), K(72 C), L(124 C) plus 3 mL dyes; paired with exp-bank-023.",
+  "difficulty": "olympiad",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "A lab holds $1\\text{ L}$ of three miscible liquids that boil without decomposition: J ($58\\ ^\\circ\\text{C}$), K ($72\\ ^\\circ\\text{C}$), and L ($124\\ ^\\circ\\text{C}$). It also holds a separate $3\\text{ mL}$ sample of two coloured dyes. Which separation plan fits both mixtures?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Run both the $1\\text{ L}$ liquid mixture and the $3\\text{ mL}$ dye sample down a packed silica-gel chromatography column."
+      },
+      "isCorrect": false,
+      "misconception": "column-replaces-distillation",
+      "feedback": {
+        "en": "A laboratory chromatography column is meant for small samples like $3\\text{ mL}$ of dyes, not for separating a $1\\text{ L}$ batch of miscible liquids."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Separate J, K, and L using simple distillation alone, then separate the $3\\text{ mL}$ dyes on a chromatography column."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Liquids J ($58\\ ^\\circ\\text{C}$) and K ($72\\ ^\\circ\\text{C}$) differ by only $14\\ ^\\circ\\text{C}$, which is under $25\\ ^\\circ\\text{C}$, so simple distillation cannot separate them cleanly."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Use simple distillation to separate J from K, fractional distillation to isolate L, and distillation for the dye mixture."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This reverses the $25\\ ^\\circ\\text{C}$ rule: J and K ($14\\ ^\\circ\\text{C}$ gap) need fractional distillation, L ($52\\ ^\\circ\\text{C}$ gap) separates by simple distillation, and $3\\text{ mL}$ of dyes suits a column."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Separate L by simple distillation, separate J from K by fractional distillation, and use a column for the dyes."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The J–K gap ($14\\ ^\\circ\\text{C}$) is under $25\\ ^\\circ\\text{C}$, the gap to L ($52\\ ^\\circ\\text{C}$) is at least $25\\ ^\\circ\\text{C}$, and columns suit small samples."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Because the largest gap ($66\\ ^\\circ\\text{C}$) exceeds $25\\ ^\\circ\\text{C}$, simple distillation separates all three liquids cleanly."
+      },
+      "feedback": {
+        "en": "Every pair you want to separate must meet the rule: J and K are only $14\\ ^\\circ\\text{C}$ apart, so they need a fractionating column."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A packed silica-gel column replaces distillation for any liquid volume, including a full litre batch."
+      },
+      "feedback": {
+        "en": "Column chromatography handles small lab samples; litre-scale miscible liquids require distillation."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Liquid L ($124\\ ^\\circ\\text{C}$) sits $52\\ ^\\circ\\text{C}$ above K ($72\\ ^\\circ\\text{C}$), so simple distillation isolates L. Because J ($58\\ ^\\circ\\text{C}$) and K differ by only $14\\ ^\\circ\\text{C}$, they need fractional distillation. The small $3\\text{ mL}$ dye sample fits a chromatography column."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-023.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the boiling-point difference for each neighbouring pair (J–K and K–L) against the $25\\ ^\\circ\\text{C}$ rule, and check the sample size of the dyes."
+    }
+  ],
+  "tags": [
+    "test",
+    "olympiad",
+    "distillation",
+    "column-chromatography",
+    "boiling-point-rule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

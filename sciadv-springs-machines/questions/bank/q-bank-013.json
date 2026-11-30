@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "Left $10\\text{ kg}$ and right $20\\text{ kg}$ crates hang over a smooth pulley ($g = 9.8\\text{ m/s}^2$). Find motion and net downward force."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Right moves down; $98\\text{ N}$"
+      },
+      "feedback": {
+        "en": "Correct. The $20\\text{ kg}$ crate is heavier so the right side moves down, with net force $(20 - 10) \\times 9.8 = 98\\text{ N}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Left moves down; $98\\text{ N}$"
+      },
+      "feedback": {
+        "en": "The $20\\text{ kg}$ crate on the right is heavier than the $10\\text{ kg}$ crate on the left, so the right side descends."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Right moves down; $10\\text{ N}$"
+      },
+      "feedback": {
+        "en": "$20 - 10 = 10\\text{ kg}$ is the mass difference, not the force in newtons. Multiply by $g = 9.8\\text{ m/s}^2$ to get $98\\text{ N}$."
+      },
+      "misconception": "mass-and-weight-same"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Right moves down; $294\\text{ N}$"
+      },
+      "feedback": {
+        "en": "Over a pulley, the two weights pull in opposite ways, so subtract $(20 - 10)g$ instead of adding $(20 + 10)g$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The $20\\text{ kg}$ weight ($196\\text{ N}$) minus the opposing $10\\text{ kg}$ weight ($98\\text{ N}$) leaves $98\\text{ N}$ pulling the right side down."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Subtracting the two masses gives $10$, which directly equals a net force of $10\\text{ N}$."
+      },
+      "feedback": {
+        "en": "Mass is measured in kilograms; multiply the mass difference by $g = 9.8\\text{ m/s}^2$ to get weight in newtons."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both crates hang downward, so you add their weights $(20 + 10) \\times 9.8 = 294\\text{ N}$."
+      },
+      "feedback": {
+        "en": "Because the rope passes over a pulley, pulling down on the left opposes pulling down on the right."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The $20\\text{ kg}$ right crate pulls down with $196\\text{ N}$ while the $10\\text{ kg}$ left crate pulls opposite with $98\\text{ N}$. The system moves toward the heavier right side with net downward force $196 - 98 = 98\\text{ N}$."
+  },
+  "hints": [
+    {
+      "en": "Convert both masses to weights in newtons ($mg$), then subtract the smaller weight from the larger one."
+    }
+  ],
+  "tags": [
+    "pulley",
+    "weight",
+    "tension"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

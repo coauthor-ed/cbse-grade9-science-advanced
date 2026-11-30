@@ -1,0 +1,61 @@
+{
+  "id": "q-l05-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A pull grows evenly from 0 N to 4 N while a spring stretches 4 cm. Why is the work done not 4 N x 0.04 m = 0.16 J?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The pull averaged only 2 N over the stretch, so the work is 0.08 J."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The spring's own pull acts against yours the whole way, so the two works cancel out to nothing."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Work can only be worked out for a constant force, so a force that grows does no work at all."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The last part of the stretch does all the work, because the full 4 N acts only at the end."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A pull that grows evenly from 0 N to 4 N averages 2 N over the stretch, so the work is 2 N x 0.04 m = 0.08 J: the area of the triangle under the force-extension line, 1/2 kx^2."
+  },
+  "hints": [
+    {
+      "en": "The 4 N pull exists only at the very end of the stretch. What was the pull in the middle of it?"
+    },
+    {
+      "en": "A force that grows evenly from zero averages half its final value over the trip."
+    }
+  ],
+  "tags": [
+    "work",
+    "average force",
+    "elastic potential energy"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

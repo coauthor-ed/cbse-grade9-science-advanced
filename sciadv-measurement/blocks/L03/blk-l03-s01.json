@@ -1,0 +1,35 @@
+{
+  "id": "blk-l03-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Yes: the mercury column is a length, so temperature fits the metre slot."
+    },
+    {
+      "id": "b",
+      "text": "Yes: a hot body is heavier, so temperature fits the kilogram slot."
+    },
+    {
+      "id": "c",
+      "text": "No: temperature is not built from length, mass or time, so it needs its own unit."
+    },
+    {
+      "id": "d",
+      "text": "No: temperature cannot be measured, so it needs no unit."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/SevenSlotsScene-setup.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

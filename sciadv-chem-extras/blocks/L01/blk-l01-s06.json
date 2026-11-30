@@ -1,0 +1,58 @@
+{
+  "id": "blk-l01-s06",
+  "type": "content-block@1",
+  "_comment": "Rutherford classical collapse vs Bohr's two quantum rules (Max Planck, fixed orbits / K,L,M,N shells recall, photon defined with picture). World lever rutherford/bohr; spine what-if ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s06.md",
+  "simulation": {
+    "src": "simulations/L01/CollapseScene.js",
+    "position": "right",
+    "worlds": [
+      "rutherford",
+      "bohr"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What if the electron could keep or lose any energy continuously while orbiting?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It would radiate a continuous smear and spiral into the nucleus."
+          },
+          "reply": {
+            "en": "Right. Without fixed energy levels, classical physics predicts a rapid inward spiral and a smeared spectrum instead of sharp lines."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It would stay on one stable orbit and still emit hydrogen's sharp lines."
+          },
+          "reply": {
+            "en": "Sharp lines come only from jumps between fixed orbits; continuous energy loss removes the gaps that keep lines separate."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It would stop radiating light altogether and freeze in place."
+          },
+          "reply": {
+            "en": "A turning electric charge that can lose energy continuously keeps radiating light as it spirals inward toward the nucleus."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

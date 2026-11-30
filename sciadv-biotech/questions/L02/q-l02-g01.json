@@ -1,0 +1,83 @@
+{
+  "id": "q-l02-g01",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Start with 1 cell in each dish. Predict how many cells will be present at 20, 40, 60, and 120 minutes for a warm bacterium, a cool bacterium, and a human cell."
+  },
+  "columns": [
+    {
+      "id": "warm-bact",
+      "label": { "en": "Warm bacterium (20 min)" },
+      "world": "warm-bact"
+    },
+    {
+      "id": "cool-bact",
+      "label": { "en": "Cool bacterium (60 min)" },
+      "world": "cool-bact"
+    },
+    {
+      "id": "human-cell",
+      "label": { "en": "Human cell (24 h)" },
+      "world": "human-cell"
+    }
+  ],
+  "rows": [
+    { "id": "t20", "text": { "en": "20 min" } },
+    { "id": "t40", "text": { "en": "40 min" } },
+    { "id": "t60", "text": { "en": "60 min" } },
+    { "id": "t120", "text": { "en": "120 min (2 h)" } }
+  ],
+  "outcomes": [
+    { "id": "n1", "text": { "en": "1 cell" } },
+    { "id": "n2", "text": { "en": "2 cells" } },
+    { "id": "n4", "text": { "en": "4 cells" } },
+    { "id": "n8", "text": { "en": "8 cells" } },
+    { "id": "n64", "text": { "en": "64 cells" } }
+  ],
+  "answers": {
+    "warm-bact": {
+      "t20": "n2",
+      "t40": "n4",
+      "t60": "n8",
+      "t120": "n64"
+    },
+    "cool-bact": {
+      "t20": "n1",
+      "t40": "n1",
+      "t60": "n2",
+      "t120": "n4"
+    },
+    "human-cell": {
+      "t20": "n1",
+      "t40": "n1",
+      "t60": "n1",
+      "t120": "n1"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "warm-bact": {
+      "en": "Doubling every 20 min gives 2 cells at 20 min, 4 at 40 min, 8 at 60 min, and 2^6 = 64 cells after 6 doublings in 120 min."
+    },
+    "cool-bact": {
+      "en": "At 60 min per doubling, the cell has not split at 20 or 40 min (1 cell), reaches 2 cells at 60 min, and 4 cells at 120 min."
+    },
+    "human-cell": {
+      "en": "A human cell takes about 24 hours to divide, so across the first 120 min (2 h) it has not completed one division and remains at 1 cell."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L02/DoublingRaceScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Each completed doubling interval multiplies the current population by 2. In 120 minutes, a warm bacterium completes 6 doublings (64 cells), a cool bacterium completes 2 doublings (4 cells), and a human cell finishes none (1 cell)."
+  },
+  "tags": ["microbes", "doubling-time", "cell-division"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

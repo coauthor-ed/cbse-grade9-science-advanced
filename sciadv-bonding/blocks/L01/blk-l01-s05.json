@@ -1,0 +1,68 @@
+{
+  "id": "blk-l01-s05",
+  "type": "content-block@1",
+  "_comment": "Dot diagram of HF with world lever (hf/h2/f2): cyan bonding pair vs gold lone pairs, covalent bond named once, Dots/Line toggle, and closing 4-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s05.md",
+  "simulation": {
+    "src": "simulations/L01/LewisDotScene.js",
+    "position": "right",
+    "world": "hf",
+    "worlds": [
+      "hf",
+      "h2",
+      "f2"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "In H–F, what does the single line between H and F stand for?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "One shared bonding pair made of two electrons, one from each atom."
+          },
+          "reply": {
+            "en": "Right. The single line is a shorter way to draw the one shared pair of two electrons between H and F."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "One electron transferred completely from hydrogen over to fluorine."
+          },
+          "reply": {
+            "en": "In HF the electrons are shared, not transferred—if hydrogen gave its electron away, hydrogen would drop to 0."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "A solid physical stick that holds the two atoms together in space."
+          },
+          "reply": {
+            "en": "A chemical bond is not a solid stick; the line is shorthand for two shared electrons holding both atoms together."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "All six lone-pair electrons that sit around the outside of fluorine."
+          },
+          "reply": {
+            "en": "The six outer dots on fluorine are lone pairs that stay on F alone; the line stands only for the two shared electrons."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

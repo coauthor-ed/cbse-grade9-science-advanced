@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-040",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Read each statement about industrial fermenters. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Open vats work just as well as sealed sterile fermenters for growing pure insulin-making bacteria."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Open vats let airborne microbes contaminate the rich nutrient broth, so pure production requires sealed sterile fermenters."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The stirrer or impeller mixes the liquid broth so every microbial cell receives nutrients and oxygen."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A cold-water cooling jacket surrounds the tank to prevent growing microbes from overheating."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Because industrial fermenters can hold up to 100,000 litres, they do not need sterilisation before adding the inoculum."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Industrial fermenters can hold up to 100,000 litres, and every vessel must be sterilised before adding the inoculum to prevent contamination."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Open vats invite contamination, so pure industrial cultures require sealed sterile fermenters. Inside the vessel, the stirrer mixes nutrients and oxygen evenly and the cooling jacket carries away metabolic heat. Even large 100,000-litre fermenters must always be sterilised before inoculation."
+  },
+  "hints": [
+    {
+      "en": "Check how contamination is prevented: can an open tank or an unsterilised giant tank keep a rich nutrient broth pure?"
+    }
+  ],
+  "tags": [
+    "fermenter",
+    "stirrer",
+    "cooling-jacket",
+    "sterile"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

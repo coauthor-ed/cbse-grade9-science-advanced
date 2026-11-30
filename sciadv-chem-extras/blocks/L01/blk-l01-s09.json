@@ -1,0 +1,19 @@
+{
+  "id": "blk-l01-s09",
+  "type": "content-block@1",
+  "_comment": "Briefing for the mini-game on the next slide, attaching JumpChallengeScene in read-only preview mode (fixes missing scene): 2 crisp beats introducing R_E fraction gaps and the three real + one impossible line.",
+  "markdownRef": "blocks/L01/blk-l01-s09.md",
+  "simulation": {
+    "src": "simulations/L01/JumpChallengeScene.js",
+    "position": "below",
+    "config": {
+      "mode": "preview"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

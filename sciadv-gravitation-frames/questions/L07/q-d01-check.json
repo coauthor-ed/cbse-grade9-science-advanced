@@ -1,0 +1,66 @@
+{
+  "id": "q-l07-d01-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A probe sits inside a uniform-density planet at half its radius from the centre (d = R/2). Which part of the planet creates the net gravitational acceleration g on the probe?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only the outer shell of rock lying above the probe."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "By the shell theorem, pulls from every side of the outer shell cancel out to zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The entire planet, pulling harder because the probe is closer."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The outer shell cancels out, leaving only the smaller inner sphere — so g becomes weaker, not stronger."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the smaller inner sphere below the probe, giving half of g."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — the outer shell cancels out, and the inner sphere of radius R/2 gives g/2."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing at all — g is already zero everywhere beneath the surface."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "g drops to zero only at the very centre (d = R); halfway down, the inner sphere still gives g/2."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "By Newton's shell theorem, the closed outer shell of a uniform-density planet cancels out to zero net force. Only the smaller inner sphere of radius R/2 below the probe produces g, and because its mass is (1/2)³ = 1/8 while 1/r² is 4 times larger, the resulting acceleration is (1/8) × 4 = 1/2 of surface g."
+  },
+  "hints": [],
+  "tags": [
+    "depth-gravity",
+    "shell-theorem",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

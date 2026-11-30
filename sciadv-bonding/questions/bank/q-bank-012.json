@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-012",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each molecule into the right octet-rule exception class using its given electron count."
+  },
+  "categories": [
+    {
+      "id": "incomplete",
+      "label": {
+        "en": "Incomplete octet"
+      }
+    },
+    {
+      "id": "expanded",
+      "label": {
+        "en": "Expanded octet"
+      }
+    },
+    {
+      "id": "odd-electron",
+      "label": {
+        "en": "Odd-electron molecule"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-lih",
+      "text": {
+        "en": "$\\text{LiH}$ ($2$ electrons around Li)"
+      },
+      "correctCategoryId": "incomplete"
+    },
+    {
+      "id": "chip-bcl3",
+      "text": {
+        "en": "$\\text{BCl}_3$ ($6$ electrons around B)"
+      },
+      "correctCategoryId": "incomplete"
+    },
+    {
+      "id": "chip-pf5",
+      "text": {
+        "en": "$\\text{PF}_5$ ($10$ electrons around row-3 P)"
+      },
+      "correctCategoryId": "expanded"
+    },
+    {
+      "id": "chip-sf4",
+      "text": {
+        "en": "$\\text{SF}_4$ ($10$ electrons around row-3 S)"
+      },
+      "correctCategoryId": "expanded"
+    },
+    {
+      "id": "chip-no2",
+      "text": {
+        "en": "$\\text{NO}_2$ ($17$ total valence electrons)"
+      },
+      "correctCategoryId": "odd-electron"
+    },
+    {
+      "id": "chip-clo2",
+      "text": {
+        "en": "$\\text{ClO}_2$ ($19$ total valence electrons)"
+      },
+      "correctCategoryId": "odd-electron"
+    }
+  ],
+  "explanation": {
+    "en": "$\\text{LiH}$ ($2$ around Li) and $\\text{BCl}_3$ ($6$ around B) stop below $8$ as incomplete octets. $\\text{PF}_5$ and $\\text{SF}_4$ hold $10$ electrons on row-3 central atoms as expanded octets. $\\text{NO}_2$ ($17$) and $\\text{ClO}_2$ ($19$) have odd valence totals, so both are odd-electron molecules."
+  },
+  "hints": [
+    {
+      "en": "Check whether the central atom stops below $8$, goes above $8$ on a row-3 atom, or whether the molecule has an odd total count."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "incomplete-octet",
+    "expanded-octet",
+    "odd-electron-molecule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

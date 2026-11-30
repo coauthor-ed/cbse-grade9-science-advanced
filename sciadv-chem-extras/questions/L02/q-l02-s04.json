@@ -1,0 +1,72 @@
+{
+  "id": "q-l02-s04",
+  "type": "mcq-single@2",
+  "_comment": "Single-tier column-loading check with balanced option lengths and full per-option feedback.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In column chromatography, why is the mixture placed on top of the packed solid, with clean solvent poured above it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "So the mixture stays safely away from the glass stopcock and cannot leak before washing out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The bottom glass wool plug and closed stopcock hold the column contents; placing the mixture on top is so it travels through the packing."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "So the mixture dissolves part of the silica gel packing and carries the solid into the flask."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The packed solid is the stationary phase and must stay in the tube — it is not meant to dissolve into the solvent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "So the mixture avoids the solid beads, because touching them spoils the bands."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Touching the solid surface is essential, because different surface grips on the solid are what separate the components."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "So the solvent washes every component down through the solid, separating them by grip."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Every component must travel down through the full length of the packed solid so differences in surface grip can separate the bands."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Separation happens on the journey downward: clean solvent washes every component through the packed solid, where each one is adsorbed on the surface to a different degree and travels at its own speed. The solid stays undissolved in the tube, and contact with the solid surface is required rather than harmful."
+  },
+  "hints": [
+    {
+      "en": "Ask where the separation actually happens: in the solvent above, in the flask below, or during the journey through the packed solid?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "procedure",
+    "adsorption"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

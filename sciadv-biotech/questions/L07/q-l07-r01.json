@@ -1,0 +1,98 @@
+{
+  "id": "q-l07-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "After a field is sprayed with weed-killer for several seasons, most weeds at the edge survive the same spray. What best explains why next season's weeds survive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The chemical spray trains ordinary weeds to thicken their leaves and pass that habit on."
+      },
+      "misconception": "evolution-is-needs-driven",
+      "probe": {
+        "en": "Suppose zero weeds in the field carried a resistance gene. Could spraying teach them to grow one, or would every weed simply die?"
+      },
+      "feedback": {
+        "en": "Weed-killer cannot teach or train a plant to resist it; traits forced during one lifetime are not copied into seeds."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Spray droplets rewrite the DNA inside healthy weed seeds so they block future sprays."
+      },
+      "misconception": "acquired-traits-inherited",
+      "whatIf": {
+        "text": {
+          "en": "Suppose herbicide droplets rewrote seed DNA on contact. Why would ordinary non-resistant weeds die completely in Year 0?"
+        }
+      },
+      "feedback": {
+        "en": "Herbicide kills sensitive plants without editing their DNA into resistance genes; survival requires an inherited gene already present or brought on pollen."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Weeds remember last year's spray in their roots and wake up immune in the spring."
+      },
+      "feedback": {
+        "en": "Plants do not store chemical immunity as a memory in roots; next season's survival comes from inherited resistance genes passed into seeds."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Survivors holding a resistance gene set seed, so more offspring inherit that trait."
+      },
+      "feedback": {
+        "en": "Right. Only weeds already holding a resistance gene (present beforehand or carried on pollen) survive to set seed and pass that trait to next season's plants."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Facing a strong spray forces every living plant to build a new defence and copy it to seeds."
+      },
+      "feedback": {
+        "en": "Plants cannot invent new genes on demand simply because they need to survive a spray."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only an inherited gene present in surviving parents can pass protection to next seeds."
+      },
+      "feedback": {
+        "en": "Right. Selection favours individuals that already carry an inherited resistance gene."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Repeated spraying gradually coats the soil so seeds absorb immunity straight from water."
+      },
+      "feedback": {
+        "en": "Resistance is carried inside inherited genes in seeds, not absorbed from soil water."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Neither herbicide spray nor Bt toxin can teach a weed or pest to resist it, and spraying does not rewrite seed DNA. Resistance grows across seasons only when surviving individuals already holding an inherited resistance gene — present beforehand or carried in on pollen — reproduce and pass that gene to their offspring."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the spray created the resistance trait, or whether surviving parents passed down an inherited gene."
+    }
+  ],
+  "tags": ["resistance", "natural selection", "inheritance", "biosafety"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

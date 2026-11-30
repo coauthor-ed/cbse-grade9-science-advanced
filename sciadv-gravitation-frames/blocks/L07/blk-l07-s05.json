@@ -1,0 +1,22 @@
+{
+  "id": "blk-l07-s05",
+  "type": "content-block@1",
+  "compressible": true,
+  "challenge": "questions/L07/qc-l07-s05.json",
+  "_comment": "Source worked example backwards on DepthGravityScene (setupMode: example_tenth, world: surface, no world lever): target g/10 = 0.98 m/s² gives d = 9R/10 = 5760 km inside vs h ≈ 13,840 km outside. Compressible via qc-l07-s05.",
+  "markdownRef": "blocks/L07/blk-l07-s05.md",
+  "simulation": {
+    "src": "simulations/L07/DepthGravityScene.js",
+    "position": "right",
+    "setupMode": "example_tenth",
+    "world": "surface",
+    "config": {
+      "setupMode": "example_tenth"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

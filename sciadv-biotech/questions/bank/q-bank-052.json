@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-052",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "Two cotton regions are watched for six seasons. Region P plants $100\\%$ Bt cotton. Region Q plants $80\\%$ Bt cotton with a $20\\%$ non-Bt cotton refuge strip along the border. A rare bollworm already carries an inherited change in its gut receptor so Bt toxin cannot bind. Why does resistance spread much slower in Region Q, while honeybees visiting both regions stay safe?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Region Q's refuge stops caterpillars from choosing to alter their gut receptors, while honeybees avoid sprayed leaves."
+      },
+      "feedback": {
+        "en": "Pests do not choose to alter their own receptors on purpose, and Bt cotton builds the toxin protein inside its leaves rather than being sprayed."
+      },
+      "misconception": "evolution-is-needs-driven"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Region Q's non-Bt plants weaken the leaf toxin over six seasons, while honeybees digest the protein with strong gut acid."
+      },
+      "feedback": {
+        "en": "A border refuge does not weaken the Bt protein inside Bt cotton leaves; it keeps non-resistant moths alive so resistant pests do not mate only with each other."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Many non-resistant moths survive in Region Q's refuge to dilute the rare trait, while honeybees lack the gut receptor."
+      },
+      "feedback": {
+        "en": "Correct. Non-resistant moths from the refuge mate with rare resistant survivors and slow resistance, while Bt toxin made inside leaves binds only to matching target caterpillar receptors, leaving honeybees safe."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Region Q's refuge traps resistant bollworms in the border rows, while honeybees stay safe because Bt sprays miss flowers."
+      },
+      "feedback": {
+        "en": "Refuge rows do not trap resistant pests, and Bt cotton is not sprayed; the crop builds Bt protein inside its leaves and stems, which needs a matching caterpillar gut receptor to act."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Caterpillars adapt on purpose when forced onto pure Bt cotton, whereas refuge strips remove their need to change."
+      },
+      "feedback": {
+        "en": "Resistance already exists as rare inherited variation; evolution does not happen because pests want or need to change."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Refuge strips keep non-resistant moths alive to mate with rare resistant ones, and Bt protein acts only on matching gut receptors."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bt toxin is sprayed onto cotton leaves, so border refuge rows dilute the spray before honeybees reach the flowers."
+      },
+      "feedback": {
+        "en": "Bt cotton makes the toxin protein inside its own leaves and stems; farmers do not spray it onto the crop."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In Region P, only rare bollworms carrying an altered gut receptor survive on $100\\%$ Bt cotton and mate with each other, speeding up resistance. In Region Q, many non-resistant moths survive on the $20\\%$ non-Bt refuge and mate with the rare resistant ones, diluting the inherited trait. Meanwhile, Bt cotton produces the toxin protein inside its leaves (never sprayed), and it acts only on insects whose alkaline midgut activates it and carries the matching receptor, so honeybees stay safe."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Connect two ideas: who do the rare resistant moths mate with in each region, and what two gut conditions must be present for internal Bt protein to harm an insect?"
+    }
+  ],
+  "tags": [
+    "bt-cotton",
+    "receptor",
+    "resistance",
+    "refuge",
+    "non-target-organism",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

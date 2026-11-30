@@ -1,0 +1,11 @@
+{
+  "id": "blk-l06-a01",
+  "type": "content-block@1",
+  "_comment": "Arcade bubble-tap practice matching all eight fermenter parts (cooling jacket, motor, stirrer/impeller, sparger, sensor probe, nutrient inlet, exhaust outlet, product outlet) to their jobs.",
+  "markdownRef": "blocks/L06/blk-l06-a01.md",
+  "simulation": {
+    "src": "simulations/L06/FermenterPartMatchScene.js",
+    "position": "below"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

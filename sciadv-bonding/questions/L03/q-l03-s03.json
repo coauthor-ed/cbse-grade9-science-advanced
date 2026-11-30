@@ -1,0 +1,30 @@
+{
+  "id": "q-l03-s03",
+  "type": "numeric-value@1",
+  "_comment": "Checks the electron sea model's 1 e/atom count on a 4 by 6 cation lattice: 24 positive copper ions releasing 1 outer electron each give 24 free electrons.",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A model of a copper lattice shows 24 positive metal ions (+) arranged in 4 rows of 6. If each copper atom releases 1 outer electron into the shared sea, how many free electrons move through this lattice?"
+  },
+  "expectedValue": 24,
+  "tolerance": 0,
+  "unit": "electrons",
+  "explanation": {
+    "en": "The lattice holds 4 × 6 = 24 positive copper ions. Because each copper atom releases 1 outer electron into the shared sea, 24 × 1 = 24 free electrons move through this lattice."
+  },
+  "hints": [
+    {
+      "en": "Count the positive ions first: 4 rows × 6 columns = 24 ions. Then multiply by the 1 outer electron each copper atom releases to the sea."
+    }
+  ],
+  "tags": [
+    "electron-sea",
+    "metallic-bonding"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

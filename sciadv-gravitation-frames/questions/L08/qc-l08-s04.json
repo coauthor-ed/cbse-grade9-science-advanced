@@ -1,0 +1,67 @@
+{
+  "id": "qc-l08-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A mechanic pushes a 0.50 m spanner with a 30 N force at an angle of 30° to the handle (sin 30° = 0.5). What torque acts on the nut?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "15.0 N m, using F × d without the angle."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A value of 15.0 N m is F × d at 90°. At 30°, multiply by sin 30° = 0.5 to get 7.5 N m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "7.5 N m, because sin 30° = 0.5 halves F × d."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — τ = 30 N × 0.50 m × 0.5 = 7.5 N m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "30.0 N m, since the force applied is 30 N."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Torque is F × d × sin θ, not force alone: 30 N × 0.50 m × 0.5 = 7.5 N m."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0.0 N m, because an angled push cannot turn a nut."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only 0° or 180° gives zero torque; at 30°, half the push acts perpendicular to the handle, giving 7.5 N m."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Torque follows τ = F × d × sin θ. Using F = 30 N, d = 0.50 m, and sin 30° = 0.5 gives τ = 30 N × 0.50 m × 0.5 = 7.5 N m."
+  },
+  "hints": [],
+  "tags": [
+    "torque",
+    "spanner",
+    "angle-sine",
+    "compression-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

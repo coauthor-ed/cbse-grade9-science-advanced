@@ -1,0 +1,243 @@
+{
+  "id": "q-bank-044",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 300,
+  "passageTitle": {
+    "en": "Comparing Two Helical Springs in the Lab"
+  },
+  "passage": {
+    "en": "In a school physics lab, Ananya and Kabir hang slotted weights from two vertical helical springs, Spring P and Spring Q, on a rigid stand. They measure each extension with a ruler, keeping both springs within their elastic limits. Their illustrative readings are given below.\n\n| Extension $x$ (cm) | Force on Spring P (N) | Force on Spring Q (N) |\n| --- | --- | --- |\n| 5 | 6 | 18 |\n| 10 | 12 | 36 |\n| 15 | 18 | 54 |\n| 20 | 24 | 72 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-044-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Using the observation table, find the spring constant $k$ of Spring P in N/m."
+        },
+        "expectedValue": 120,
+        "tolerance": 1,
+        "unit": "N/m",
+        "wrongValues": [
+          {
+            "value": 1.2,
+            "tol": 0.05,
+            "feedback": {
+              "en": "$1.2$ comes from dividing force in N by extension in cm. Convert cm to m ($5\\text{ cm} = 0.05\\text{ m}$) to get $\\text{N/m}$."
+            }
+          },
+          {
+            "value": 360,
+            "tol": 2,
+            "feedback": {
+              "en": "$360\\text{ N/m}$ is the spring constant of Spring Q, not Spring P."
+            }
+          }
+        ],
+        "hints": [
+          {
+            "en": "Pick any row, convert extension from cm to m, and divide force on Spring P by extension."
+          }
+        ],
+        "explanation": {
+          "en": "Taking the first row, $x = 5\\text{ cm} = 0.05\\text{ m}$ and $F_P = 6\\text{ N}$, so $k_P = \\frac{6}{0.05} = 120\\text{ N/m}$."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-044-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which spring is stiffer, and how do the table readings show it?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Spring P, because it needs less force for each extension"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Needing less force for the same stretch means a smaller $k$, so Spring P is the softer spring."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Spring Q, because it needs three times as much force for the same extension"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct — at every extension, Spring Q requires $3$ times the force of Spring P, so $k_Q = 360\\text{ N/m}$ is larger."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Spring P, because its force rises in smaller steps of $6\\text{ N}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Smaller force steps per $5\\text{ cm}$ mean a smaller spring constant $k$, which makes Spring P softer."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Both are equally stiff because both obey Hooke's law"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Both springs obey $F = kx$, yet their spring constants differ ($120\\text{ N/m}$ vs $360\\text{ N/m}$)."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "hints": [
+          {
+            "en": "Compare the force needed on each spring at the same extension, such as $10\\text{ cm}$."
+          }
+        ],
+        "explanation": {
+          "en": "At every tabulated extension, Spring Q requires three times as much force as Spring P ($k_Q = 360\\text{ N/m}$ vs $k_P = 120\\text{ N/m}$), so Spring Q is stiffer."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-044-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Ignoring friction, calculate the elastic potential energy stored in Spring Q in joules when stretched by $15\\text{ cm}$."
+        },
+        "expectedValue": 4.05,
+        "tolerance": 0.02,
+        "unit": "J",
+        "wrongValues": [
+          {
+            "value": 8.1,
+            "tol": 0.05,
+            "feedback": {
+              "en": "$8.1\\text{ J}$ comes from $Fx = 54 \\times 0.15$ without the $\\frac{1}{2}$ factor; use $U = \\frac{1}{2}kx^2$."
+            }
+          },
+          {
+            "value": 1.35,
+            "tol": 0.02,
+            "feedback": {
+              "en": "$1.35\\text{ J}$ is the energy stored in Spring P ($F = 18\\text{ N}$) at $15\\text{ cm}$, not Spring Q ($F = 54\\text{ N}$)."
+            }
+          },
+          {
+            "value": 405,
+            "tol": 2,
+            "feedback": {
+              "en": "Convert $15\\text{ cm}$ to $0.15\\text{ m}$ before using $U = \\frac{1}{2}kx^2$."
+            }
+          }
+        ],
+        "hints": [
+          {
+            "en": "Convert $15\\text{ cm}$ to metres and use $U = \\frac{1}{2}kx^2$ with $k_Q = 360\\text{ N/m}$ (or $\\frac{1}{2}Fx$)."
+          }
+        ],
+        "explanation": {
+          "en": "At $x = 15\\text{ cm} = 0.15\\text{ m}$, Spring Q has $k_Q = \\frac{54}{0.15} = 360\\text{ N/m}$, so $U_Q = \\frac{1}{2} \\times 360 \\times 0.15^2 = 4.05\\text{ J}$."
+        }
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-044-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "When both springs are stretched by the same extension $x$ within their elastic limits, how do their stored elastic potential energies compare?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Spring P and Spring Q store equal elastic potential energy"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Even at equal extension $x$, $U = \\frac{1}{2}kx^2$ depends on $k$, and Spring Q has three times the $k$ of Spring P."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Spring P stores $3$ times the elastic potential energy of Spring Q"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Spring P is the softer spring ($k_P = 120\\text{ N/m}$), so at equal stretch it stores one-third as much energy as Spring Q."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Spring Q stores $9$ times the elastic potential energy of Spring P"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Energy scales with $k$, not $k^2$, when extension $x$ is held the same."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Spring Q stores $3$ times the elastic potential energy of Spring P"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct — at equal $x$, $U = \\frac{1}{2}kx^2$ is proportional to $k$, and $k_Q = 3k_P$."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "hints": [
+          {
+            "en": "Hold $x$ fixed in $U = \\frac{1}{2}kx^2$ and compare $k_Q$ with $k_P$."
+          }
+        ],
+        "explanation": {
+          "en": "Since $U = \\frac{1}{2}kx^2$, when both springs share the same extension $x$, stored energy is proportional to $k$. Because $k_Q = 3k_P$, Spring Q stores $3$ times as much elastic potential energy."
+        }
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Convert all extensions from centimetres to metres before computing $k = F/x$ in $\\text{N/m}$ or $U = \\frac{1}{2}kx^2$ in joules."
+    }
+  ],
+  "explanation": {
+    "en": "From the table, $k_P = 120\\text{ N/m}$ and $k_Q = 360\\text{ N/m}$, so Spring Q is three times as stiff as Spring P. At $15\\text{ cm}$ ($0.15\\text{ m}$), Spring Q stores $4.05\\text{ J}$, and at any shared extension $x$, Spring Q stores $3$ times as much elastic potential energy as Spring P."
+  },
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "elastic-potential-energy",
+    "observation-table"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

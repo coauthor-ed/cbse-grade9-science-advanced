@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "You inspect a monocot leaf peel such as maize or Rhoeo. Which epidermal pattern and guard-cell shape should you see?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Wavy cells, bean-shaped pairs"
+      },
+      "feedback": {
+        "en": "Wavy epidermal cells and bean-shaped guard cells are features of a dicot leaf peel, such as balsam or petunia."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Wavy cells, dumbbell-shaped ones"
+      },
+      "feedback": {
+        "en": "Dumbbell-shaped guard cells belong to monocots, but monocot epidermal cells are rectangular in parallel rows, not wavy."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Parallel rows, dumbbell-shaped"
+      },
+      "feedback": {
+        "en": "Correct. Monocot leaf peels show rectangular epidermal cells in parallel rows, dumbbell-shaped guard cells, and stomata on both faces."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Parallel rows, bean-shaped pairs"
+      },
+      "feedback": {
+        "en": "Monocot peels do have rectangular cells in parallel rows, but their guard cells are dumbbell-shaped, not bean-shaped."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A monocot leaf peel (maize, lily, or Rhoeo) has rectangular epidermal cells arranged in neat parallel rows, dumbbell-shaped guard cells, and stomata on both surfaces. Dicot peels show wavy cells and bean-shaped guard cells."
+  },
+  "hints": [
+    {
+      "en": "Contrast maize (monocot) with balsam or petunia (dicot) on cell rows and guard-cell shape."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "leaf-peel",
+    "monocot",
+    "guard-cells"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

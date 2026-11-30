@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "_comment": "L01 bank: Lewis symbol of chlorine (2, 8, 7) shows 7 outer dots; tests valency-equals-electrons misconception.",
+  "difficulty": "easy",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Chlorine has the electronic configuration 2, 8, 7. What does the Lewis symbol for one chlorine atom display?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "17 dots for all three shells"
+      },
+      "misconception": "valency-equals-electrons",
+      "feedback": {
+        "en": "Chlorine has 17 electrons in total, but a Lewis symbol omits inner shells and draws only the 7 outer electrons."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "7 dots for the outer shell"
+      },
+      "feedback": {
+        "en": "Correct. From 2, 8, 7, chlorine has 7 outer valence electrons, so its Lewis symbol displays 7 dots around Cl."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 dots for the inner shells"
+      },
+      "feedback": {
+        "en": "The 10 inner electrons (2 + 8) do not take part in bonding and are never shown in a Lewis symbol."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "8 dots for the second shell"
+      },
+      "feedback": {
+        "en": "The 8 electrons in the second shell are inner electrons here; chlorine's outermost shell holds 7 valence electrons."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A Lewis symbol draws every electron across all three shells of the neutral atom."
+      },
+      "feedback": {
+        "en": "Inner shells are always left out of a Lewis symbol; only outer-shell electrons appear as dots."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A Lewis symbol draws only outer electrons, which is 7 in 2, 8, 7."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A Lewis symbol draws only the filled inner shells before any bond forms."
+      },
+      "feedback": {
+        "en": "Filled inner shells stay hidden in a Lewis symbol; bonding involves only the outer valence shell."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A Lewis symbol shows only an atom's outer (valence) electrons as dots around its chemical symbol. For chlorine (2, 8, 7), the 10 inner electrons stay hidden and 7 outer dots are drawn around Cl."
+  },
+  "hints": [
+    {
+      "en": "Look only at the last number in 2, 8, 7 to find the outer valence shell."
+    }
+  ],
+  "tags": [
+    "lewis-symbol",
+    "valence-electrons"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

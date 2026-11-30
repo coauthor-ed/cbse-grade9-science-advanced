@@ -1,0 +1,59 @@
+{
+  "id": "q-l03-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The scene built m/s, mg and N. Which sentence is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "m/s is a base unit, because speed is a base quantity."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "mg is a new base unit, because milli- makes a new unit."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "N is a derived unit, built from kg, m and s."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All three are among the seven base units."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The seven base units are m, kg, s, K, A, cd and mol. m/s and N are built from them, and mg is the gram with the prefix milli-. None of the three is a new base unit."
+  },
+  "hints": [
+    {
+      "en": "Is the unit one of the seven on the rack, or built from them?"
+    }
+  ],
+  "tags": [
+    "SI",
+    "derived-unit",
+    "newton",
+    "prefixes"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

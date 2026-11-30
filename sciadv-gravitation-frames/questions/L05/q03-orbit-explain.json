@@ -1,0 +1,260 @@
+{
+  "id": "q03-orbit-explain",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain why the Moon keeps orbiting Earth instead of falling straight into Earth or flying off in a straight line into space."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "mechanism",
+      "label": {
+        "en": "The Moon already moves sideways at high speed along the tangent; by inertia, it tends to keep moving in a straight line"
+      },
+      "level1": {
+        "en": "Think about the Moon's own sideways motion at every instant, even before any pull acts on it."
+      },
+      "clue": {
+        "en": "The Moon already has high sideways speed along the tangent, so by inertia it tends to travel in a straight line."
+      },
+      "level2Template": {
+        "en": "The Moon already moves sideways along the ___, so by inertia it tends to keep moving in a straight line."
+      },
+      "accepted": [
+        "tangent",
+        "tangential direction",
+        "sideways path",
+        "straight line"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "What does the Moon's own sideways motion (inertia) try to make it do at every instant?"
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "cause",
+      "label": {
+        "en": "Earth continuously pulls the Moon inward toward Earth's centre with gravitational force (the centripetal force)"
+      },
+      "level1": {
+        "en": "What real force acts on the Moon at every instant, and which direction does it point?"
+      },
+      "clue": {
+        "en": "Earth pulls the Moon continuously inward toward Earth's centre with gravitational force — the centripetal force."
+      },
+      "level2Template": {
+        "en": "Earth continuously pulls the Moon inward toward Earth's centre with ___ force."
+      },
+      "accepted": [
+        "gravitational",
+        "gravity",
+        "centripetal",
+        "inward gravitational"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "outward-push",
+          "anchors": [
+            "Centrifugal force pushes the Moon outward to balance Earth's gravity.",
+            "An outward centrifugal pull balances gravity so the Moon stays at one distance.",
+            "Gravity pulls in while an equal outward force pushes the Moon away."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "From Earth's frame, what real object pushes the Moon outward? Remember what happened when gravity switched off."
+            }
+          }
+        },
+        {
+          "id": "no-gravity",
+          "anchors": [
+            "Earth's gravity does not reach the Moon because space has no gravity.",
+            "There is zero gravity in space, so the Moon floats around Earth.",
+            "Nothing pulls the Moon across empty space."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "If Earth's gravity did not pull on the Moon at all, what shape of path would the Moon follow?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "whatIf",
+          "text": {
+            "en": "Suppose Earth's gravitational pull suddenly vanished. Which way would the Moon travel?"
+          },
+          "expected": [
+            "It would move in a straight line along its tangent.",
+            "It would fly straight ahead along the tangent at constant speed."
+          ],
+          "right": {
+            "en": "Yes — so Earth's continuous inward pull is the force keeping the Moon on its curve."
+          },
+          "wrong": {
+            "en": "Remember the cut thread: with no inward pull, the Moon moves straight along its tangent."
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "effect",
+      "label": {
+        "en": "That continuous inward pull bends the Moon's straight-line motion around Earth at every instant, keeping it on a closed orbit instead of crashing straight in or flying straight off"
+      },
+      "level1": {
+        "en": "Put the sideways motion and the inward pull together — what shape of path do they produce?"
+      },
+      "clue": {
+        "en": "Earth's inward pull continuously bends the Moon's straight tangential motion around Earth, keeping it on a closed orbit."
+      },
+      "level2Template": {
+        "en": "That continuous inward pull bends the Moon's straight-line path around Earth at every instant, keeping it on a closed ___."
+      },
+      "accepted": [
+        "orbit",
+        "closed orbit",
+        "circular path",
+        "curved path"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "How do the Moon's tangential speed and Earth's inward pull combine to keep the path closed?"
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "An orbit needs both sideways motion and a steady inward pull acting together."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The Moon's sideways motion"
+      },
+      "text": {
+        "en": "The Moon already moves sideways along the ___, so by inertia it tends to keep moving in a straight line."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Earth's inward pull"
+      },
+      "text": {
+        "en": "Earth continuously pulls the Moon inward toward Earth's centre with ___ force."
+      },
+      "rubricId": "p2"
+    },
+    {
+      "eyebrow": {
+        "en": "How the path closes"
+      },
+      "text": {
+        "en": "That continuous inward pull bends the Moon's straight-line path around Earth at every instant, keeping it on a closed ___."
+      },
+      "rubricId": "p3"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-real-centrifugal",
+      "label": {
+        "en": "Does not claim a real outward centrifugal force pushes or balances the Moon"
+      },
+      "mustNot": true,
+      "point": "p2",
+      "pattern": "centrifugal\\s+(force\\s+)?(pushes|pulls|balances|holds)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that centrifugal force pushes or balances the Moon. Is any real object pushing the Moon outward, or is gravity the only real force acting on it?"
+        }
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "by": "kabir",
+      "name": {
+        "en": "Kabir"
+      },
+      "text": {
+        "en": "Earth's gravity pulls the Moon inward at every instant, so the Moon stays in a closed orbit around Earth."
+      },
+      "marks": {
+        "p1": "missed",
+        "p2": "covered",
+        "p3": "partial"
+      },
+      "note": {
+        "en": "Kabir names Earth's inward gravity and a closed orbit, but leaves out the Moon's sideways tangential velocity that keeps it from falling straight in."
+      }
+    },
+    {
+      "id": "s2",
+      "by": "meera",
+      "name": {
+        "en": "Meera"
+      },
+      "text": {
+        "en": "The Moon tries to go along its tangent by inertia, and a real outward centrifugal force balances Earth's gravity so the orbit stays circular."
+      },
+      "marks": {
+        "p1": "covered",
+        "p2": "missed",
+        "p3": "partial"
+      },
+      "note": {
+        "en": "Meera gets the Moon's tangential inertia right, but invents a real outward centrifugal force — from Earth's frame, only Earth's inward gravity acts on the Moon."
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "The Moon already moves sideways at high speed along the tangent, so by inertia it tends to travel in a straight line. At the same time, Earth continuously pulls the Moon inward toward Earth's centre with gravitational force (the centripetal force). Because this inward pull constantly bends the Moon's straight-line motion around Earth without needing any outward push, the Moon stays on a closed orbit instead of crashing straight in or flying straight off."
+  },
+  "tags": [
+    "orbit",
+    "centripetal-force",
+    "inertia",
+    "gravitation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

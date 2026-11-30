@@ -1,0 +1,17 @@
+{
+  "id": "blk-l01-d01",
+  "type": "content-block@1",
+  "_comment": "L01 refutation detour block (L01-d-bohr-helium): 1 beat, 0 asks, HydrogenOnlyScene world: helium-test. Plugging Z=2 into Bohr's formula works for 1-electron He+ but fails for 2-electron neutral He due to electron-electron repulsion.",
+  "markdownRef": "blocks/L01/blk-l01-d01.md",
+  "simulation": {
+    "src": "simulations/L01/HydrogenOnlyScene.js",
+    "position": "below",
+    "world": "helium-test"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

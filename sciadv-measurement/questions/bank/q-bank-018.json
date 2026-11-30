@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "practice": "daily",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A stage technician in Bengaluru checks how brightly a spotlight shines. Which SI base unit and symbol measure luminous intensity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "kelvin (K)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kelvin (K) is the SI base unit of temperature, not luminous intensity."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "candela (cd)"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "ampere (A)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ampere (A) is the SI base unit of electric current, not luminous intensity."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "mole (mol)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mole (mol) is the SI base unit for amount of substance, not luminous intensity."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Luminous intensity measures how brightly a light source shines, using the candela with lowercase symbol cd."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Luminous intensity measures how hot a lamp gets, using the kelvin with symbol K."
+      },
+      "feedback": {
+        "en": "Hotness is temperature (measured in kelvin), whereas luminous intensity measures brightness."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Luminous intensity measures the electric current in a lamp wire, using the ampere."
+      },
+      "feedback": {
+        "en": "Electric current is measured in ampere (A); brightness of light is measured in candela (cd)."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Recall the Latin word for candle, and check that its SI symbol uses all lowercase letters."
+    }
+  ],
+  "explanation": {
+    "en": "The SI base unit of luminous intensity is the candela, written with the standard lowercase symbol cd. Kelvin (K), ampere (A) and mole (mol) belong to temperature, electric current and amount of substance."
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "candela",
+    "symbol"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "L04-d-bt-receptor",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    { "blockRef": "blocks/L04/blk-l04-d01.json" },
+    { "blockRef": "questions/L04/q-l04-r01.json" }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "q-bank-024",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "prompt": {
+    "en": "Distinguish between a conservative force (using gravity) and a non-conservative force (using sliding friction) in terms of path dependence, closed-loop work, and energy recovery."
+  },
+  "rubric": [
+    {
+      "id": "path-dependence",
+      "label": {
+        "en": "Work done by gravity depends only on the start and end positions, whereas work done by friction depends on the path taken."
+      },
+      "level1": {
+        "en": "Compare whether changing the route between two points changes the work done by gravity and by friction."
+      },
+      "clue": {
+        "en": "Gravity's work depends only on the start and end heights, while friction's work grows with the length of the path taken."
+      },
+      "level2Template": {
+        "en": "For path dependence, gravity's work depends only on start and end positions, whereas friction's work ___."
+      },
+      "accepted": [
+        "depends on the path taken",
+        "depends on the route followed between the points",
+        "changes with the length of the path",
+        "varies when a longer path is chosen"
+      ]
+    },
+    {
+      "id": "closed-loop-work",
+      "label": {
+        "en": "Over a closed loop returning to the start, gravity does zero net work, whereas friction does non-zero negative work."
+      },
+      "level1": {
+        "en": "Check what the total work adds up to when an object returns to its starting point under each force."
+      },
+      "clue": {
+        "en": "On a closed path back to the start, gravity's upward and downward work cancel to zero, while friction opposes motion all around and never sums to zero."
+      },
+      "level2Template": {
+        "en": "Over a closed loop, gravity does zero net work, whereas sliding friction ___."
+      },
+      "accepted": [
+        "does non-zero work that does not cancel",
+        "does negative work that never adds to zero",
+        "produces non-zero total work around the loop",
+        "never gives zero net work on a closed path"
+      ]
+    },
+    {
+      "id": "energy-recovery",
+      "label": {
+        "en": "Work done against gravity is stored as potential energy and can be recovered, whereas friction turns energy of motion into heat that cannot be fully recovered."
+      },
+      "level1": {
+        "en": "Ask what happens to the energy spent against each force: can you get it back?"
+      },
+      "clue": {
+        "en": "Work against gravity is stored as gravitational potential energy and returned on the way down, while friction turns energy of motion into lost heat."
+      },
+      "level2Template": {
+        "en": "In terms of energy recovery, work against gravity is stored as potential energy and returned, while friction ___."
+      },
+      "accepted": [
+        "turns energy of motion into heat that cannot be fully recovered",
+        "turns energy of motion into lost heat",
+        "loses energy as heat that cannot be recovered",
+        "changes motion energy into heat instead of storing it"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Overview"
+      },
+      "text": {
+        "en": "Gravity is a conservative force and sliding friction is a non-conservative force, differing in three clear ways."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Path dependence"
+      },
+      "text": {
+        "en": "First, gravity's work depends only on start and end positions, whereas friction's work ___."
+      },
+      "rubricId": "path-dependence"
+    },
+    {
+      "eyebrow": {
+        "en": "Closed-loop work"
+      },
+      "text": {
+        "en": "Second, over a closed loop gravity does zero net work, whereas sliding friction ___."
+      },
+      "rubricId": "closed-loop-work"
+    },
+    {
+      "eyebrow": {
+        "en": "Energy recovery"
+      },
+      "text": {
+        "en": "Third, work against gravity is stored as potential energy and returned, while friction ___."
+      },
+      "rubricId": "energy-recovery"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Organise your comparison into three points: path dependence, closed-loop work, and whether spent energy can be recovered."
+    }
+  ],
+  "explanation": {
+    "en": "Gravity is conservative: its work is path-independent, sums to zero over a closed loop, and stores energy as recoverable potential energy. Sliding friction is non-conservative: its work depends on the path, never sums to zero on a closed loop, and turns energy of motion into lost heat."
+  },
+  "tags": [
+    "conservative-force",
+    "non-conservative-force",
+    "potential-energy"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

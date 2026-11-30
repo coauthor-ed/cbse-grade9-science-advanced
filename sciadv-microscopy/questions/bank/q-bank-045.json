@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-045",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Adding more glass lenses lets an ordinary school light microscope resolve structures $50\\ \\text{nm}$ apart."
+  },
+  "reason": {
+    "en": "The diffraction limit of visible light prevents ordinary light microscopes from resolving details smaller than about $0.2\\ \\mu\\text{m}$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check Assertion (A) again: $50\\ \\text{nm} = 0.05\\ \\mu\\text{m}$, which lies well below ordinary light's $0.2\\ \\mu\\text{m}$ limit, so extra glass lenses cannot resolve it."
+    },
+    "b": {
+      "en": "Assertion (A) is false: extra glass lenses only enlarge blur once detail falls below $0.2\\ \\mu\\text{m}$."
+    },
+    "c": {
+      "en": "Assertion (A) is false while Reason (R) is true: light diffraction caps ordinary light microscopes near $0.2\\ \\mu\\text{m}$, so $50\\ \\text{nm}$ stays unresolved."
+    }
+  },
+  "explanation": {
+    "en": "Assertion (A) is false because $50\\ \\text{nm}$ equals $0.05\\ \\mu\\text{m}$, which is four times smaller than the $0.2\\ \\mu\\text{m}$ limit of ordinary light; extra glass lenses only produce empty magnification. Reason (R) is true because visible-light diffraction caps ordinary light microscopes near $0.2\\ \\mu\\text{m}$."
+  },
+  "hints": [
+    {
+      "en": "Convert $0.2\\ \\mu\\text{m}$ to nanometres ($200\\ \\text{nm}$) and compare it with $50\\ \\text{nm}$ before judging Assertion (A)."
+    }
+  ],
+  "tags": [
+    "diffraction",
+    "resolution",
+    "empty-magnification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

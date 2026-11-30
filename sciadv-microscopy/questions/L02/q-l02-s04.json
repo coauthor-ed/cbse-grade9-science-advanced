@@ -1,0 +1,46 @@
+{
+  "id": "q-l02-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A cell's image on a 400× microscope picture spans 12 mm from edge to edge. Working backwards from the image, what is the cell's real width in mm?"
+  },
+  "expectedValue": 0.03,
+  "tolerance": 0.003,
+  "unit": "mm",
+  "wrongValues": [
+    {
+      "value": 4800,
+      "tol": 1,
+      "feedback": {
+        "en": "You multiplied 12 mm by 400 instead of dividing. A 400× picture is 400 times wider than the real cell, so divide 12 by 400."
+      }
+    },
+    {
+      "value": 33.33,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You divided 400 by 12 instead of 12 by 400. Use real size = image size / total magnification = 12 / 400 = 0.03 mm."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Division undoes the magnification: 12 mm / 400 = 0.03 mm, which equals 30 µm. In life the cell is 400 times narrower than its 12 mm picture."
+  },
+  "hints": [
+    {
+      "en": "Real size = image size / total magnification, so compute 12 / 400."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "real-size"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

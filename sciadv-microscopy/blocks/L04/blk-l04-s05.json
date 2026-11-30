@@ -1,0 +1,35 @@
+{
+  "id": "blk-l04-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s05.md",
+  "simulation": {
+    "src": "simulations/L04/ElectronPathScene.js",
+    "position": "right",
+    "world": "tem-valid",
+    "worlds": [
+      "tem-valid",
+      "sem-valid"
+    ],
+    "breakIt": [
+      {
+        "id": "g-em-refusal",
+        "world": "tem-valid",
+        "goal": {
+          "en": "Find a specimen the electron column refuses: try a thick unsectioned block on TEM or a living cell in the vacuum, then tap Run beam."
+        },
+        "when": {
+          "refused": 1
+        },
+        "done": {
+          "en": "Refused — a thick block blocks the TEM beam completely, and a vacuum boils water off any living cell."
+        }
+      }
+    ]
+  },
+  "_comment": "TEM through 50-90 nm slice vs SEM sweeping coated whole mount (diamond knives for thicker SEM prep, no unseen Figure 9.6 citation) in 3 beats <= 42w each; carries world lever and breakIt g-em-refusal (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

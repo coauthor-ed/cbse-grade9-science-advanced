@@ -1,0 +1,59 @@
+{
+  "id": "blk-l01-s04",
+  "type": "content-block@1",
+  "_comment": "Prism + lamp: world lever white/sodium/mercury; continuous spectrum vs line spectrum; light only, zero orbits; closing 3-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s04.md",
+  "simulation": {
+    "src": "simulations/L01/LampSpectrumScene.js",
+    "position": "below",
+    "worlds": [
+      "white",
+      "sodium",
+      "mercury"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Suppose you place a lamp filled with one pure, unknown glowing gas in front of this same prism. What will you see on the screen?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "A separate set of sharp coloured lines at fixed places, unique to that gas."
+          },
+          "reply": {
+            "en": "Right. Every glowing element emits its own fixed line spectrum like a fingerprint, with dark gaps between the lines."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "A full red-to-violet continuous fan with no dark gaps."
+          },
+          "reply": {
+            "en": "White light from a hot solid gives a continuous fan; a pure glowing gas produces only sharp separate lines."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The exact same two yellow lines that sodium produced."
+          },
+          "reply": {
+            "en": "Those two yellow lines belong to sodium alone; each element writes its own distinct set of lines on the colour axis."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

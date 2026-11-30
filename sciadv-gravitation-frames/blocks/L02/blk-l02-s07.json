@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "_comment": "The lesson's challenge game (Arrow Builder): build two non-zero legs (1-10 km each) whose head-to-tail resultant lands on each round's target arrow. Tie level L2: the vector sum itself is the win condition.",
+  "src": "simulations/L02/ResultantGameScene.js",
+  "objective": {
+    "en": "Build two legs (1–10 km each) whose head-to-tail resultant lands on each target arrow across all three rounds."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

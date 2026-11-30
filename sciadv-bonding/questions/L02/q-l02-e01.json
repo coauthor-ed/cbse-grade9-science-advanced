@@ -1,0 +1,131 @@
+{
+  "id": "q-l02-e01",
+  "type": "evidence-board@1",
+  "_comment": "L02 central-claim evidence board (skin: case): weigh octet molecules (HF, H2) against the three exceptions (BF3, SF6, NO) and one irrelevant inner-shell note.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "confidence": true,
+  "claim": {
+    "en": "Every covalent molecule follows the octet rule (8 around each atom, or 2 for hydrogen)."
+  },
+  "cards": [
+    {
+      "id": "c-hf",
+      "text": {
+        "en": "In hydrogen fluoride (HF), one shared pair and three lone pairs put 2 electrons around H and 8 around F."
+      },
+      "source": {
+        "en": "HF dot structure"
+      }
+    },
+    {
+      "id": "c-h2",
+      "text": {
+        "en": "In hydrogen gas (H2), one shared pair puts 2 electrons around each hydrogen atom."
+      },
+      "source": {
+        "en": "H2 dot structure"
+      }
+    },
+    {
+      "id": "c-bf3",
+      "text": {
+        "en": "In boron trifluoride (BF3), boron shares its 3 outer electrons in three bonds and stops at 6 electrons around B."
+      },
+      "source": {
+        "en": "BF3 dot structure"
+      }
+    },
+    {
+      "id": "c-sf6",
+      "text": {
+        "en": "In sulfur hexafluoride (SF6), row-3 sulfur forms six single bonds and holds 12 electrons around S."
+      },
+      "source": {
+        "en": "SF6 dot structure"
+      }
+    },
+    {
+      "id": "c-no",
+      "text": {
+        "en": "In nitric oxide (NO), the 5 + 6 = 11 outer electrons leave one unpaired dot on nitrogen, giving N a count of 7."
+      },
+      "source": {
+        "en": "NO dot structure"
+      }
+    },
+    {
+      "id": "c-f-inner",
+      "text": {
+        "en": "Every fluorine atom keeps 2 inner-shell electrons close to its nucleus that are not drawn as Lewis dots."
+      },
+      "source": {
+        "en": "Atomic shell note"
+      }
+    }
+  ],
+  "answers": {
+    "c-hf": "support",
+    "c-h2": "support",
+    "c-bf3": "against",
+    "c-sf6": "against",
+    "c-no": "against",
+    "c-f-inner": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The claim is true because HF and H2 match the octet and duplet counts with no leftover dots."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The claim is false because BF3 (6), SF6 (12), and NO (7) show the octet is a guide, not a law."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The claim cannot be decided because fluorine's 2 inner-shell electrons are left out of dot drawings."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": [
+      "c-bf3",
+      "c-sf6",
+      "c-no"
+    ],
+    "feedback": {
+      "en": "Those three exception molecules overturn the 'every molecule' claim — without BF3 (6), SF6 (12), and NO (7), the HF and H2 cards alone would leave the claim standing."
+    }
+  },
+  "explain": {
+    "en": "HF and H2 follow the octet and duplet rules, so they support the claim at first glance. Yet BF3 stops at 6 around boron, SF6 reaches 12 around sulfur, and NO leaves nitrogen at 7 — proving the octet rule is a guide, not an unbroken law. Fluorine's 2 inner-shell electrons do not test bonding counts at all."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Strong case — you separated the two octet molecules from the three exceptions that overturn the claim and set aside the inner-shell note."
+    },
+    "incorrect": {
+      "en": "Check which two molecules follow the 8/2 rule (Supports), which three break it with 6, 12, or 7 around an atom (Against), and which inner-shell note does not test bonding counts (Not relevant)."
+    }
+  },
+  "hints": [],
+  "tags": [
+    "octet-rule",
+    "incomplete-octet",
+    "expanded-octet",
+    "odd-electron-molecule",
+    "evidence-board"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

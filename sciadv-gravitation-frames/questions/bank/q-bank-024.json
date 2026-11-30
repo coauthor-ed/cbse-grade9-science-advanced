@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "An express train accelerates smoothly northward on a straight track. Inside the train, which way does the pseudo force pull a hanging bag?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Northward (same as acceleration)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A pseudo force always points opposite to the frame's acceleration, never in the same direction."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Straight upward toward the roof"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The train accelerates horizontally northward, so the pseudo force acts horizontally, not vertically."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero, as no hand pulls the bag"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Even without physical contact, an observer inside an accelerating train adds a pseudo force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Southward (opposite direction)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — the train accelerates northward, so the pseudo force inside the train points straight southward."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Inside an accelerating frame, the pseudo force always acts opposite to the frame's acceleration. Because the train accelerates northward, the pseudo force on the bag points southward."
+  },
+  "hints": [
+    {
+      "en": "Remember the direction rule in $F_{\\text{pseudo}} = -m a_{\\text{frame}}$: the minus sign means opposite to the frame's acceleration."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "direction",
+    "non-inertial-frame"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

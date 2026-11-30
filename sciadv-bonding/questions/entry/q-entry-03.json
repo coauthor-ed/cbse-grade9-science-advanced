@@ -1,0 +1,98 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L03): tests fixed positive ions vs drifting delocalised electron sea for electrical current and malleability.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "A copper wire carries electric current when connected to a battery, and a copper sheet flattens without cracking when hammered. Which model of metallic bonding explains both properties?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Positive ions stay in place while drifting delocalised electrons carry current and let layers slide."
+      },
+      "feedback": {
+        "en": "Correct. Positive metal ions stay in place in the lattice while delocalised electrons drift under a battery to carry current and flow around shifted layers so the sheet bends without cracking."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Positive copper ions leave fixed sites to move along the wire for current while electrons hold layers."
+      },
+      "misconception": "ions-move-in-metal-current",
+      "feedback": {
+        "en": "In a solid metal, the positive ions stay fixed in the lattice and do not travel along the wire. Drifting delocalised electrons carry the electric current."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Metallic bonding is covalent shared pairs stretching between neighbouring copper atoms when layers slide."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "Covalent pairs link two specific neighbours and snap when layers shift. Metals bend because a non-directional sea of delocalised electrons flows with the shifted ions."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neutral copper atoms drift freely like a liquid so neither ions nor electrons stay in fixed rows."
+      },
+      "feedback": {
+        "en": "Solid copper keeps an ordered lattice of fixed positive ions; only its outer delocalised electrons move freely through the metal."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Positive metal ions leave their fixed lattice sites and move along the wire to carry electric current."
+      },
+      "feedback": {
+        "en": "Solid metal ions stay fixed in the lattice; drifting free electrons carry the electric current."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Covalent pairs link fixed neighbours and stretch cleanly when hammered metal layers slide."
+      },
+      "feedback": {
+        "en": "Directional covalent pairs snap when layers shift; a non-directional electron sea keeps holding the shifted ions."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A non-directional sea of free electrons drifts for current and holds fixed ions as layers slide."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In a solid metal, positive ions remain fixed in an ordered lattice while outer electrons are delocalised into a shared sea. Under a battery, those free electrons drift in one direction to carry electric current; when hammered, the non-directional electron sea flows around the shifted ion layers so the metal flattens without cracking."
+  },
+  "hints": [
+    {
+      "en": "Separate what stays fixed in a solid metal from what is free to move both along a wire and around sliding layers."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "electron-sea",
+    "malleability",
+    "electrical-conductivity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

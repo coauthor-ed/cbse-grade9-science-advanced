@@ -1,0 +1,80 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "About 2× — a small boost already lifts cork boxes into view.",
+      "feedback": {
+        "en": "At 2×, a 25 µm cork box appears only 50 µm wide — still half the eye's 100 µm limit at 25 cm."
+      }
+    },
+    {
+      "id": "b",
+      "text": "About 4× — just enough to lift each box to the eye's limit.",
+      "feedback": {
+        "en": "Right. Multiplying 25 µm by 4 brings one cork compartment to 100 µm (0.1 mm), just reaching the eye's limit."
+      }
+    },
+    {
+      "id": "c",
+      "text": "About 40× — cork cells are far too tiny for weaker lenses.",
+      "feedback": {
+        "en": "40× stretches a 25 µm box to 1,000 µm (1 mm), ten times wider than the minimum needed just to spot the box."
+      }
+    },
+    {
+      "id": "d",
+      "text": "About 400× — seeing any cell needs strong magnification.",
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Inner cell parts and tiny bacteria need high power, but simply lifting a 25 µm dead cork box to 100 µm takes far less."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At 4×, a 25 µm dead cork box already reveals a living nucleus and moving fluid inside."
+      },
+      "feedback": {
+        "en": "Oak-bark cork cells are dead empty walls, and 4× only lifts each 25 µm box to a single speck at the eye's limit."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At 4×, a 25 µm dead cork wall reaches a 100 µm speck, while inner detail needs far more."
+      },
+      "feedback": {
+        "en": "Right. Reaching the eye's 100 µm limit only makes the 25 µm cork wall visible as a speck; inner cell detail or living microbes need much higher power."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every cell feature is far smaller than 100 µm, so any microscope needs at least 100× first."
+      },
+      "feedback": {
+        "en": "Needed power depends on feature size: a 1 µm bacterium needs 100×, whereas a 25 µm cork box needs only 100 ÷ 25 = 4×."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/CorkBoxesScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "_comment": "Setup mount: blind cork honeycomb (readout/slider/pond hidden). Balanced plain-string options (56-60 chars, key b mid-length), confidence + reasons (key r2 mid-length), misconception tag on opt d; verdict deferred to next block.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

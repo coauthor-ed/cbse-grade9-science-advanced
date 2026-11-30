@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s06",
+  "type": "content-block@1",
+  "_comment": "Force check table: three real forces with physical source objects and Newton's-third-law reaction partners beside the pseudo-force row whose source and partner cells stay empty and vanish on the road.",
+  "markdownRef": "blocks/L04/blk-l04-s06.md",
+  "simulation": {
+    "src": "simulations/L04/ForceLedgerScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

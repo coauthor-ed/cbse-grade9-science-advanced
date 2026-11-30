@@ -1,0 +1,36 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "_comment": "Expanded octet named once: sulfur shares six pairs to reach 12 in SF6 (48 valence e total); two-part rule (more than 4 outer e AND row 3 onward); attaches sf6-12 and limit-8 worlds plus bi-break-eight breakIt goal.",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "simulation": {
+    "src": "simulations/L02/ExpandedOctetScene.js",
+    "position": "right",
+    "world": "sf6-12",
+    "worlds": [
+      "sf6-12",
+      "limit-8"
+    ],
+    "breakIt": [
+      {
+        "id": "bi-break-eight",
+        "world": "limit-8",
+        "goal": {
+          "en": "Pass eight electrons: switch to row-3 sulfur and bond six fluorines to reach 12 around S."
+        },
+        "when": {
+          "row": 3,
+          "centralCount": 12
+        },
+        "done": {
+          "en": "Row-3 sulfur holds 12 electrons across six bonds; row-2 atoms stop at 8."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

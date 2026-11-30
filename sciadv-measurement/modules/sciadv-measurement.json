@@ -1,0 +1,48 @@
+{
+  "id": "sciadv-measurement",
+  "moduleId": "sciadv-measurement",
+  "type": "module",
+  "authorId": "sciadv-measurement",
+  "title": {
+    "en": "Measurement: The Foundation of Science"
+  },
+  "curriculumAlignment": "core",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "measurement",
+      "physical-quantities",
+      "systems-of-units",
+      "si-units",
+      "unit-conversion"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "One wall, three sticks, three answers"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Whose foot? Three systems of units"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Seven quantities, seven units"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Same journey, different number: converting units"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)", "reviewedAt": "2026-11-12"
+  }
+}

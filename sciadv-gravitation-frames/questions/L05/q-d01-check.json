@@ -1,0 +1,67 @@
+{
+  "id": "q-l05-d01-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A student whirls a small stone in a flat circle on a string seen from above. At the instant the stone is directly north of the hand and heading east, the string snaps. Which way does the stone travel right after?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Straight north, directly away from the hand."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "North is straight outward along the string, not the direction the stone was moving when the string snapped."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Straight south, straight back to the hand."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Once the string snaps, nothing pulls the stone inward toward the hand anymore."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight east, along its tangent direction."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — the stone was heading east along the tangent, so it keeps moving east once the inward pull ends. Now try the Moon question again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It stops in place right where the string broke."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "By inertia, the moving stone keeps its eastward velocity instead of stopping."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "At the instant the string snaps, the stone is heading east along the tangent to the circle. With no inward pull from the string and no outward push acting on it, inertia keeps the stone travelling straight east."
+  },
+  "hints": [],
+  "tags": [
+    "tangent",
+    "inertia",
+    "centripetal-force",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

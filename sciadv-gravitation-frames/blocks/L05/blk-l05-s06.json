@@ -1,0 +1,16 @@
+{
+  "id": "blk-l05-s06",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "NameDecoderScene in decode mode fed by glossary.json: centripetal-force, centrifugal-force, tangent. 3 concise beats (35-42 words each) matching rounds 0, 1, 2 so the 390px phone layout keeps the board well above the fold.",
+  "markdownRef": "blocks/L05/blk-l05-s06.md",
+  "simulation": {
+    "src": "simulations/L05/FrameWordsDecodeScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

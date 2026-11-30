@@ -1,0 +1,154 @@
+{
+  "id": "q-l05-e01",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "simulation": {
+    "src": "simulations/L05/RecombinantFlowScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Put the five true steps in order to explain how scientists get *E. coli* to make human insulin, and set aside the two decoy cards that do not belong."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how clearly could you explain how *E. coli* is engineered to make human insulin?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain and taught Quill, how clearly can you explain how *E. coli* makes human insulin?"
+  },
+  "items": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Cut the human insulin gene from human DNA using a restriction enzyme, leaving sticky ends."
+      }
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Open a bacterial plasmid loop with the SAME restriction enzyme so its sticky ends match."
+      }
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Join the insulin gene into the plasmid with DNA ligase to form recombinant DNA."
+      }
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Insert the recombinant plasmid into *E. coli* cells (transformation)."
+      }
+    },
+    {
+      "id": "st5",
+      "text": {
+        "en": "Grow the transformed bacteria into a colony, then collect and purify the human insulin."
+      }
+    }
+  ],
+  "correctOrder": ["st1", "st2", "st3", "st4", "st5"],
+  "decoys": [
+    {
+      "id": "dc1",
+      "text": {
+        "en": "Use a second, different restriction enzyme to open the plasmid."
+      }
+    },
+    {
+      "id": "dc2",
+      "text": {
+        "en": "Leave the recombinant plasmid outside the cell in the liquid broth."
+      }
+    }
+  ],
+  "cardBeat": {
+    "st1": 0,
+    "st2": 1,
+    "st3": 2,
+    "st4": 3,
+    "st5": 4
+  },
+  "teach": {
+    "ask": {
+      "en": "Teach Quill the insulin-factory chain. Quill will answer three quiz questions using only the steps you kept, in the order you placed them."
+    },
+    "prompt": {
+      "en": "Place the five true steps in order and leave out both decoys so Quill passes every question."
+    },
+    "quiz": [
+      {
+        "id": "tq1",
+        "question": {
+          "en": "Why can DNA ligase seal the human insulin gene into the bacterial plasmid?"
+        },
+        "needs": ["st1", "st2", "st3"],
+        "inOrder": true,
+        "right": {
+          "en": "Both the human insulin gene and the plasmid were cut first with the same restriction enzyme, so their matching sticky ends pair up and DNA ligase seals them into recombinant DNA."
+        },
+        "wrong": {
+          "en": "DNA ligase can glue any human gene directly onto an uncut or differently cut plasmid loop without matching sticky ends."
+        },
+        "missingNote": {
+          "en": "Quill is missing one of the cut-and-seal links: cutting the gene, opening the plasmid with the same enzyme, and sealing with DNA ligase."
+        },
+        "orderNote": {
+          "en": "Quill tried to seal the DNA with ligase before both pieces were cut open with the same restriction enzyme."
+        }
+      },
+      {
+        "id": "tq2",
+        "question": {
+          "en": "Where must the recombinant plasmid be placed so *E. coli* can read the gene and build human insulin?"
+        },
+        "needs": ["st3", "st4"],
+        "inOrder": true,
+        "right": {
+          "en": "Once DNA ligase seals the recombinant plasmid, it must be inserted inside *E. coli* cells through transformation so the bacterium can read and copy the gene."
+        },
+        "wrong": {
+          "en": "The recombinant plasmid can float outside the cells in the liquid broth, and *E. coli* will read the gene from the surrounding liquid."
+        },
+        "missingNote": {
+          "en": "Quill needs both sealing the recombinant plasmid and inserting it inside *E. coli* cells."
+        },
+        "orderNote": {
+          "en": "Quill tried to place the plasmid into *E. coli* before DNA ligase sealed the insulin gene into the loop."
+        }
+      },
+      {
+        "id": "tq3",
+        "question": {
+          "en": "Once a transformed *E. coli* cell holds the recombinant plasmid, how do scientists turn it into usable insulin medicine?"
+        },
+        "needs": ["st4", "st5"],
+        "inOrder": true,
+        "right": {
+          "en": "They grow the transformed *E. coli* into a large colony so every daughter cell copies the plasmid, then collect and purify the human insulin from the culture."
+        },
+        "wrong": {
+          "en": "One transformed *E. coli* cell makes enough ready-to-use insulin on its own without growing a colony or purifying the medicine."
+        },
+        "missingNote": {
+          "en": "Quill needs both transformation into *E. coli* and growing the colony to collect and purify insulin."
+        },
+        "orderNote": {
+          "en": "Quill tried to grow and purify human insulin before inserting the recombinant plasmid into *E. coli*."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "First, one restriction enzyme cuts out the human insulin gene and opens a bacterial plasmid so both carry matching sticky ends. DNA ligase seals them into one closed recombinant plasmid, which is then inserted into *E. coli* cells (transformation). Finally, the transformed bacteria multiply into a colony and human insulin is collected from the culture and purified. Using a different restriction enzyme leaves mismatched ends, and a plasmid left outside the cell in the broth cannot be read or copied."
+  },
+  "hints": [
+    {
+      "en": "Follow the insulin gene from human DNA to a medicine vial: cut both pieces with the same enzyme, seal the loop, put it inside *E. coli*, then grow and purify."
+    }
+  ],
+  "tags": ["recombinant DNA", "insulin", "E. coli", "explain-the-chain", "teach-quill"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

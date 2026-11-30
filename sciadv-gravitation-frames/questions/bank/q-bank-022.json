@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-022",
+  "type": "numeric-value@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A car moves along a straight highway with initial velocity $8\\text{ m/s}$ and constant acceleration $2\\text{ m/s}^2$. Find the distance it travels between $t = 4\\text{ s}$ and $t = 7\\text{ s}$, in m."
+  },
+  "expectedValue": 57,
+  "tolerance": 0,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 105,
+      "feedback": {
+        "en": "That is the total distance from $0\\text{ s}$ to $7\\text{ s}$; subtract the $48\\text{ m}$ covered in the first $4\\text{ s}$."
+      }
+    },
+    {
+      "value": 48,
+      "feedback": {
+        "en": "That is the distance covered in the first $4\\text{ s}$, not between $4\\text{ s}$ and $7\\text{ s}$."
+      }
+    },
+    {
+      "value": 33,
+      "feedback": {
+        "en": "At $t = 4\\text{ s}$ the car is moving at $16\\text{ m/s}$, not $8\\text{ m/s}$, so using $u = 8\\text{ m/s}$ for $3\\text{ s}$ undercounts."
+      }
+    },
+    {
+      "value": 21,
+      "feedback": {
+        "en": "That is only the 7th second; add the 5th and 6th seconds ($17\\text{ m}$ and $19\\text{ m}$) as well."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Find the cumulative distances at $7\\text{ s}$ and $4\\text{ s}$ using $s = ut + \\frac{1}{2}at^2$, giving $105\\text{ m}$ and $48\\text{ m}$. Subtracting gives $105\\text{ m} - 48\\text{ m} = 57\\text{ m}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compute total distance after $7\\text{ s}$ and total distance after $4\\text{ s}$, then subtract the two values."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "multi-second-interval"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

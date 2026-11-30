@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-048",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A probe sits at depth $d$ inside a uniform-density Earth. What net gravitational pull does the outer shell above it exert?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Strong pull toward the centre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only the inner sphere below depth $d$ pulls the probe inward; the outer shell gives no net pull."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Exactly zero net pull"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — by Newton's shell theorem, a uniform outer spherical shell exerts zero net gravitational force on any interior point."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Upward pull toward the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rock directly overhead pulls up, but the larger curved part of the shell on the far side pulls down equally, cancelling out."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Same pull as the inner sphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The inner sphere pulls inward toward the centre, while the outer shell produces zero net force."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The rock in the outer layer has too little mass to create any gravity."
+      },
+      "feedback": {
+        "en": "The outer shell has huge mass, yet its pulls from opposite directions balance out completely."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pulls from all directions of the uniform outer shell cancel out to zero."
+      },
+      "feedback": {
+        "en": "Right — that complete cancellation is Newton's shell theorem for a uniform spherical shell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Gravitational attraction stops working once an object goes underground."
+      },
+      "feedback": {
+        "en": "Gravity still acts underground from the inner sphere of radius $R - d$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "By Newton's shell theorem, every point inside a uniform spherical shell feels equal and opposite pulls from the surrounding shell. Those pulls cancel to zero, leaving only the inner sphere of radius $R - d$ to pull the probe inward."
+  },
+  "hints": [
+    {
+      "en": "Recall Newton's shell theorem for a point inside a uniform spherical shell of rock."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "shell-theorem",
+    "uniform-density",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

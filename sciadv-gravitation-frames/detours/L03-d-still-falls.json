@@ -1,0 +1,17 @@
+{
+  "id": "L03-d-still-falls",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L03/blk-l03-d01-still-falls.json"
+    },
+    {
+      "blockRef": "questions/L03/q-d03-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

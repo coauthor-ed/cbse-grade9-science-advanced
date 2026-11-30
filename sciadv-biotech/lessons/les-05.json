@@ -1,0 +1,33 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "type": "lesson",
+  "title": { "en": "The medicine factory: insulin from bacteria" },
+  "blocks": [
+    { "blockRef": "blocks/L05/blk-l05-s01.json" },
+    { "blockRef": "blocks/L05/blk-l05-s02.json" },
+    { "blockRef": "blocks/L05/blk-l05-s03.json" },
+    { "blockRef": "questions/L05/q-l05-s03.json" },
+    { "blockRef": "blocks/L05/blk-l05-s04.json" },
+    { "blockRef": "questions/L05/q-l05-s04.json" },
+    { "blockRef": "questions/L05/q-l05-e01.json" },
+    { "blockRef": "blocks/L05/blk-l05-s05.json" },
+    { "blockRef": "blocks/L05/blk-l05-s06.json" },
+    { "blockRef": "blocks/L05/blk-l05-game.json" },
+    {
+      "blockRef": "questions/L05/q-l05-review.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "plasmid-is-outside-cell": "detours/L05-d-plasmid-inside.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    { "blockRef": "blocks/L05/blk-l05-s07.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

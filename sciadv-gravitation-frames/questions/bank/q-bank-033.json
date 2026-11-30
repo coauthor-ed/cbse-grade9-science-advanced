@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-033",
+  "type": "match-categorize@1",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each description into Centripetal pull, Tangential motion, or Centrifugal pseudo force."
+  },
+  "categories": [
+    {
+      "id": "centripetal",
+      "label": {
+        "en": "Centripetal pull"
+      }
+    },
+    {
+      "id": "tangential",
+      "label": {
+        "en": "Tangential motion"
+      }
+    },
+    {
+      "id": "centrifugal",
+      "label": {
+        "en": "Centrifugal pseudo force"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Sun's gravitational pull on Earth"
+      },
+      "correctCategoryId": "centripetal"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Straight-line path if a thread breaks"
+      },
+      "correctCategoryId": "tangential"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Outward push seen only while riding on Earth"
+      },
+      "correctCategoryId": "centrifugal"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Thread pull on a whirled rubber ring"
+      },
+      "correctCategoryId": "centripetal"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Forward inertia carrying a satellite sideways"
+      },
+      "correctCategoryId": "tangential"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Inward pull bending a planet's direction"
+      },
+      "correctCategoryId": "centripetal"
+    }
+  ],
+  "explanation": {
+    "en": "The Sun's gravity, thread tension on a whirled ring, and any inward pull bending a planet's path are real centripetal pulls. Forward inertia and the straight path after a thread breaks describe tangential motion. An outward push appears only as a centrifugal pseudo force inside a rotating frame."
+  },
+  "hints": [
+    {
+      "en": "Ask whether each item is a real inward pull, straight-line sideways motion, or an apparent outward push seen only inside a rotating frame."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "centripetal-force",
+    "centrifugal-pseudo-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

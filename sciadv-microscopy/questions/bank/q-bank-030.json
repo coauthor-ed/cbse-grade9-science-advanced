@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Microscope X separates points $0.2\\ \\mu\\text{m}$ apart, while Microscope Y separates points $0.2\\text{ nm}$ apart. Which has higher resolving power?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "X, because larger gaps are finer"
+      },
+      "feedback": {
+        "en": "A larger resolution length means points must sit farther apart to stay separate, which is lower resolving power."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both match once zoom increases"
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Raising magnification only enlarges blur; it cannot lower a microscope's minimum separable distance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Y, because its gap is smaller"
+      },
+      "feedback": {
+        "en": "Correct. Resolving power is the reciprocal of resolution, so the smaller $0.2\\text{ nm}$ gap gives much higher resolving power."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither, both share $0.2$"
+      },
+      "feedback": {
+        "en": "The units differ by a factor of $1000$: $0.2\\ \\mu\\text{m} = 200\\text{ nm}$, which is $1000$ times coarser than $0.2\\text{ nm}$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Smaller resolution length means higher resolving power."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Larger resolution length in micrometres always gives sharper internal detail at any magnification."
+      },
+      "feedback": {
+        "en": "Resolving power is the reciprocal of resolution, so a larger minimum distance means coarser, less sharp detail."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Extra eyepiece lenses can turn a $0.2\\ \\mu\\text{m}$ microscope into a $0.2\\text{ nm}$ microscope."
+      },
+      "feedback": {
+        "en": "Adding magnification only makes overlapping blurs bigger; it never shrinks the minimum separable distance."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Resolving power is the reciprocal of resolution: a smaller smallest-separable distance means higher resolving power. Because $0.2\\text{ nm}$ is $1000$ times smaller than $0.2\\ \\mu\\text{m}$ ($200\\text{ nm}$), Microscope Y has $1000$ times higher resolving power."
+  },
+  "hints": [
+    {
+      "en": "Compare the units first ($1\\ \\mu\\text{m} = 1000\\text{ nm}$), then recall how resolving power relates to resolution length."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "resolving-power",
+    "units"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

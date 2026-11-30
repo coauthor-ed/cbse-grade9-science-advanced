@@ -1,0 +1,95 @@
+{
+  "id": "q-l06-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "At hour 8 of a batch run, the culture is at the top of the log phase. What if you begin feeding fresh broth and removing an equal volume of spent broth continuously?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The culture crashes straight into decline because draining spent broth empties all the living cells out of the tank."
+      },
+      "feedback": {
+        "en": "Draining removes some cells, but matching the flow rate lets the remaining cells divide fast enough in fresh broth to replace them."
+      },
+      "probe": {
+        "en": "Some cells leave with the spent broth, while the cells still inside receive fresh food right away. If those cells keep dividing at the same rate, must the tank empty out?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The culture stays in the active log band because fresh nutrients and waste removal let cells keep dividing fast."
+      },
+      "feedback": {
+        "en": "Correct. Fresh broth replaces food and carries waste away, so cells keep dividing rapidly while harvest holds the total count steady."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cells stop dividing completely while the total count stays flat, just like a batch culture sitting in stationary phase."
+      },
+      "feedback": {
+        "en": "Neither stationary phase nor continuous culture means frozen cells: in continuous culture, cells divide rapidly while harvest balances the count."
+      },
+      "misconception": "stationary-means-no-division",
+      "whatIf": {
+        "text": {
+          "en": "If division stopped while broth kept draining out, would the count stay flat or wash out to zero?"
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The count keeps doubling forever with no upper limit because fresh broth removes every cap on cell numbers."
+      },
+      "feedback": {
+        "en": "Fresh broth keeps division rapid, but removing an equal volume of spent broth harvests cells at the same rate, holding the count steady instead of growing without limit."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Fresh broth keeps division rapid while draining spent broth removes cells at that same steady rate."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Once cells reach the top of the log phase, they stop dividing and simply float inside the fresh broth."
+      },
+      "feedback": {
+        "en": "If division stopped while spent broth drained out, cells would be washed out of the vessel."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Adding fresh broth stops any cells from leaving through the outlet pipe, so the tank fills past limit."
+      },
+      "feedback": {
+        "en": "Continuous culture removes an equal volume of spent broth, which carries out both waste and excess cells."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Feeding fresh nutrient medium and removing an equal volume of spent broth creates a continuous culture. Because nutrients stay plentiful and waste is flushed out, cells remain in the rapid-division log band while steady harvesting holds the total count constant."
+  },
+  "hints": [
+    {
+      "en": "Compare what enters (fresh nutrients) with what leaves (waste plus a steady harvest of cells). How does that change the balance inside the tank?"
+    }
+  ],
+  "tags": ["continuous culture", "log phase", "growth curve"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-l06-d01-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Why does an astronaut inside a space station 400 km above Earth feel weightless?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Earth pulls on nothing at 400 km because the atmosphere ends much lower."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Earth's gravity reaches far past the atmosphere — it is the very pull holding the station in orbit."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The station floor pushes astronauts upward to keep them hovering."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If the floor pushed upward on her feet, she would feel her normal weight, not weightlessness."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Station and astronaut fall around Earth together, so nothing pushes back."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — in free fall, cabin and astronaut curve around Earth together with nothing pushing back. Now try the space-station question again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Air inside the cabin lifts the astronauts away from the cabin floor all day."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cabin air lets astronauts breathe, not float — astronauts float because they are in free fall with the station."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Earth's pull still acts strongly at 400 km, keeping the space station in orbit. Because the station cabin and the astronaut fall around Earth together at the same rate, the floor never pushes upward against her feet, so she feels weightless."
+  },
+  "hints": [],
+  "tags": [
+    "free-fall",
+    "weightlessness",
+    "orbit",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "q-l05-s03",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier environment water-sample question with confidence, probe (em-always-better-choice) on opt b, and whatIf (em-sees-living-cells) on opt d; removed false-liveness and absolute-wording giveaways; key a mid-length, reason r2 mid-length.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "An environment officer inspects a river-water sample for algae and living protists as a pollution indicator. Which instrument fits this job, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A light microscope, because river algae exceed 0.2 µm, are checked fast and cheaply, and stay alive if needed."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. River algae and protists are 5 µm or wider — well above light's 0.2 µm limit — so a light microscope gives fast, affordable results and keeps water drops alive when needed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A TEM, because 50 million× magnification gives the strongest and sharpest result for every water test."
+      },
+      "isCorrect": false,
+      "misconception": "em-always-better-choice",
+      "probe": {
+        "en": "A light microscope already separates algae easily at low cost and keeps water drops intact. What would a TEM's vacuum, hours of prep, and ₹50 lakh cost gain here?"
+      },
+      "feedback": {
+        "en": "Extra magnification beyond what the specimen needs buys nothing here — a TEM adds ₹50 lakh+ cost, hours of preparation, and a vacuum that kills living river organisms."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "An SEM, because scanning a metal-coated dry surface builds a three-dimensional view that light microscopes cannot match."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An SEM requires drying, metal coating, and a vacuum — killing living protists and costing ₹20–50 lakh when an ordinary light microscope already counts river algae in minutes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A TEM, because its electron beam passes straight through a drop of living river water without harming algae."
+      },
+      "isCorrect": false,
+      "misconception": "em-sees-living-cells",
+      "whatIf": {
+        "text": {
+          "en": "In a TEM's vacuum chamber, river water boils off at once and living algae collapse before any image can form."
+        }
+      },
+      "feedback": {
+        "en": "Electrons scatter in air and water, so a TEM must run in a vacuum; placing a drop of living river water inside boils the water off and kills the organisms immediately."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Higher magnification and finer electron resolution make a TEM the strongest instrument for every routine field sample."
+      },
+      "feedback": {
+        "en": "Resolution only helps when features sit below light's 0.2 µm limit; for 5 µm+ algae, a TEM wastes cost, time, and destroys live water drops."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Algae are 5 µm or wider, so light resolves them fast at low cost without a vacuum that kills living cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Electron beams pass cleanly through open water drops without drying out living pond organisms."
+      },
+      "feedback": {
+        "en": "Water and air scatter electrons; electron columns operate under vacuum, which boils water away and kills living organisms."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "River algae and protists are typically 5 µm or wider — far above the 0.2 µm limit of visible light. A light microscope checks the sample quickly and affordably without a vacuum, keeping living organisms intact if needed. Both TEM and SEM require vacuum chambers, lengthy preparation, dead samples, and lakh-rupee budgets."
+  },
+  "hints": [
+    {
+      "en": "Compare the size of river algae (5 µm or wider) against light's 0.2 µm limit, and check what an electron column's vacuum does to a live water drop."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "choosing-instruments",
+    "environment",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blk-l03-s05",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Choosing an equation by listing givens and wanted letters: 1-to-1 matching across all four kinematic equations (Eq 1..4) distinguishing total displacement s from single-second distance s_n.",
+  "markdownRef": "blocks/L03/blk-l03-s05.md",
+  "simulation": {
+    "src": "simulations/L03/EquationPickerScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

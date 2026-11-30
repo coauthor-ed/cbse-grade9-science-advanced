@@ -1,0 +1,54 @@
+{
+  "id": "blk-l01-s01",
+  "type": "content-block@1",
+  "_comment": "Problem-first opening: one-line recall of cathode rays/neutral atom, Goldstein's perforated-cathode tube, gas dial changing glow colour (zero spoiler of minus-plate bend), closing 3-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s01.md",
+  "simulation": {
+    "src": "simulations/L01/CanalRayScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Electrons leave the cathode as cathode rays, yet this glow travels the opposite way through the holes and changes colour with the gas. What is your best guess about what passes through the holes?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Particles left behind from the gas atoms inside the tube."
+          },
+          "reply": {
+            "en": "Good guess — changing the gas changes the glow's colour, and the upcoming plate test will show what charge and mass these rays carry."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "More electrons bouncing backward from the glass wall."
+          },
+          "reply": {
+            "en": "If the glow were just electrons, swapping the gas would not change the particles — the upcoming plate test will show whether they behave like electrons or the opposite."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Pure uncharged light shining through the holes."
+          },
+          "reply": {
+            "en": "Light does not bend between charged plates, while charged particles do — the upcoming plate test puts charged plates around the glow to check."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

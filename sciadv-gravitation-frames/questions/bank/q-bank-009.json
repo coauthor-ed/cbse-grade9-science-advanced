@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-009",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "One single vector that replaces two combined vectors is their {a}. Two equal vectors pointing in opposite directions have a resultant of {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "resultant"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "resultant",
+          "label": {
+            "en": "resultant"
+          }
+        },
+        {
+          "value": "scalar",
+          "label": {
+            "en": "scalar"
+          }
+        },
+        {
+          "value": "distance",
+          "label": {
+            "en": "distance"
+          }
+        },
+        {
+          "value": "reference",
+          "label": {
+            "en": "reference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "zero"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "zero",
+          "label": {
+            "en": "zero"
+          }
+        },
+        {
+          "value": "double",
+          "label": {
+            "en": "double"
+          }
+        },
+        {
+          "value": "half",
+          "label": {
+            "en": "half"
+          }
+        },
+        {
+          "value": "one",
+          "label": {
+            "en": "one"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Combining two or more vectors gives one single vector called the resultant. Two equal vectors pointing in opposite directions cancel each other completely, so their resultant is zero."
+  },
+  "hints": [
+    {
+      "en": "Think of the chapter word for the combined vector, and what equal opposite arrows leave."
+    }
+  ],
+  "tags": [
+    "vectors",
+    "resultant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

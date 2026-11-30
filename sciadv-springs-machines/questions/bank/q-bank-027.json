@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Hooke's law is written as $F = -kx$. What does the negative sign tell you about the spring's force?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It acts along the stretch"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An applied pull acts along the stretch, whereas the spring's restoring force pulls back the opposite way."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It always points downward"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A spring's restoring force points toward its natural length, whether vertical or horizontal, not always downward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It opposes the displacement"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — the restoring force always acts opposite to the displacement, back toward the spring's natural length."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The spring constant is negative"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The spring constant $k$ is always positive; the minus sign shows the direction of the restoring force."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The spring pulls or pushes back toward its natural length, opposite to the stretch or compression."
+      },
+      "feedback": {
+        "en": "Yes — a stretched spring pulls back inward, and a compressed spring pushes back outward."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The spring constant decreases as the spring stretches further from rest."
+      },
+      "feedback": {
+        "en": "Inside the elastic limit, $k$ stays constant; the minus sign marks direction, not a drop in $k$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Gravity always pulls the hanging weight downward against the ceiling support."
+      },
+      "feedback": {
+        "en": "Hooke's law describes the spring's own restoring force even on a horizontal table without hanging weights."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In $F = -kx$, the negative sign shows that the spring's restoring force acts opposite to the displacement $x$. Whether stretched or compressed, the spring tries to return to its natural length."
+  },
+  "hints": [
+    {
+      "en": "Think about which way a stretched or compressed spring pulls or pushes on your hand."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "restoring-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A Chennai workshop sends a bare length number $n$, meaning $n\\text{ m}$. The supplier reads $n$ as feet and cuts a copper strip. Use $1\\text{ m} = 100\\text{ cm}$, $1\\text{ foot} = 12\\text{ inches}$ and $1\\text{ inch} = 2.54\\text{ cm}$. If the delivered strip is $347.6\\text{ cm}$ shorter than intended, find $n$."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "units",
+  "wrongValues": [
+    {
+      "value": 11.4,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided $347.6\\text{ cm}$ by $30.48\\text{ cm}$ ($1\\text{ ft}$), instead of dividing by the difference between $1\\text{ m}$ and $1\\text{ ft}$ ($69.52\\text{ cm}$)."
+      }
+    },
+    {
+      "value": 3.48,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided $347.6\\text{ cm}$ by $100\\text{ cm}$ ($1\\text{ m}$), forgetting that $347.6\\text{ cm}$ is the difference between $n\\text{ m}$ and $n\\text{ ft}$."
+      }
+    },
+    {
+      "value": 3.57,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You subtracted $2.54\\text{ cm}$ ($1\\text{ inch}$) from $100\\text{ cm}$ instead of converting $1\\text{ foot} = 12 \\times 2.54 = 30.48\\text{ cm}$."
+      }
+    }
+  ],
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Convert both $1\\text{ m}$ and $1\\text{ foot}$ into centimetres first."
+    },
+    {
+      "en": "Find how many centimetres shorter $1\\text{ foot}$ is than $1\\text{ m}$, then divide $347.6\\text{ cm}$ by that difference."
+    }
+  ],
+  "explanation": {
+    "en": "One foot equals $12 \\times 2.54 = 30.48\\text{ cm}$, which is $100 - 30.48 = 69.52\\text{ cm}$ shorter than $1\\text{ m}$. For a shortfall of $347.6\\text{ cm}$, $n = 347.6 / 69.52 = 5$."
+  },
+  "tags": [
+    "unit-systems",
+    "FPS",
+    "MKS",
+    "conversion",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

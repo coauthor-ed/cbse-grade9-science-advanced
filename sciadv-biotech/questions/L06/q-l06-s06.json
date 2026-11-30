@@ -1,0 +1,22 @@
+{
+  "id": "q-l06-s06",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a running fermenter, the count of microorganisms rises from 12 at 2 hours to 60 at 6 hours during the log phase. By how many times did the count multiply over those four hours?"
+  },
+  "expectedValue": 5,
+  "tolerance": 0.1,
+  "unit": "times",
+  "explanation": {
+    "en": "Growth factor = final count / starting count = 60 / 12 = 5. Between 2 hours and 6 hours, the population multiplied 5 times, showing the steep climb of the log phase."
+  },
+  "hints": [
+    {
+      "en": "Divide the count at 6 hours (60) by the count at 2 hours (12) to find how many times the population multiplied."
+    }
+  ],
+  "tags": ["growth curve", "log phase", "growth factor"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

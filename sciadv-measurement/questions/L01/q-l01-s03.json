@@ -1,0 +1,58 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Three groups measure the length of the same classroom wall with sticks 30 cm, 60 cm and 90 cm long. They write 30, 15 and 10 units on the board. Which group measured the wall wrongly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The group that wrote 10, because a classroom wall must be longer than 10 of any stick."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All three groups, because one wall can have only one correct number."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The group that wrote 30, because it counted the most sticks and must have slipped somewhere."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None of them: each count is right for its own stick."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The wall is one quantity, and it did not change between the groups. A shorter stick fits more times along the same wall, so the shortest stick gives the biggest number: 30 with the 30 cm stick, 15 with the 60 cm stick and 10 with the 90 cm stick."
+  },
+  "hints": [
+    {
+      "en": "Ask what each group counted with, and what a longer stick does to the count along an unchanged wall."
+    }
+  ],
+  "tags": [
+    "measurement",
+    "unit",
+    "inverse-proportion"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

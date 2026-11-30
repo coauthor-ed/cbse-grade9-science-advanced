@@ -1,0 +1,76 @@
+{
+  "id": "les-04",
+  "lessonId": "les-04",
+  "type": "lesson",
+  "title": {
+    "en": "Under the light barrier"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-s01.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s02.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "more-mag-more-detail": "detours/L04-d-empty-mag.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s03.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s04.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s05.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s05.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "em-sees-living-cells": "detours/L04-d-em-vacuum.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s06.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s07.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s07.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-e01.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s08-brief.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s08.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s09.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

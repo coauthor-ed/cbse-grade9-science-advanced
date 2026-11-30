@@ -1,0 +1,110 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "_comment": "Checks the expanded-octet condition from s03: both parts matter - more than four outer electrons AND row 3 onward. Lesson entry in les-02.json carries the fork on expanded-octet-any-atom.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L02/ExpandedOctetScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Which atoms can end with more than eight electrons around them in a covalent molecule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Row-3 and lower atoms such as S, P, and Cl with over four outer electrons."
+      },
+      "feedback": {
+        "en": "Correct. An expanded octet requires both conditions together: more than four outer electrons and an atom from row 3 or lower."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Any atom that brings more than four outer electrons, including row-2 N and O."
+      },
+      "feedback": {
+        "en": "Bringing more than four outer electrons is not enough on its own. Row-2 atoms such as N and O stop at 8 electrons."
+      },
+      "misconception": "expanded-octet-any-atom",
+      "probe": {
+        "en": "Nitrogen and oxygen bring 5 and 6 outer electrons, yet they sit in row 2. Can row-2 outer shells hold more than 8 electrons?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only atoms with 1 to 3 outer electrons, such as lithium, beryllium, and boron."
+      },
+      "feedback": {
+        "en": "Lithium, beryllium, and boron have too few outer electrons to reach 8; they form incomplete octets of 2, 4, and 6 instead."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No atom can, because eight is a strict ceiling for every outer shell."
+      },
+      "feedback": {
+        "en": "Eight is a guide, not a strict ceiling. Row-3 sulfur holds 12 electrons across six bonds in SF6."
+      },
+      "misconception": "octet-is-hard-ceiling",
+      "whatIf": {
+        "text": {
+          "en": "Suppose eight were a strict ceiling for sulfur too. Then sulfur could form only two bonds like oxygen in OF2, and SF6 could not exist."
+        },
+        "world": "limit-8"
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any atom with five or six outer electrons expands past eight in every periodic row."
+      },
+      "feedback": {
+        "en": "Row-2 nitrogen and oxygen also have 5 and 6 outer electrons, yet they never hold more than 8."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Atoms with fewer than four outer electrons gain extra shared pairs until they pass eight."
+      },
+      "feedback": {
+        "en": "Atoms with 1 to 3 outer electrons stop short of 8 with incomplete octets (2, 4, or 6), never above 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both rules hold together: over four outer electrons and a row-3 or lower shell like S."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Two conditions hold together for an expanded octet: the atom brings more than four outer electrons, and it sits in row 3 or lower. Nitrogen and oxygen bring 5 and 6 outer electrons but stay in row 2, so they stop at 8; row-3 sulfur reaches 12 in SF6."
+  },
+  "hints": [
+    {
+      "en": "Nitrogen and oxygen also bring more than four outer electrons — ask why they never hold more than eight."
+    }
+  ],
+  "tags": [
+    "expanded-octet",
+    "periodic-table"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

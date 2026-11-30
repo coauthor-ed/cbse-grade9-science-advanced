@@ -1,0 +1,152 @@
+{
+  "id": "q-l07-e01",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "council",
+  "vote": true,
+  "confidence": true,
+  "claim": {
+    "en": "India should grow GM food crops."
+  },
+  "stakeholders": [
+    {
+      "id": "st-farmer",
+      "name": {
+        "en": "Smallholder farmer"
+      },
+      "cast": "farmer",
+      "line": {
+        "en": "Fewer chemical sprays protect my family and crop yield, yet paying patent royalties for fresh seed every season squeezes a small farm."
+      }
+    },
+    {
+      "id": "st-scientist",
+      "name": {
+        "en": "Public-health researcher"
+      },
+      "cast": "doctor",
+      "line": {
+        "en": "Vitamin A-rich Golden Rice and pest-resistant crops can cut malnutrition and pesticide exposure when safety rules are enforced."
+      }
+    },
+    {
+      "id": "st-advisor",
+      "name": {
+        "en": "Field ecologist"
+      },
+      "cast": "teacher",
+      "line": {
+        "en": "Open fields are not sealed labs: without border bands and refuge strips, pollen gene flow and pest resistance can spread quickly."
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Golden Rice carries genes for enzymes that make beta-carotene, helping supply Vitamin A where white rice is the daily staple."
+      },
+      "source": {
+        "en": "Nutrition trial report"
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Bt insect-resistant crops protect harvests while cutting how often farmers must spray broad chemical insecticides across fields."
+      },
+      "source": {
+        "en": "Field spraying survey"
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Wind-borne pollen from herbicide-tolerant GM crops can cross into closely related wild edge plants, passing resistance into super-weeds."
+      },
+      "source": {
+        "en": "Pollen drift study"
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Patent licences on commercial GM seeds often charge royalties and bar traditional seed saving, raising farmers' yearly planting costs."
+      },
+      "source": {
+        "en": "Seed-licensing audit"
+      }
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Growing a single Bt crop year after year without a refuge strip selects surviving pests that pass resistance genes to their eggs."
+      },
+      "source": {
+        "en": "Five-season pest log"
+      }
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "An industrial steel fermenter pumps chilled water through a cooling jacket to remove heat from rapidly dividing bacteria."
+      },
+      "source": {
+        "en": "Bioreactor manual"
+      }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The evidence proves GM food crops bring zero field or cost risks, so India should plant them without rules."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The evidence shows real nutrition and spraying gains paired with real biosafety and seed-access costs to manage."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The evidence proves fermenter cooling jackets make open-field GM food crops impossible to regulate or grow safely."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": [
+      "c3",
+      "c4"
+    ],
+    "feedback": {
+      "en": "Those two hurdles — pollen gene flow into wild relatives and patent rules that block seed saving — carry the most weight: solving them with enforced border bands and fair seed licences would reshape the whole council decision."
+    }
+  },
+  "explain": {
+    "en": "The council file holds real evidence on both sides: Golden Rice's beta-carotene and Bt crops' lower chemical spraying support GM food crops, while pollen gene flow into super-weeds, patent seed-saving bans, and evolving pest resistance argue for strict caution. Fermenter cooling jackets belong to closed bacterial tanks and are irrelevant here. A sound decision weighs the gains against the biosafety and equity rules needed to manage the risks."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Well-weighed council review — you separated genuine nutrition and lower-spray gains from ecological and seed-access risks, and set aside the irrelevant fermenter detail."
+    },
+    "incorrect": {
+      "en": "Re-check each card: nutrition and reduced spraying support GM food crops, gene flow, patent seed-saving bans, and pest resistance argue against them, and fermenter cooling jackets do not bear on open-field food crops."
+    }
+  },
+  "hints": [],
+  "tags": ["GM crops", "biosafety", "equity", "council", "evidence-board"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

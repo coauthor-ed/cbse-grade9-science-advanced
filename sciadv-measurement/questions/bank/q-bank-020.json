@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-020",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "practice": "daily",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each SI unit into Base unit or Derived unit."
+  },
+  "categories": [
+    {
+      "id": "base",
+      "label": {
+        "en": "Base unit"
+      }
+    },
+    {
+      "id": "derived",
+      "label": {
+        "en": "Derived unit"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-kelvin",
+      "text": {
+        "en": "kelvin"
+      },
+      "correctCategoryId": "base"
+    },
+    {
+      "id": "chip-candela",
+      "text": {
+        "en": "candela"
+      },
+      "correctCategoryId": "base"
+    },
+    {
+      "id": "chip-mole",
+      "text": {
+        "en": "mole"
+      },
+      "correctCategoryId": "base"
+    },
+    {
+      "id": "chip-speed",
+      "text": {
+        "en": "$\\text{m/s}$"
+      },
+      "correctCategoryId": "derived"
+    },
+    {
+      "id": "chip-density",
+      "text": {
+        "en": "$\\text{kg/m}^3$"
+      },
+      "correctCategoryId": "derived"
+    },
+    {
+      "id": "chip-newton",
+      "text": {
+        "en": "newton"
+      },
+      "correctCategoryId": "derived"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Ask whether the unit is one of the seven fixed SI base units or is built by combining them."
+    }
+  ],
+  "explanation": {
+    "en": "Kelvin, candela and mole are three of the seven SI base units. By contrast, $\\text{m/s}$, $\\text{kg/m}^3$ and newton ($\\text{kg}\\cdot\\text{m/s}^2$) are derived units formed from base units."
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "derived-unit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

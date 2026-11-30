@@ -1,0 +1,86 @@
+{
+  "id": "les-01",
+  "lessonId": "les-01",
+  "type": "lesson",
+  "title": {
+    "en": "Beyond the nucleus: canal rays, spectra and Bohr's orbits"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-s01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-t01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s02.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s03.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s04.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s04.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-g01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s05.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s06.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s06.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s07.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s07.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s08.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s08.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "bohr-explains-all-atoms": "detours/L01-d-bohr-helium.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "questions/L01/q-l01-e01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s09.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s10.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s11.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A $60\\text{ kg}$ passenger (weight $600\\text{ N}$) stands on a weighing scale in a lift moving downward. The lift brakes uniformly at $2\\text{ m/s}^2$ to stop at the ground floor. Inside the lift's frame, what are the lift's acceleration, the pseudo force, and the scale reading?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Downward acceleration, upward $120\\text{ N}$ pseudo force, and a $480\\text{ N}$ scale reading."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Downward acceleration would speed the downward lift up; braking a downward motion requires upward acceleration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Upward acceleration, upward $120\\text{ N}$ pseudo force, and a $480\\text{ N}$ scale reading."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The acceleration is upward, so the pseudo force must point opposite to it (downward), not upward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Upward acceleration, downward $120\\text{ N}$ pseudo force, and $720\\text{ N}$ reading."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — slowing a downward lift means upward acceleration, a $120\\text{ N}$ downward pseudo force, and a $720\\text{ N}$ scale reading."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Downward acceleration, downward $120\\text{ N}$ pseudo force, and a $720\\text{ N}$ scale reading."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A braking downward lift accelerates upward, and the pseudo force always opposes the frame's acceleration."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Moving downward always means acceleration points downward, so the pseudo force points upward."
+      },
+      "feedback": {
+        "en": "Velocity is downward here, but slowing down reverses the acceleration so it points upward."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Slowing a downward motion requires upward acceleration, adding a $120\\text{ N}$ downward pseudo force to the $600\\text{ N}$ weight."
+      },
+      "feedback": {
+        "en": "Correct — upward acceleration produces a downward pseudo force of $60\\text{ kg} \\times 2\\text{ m/s}^2 = 120\\text{ N}$, giving $600\\text{ N} + 120\\text{ N} = 720\\text{ N}$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Braking cancels the passenger's real weight, leaving only the $120\\text{ N}$ pseudo force on the scale."
+      },
+      "feedback": {
+        "en": "Earth's downward $600\\text{ N}$ pull remains present; the pseudo force adds to it rather than cancelling it."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Slowing a downward-moving lift requires an upward acceleration of $2\\text{ m/s}^2$. Inside the lift, this produces a $120\\text{ N}$ downward pseudo force. Adding it to the $600\\text{ N}$ weight gives a $720\\text{ N}$ scale reading."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Separate the direction of motion (downward) from the direction of acceleration when slowing down (opposite to motion)."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "accelerating-lift",
+    "braking"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

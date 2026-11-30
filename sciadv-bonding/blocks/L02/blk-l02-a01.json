@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-a01",
+  "type": "content-block@1",
+  "_comment": "Arcade practice slide (ArcadeSort, sky skin): five dot structures from L01 and L02 sorted into octet vs the three exception families.",
+  "markdownRef": "blocks/L02/blk-l02-a01.md",
+  "simulation": {
+    "src": "simulations/L02/ExceptionSortScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

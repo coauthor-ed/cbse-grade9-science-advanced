@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "What classroom advantage does a digital microscope have over an eyepiece-only light microscope?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Focuses electron beams in vacuum"
+      },
+      "feedback": {
+        "en": "Focusing an electron beam inside a vacuum describes an electron microscope, not a classroom digital light microscope."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Shares live views on one screen"
+      },
+      "feedback": {
+        "en": "Correct. A digital microscope displays a real-time image on a screen so every student can view it together."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Resolves atoms under $0.1\\ \\text{nm}$"
+      },
+      "feedback": {
+        "en": "A classroom digital light microscope still uses visible light, so it cannot resolve details below about $0.2\\ \\mu\\text{m}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Needs no glass lenses or lamp"
+      },
+      "feedback": {
+        "en": "A digital light microscope still uses lenses and light to form the specimen image before displaying it on a screen."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A digital microscope sends a real-time specimen image straight to a screen, so the whole class can watch the live view together instead of taking turns at one eyepiece."
+  },
+  "hints": [
+    {
+      "en": "Think about how a teacher lets an entire class watch the same live slide at once."
+    }
+  ],
+  "tags": [
+    "digital-microscope",
+    "new-developments"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

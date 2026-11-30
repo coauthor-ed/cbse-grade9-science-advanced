@@ -1,0 +1,95 @@
+{
+  "id": "q-l03-c01",
+  "type": "mcq-single@2",
+  "_comment": "Shortcut challenge for compressible blk-l03-s07 (BondNamesDecodeScene): matches delocalised, malleable, and ductile.",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which line correctly matches the three terms delocalised, malleable, and ductile?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Electrons free across the lattice; beaten into sheets; drawn into wires."
+      },
+      "feedback": {
+        "en": "Correct. Delocalised electrons move freely across the whole lattice, malleable metals flatten into sheets, and ductile metals stretch into wires."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Electrons held in fixed pairs; drawn into wires; beaten into sheets."
+      },
+      "feedback": {
+        "en": "Delocalised means free of a single atom rather than held in pairs, and malleable (sheets) and ductile (wires) are swapped here."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Positive ions free to wander; melts at low heat; shatters under a hammer."
+      },
+      "feedback": {
+        "en": "In a solid metal, the outer electrons — not the positive ions — are delocalised, and malleable metals flatten instead of shattering."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Electrons free across the lattice; shatters on impact; blocks all current."
+      },
+      "feedback": {
+        "en": "Delocalised is right, but malleable means flattening into sheets without shattering, and ductile means being drawn into thin wires."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Malleable describes drawing wires while ductile describes hammering into flat sheets."
+      },
+      "feedback": {
+        "en": "Those two are reversed: malleable refers to hammering into sheets, while ductile refers to drawing into wires."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Delocalised means free of one atom; malleable means sheets and ductile means wires."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Delocalised describes positive metal ions that wander freely through the solid."
+      },
+      "feedback": {
+        "en": "Positive metal ions stay fixed in the lattice; it is the outer electrons that are delocalised."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Delocalised electrons are not tied to any single atom and move across the whole metal lattice. A malleable metal can be hammered into thin sheets, and a ductile metal can be drawn into thin wires."
+  },
+  "hints": [
+    {
+      "en": "Separate the two shaping words carefully: sheets go with malleable, and wires go with ductile."
+    }
+  ],
+  "tags": [
+    "delocalised",
+    "malleability",
+    "ductility",
+    "shortcut-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

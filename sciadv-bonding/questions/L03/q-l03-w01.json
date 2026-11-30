@@ -1,0 +1,112 @@
+{
+  "id": "q-l03-w01",
+  "type": "mcq-single@2",
+  "_comment": "L03 spine counterfactual ('what if'): if outer electrons stayed trapped on their own atoms instead of forming a shared sea, no current would flow and hammered layers would crack.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L03/ElectronSeaScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "What if the outer electrons in copper stayed trapped on their own atoms instead of forming a shared sea?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Positive copper ions would move along the wire to carry the current."
+      },
+      "feedback": {
+        "en": "In a solid metal, positive ions remain fixed in their lattice positions and do not travel along the wire to carry current."
+      },
+      "misconception": "ions-move-in-metal-current",
+      "probe": {
+        "en": "In a solid piece of copper, are the positive ions free to travel along a wire, or do they stay fixed in the lattice?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Trapped electrons would stretch as covalent pairs so sheets still bend."
+      },
+      "feedback": {
+        "en": "Covalent pairs hold specific neighbours in fixed directions; when a layer slides, directional pairs snap instead of stretching."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "whatIf": {
+        "text": {
+          "en": "Suppose outer electrons stayed trapped on their own atoms. In the trapped-on-atom world, no shared electron sea remains to carry current or flow around shifted layers."
+        },
+        "world": "trapped-on-atom"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No electric current would flow, and hammered metal layers would crack."
+      },
+      "feedback": {
+        "en": "Correct. Without delocalised electrons, no charges can drift to carry current and no non-directional sea can hold shifted layers together."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The trapped electrons would escape as heat and melt the solid copper."
+      },
+      "feedback": {
+        "en": "Electrons staying bound to their own atoms do not release energy to melt copper; instead, the metal loses both free charge carriers and non-directional bonding."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Trapped outer electrons still flow smoothly around shifted ions when a hammer strikes."
+      },
+      "feedback": {
+        "en": "If outer electrons are trapped on their own atoms, they cannot flow around shifted ions."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Fixed positive copper ions carry the current whenever outer electrons cannot drift."
+      },
+      "feedback": {
+        "en": "Fixed positive ions stay in their lattice positions and cannot move along a solid wire."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without a shared sea, no free electrons can drift and no non-directional bond holds."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Both electrical conduction and flattening under a hammer depend on the shared sea of delocalised electrons. If every outer electron stayed trapped on its own copper atom, no free electrons could drift to carry electric current, and no non-directional electron sea would hold layers together under a hammer."
+  },
+  "hints": [
+    {
+      "en": "Ask which two metal properties depend directly on free electrons moving across the whole lattice."
+    }
+  ],
+  "tags": [
+    "electron-sea",
+    "what-if",
+    "electrical-conductivity",
+    "malleability"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

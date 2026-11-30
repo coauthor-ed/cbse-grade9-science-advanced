@@ -1,0 +1,55 @@
+{
+  "id": "blk-l02-s01",
+  "type": "content-block@1",
+  "_comment": "Hook slide: one-line recall of paper chromatography, uniform green leaf extract, packed glass column with stopcock and downward gravity flow, three unlabelled moving bands (no a/b/c or grip strengths yet to keep s02 unspoiled), closing 3-option ask tagging mixture-is-compound.",
+  "markdownRef": "blocks/L02/blk-l02-s01.md",
+  "simulation": {
+    "src": "simulations/L02/LeafPigmentScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "The dark-green leaf extract looked completely uniform in the beaker before entering the column. Can a uniform-looking liquid still be a mixture?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No — a liquid with one even colour throughout must be one pure compound."
+          },
+          "reply": {
+            "en": "A uniform colour does not guarantee purity: the single green drop just split into three separate bands moving down the column."
+          },
+          "tag": "mixture-is-compound"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes — dissolved substances can blend smoothly yet still separate into distinct bands."
+          },
+          "reply": {
+            "en": "Right. Several pigments can dissolve together into one uniform green liquid and still travel at different speeds inside a column."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Only if you can already see solid specks floating inside the liquid."
+          },
+          "reply": {
+            "en": "Dissolved mixtures look completely clear and smooth to the eye, yet a column can still separate their parts into distinct bands."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

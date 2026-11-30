@@ -1,0 +1,75 @@
+{
+  "id": "blk-l06-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE predict: growing cells push broth temperature past 38 C inside a sealed fermenter; learner picks which unnamed part lowers it (key d: outer double wall with cold water). Spoiler-free setup scene, equal-length plain-string options, confidence + reasons two-tier.",
+  "promptRef": "blocks/L06/blk-l06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The spinning blades inside the tank, because mixing spreads the heat away.",
+      "feedback": {
+        "en": "Spinning blades mix the broth evenly, but mixing cannot carry heat out of a sealed tank and even adds slight friction warmth."
+      }
+    },
+    {
+      "id": "b",
+      "text": "The perforated air ring at the bottom, because rising bubbles cool the broth.",
+      "feedback": {
+        "en": "Rising air bubbles supply oxygen to the microbes, but they cannot pull away the large heat released by millions of dividing cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": "The dipped probe in the wall, because sensing the broth lowers its temperature.",
+      "feedback": {
+        "en": "A dipped probe measures conditions like temperature and acidity, so it reports the rise rather than removing heat itself."
+      }
+    },
+    {
+      "id": "d",
+      "text": "The outer double wall with cold water, because flowing water carries heat out.",
+      "feedback": {
+        "en": "Cold water flowing through the outer double wall absorbs heat across the steel wall and carries it safely out of the broth."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Faster mixing inside a sealed vessel lowers its temperature by spreading warm drops evenly."
+      },
+      "feedback": {
+        "en": "Spreading warmth evens out hot spots, but the total heat remains trapped inside the vessel."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Measuring a high reading directly cools the liquid without needing a separate path for heat."
+      },
+      "feedback": {
+        "en": "A probe only detects the temperature; a separate cooling path is needed to remove the heat."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cold water flowing outside the steel wall carries cell heat out of the sealed vessel."
+      },
+      "feedback": {
+        "en": "Heat must pass through the tank wall into cooler flowing water to leave the sealed broth."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L06/HotTankScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "q-l01-s04",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For the estimation game, a student estimates the length of the blackboard as 4.5 m. Measuring with a metre scale gives 4.2 m. What is the inaccuracy of the estimate, in metres?"
+  },
+  "expectedValue": 0.3,
+  "tolerance": 0.01,
+  "unit": "m",
+  "explanation": {
+    "en": "The inaccuracy is the gap between the estimate and the measured length: 4.5 m - 4.2 m = 0.3 m."
+  },
+  "hints": [
+    {
+      "en": "Inaccuracy is the difference between the two numbers, so subtract the smaller value from the larger one."
+    }
+  ],
+  "tags": ["measurement", "inaccuracy"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

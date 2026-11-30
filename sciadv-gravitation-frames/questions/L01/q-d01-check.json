@@ -1,0 +1,66 @@
+{
+  "id": "q-l01-d01-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Ravi walks forward at 2 m/s on a moving walkway that runs backward at 2 m/s. What speed does a friend standing on the floor measure for Ravi?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "4 m/s forward, because both speeds add up."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ravi and the belt move in opposite directions, so their speeds subtract instead of adding."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "0 m/s, because Ravi stays beside the same floor mark."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — Ravi's 2 m/s forward walk and the belt's 2 m/s backward motion cancel to 0 m/s past the floor. Now try the earlier question again."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2 m/s forward, because Ravi keeps walking forward at 2 m/s."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "2 m/s is Ravi's speed relative to the belt, not relative to the floor."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2 m/s backward, because the moving belt runs backward."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Because Ravi walks forward at the same 2 m/s speed, he does not drift backward past the floor."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Relative to the floor, Ravi's 2 m/s forward walk and the moving walkway's 2 m/s backward motion cancel each other. Because Ravi stays beside the same floor mark, the friend on the floor measures 0 m/s."
+  },
+  "hints": [],
+  "tags": [
+    "frame-of-reference",
+    "relative-speed",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

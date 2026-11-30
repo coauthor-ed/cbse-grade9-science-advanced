@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-026",
+  "type": "match-categorize@1",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each force into Real force or Pseudo force."
+  },
+  "categories": [
+    {
+      "id": "real",
+      "label": {
+        "en": "Real force"
+      }
+    },
+    {
+      "id": "pseudo",
+      "label": {
+        "en": "Pseudo force"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Friction from the road on tyres"
+      },
+      "correctCategoryId": "real"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Tension in a hanging string"
+      },
+      "correctCategoryId": "real"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Backward pull felt in a starting bus"
+      },
+      "correctCategoryId": "pseudo"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Earth's gravitational pull on a ball"
+      },
+      "correctCategoryId": "real"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Outward push felt in a turning car"
+      },
+      "correctCategoryId": "pseudo"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Upward normal push from a lift floor"
+      },
+      "correctCategoryId": "real"
+    }
+  ],
+  "explanation": {
+    "en": "Real forces come from physical interactions between two objects: friction, string tension, Earth's pull, and the lift floor's upward push. The backward pull in a starting bus and outward push in a turning car are pseudo forces seen only inside accelerating frames."
+  },
+  "hints": [
+    {
+      "en": "Ask whether a real physical object exerts the push or pull, or whether it appears only because the frame is accelerating."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "real-vs-pseudo"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

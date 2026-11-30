@@ -1,0 +1,88 @@
+{
+  "id": "q-l02-c01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Suppose a bacterium carries the human insulin gene and still divides every 20 minutes, but it fails to copy that added gene before splitting. What happens to the tank after several divisions?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The original insulin gene is destroyed during the first split, so zero cells keep it."
+      },
+      "feedback": {
+        "en": "Not copying the gene does not destroy the original copy; one daughter cell still inherits it while the other daughter receives none."
+      },
+      "probe": {
+        "en": "Failing to photocopy a recipe does not tear up the original sheet. If one daughter cell still keeps the original gene, what happens to all the other daughters?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One daughter keeps the original gene while new cells lack it, diluting output."
+      },
+      "feedback": {
+        "en": "Correct. Without self-copying DNA, the original gene stays in just one cell while blank daughters multiply, so insulin output stays tiny."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Every new daughter cell still builds insulin because cell division shares the skill."
+      },
+      "feedback": {
+        "en": "New cells cannot build human insulin without a copy of the DNA instruction; dividing passes on only what was copied first."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The bacteria stop dividing at once because cells cannot split without insulin DNA."
+      },
+      "feedback": {
+        "en": "The bacterium's own DNA still lets it divide normally; it simply produces crowds of daughter cells that lack the added human gene."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Failing to copy an added gene erases the original strand inside both daughter cells."
+      },
+      "feedback": {
+        "en": "The original DNA copy is not erased; it simply ends up in one daughter cell while the other daughter gets no copy."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without copying, only one cell keeps the gene while blank daughter cells multiply."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "All daughter cells inherit the insulin trait automatically whenever the parent splits."
+      },
+      "feedback": {
+        "en": "Daughter cells inherit an added trait only when its DNA instruction is copied before the parent divides."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Self-copying DNA is essential for a microbial factory. If an added gene is not copied before division, the original copy stays in just one cell while all newly formed daughters lack the instruction, diluting the working cells out so insulin yield stays negligible."
+  },
+  "hints": [
+    {
+      "en": "Trace one copy of a recipe through several divisions if nobody copies it: how many cells hold the recipe, and how many do not?"
+    }
+  ],
+  "tags": ["microbes", "five-properties", "dna-replication", "shortcut-challenge"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

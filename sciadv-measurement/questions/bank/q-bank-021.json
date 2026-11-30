@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-021",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "practice": "daily",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about the SI system as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The SI system developed from the FPS system, so its base unit of length is the foot."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The SI system developed from the MKS system, so its base unit of length is the metre."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The SI system is universally accepted and is based on the decimal system."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Adding a prefix such as kilo- to metre creates a new SI base quantity."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A prefix such as kilo- only changes the size of a unit; it does not add a new base quantity."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Derived units such as $\\text{m/s}$ and $\\text{kg/m}^3$ are formed by combining SI base units."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Recall which older system grew into SI, and remember that prefixes resize a unit without adding a new base slot."
+    }
+  ],
+  "explanation": {
+    "en": "SI grew out of MKS (metre, kilogram, second), is decimal-based and universally accepted, and builds derived units like $\\text{m/s}$ and $\\text{kg/m}^3$ from its seven base units."
+  },
+  "tags": [
+    "SI",
+    "MKS",
+    "base-quantity",
+    "derived-unit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

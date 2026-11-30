@@ -1,0 +1,50 @@
+{
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l01-s02 (deferVerdict handoff): defines biotechnology, teaches selective breeding alongside external steering, contrasts 1973 deliberate gene transfer (recombinant DNA technology), and closes with the spine what-if ask after Beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L01/TwoBenchesScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What if a dairy moved curd-making into a gleaming steel factory? Would it become modern biotechnology?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No, because it still steers natural curd bacteria without transferring a new gene."
+          },
+          "reply": {
+            "en": "Right. Steel tanks and clean rooms scale up production, yet without deliberate gene transfer it stays traditional biotechnology."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes, because steel machines and sensors turn any food process into modern work."
+          },
+          "reply": {
+            "en": "Machines only steer outside conditions like warmth. Modern biotechnology starts when scientists transfer a chosen gene into the organism."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Yes, because moving curd-making out of a kitchen automatically makes it a lab method."
+          },
+          "reply": {
+            "en": "The building never decides the branch. Even inside a factory, curd uses natural bacteria whose DNA was not changed by gene transfer."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

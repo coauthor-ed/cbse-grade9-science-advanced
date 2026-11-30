@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-048",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange these four steps in order to show how evolutionary pressure produces toxin-resistant pests in a single-crop field."
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Natural variation already includes a few pests carrying an inherited trait that tolerates the crop toxin."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Growing only the toxin-making crop kills susceptible pests while those rare tolerant pests survive."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The rare resistant survivors mate and pass their inherited survival trait to their offspring."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Over several seasons without a refuge, resistant super-bugs make up most of the pest population."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "explanation": {
+    "en": "Resistance never starts because pests try or learn to survive a toxin. Natural variation already contains rare pests with an inherited tolerant trait. When only the toxin-making crop is grown with no refuge, susceptible pests die while tolerant survivors reproduce and pass the trait on, so resistant super-bugs dominate over later seasons."
+  },
+  "hints": [
+    {
+      "en": "Start with the inherited variation that already exists before the crop toxin kills susceptible pests."
+    }
+  ],
+  "tags": [
+    "evolutionary-pressure",
+    "resistance",
+    "super-bugs",
+    "biosafety"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

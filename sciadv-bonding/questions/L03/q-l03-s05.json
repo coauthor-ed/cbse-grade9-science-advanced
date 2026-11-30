@@ -1,0 +1,102 @@
+{
+  "id": "q-l03-s05",
+  "type": "mcq-single@2",
+  "_comment": "Checks the two heat carriers in metals: faster free electrons handing energy on AND fixed ions vibrating harder in place.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "One end of a metal rod sits in a flame, and the far end slowly becomes hot too. According to the electron sea model, which two carriers move heat along the rod?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only free electrons move energy along, while all positive ions stay still."
+      },
+      "feedback": {
+        "en": "Free electrons are a fast carrier, but the positive ions also gain energy and vibrate harder in place to pass shaking to their neighbours."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the positive ions stayed completely still while heated. Then neighbouring ions could not pass vibrational energy from atom to atom along the lattice."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only positive ions slide along the rod from hot to cool, carrying heat."
+      },
+      "feedback": {
+        "en": "Positive ions stay fixed in their lattice sites and only vibrate in place; they never travel down a solid metal rod."
+      },
+      "misconception": "ions-move-in-metal-current",
+      "probe": {
+        "en": "In a solid metal rod, do positive ions travel from the hot end to the cool end, or do they stay in place and vibrate harder?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "An electric field created by the flame pushes heat along the rod as current."
+      },
+      "feedback": {
+        "en": "A flame supplies thermal energy, not an electric field; electrons speed up randomly and ions vibrate harder rather than drifting as an electric current."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fast free electrons hand energy on, and fixed ions vibrate harder in place."
+      },
+      "feedback": {
+        "en": "Correct. Faster wandering electrons hand energy quickly to cooler regions while fixed positive ions vibrate harder and pass shaking to neighbours."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Free electrons carry all the heat because fixed metal ions cannot vibrate."
+      },
+      "feedback": {
+        "en": "Fixed ions stay at their lattice positions, yet they vibrate harder when heated and pass energy to neighbouring ions."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Both fast wandering electrons and vibrating fixed ions pass heat along the rod."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Heated positive metal ions leave their lattice sites and travel down the metal rod."
+      },
+      "feedback": {
+        "en": "In a solid metal, positive ions remain at fixed sites and do not travel along the rod."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Two carriers work together in a heated metal rod. Free electrons near the flame gain energy, speed up, and hand energy on as they wander toward cooler regions; at the same time, positive ions stay fixed in the lattice but vibrate harder and pass that shaking to neighbouring ions."
+  },
+  "hints": [
+    {
+      "en": "Metals conduct heat through two carriers at once — and remember that positive ions in a solid never leave their fixed lattice positions."
+    }
+  ],
+  "tags": [
+    "thermal-conductivity",
+    "electron-sea"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

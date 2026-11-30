@@ -1,0 +1,88 @@
+{
+  "version": "sciadv-chem-extras-2026-11-25",
+  "status": "provisional",
+  "note": "Misconceptions museum for sciadv-chem-extras: 2 kit cards from docs/misconceptions-science.json plus 6 chemistry-extras cards (logged in KIT-GAPS.md).",
+  "ids": [
+    {
+      "id": "plum-pudding-atom",
+      "topic": "atomic-models",
+      "en": "The atom is a ball of positive jelly with electrons stuck in it like plums",
+      "example": "Thomson model drawn as the real atom",
+      "card": {
+        "title": "Plum pudding atom",
+        "killedBy": "Alpha particles bounced back from a tiny dense centre, which a jelly ball cannot do.",
+        "who": "J. J. Thomson, 1904"
+      }
+    },
+    {
+      "id": "mixture-is-compound",
+      "topic": "chemical-change",
+      "en": "A mixture and a compound are the same thing because both have more than one element",
+      "example": "Two bands on a column called a single pure compound",
+      "card": {
+        "title": "Mixture-equals-compound idea",
+        "killedBy": "In a mixture the parts keep their own properties and separate simply; two column bands prove a mixture."
+      }
+    },
+    {
+      "id": "gas-spectrum-is-continuous",
+      "topic": "atomic-spectra",
+      "en": "A glowing gas produces a continuous rainbow smear of colours like white light",
+      "example": "Sodium or hydrogen lamp giving an unbroken band of colours through a prism",
+      "card": {
+        "title": "Rainbow-gas theory",
+        "killedBy": "A glowing gas through a prism gives thin separate lines at fixed wavelengths, never a continuous smear."
+      }
+    },
+    {
+      "id": "electron-planet-orbit",
+      "topic": "atomic-models",
+      "en": "An electron circles the nucleus like a tiny planet that can orbit at any distance",
+      "example": "Electron hovering partway between Bohr orbits on a near-miss photon",
+      "card": {
+        "title": "Mini-planet electron",
+        "killedBy": "Hydrogen absorbs only exact energy gaps, and simple flat circles fail on helium and magnetic splitting."
+      }
+    },
+    {
+      "id": "bohr-explains-all-atoms",
+      "topic": "atomic-models",
+      "en": "Bohr's single-electron formula explains the line spectrum of every atom",
+      "example": "Plugging Z = 2 into Bohr's formula to predict neutral helium's lines",
+      "card": {
+        "title": "One-formula-for-all-atoms",
+        "killedBy": "Bohr's single-electron orbits work for hydrogen, but fail on two-electron helium and on Zeeman and Stark splitting."
+      }
+    },
+    {
+      "id": "stronger-grip-moves-faster",
+      "topic": "chromatography",
+      "en": "The component gripped most strongly by the column packing reaches the flask first",
+      "example": "Assuming the strongly adsorbed top band leaves the column before the weakly held band",
+      "card": {
+        "title": "Tight-grip-wins theory",
+        "killedBy": "A strongly adsorbed part clings to the stationary solid and lags behind; the weakly held band leaves first."
+      }
+    },
+    {
+      "id": "adsorption-is-absorption",
+      "topic": "chromatography",
+      "en": "Adsorption and absorption mean the same thing",
+      "example": "Saying pigments soak right through the silica beads like water in a sponge",
+      "card": {
+        "title": "Same-word mix-up",
+        "killedBy": "Adsorption is sticking to a surface (silica gel); absorption is soaking right through the bulk (a sponge)."
+      }
+    },
+    {
+      "id": "column-replaces-distillation",
+      "topic": "separation",
+      "en": "Column chromatography can replace distillation for separating a litre of miscible liquids",
+      "example": "Using a small lab column instead of fractional distillation for a full litre batch",
+      "card": {
+        "title": "Column-for-everything idea",
+        "killedBy": "A lab column handles small samples; a litre of miscible liquids needs simple (>= 25 °C gap) or fractional (< 25 °C gap) distillation."
+      }
+    }
+  ]
+}

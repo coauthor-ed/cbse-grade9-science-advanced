@@ -1,0 +1,22 @@
+{
+  "id": "q-l01-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A wall measures 30 units when it is counted with a stick 1 unit long. The same wall is counted again with a stick 3 units long. What number does the count show now, in the long stick's units?"
+  },
+  "expectedValue": 10,
+  "tolerance": 0.01,
+  "unit": "units",
+  "explanation": {
+    "en": "The wall is one quantity and does not change. A stick 3 times as long covers 3 times as much wall with every count, so the count falls to a third: 30 / 3 = 10 units."
+  },
+  "hints": [
+    {
+      "en": "The count and the stick trade against each other: tripling the stick divides the count by 3."
+    }
+  ],
+  "tags": ["measurement", "unit", "inverse-proportion"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

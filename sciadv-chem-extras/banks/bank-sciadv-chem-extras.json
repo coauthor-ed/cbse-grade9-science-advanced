@@ -1,0 +1,247 @@
+{
+  "id": "bank-sciadv-chem-extras",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": 9,
+  "title": {
+    "en": "Atomic Spectra, Bohr's Model and Column Chromatography - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "fill-blank@2",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "mcq-single@2",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "assertion-reason@1",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "match-categorize@1",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "statement-judgment@1",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "mcq-single@2",
+      "topicId": "canal-rays-and-spectra",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "match-categorize@1",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "assertion-reason@1",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "numeric-value@1",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "sequence-order@1",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "numeric-value@1",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "mcq-single@2",
+      "topicId": "rydberg-and-bohr-model",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "mcq-single@2",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "fill-blank@2",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "mcq-single@2",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "assertion-reason@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "match-categorize@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "mcq-single@2",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "assertion-reason@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "statement-judgment@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "hard",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "statement-judgment@1",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "mcq-single@2",
+      "topicId": "column-chromatography-and-distillation",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

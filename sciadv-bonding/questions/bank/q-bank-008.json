@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-008",
+  "type": "sequence-order@1",
+  "_comment": "L01 bank: orders 4 steps to draw the Lewis dot and dash structure of H2O, setting aside 2 rule-breaking decoys.",
+  "difficulty": "medium",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Oxygen has 6 outer electrons and each hydrogen has 1. Order the four real steps to draw $\\text{H}_2\\text{O}$, setting aside two wrong steps."
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Write O with 6 outer dots and each H with 1 dot, leaving inner electrons out."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Share one pair of dots between O and each H so every hydrogen reaches its duplet of 2."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Place the remaining 4 outer dots on O as two lone pairs so oxygen reaches an octet of 8."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Replace each shared pair between O and H with a single dash, keeping the two lone pairs on O."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Draw oxygen's 2 inner-shell electrons as extra dots around O before forming the bonds."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "Draw a double bond between O and each H so every hydrogen surrounds itself with 4 electrons."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Start with outer electrons only (O has 6, each H has 1). Next share one pair between O and each H (using 4 electrons, giving each H its duplet of 2), place the remaining 4 dots on O as two lone pairs (giving O an octet of 8), and finally replace each shared pair with a single dash. Inner-shell electrons are never drawn, and hydrogen stops at 2 electrons."
+  },
+  "hints": [
+    {
+      "en": "Follow the order from Lewis symbols, to shared pairs, to leftover lone pairs, to dash notation — and remove any step that draws inner shells or gives H more than 2 electrons."
+    }
+  ],
+  "tags": [
+    "lewis-formula",
+    "bonding-pair",
+    "lone-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

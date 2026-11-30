@@ -1,0 +1,49 @@
+{
+  "id": "blk-l02-s05",
+  "type": "content-block@1",
+  "_comment": "Five microbial properties as toggle switches on a 1 kg/week insulin factory; fixes uncopied-DNA biology (original copy stays in one daughter while blank daughters dilute working cells) and closes with an ask after Beat 2.",
+  "markdownRef": "blocks/L02/blk-l02-s05.md",
+  "simulation": {
+    "src": "simulations/L02/FiveReasonsBoardScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "If the added insulin instruction is not copied before each split, why does the factory tank fail?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Only one cell keeps the gene while new daughters lack it, so output stays tiny."
+          },
+          "reply": {
+            "en": "Right. One working cell in a huge crowd of blank daughters cannot make enough insulin for a factory."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The added gene is destroyed during the very first split, leaving zero working cells."
+          },
+          "reply": {
+            "en": "The original DNA is not destroyed; it passes to one daughter cell, while the other daughters inherit no copy."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Blank daughter cells stop dividing unless they inherit the added insulin instruction."
+          },
+          "reply": {
+            "en": "Bacteria divide fine with their own DNA alone—they just multiply without making any insulin."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

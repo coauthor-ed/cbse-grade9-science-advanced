@@ -1,0 +1,53 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A steering wheel of radius 30 cm is fixed to an axle of radius 3 cm, and both turn together. A push of 50 N at the rim turns a stiff axle that the same 50 N push on the bare column cannot turn. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The large rim gives the hands a better grip, so much less of the push is wasted on slipping."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The wheel stores part of the push while it turns and then hands a bigger force to the axle."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The push acts ten times farther out, so its turning effect is ten times larger."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The spokes of the wheel multiply any force that passes along them to the centre."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The gain is geometry: MA = radius of wheel / radius of axle = 30 cm / 3 cm = 10, so the turning effect of the rim push is ten times larger at the shaft."
+  },
+  "hints": [],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

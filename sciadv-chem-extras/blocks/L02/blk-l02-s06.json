@@ -1,0 +1,54 @@
+{
+  "id": "blk-l02-s06",
+  "type": "content-block@1",
+  "_comment": "Three lab jobs of column chromatography (trimmed 6->3 beats): Tswett 1906 chlorophyll, split dyes (yellow-green -> blue -> red), clean plant extract, test purity (1 band suggests pure, 2+ prove mixture), adsorption vs partition; closing 3-option ask on two bands from white powder.",
+  "markdownRef": "blocks/L02/blk-l02-s06.md",
+  "simulation": {
+    "src": "simulations/L02/DyeBenchScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "A lab runs a few drops of a white powder down a column, and two separate bands appear. What does this prove?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The powder is one pure compound that split because the glass tube was tall."
+          },
+          "reply": {
+            "en": "Identical molecules of one pure compound grip the solid equally and travel together as a single band, no matter how tall the tube is."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The powder is a mixture containing at least two different substances."
+          },
+          "reply": {
+            "en": "Right. Two bands moving at different speeds prove that at least two substances with different grips are present in the sample."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The solvent turned part of the glass wool into a second substance."
+          },
+          "reply": {
+            "en": "Glass wool stays unchanged and does not dissolve; the two separated bands come from two different substances inside the powder."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

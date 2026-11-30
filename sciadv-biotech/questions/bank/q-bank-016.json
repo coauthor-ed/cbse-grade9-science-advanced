@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-016",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Using microbes or fungi to break down pollutants in soil and water is called {a}. Renewable fuels such as ethanol and biogas made from biomass are called {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "bioremediation"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "fermentation",
+          "label": {
+            "en": "fermentation"
+          }
+        },
+        {
+          "value": "bioremediation",
+          "label": {
+            "en": "bioremediation"
+          }
+        },
+        {
+          "value": "bio-enzymes",
+          "label": {
+            "en": "bio-enzymes"
+          }
+        },
+        {
+          "value": "probiotics",
+          "label": {
+            "en": "probiotics"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "biofuels"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "hydrocarbons",
+          "label": {
+            "en": "hydrocarbons"
+          }
+        },
+        {
+          "value": "enzymes",
+          "label": {
+            "en": "enzymes"
+          }
+        },
+        {
+          "value": "biofuels",
+          "label": {
+            "en": "biofuels"
+          }
+        },
+        {
+          "value": "pesticides",
+          "label": {
+            "en": "pesticides"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Bioremediation uses bacteria or fungi to break down pollutants like oil spills, heavy metals, and pesticides in soil and water. Biofuels are renewable fuels made from biomass that help reduce fossil fuel use."
+  },
+  "hints": [
+    {
+      "en": "Both terms begin with 'bio-': one means healing polluted sites, and the other names plant-based renewable fuels."
+    }
+  ],
+  "tags": [
+    "bioremediation",
+    "biofuels",
+    "environmental-protection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

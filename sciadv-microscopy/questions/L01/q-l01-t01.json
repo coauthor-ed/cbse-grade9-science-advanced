@@ -1,0 +1,116 @@
+{
+  "id": "q-l01-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier visual-angle vs fixed-length check with confidence, eye-limit-fixed-length fork trigger + farther50 probe on opt a, and brightness whatIf on opt c.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "Two dots 0.1 mm apart on a card just separate when you hold the card 25 cm from your eye. What sets that limit of resolution?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A fixed 0.1 mm length on the card, so changing the viewing distance never merges the two dots."
+      },
+      "isCorrect": false,
+      "misconception": "eye-limit-fixed-length",
+      "probe": {
+        "en": "Move the page to 50 cm in the scene. Do the two 0.1 mm dots stay separate, or do they merge into one blob?",
+        "world": "farther50"
+      },
+      "feedback": {
+        "en": "At 50 cm the same 0.1 mm pair merges into one blob even though the ink did not move. The eye's limit is a smallest angle, not a fixed length."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A smallest angle at your eye, so the smallest gap you can split grows with distance."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The eye resolves a smallest visual angle (~1.4 arc-minutes), which equals 0.1 mm at 25 cm and doubles to 0.2 mm at 50 cm."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The brightness of the room alone, so stronger light splits closer pairs of dots."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose room brightness alone set the eye's limit. Then stepping into bright noon sunlight would let your naked eye spot 1 µm bacteria on a fingernail."
+        }
+      },
+      "feedback": {
+        "en": "Extra room light cannot shrink the eye's smallest resolvable angle; even in bright sunlight, a gap smaller than 0.1 mm at 25 cm still fuses."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The thickness of the printed ink, so darker dots stay separate at any range."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Even pitch-black ink dots 0.1 mm apart fuse into one mark once you move the card past 25 cm, because their angle at your eye drops below the limit."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Moving the card farther leaves the printed 0.1 mm gap unchanged, so your eye must keep splitting both dots."
+      },
+      "feedback": {
+        "en": "The printed gap on the card does stay 0.1 mm, yet moving it farther shrinks the angle those two dots make at your eye until they fuse."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Doubling the distance halves the angle at your eye, so the 0.1 mm pair fuses until the gap also doubles."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Brighter room light widens the angle of tiny marks without changing the viewing distance."
+      },
+      "feedback": {
+        "en": "Brightness does not alter geometry; the visual angle depends only on the gap size and its distance from your eye."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L01/EyeLimitScene.js",
+    "position": "right",
+    "role": "setup",
+    "world": "near25"
+  },
+  "explanation": {
+    "en": "The human eye judges a smallest visual angle (about 1.4 arc-minutes), not a fixed millimetre length. At the 25 cm near point that angle corresponds to 0.1 mm (100 µm); moving the card to 50 cm halves the angle so the 0.1 mm dots fuse, and the smallest separable gap doubles to 0.2 mm."
+  },
+  "hints": [
+    {
+      "en": "Ask what changes when you hold the same 0.1 mm pair at 25 cm versus 50 cm — the ink on the card stays fixed, so what shrinks?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "visual-angle",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

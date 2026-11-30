@@ -1,0 +1,77 @@
+{
+  "version": "sciadv-microscopy-2026-11-26",
+  "status": "provisional",
+  "note": "Misconceptions museum for sciadv-microscopy: 7 microscopy, resolution, and contrast cards (logged in KIT-GAPS.md).",
+  "ids": [
+    {
+      "id": "eye-limit-fixed-length",
+      "topic": "microscopy",
+      "en": "The eye's 0.1 mm limit is a fixed length on the page, whatever the viewing distance",
+      "example": "Expecting two 0.1 mm dots to stay separated even when moved to 50 cm away",
+      "card": {
+        "title": "Fixed-length eye limit",
+        "killedBy": "Moving two 0.1 mm dots to 50 cm fuses them while bringing them closer splits them; the retina sets a smallest angle, not a fixed length."
+      }
+    },
+    {
+      "id": "eyepiece-magnifies-specimen",
+      "topic": "microscopy",
+      "en": "The eyepiece magnifies the specimen on the stage a second time directly",
+      "example": "Expecting a stronger eyepiece alone to pull fresh detail straight off the slide",
+      "card": {
+        "title": "Double-specimen eyepiece",
+        "killedBy": "A frosted screen inside the tube catches a real inverted image from the objective; the eyepiece magnifies that image, not the specimen."
+      }
+    },
+    {
+      "id": "more-mag-more-detail",
+      "topic": "microscopy",
+      "en": "Higher total magnification always reveals finer detail and breaks every limit",
+      "example": "Claiming 5,000× on a light microscope will clearly show a 100 nm virus",
+      "card": {
+        "title": "Bigger-is-clearer theory",
+        "killedBy": "Magnifying beyond the wavelength limit (0.2 µm for light) only enlarges a blur; resolution is set by wavelength and aperture, not lens power."
+      }
+    },
+    {
+      "id": "more-light-reveals-ghost-cell",
+      "topic": "microscopy",
+      "en": "Turning up the lamp or magnification will make a transparent living cell visible",
+      "example": "Cranking the lamp to 100% to reveal an unstained cheek cell nucleus",
+      "card": {
+        "title": "Brighter-lamp rescue",
+        "killedBy": "Turning up the lamp brightens the background and the transparent cell equally; seeing it needs contrast (phase contrast, fluorescence, or stain)."
+      }
+    },
+    {
+      "id": "stains-show-true-colour",
+      "topic": "microscopy",
+      "en": "Stains reveal a cell's real natural colours while keeping it alive",
+      "example": "Saying methylene blue brings out a cheek cell's natural blue colour without killing it",
+      "card": {
+        "title": "True-colour stain idea",
+        "killedBy": "Stains are artificial dyes added to create contrast, and fixing and staining kill the cell; living cells stay clear only with optics like phase contrast."
+      }
+    },
+    {
+      "id": "em-sees-living-cells",
+      "topic": "microscopy",
+      "en": "An electron microscope can view living cells moving in water",
+      "example": "Putting a live pond water mount inside a TEM to film protists swimming",
+      "card": {
+        "title": "Living-cell electron beam",
+        "killedBy": "Electrons scatter in air, so TEM and SEM need a vacuum and dry, dead, prepared specimens — water boils off and living cells die at once."
+      }
+    },
+    {
+      "id": "em-always-better-choice",
+      "topic": "microscopy",
+      "en": "Because an electron microscope has the best resolution, it is always the right microscope to use",
+      "example": "Choosing a ₹50 lakh TEM over a district hospital light microscope for a malaria blood smear",
+      "card": {
+        "title": "Strongest-machine-always rule",
+        "killedBy": "TEM and SEM cost ₹20–50 lakh+, require a vacuum, hours of prep and dead specimens; for living cells or rapid > 0.2 µm checks, a light microscope is the right tool."
+      }
+    }
+  ]
+}

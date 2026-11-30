@@ -1,0 +1,90 @@
+{
+  "id": "q-entry-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "At home, a spoon of curd turns warm milk into fresh curd overnight using living bacteria. In a factory, bacteria carrying a moved-in human gene produce insulin for diabetes patients. How do these two processes relate to biotechnology?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only factory insulin counts as biotechnology, because real biotechnology happens only inside labs."
+      },
+      "misconception": "biotech-means-lab-only",
+      "feedback": {
+        "en": "Biotechnology depends on living organisms doing useful work, not on the room or equipment. Kitchen curd uses living bacteria, so it is traditional biotechnology."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both are biotechnology: curd uses natural microbes, while insulin uses a moved-in human gene."
+      },
+      "feedback": {
+        "en": "Correct. Both use living organisms to make useful products: curd relies on natural bacteria (traditional biotechnology), while insulin uses bacteria given a chosen human gene (modern biotechnology)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only kitchen curd is biotechnology, because factory insulin is built only by metal machines."
+      },
+      "feedback": {
+        "en": "Factory insulin is still made by living bacteria carrying a human gene, not by machines alone. Both processes use living organisms and belong to biotechnology."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both are modern biotechnology, because both move chosen human genes into living bacteria."
+      },
+      "feedback": {
+        "en": "Curd bacteria are natural and carry no moved-in human gene. Only insulin production involves deliberate gene transfer, which makes it modern biotechnology."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Using living bacteria only counts as biotechnology when scientists run the process inside a modern laboratory."
+      },
+      "feedback": {
+        "en": "The room does not decide whether a process is biotechnology; using living organisms to make useful products does."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Factory insulin is made by chemical machines alone, whereas kitchen curd uses living bacteria."
+      },
+      "feedback": {
+        "en": "Factory insulin is produced by living bacteria that carry a moved-in human gene, not by chemical machines alone."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both use living organisms for useful products, and moving a chosen gene marks modern biotechnology."
+      },
+      "feedback": {
+        "en": "Correct. Living organisms define biotechnology, while deliberate gene transfer separates modern biotechnology from traditional methods."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Biotechnology means using living organisms, or substances made by them, to produce something useful. Setting curd in a kitchen uses natural living bacteria, making it traditional biotechnology, whereas moving a human gene into bacteria to make insulin is modern biotechnology."
+  },
+  "hints": [
+    {
+      "en": "Ask two questions: do both processes rely on living organisms, and which one moves a chosen gene into those organisms?"
+    }
+  ],
+  "tags": ["entry-check", "traditional-vs-modern", "curd", "insulin"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

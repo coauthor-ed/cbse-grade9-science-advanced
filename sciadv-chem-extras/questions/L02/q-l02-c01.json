@@ -1,0 +1,169 @@
+{
+  "id": "q-l02-c01",
+  "type": "sequence-order@1",
+  "_comment": "The module's one Teach Quill item: 5-step column packing and running chain with 2 decoys, before/after ratings, and 3 inOrder quiz checks for Quill.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Quill wants to separate a leaf pigment drop on a glass column. Put the five true steps in order to teach Quill how to pack and run the column, and set aside the two decoy cards."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how clearly can you explain how to pack and run a chromatography column?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain and taught Quill, how clearly can you explain how to pack and run a column?"
+  },
+  "items": [
+    {
+      "id": "plug",
+      "text": {
+        "en": "Place a plug of glass wool at the bottom of the tube above the stopcock so the packing cannot fall out."
+      }
+    },
+    {
+      "id": "pack",
+      "text": {
+        "en": "Pack the column cleanly with the stationary solid (silica gel or alumina) above the bottom glass wool."
+      }
+    },
+    {
+      "id": "load",
+      "text": {
+        "en": "Place the mixture on top of the packed solid and cover it with a thin top plug of glass wool."
+      }
+    },
+    {
+      "id": "elute",
+      "text": {
+        "en": "Pour clean solvent (eluent) above the top wool and open the stopcock so the bands travel downward."
+      }
+    },
+    {
+      "id": "collect",
+      "text": {
+        "en": "Swap clean collecting flasks under the stopcock as each separated band leaves, collecting each fraction on its own."
+      }
+    }
+  ],
+  "correctOrder": [
+    "plug",
+    "pack",
+    "load",
+    "elute",
+    "collect"
+  ],
+  "decoys": [
+    {
+      "id": "d-mix-bottom",
+      "text": {
+        "en": "Place the mixture below the packed solid so it drains quickly into the flask."
+      }
+    },
+    {
+      "id": "d-boil-column",
+      "text": {
+        "en": "Heat the glass column over a burner to boil the mixture into separate vapours."
+      }
+    }
+  ],
+  "teach": {
+    "ask": {
+      "en": "Build a clear five-step column procedure for Quill. Quill will answer three questions using only the steps you keep, in the order you place them."
+    },
+    "prompt": {
+      "en": "Order the five true steps from bottom plug to separate flasks, and leave out both decoy cards."
+    },
+    "quiz": [
+      {
+        "id": "qz-spill",
+        "question": {
+          "en": "Why does a chemist put glass wool at the bottom before adding silica gel?"
+        },
+        "needs": [
+          "plug",
+          "pack"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "The bottom glass wool plug goes in first to hold the silica gel packing inside the tube when the stopcock opens."
+        },
+        "wrong": {
+          "en": "Silica gel stays packed in the tube on its own, so you can pour the powder straight onto the stopcock without glass wool."
+        },
+        "missingNote": {
+          "en": "Quill needs both the bottom glass wool plug and the silica gel packing step to keep the solid inside the column."
+        },
+        "orderNote": {
+          "en": "Place the bottom glass wool plug before packing the silica gel, or the powder drops straight toward the stopcock."
+        }
+      },
+      {
+        "id": "qz-top",
+        "question": {
+          "en": "Where should the mixture sit before clean solvent is poured in, and why?"
+        },
+        "needs": [
+          "pack",
+          "load",
+          "elute"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "The mixture goes on top of the packed solid under a thin wool plug, so clean solvent poured above washes every component down through the full packing."
+        },
+        "wrong": {
+          "en": "Put the mixture below the packing so the solvent drains it straight into the flask quickly."
+        },
+        "missingNote": {
+          "en": "Quill needs packing the solid, loading the mixture on top, and pouring clean eluent above it."
+        },
+        "orderNote": {
+          "en": "Pack the solid first, load the mixture on top of it, and only then pour clean solvent to start washing bands down."
+        }
+      },
+      {
+        "id": "qz-collect",
+        "question": {
+          "en": "As the separated bands reach the stopcock one after another, how should you collect them?"
+        },
+        "needs": [
+          "elute",
+          "collect"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Let the eluent wash each band to the stopcock and swap in a fresh collecting flask for each band so every fraction stays separate."
+        },
+        "wrong": {
+          "en": "Keep one big flask under the stopcock for the whole run so every band drains together into the same jar."
+        },
+        "missingNote": {
+          "en": "Quill needs both washing the bands downward with clean solvent and collecting each band in its own separate flask."
+        },
+        "orderNote": {
+          "en": "Start washing bands down with clean solvent first, then collect each separated band into its own flask as it arrives."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "A working column builds from the bottom up: first a glass wool plug holds the packing, then silica gel or alumina forms the stationary phase, next the mixture sits on top under a thin wool plug, then clean eluent washes every component through the solid, and finally separate flasks catch each fraction. Putting the mixture below the packing skips separation, and a column separates by surface adsorption, not by boiling over a burner."
+  },
+  "hints": [
+    {
+      "en": "Build from the stopcock upward, then start the flow: hold the solid in place, pack the solid, load the mixture on top, wash with clean solvent, and collect each band separately."
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "procedure",
+    "teach-quill",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

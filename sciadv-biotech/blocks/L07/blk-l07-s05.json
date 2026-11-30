@@ -1,0 +1,58 @@
+{
+  "id": "blk-l07-s05",
+  "type": "content-block@1",
+  "_comment": "Four ethical principles (3 beats, stripped fullWidth): beneficence, non-maleficence, autonomy, justice; exact p.82 fix — GMO crops light Beneficence + Autonomy + Justice (NOT Non-maleficence). Perspective Pair 2 AFTER ask after Beat 2.",
+  "markdownRef": "blocks/L07/blk-l07-s05.md",
+  "simulation": {
+    "src": "simulations/L07/FourPrinciplesScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "How far do you agree: companies that spend years developing a new seed should be allowed to stop farmers from saving seed?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Strongly agree"
+          },
+          "reply": {
+            "en": "Noted. Developing a new seed takes years of costly research, and firms rely on sales to fund future work."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Mostly agree"
+          },
+          "reply": {
+            "en": "Noted. Protecting research investment matters, though some people look for limits so small farmers are not priced out."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Mostly disagree"
+          },
+          "reply": {
+            "en": "Noted. Seed saving is an old farming practice that helps families keep yearly sowing costs manageable."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Strongly disagree"
+          },
+          "reply": {
+            "en": "Noted. Many people argue farmers need the freedom to save seed from their own harvest without paying every season."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

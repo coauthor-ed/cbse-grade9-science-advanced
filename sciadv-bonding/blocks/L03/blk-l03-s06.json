@@ -1,0 +1,36 @@
+{
+  "id": "blk-l03-s06",
+  "type": "content-block@1",
+  "_comment": "Malleability and ductility: non-directional sea flows with sliding ion layers under hammer and wire pull; attaches sea-model and pair-model worlds plus bi-crack-metal breakIt goal.",
+  "markdownRef": "blocks/L03/blk-l03-s06.md",
+  "simulation": {
+    "src": "simulations/L03/LayerSlideScene.js",
+    "position": "right",
+    "world": "sea-model",
+    "worlds": [
+      "sea-model",
+      "pair-model"
+    ],
+    "breakIt": [
+      {
+        "id": "bi-crack-metal",
+        "world": "sea-model",
+        "goal": {
+          "en": "Make the metal crack when pushed: change how the electrons behave, then push the top layer."
+        },
+        "when": {
+          "pin": true,
+          "pushed": true
+        },
+        "done": {
+          "en": "Holding electrons in fixed pairs breaks the non-directional sea so sliding snaps the lattice."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

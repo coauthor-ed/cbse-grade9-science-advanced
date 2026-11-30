@@ -1,0 +1,98 @@
+{
+  "id": "q-entry-02-pseudo-orbits",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A small coin sits on a flat spinning turntable and moves in a circle at steady speed without slipping. Seen from the stationary room, what is the direction of the real horizontal force acting on the coin?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Outward away from the centre, constantly trying to throw the coin off the rim edge."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An outward push is a fictitious centrifugal force seen only inside the rotating turntable frame, not from the room."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Forward along the rim, because a steady push is needed to maintain constant speed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Moving at steady speed needs no forward push; a force is needed inward only to bend the direction of motion."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Inward toward the centre, bending the coin's straight-line path into a circle."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — from the stationary room, friction pulls the coin inward toward the centre so its path keeps curving."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Zero horizontal force, because the coin's speed stays constant as it goes."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Even at constant speed, the coin's direction changes continuously, which requires an inward net force."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Turning a path needs an inward pull; an outward push exists only in the rotating frame."
+      },
+      "feedback": {
+        "en": "Yes — in an inertial frame, circular motion requires a real inward centripetal force toward the centre."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any spinning object feels a real outward force from the centre even when watched from the stationary room."
+      },
+      "feedback": {
+        "en": "No real agent pushes outward from the centre; the outward feel appears only in the accelerating rotating frame."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Steady speed means velocity never changes, so no horizontal force is required."
+      },
+      "feedback": {
+        "en": "Velocity includes direction, so turning in a circle changes velocity even when speed stays constant."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Watched from the stationary room (an inertial frame), the coin would keep moving straight along the tangent unless pulled inward. Friction from the turntable supplies a real inward centripetal force toward the centre, bending the path into a circle; an outward centrifugal force is a pseudo force that appears only in the rotating turntable's frame."
+  },
+  "hints": [],
+  "tags": [
+    "entry-check",
+    "pseudo-force",
+    "circular-motion",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

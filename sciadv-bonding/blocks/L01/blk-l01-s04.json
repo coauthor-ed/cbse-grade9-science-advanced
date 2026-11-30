@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s04",
+  "type": "content-block@1",
+  "_comment": "Lewis symbol (dot diagram) for fluorine: 7 outer dots placed one per side first then paired around F, read back against 2,7.",
+  "markdownRef": "blocks/L01/blk-l01-s04.md",
+  "simulation": {
+    "src": "simulations/L01/FluorineSymbolScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

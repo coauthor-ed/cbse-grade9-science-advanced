@@ -1,0 +1,54 @@
+{
+  "id": "blk-l01-s07",
+  "type": "content-block@1",
+  "_comment": "Photon definition reinforced, absorption (exact n=2->4 photon in, stays in n=4), emission (n=4->2 photon out), and true-proportion energy staircase explaining all five series and sharp lines; closing 3-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s07.md",
+  "simulation": {
+    "src": "simulations/L01/BohrJumpScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Suppose a photon carrying exactly half the energy gap between orbit 1 and orbit 2 strikes an electron in orbit 1. Can the electron jump halfway up and hover between rungs?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No — there is no allowed rung halfway up, so the photon passes straight through."
+          },
+          "reply": {
+            "en": "Right. An electron cannot rest between rungs, so a half-gap photon is never absorbed and the spectral lines stay very sharp."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes — the electron moves halfway to orbit 2 and waits for a second photon."
+          },
+          "reply": {
+            "en": "In Bohr's model no allowed energy level exists between rungs, so the electron cannot pause halfway up."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Yes — the electron still reaches orbit 2 by moving more slowly."
+          },
+          "reply": {
+            "en": "Reaching orbit 2 requires the full energy difference; a photon with only half that energy cannot cause the jump."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

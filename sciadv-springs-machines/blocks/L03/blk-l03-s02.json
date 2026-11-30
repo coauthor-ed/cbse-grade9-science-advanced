@@ -1,0 +1,27 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The steep ramp, because it needs a bigger push to climb."
+    },
+    {
+      "id": "b",
+      "text": "The gentle ramp, because friction scrapes over a longer path."
+    },
+    {
+      "id": "c",
+      "text": "Both cost the same, because the crate gains the same height."
+    },
+    {
+      "id": "d",
+      "text": "Both cost the same, because the work against gravity is the same by any path."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": { "src": "simulations/L03/TwoRampsScene.js", "role": "setup" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

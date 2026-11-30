@@ -1,0 +1,26 @@
+{
+  "id": "blk-l07-s03",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Depth branch on DepthGravityScene (setupMode: explain_depth, worlds: surface, half_depth, centre): uniform-density Earth, Newton's shell theorem, (R-d)^3 / (R-d)^2 linear drop g_d = g(1 - d/R), and g = 0 m/s² at centre.",
+  "markdownRef": "blocks/L07/blk-l07-s03.md",
+  "simulation": {
+    "src": "simulations/L07/DepthGravityScene.js",
+    "position": "right",
+    "setupMode": "explain_depth",
+    "world": "surface",
+    "worlds": [
+      "surface",
+      "half_depth",
+      "centre"
+    ],
+    "config": {
+      "setupMode": "explain_depth"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

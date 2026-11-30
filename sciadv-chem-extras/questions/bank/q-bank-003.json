@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-003",
+  "type": "assertion-reason@1",
+  "_comment": "L01 bank easy daily: AR key a — canal rays differ between hydrogen and neon because they are positive ions of the gas inside the tube.",
+  "difficulty": "easy",
+  "topicId": "canal-rays-and-spectra",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "Canal rays in a hydrogen tube have different properties from those in a neon tube."
+  },
+  "reason": {
+    "en": "Canal rays are positive ions formed from the atoms of the gas inside the tube."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and forming positive ions from the gas atoms directly explains why changing the gas changes the canal rays."
+    },
+    "c": {
+      "en": "The Reason is true: canal rays consist of positively charged ions of the gas present in the discharge tube."
+    },
+    "d": {
+      "en": "The Assertion is true: unlike cathode rays, canal rays depend on the nature of the gas in the tube."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, and the Reason correctly explains the Assertion. Because canal rays are positive ions of whichever gas fills the tube, hydrogen and neon produce canal rays with different properties."
+  },
+  "hints": [
+    {
+      "en": "Check where the positive particles in canal rays come from when the gas inside the tube is changed."
+    }
+  ],
+  "tags": ["canal-rays", "positive-ions", "discharge-tube"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

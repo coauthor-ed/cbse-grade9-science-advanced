@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Lab 1 measures a rod as 2 m and sends a message with only the number 2. Lab 2 reads lengths in feet and cuts a 2 ft rod. What went wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Lab 1 measured carelessly, so the number 2 is wrong."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The message lost its unit, so Lab 2 counted 2 in a different unit."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nothing: 2 means the same length in every unit."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Lab 1's metre scale was longer than a standard metre."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Lab 1 counted in metres and Lab 2 counted in feet. The number arrived without its unit, so the same 2 gave two different rods."
+  },
+  "hints": [
+    {
+      "en": "What stayed behind when only the number was sent?"
+    }
+  ],
+  "tags": [
+    "measurement",
+    "unit",
+    "unit-systems"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

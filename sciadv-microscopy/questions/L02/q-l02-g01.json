@@ -1,0 +1,148 @@
+{
+  "id": "q-l02-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship L02 predict-grid across screen-in, screen-removed, and eyepiece-shifted worlds of TwoLensChainScene (5 shared outcomes within predictGrid LIMITS).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The objective lens stays focused on the same specimen inside the tube, while you test three setups above it: placing a frosted screen at the objective's focus, removing the screen with the eyepiece aligned, and removing the screen with the eyepiece shifted too far away. Predict what happens in each setup."
+  },
+  "columns": [
+    {
+      "id": "screen-in",
+      "label": {
+        "en": "Frosted screen at focus"
+      },
+      "world": "screen-in"
+    },
+    {
+      "id": "screen-removed",
+      "label": {
+        "en": "Screen removed, eyepiece aligned"
+      },
+      "world": "screen-removed"
+    },
+    {
+      "id": "eyepiece-shifted",
+      "label": {
+        "en": "Screen removed, eyepiece moved too far"
+      },
+      "world": "eyepiece-shifted"
+    }
+  ],
+  "rows": [
+    {
+      "id": "rays-pass",
+      "text": {
+        "en": "Do rays from the objective's image reach the eyepiece?"
+      },
+      "outcomes": [
+        "blocked",
+        "pass"
+      ]
+    },
+    {
+      "id": "tube-focus",
+      "text": {
+        "en": "What happens where the objective's rays cross inside the tube?"
+      },
+      "outcomes": [
+        "on-screen",
+        "pass"
+      ]
+    },
+    {
+      "id": "eye-view",
+      "text": {
+        "en": "What does your eye see through the eyepiece?"
+      },
+      "outcomes": [
+        "blocked",
+        "sharp-virtual",
+        "blurry-lost"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "blocked",
+      "text": {
+        "en": "Blocked by screen"
+      }
+    },
+    {
+      "id": "pass",
+      "text": {
+        "en": "Cross in air and pass on"
+      }
+    },
+    {
+      "id": "on-screen",
+      "text": {
+        "en": "Sharp picture on screen"
+      }
+    },
+    {
+      "id": "sharp-virtual",
+      "text": {
+        "en": "Sharp magnified virtual image"
+      }
+    },
+    {
+      "id": "blurry-lost",
+      "text": {
+        "en": "Blurry, out-of-focus view"
+      }
+    }
+  ],
+  "answers": {
+    "screen-in": {
+      "rays-pass": "blocked",
+      "tube-focus": "on-screen",
+      "eye-view": "blocked"
+    },
+    "screen-removed": {
+      "rays-pass": "pass",
+      "tube-focus": "pass",
+      "eye-view": "sharp-virtual"
+    },
+    "eyepiece-shifted": {
+      "rays-pass": "pass",
+      "tube-focus": "pass",
+      "eye-view": "blurry-lost"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "screen-in": {
+      "en": "With the frosted screen at the objective's focus, rays meet on the screen to show a sharp real picture, so the screen blocks them from reaching the eyepiece."
+    },
+    "screen-removed": {
+      "en": "With the screen removed and the eyepiece aligned so the real image sits inside its focus, rays cross in open air, enter the eyepiece, and produce a sharp magnified virtual image."
+    },
+    "eyepiece-shifted": {
+      "en": "With the screen removed, rays still cross in open air and reach the eyepiece, but shifting the eyepiece too far out of alignment ruins the virtual focus and leaves a blurry, lost view."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L02/TwoLensChainScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "The objective forms a real inverted image at its focus whether or not a screen is there. A frosted screen catches that picture and blocks rays from continuing; removing the screen lets the rays cross in air and enter the eyepiece, which gives a sharp virtual image only when aligned correctly to that intermediate image."
+  },
+  "tags": [
+    "microscopy",
+    "real-image",
+    "virtual-image",
+    "predict-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

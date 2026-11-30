@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A biologist wants three views of Paramecium: (1) live swimming, (2) 2D inner nucleus, and (3) 3D outer cilia. Which order matches?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "SEM, TEM, then light microscope"
+      },
+      "misconception": "em-sees-living-cells",
+      "feedback": {
+        "en": "An SEM needs a vacuum and metal coating, which kill a living Paramecium at once."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Light, then TEM, then SEM"
+      },
+      "feedback": {
+        "en": "Correct. A light microscope shows live swimming and food vacuoles, TEM shows a 2D internal section, and SEM maps 3D surface cilia."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Light, then SEM, then TEM"
+      },
+      "feedback": {
+        "en": "The two electron microscopes are swapped: TEM shows 2D internal structure, while SEM reveals 3D outer surfaces."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "TEM, light, then SEM"
+      },
+      "feedback": {
+        "en": "TEM requires a vacuum and ultra-thin dead slices, so it cannot show a living protist swimming."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A light microscope lets you watch a living Paramecium swim and observe its food vacuoles, a TEM cuts through the dead protist to show 2D internal structure such as the nucleus, and an SEM scans its coated exterior to reveal 3D rows of cilia."
+  },
+  "hints": [
+    {
+      "en": "Match each view to its rule: living cells (light), 2D interior slice (TEM), and 3D outer surface (SEM)."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "paramecium",
+    "tem",
+    "sem",
+    "cilia"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

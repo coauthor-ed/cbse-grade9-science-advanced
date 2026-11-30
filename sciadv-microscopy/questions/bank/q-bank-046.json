@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-046",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Read these four statements on microscope costs, modern tools, and water checks. Mark each true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A typical TEM costs ₹50 lakh or more, whereas an SEM usually costs about ₹20–50 lakh."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Connecting a digital screen to a standard light microscope automatically breaks the $0.2\\ \\mu\\text{m}$ diffraction limit."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A digital microscope shares a live screen view, whereas crossing light's $0.2\\ \\mu\\text{m}$ limit requires super-resolution or electron microscopy."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Most electron-microscope samples must be processed with chemicals and heavy-metal stains or coatings before viewing."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A school light microscope can compare tap water, RO-purified water, and pond water for microorganisms."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statements 1, 3, and 4 match chapter facts: TEM sits at ₹50 lakh+ versus SEM at ₹20–50 lakh, electron-microscope specimens need chemical and metal preparation, and school light microscopes easily compare water samples. Statement 2 is false because a digital screen shares live images without crossing light's $0.2\\ \\mu\\text{m}$ diffraction limit."
+  },
+  "hints": [
+    {
+      "en": "Distinguish a digital microscope (shared screen viewing) from a super-resolution microscope (resolving below $0.2\\ \\mu\\text{m}$)."
+    }
+  ],
+  "tags": [
+    "costs",
+    "digital-microscope",
+    "electron-microscopy",
+    "water-purity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

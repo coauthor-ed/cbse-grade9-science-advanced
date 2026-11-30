@@ -1,0 +1,54 @@
+{
+  "id": "blk-l01-s08",
+  "type": "content-block@1",
+  "_comment": "Two-column scorecard for Bohr's model: explains H main lines, stability, 5 series, Rydberg shape (never 'full marks'); cannot explain fine structure, multi-electron atoms (He), Zeeman and Stark splitting; closing 3-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s08.md",
+  "simulation": {
+    "src": "simulations/L01/BohrScorecardScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why does neutral helium (two electrons) break Bohr's simple single-electron formula?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Its two negative electrons repel each other and shift the energy levels."
+          },
+          "reply": {
+            "en": "Right. Bohr's formula treats one electron attracted by a nucleus alone, so electron-electron repulsion in neutral helium breaks the match."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Helium is a gas that emits only a continuous rainbow instead of lines."
+          },
+          "reply": {
+            "en": "Glowing helium gas still emits sharp spectral lines, but its two electrons interact so their positions do not follow Bohr's simple formula."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Helium has no positive nucleus to hold electrons in orbits."
+          },
+          "reply": {
+            "en": "Helium has a positive nucleus with charge 2+; the problem is that two electrons push against each other as well as feeling the nucleus."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

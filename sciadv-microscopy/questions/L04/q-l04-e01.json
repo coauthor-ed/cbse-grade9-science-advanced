@@ -1,0 +1,134 @@
+{
+  "id": "q-l04-e01",
+  "type": "evidence-board@1",
+  "_comment": "L04 central-claim case board: weigh 5,000x virus blur, electron wavelength drop, and TEM thin-section membranes against magnetic-lens limits and irrelevant stain/cost cards.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "confidence": true,
+  "claim": {
+    "en": "Resolution is set by the wavelength of the beam, not by how much you magnify the image."
+  },
+  "cards": [
+    {
+      "id": "c-virus-blur",
+      "text": {
+        "en": "Pushing a visible-light microscope from 1,000× to 5,000× enlarges a 100 nm virus into a wider smudge without splitting its edges."
+      },
+      "source": {
+        "en": "Light microscope magnification test"
+      }
+    },
+    {
+      "id": "c-electron-wave",
+      "text": {
+        "en": "Switching from ~550 nm visible light to ~0.005 nm electrons tightens overlapping blur discs and drops the resolution limit from 0.2 µm to ~0.2 nm."
+      },
+      "source": {
+        "en": "Beam wavelength comparison"
+      }
+    },
+    {
+      "id": "c-tem-interior",
+      "text": {
+        "en": "In a 50–90 nm cell slice, a TEM resolves internal membranes down to 0.1–0.2 nm that glass lenses never separate at any zoom."
+      },
+      "source": {
+        "en": "TEM thin-section record"
+      }
+    },
+    {
+      "id": "c-lens-imperfect",
+      "text": {
+        "en": "Fast electrons have a ~0.005 nm wavelength, yet imperfect magnetic lenses hold real electron microscopes near 0.1–0.2 nm instead of reaching 0.005 nm."
+      },
+      "source": {
+        "en": "Magnetic lens limit note"
+      }
+    },
+    {
+      "id": "c-stain-contrast",
+      "text": {
+        "en": "Adding methylene blue dyes a transparent cheek-cell nucleus dark blue so it stands out against the bright water background."
+      },
+      "source": {
+        "en": "Cheek-cell staining bench"
+      }
+    },
+    {
+      "id": "c-price-tag",
+      "text": {
+        "en": "A school compound light microscope costs ₹10,000–50,000, whereas a research transmission electron microscope costs ₹50 lakh or more."
+      },
+      "source": {
+        "en": "Instrument cost table"
+      }
+    }
+  ],
+  "answers": {
+    "c-virus-blur": "support",
+    "c-electron-wave": "support",
+    "c-tem-interior": "support",
+    "c-lens-imperfect": "against",
+    "c-stain-contrast": "irrelevant",
+    "c-price-tag": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Wavelength alone fixes exact real-world resolution, so magnetic lens quality never restricts what an electron microscope resolves."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Because staining adds blue contrast and TEMs cost over ₹50 lakh, beam wavelength plays no role in separating tiny gaps."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Higher zoom fails on light's blur while shorter electron waves split finer gaps, though lens flaws also cap real EM limits."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "pivot": {
+    "cards": [
+      "c-virus-blur",
+      "c-electron-wave"
+    ],
+    "feedback": {
+      "en": "Both key evidence cards prove the claim: 5,000× light failing on a 100 nm virus rules out magnification, and shortening wavelength from ~550 nm to ~0.005 nm shows that wavelength splits the gap."
+    }
+  },
+  "explain": {
+    "en": "Zooming light to 5,000× without splitting a 100 nm virus, shortening wavelength from ~550 nm to ~0.005 nm to separate blur discs, and TEM resolving 0.1–0.2 nm membranes in a 50–90 nm slice all support the claim. Imperfect magnetic lenses capping real electron microscopes near 0.1–0.2 nm push against treating wavelength as the only practical limit. Methylene-blue staining (contrast) and instrument price describe neither wavelength nor resolution."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Strong case — you separated the three wavelength and resolution findings from the magnetic-lens limit and the unrelated contrast and cost cards."
+    },
+    "incorrect": {
+      "en": "Sort the virus-blur, electron-wavelength, and TEM-membrane cards into Supports, the magnetic-lens cap into Against, and the staining and price cards into Not relevant."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check whether each card tests magnifying a blur versus shortening beam wavelength, reveals a practical limit to wavelength alone, or describes contrast or cost instead."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "wavelength",
+    "resolution",
+    "electron-microscope",
+    "evidence-board"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

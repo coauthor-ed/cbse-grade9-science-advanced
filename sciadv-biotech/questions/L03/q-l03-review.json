@@ -1,0 +1,95 @@
+{
+  "id": "q-l03-review",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "Curd set overnight in a kitchen, a drain cleaner that dissolves a hair-and-grease clog, an oil slick eaten by sprayed bacteria, and biogas made from crop waste. What do all four have in common?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "All four need boiling water or fierce heat to run fast, making each one energy-intensive."
+      },
+      "feedback": {
+        "en": "Bio-enzymes and living microbes work best in mild, lukewarm conditions; fierce heat unfolds enzymes and kills helpful bacteria."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose all four processes needed boiling heat to work. Then 100 °C water would unfold the drain-cleaner enzymes and kill the curd, oil-eating, and biogas microbes."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All four edit microbial DNA inside a lab first, which makes each one modern biotechnology."
+      },
+      "feedback": {
+        "en": "Curd, natural oil-eating bacteria, and biogas run on natural microbes outside high-tech labs with no deliberate DNA editing."
+      },
+      "misconception": "biotech-means-lab-only",
+      "probe": {
+        "en": "Did anyone edit DNA inside a lab to set curd in a kitchen or make biogas from crop waste, or do natural microbes do that work?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Each uses a microbe or enzyme for one specific job in mild conditions with less energy."
+      },
+      "feedback": {
+        "en": "Correct. Each case relies on selective microbes or enzymes doing one targeted job under mild conditions with less energy and fewer harsh chemicals."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All four rely on a harsh chemical solvent that strips away dirt and waste after washing."
+      },
+      "feedback": {
+        "en": "Harsh chemical solvents damage pipes, cloth, or aquatic life. These four cases use selective living microbes or their enzymes instead."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Matching a microbe or enzyme to one material lets it work gently without high heat."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Useful biotechnology always starts by editing microbial DNA inside a modern science lab."
+      },
+      "feedback": {
+        "en": "Traditional processes like curd and biogas use natural microbes with no deliberate DNA editing or lab equipment."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Enzymes and bacteria cut waste faster as water gets hotter, reaching peak speed at boiling."
+      },
+      "feedback": {
+        "en": "Boiling water unfolds enzyme shapes and kills living bacteria, stopping the very process you want."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Selectivity under mild conditions is the shared idea: the right microbe or enzyme targets one material and leaves the rest alone, saving energy and avoiding harsh chemicals. None of these four needs boiling heat, harsh solvents, or deliberate DNA editing."
+  },
+  "hints": [
+    {
+      "en": "For each case ask: who is doing the work, how specific is the worker, and how harsh are the conditions?"
+    }
+  ],
+  "tags": ["review", "selectivity", "biotechnology-applications"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

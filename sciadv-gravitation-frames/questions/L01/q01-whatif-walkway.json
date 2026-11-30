@@ -1,0 +1,113 @@
+{
+  "id": "q01-whatif-walkway",
+  "type": "mcq-single@2",
+  "topicId": "frames-of-reference",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "simulation": {
+    "src": "simulations/L01/WalkRunTimingScene.js",
+    "role": "setup",
+    "setupMode": "cancel_setup"
+  },
+  "stem": {
+    "en": "What if a moving walkway ran backward at 1 m/s while you walked forward on it at 1 m/s relative to the belt? What speed would a friend standing on the floor measure for you?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "2 m/s forward, because both speeds add up."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Check the directions: the walkway moves backward while you walk forward. Do opposite motions add together or cancel?"
+      },
+      "feedback": {
+        "en": "Two speeds in opposite directions oppose each other instead of adding to 2 m/s."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1 m/s forward, because your walking speed stays fixed."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose your walk kept you moving 1 m/s past the floor. Watch the backward belt carry each 1 m step right back to the same floor mark."
+        },
+        "world": "belt_cancel"
+      },
+      "feedback": {
+        "en": "Your speed past the floor combines your walk with the belt's backward motion, so it cannot stay 1 m/s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 m/s, because you stay beside the same floor mark."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — every metre you step forward is carried one metre backward by the belt, so your position on the floor never changes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1 m/s backward, because the belt pulls you back."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Your 1 m/s forward walk matches the belt's 1 m/s backward motion, so the two cancel cleanly to 0 m/s."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both motions are happening, so their speeds simply add up."
+      },
+      "feedback": {
+        "en": "Only speeds in the same direction add. Here the belt moves backward while you walk forward, so the two speeds oppose each other instead of adding."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The belt carries you backward at its own speed, whatever your legs do."
+      },
+      "feedback": {
+        "en": "Your walking does count in the floor's frame: each metre you step forward is carried one metre back, so the two effects meet and cancel — you are not dragged backward."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Your 1 m/s forward relative to the belt and the belt's 1 m/s backward relative to the floor add, with their directions, to 0."
+      },
+      "feedback": {
+        "en": "Yes — in the floor's frame the belt hands back every metre you step forward, so your speed measured there is 0 m/s."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In the floor's frame, your 1 m/s forward walk and the walkway's 1 m/s backward motion are equal and opposite. Every metre you step forward is carried one metre backward by the belt, so you stay beside the same floor mark and your speed relative to the floor is 0 m/s."
+  },
+  "hints": [],
+  "tags": [
+    "frame-of-reference",
+    "relative-speed",
+    "what-if",
+    "opposite-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

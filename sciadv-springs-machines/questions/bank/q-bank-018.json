@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-018",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each force into Conservative force or Non-conservative force."
+  },
+  "categories": [
+    {
+      "id": "conservative",
+      "label": {
+        "en": "Conservative force"
+      }
+    },
+    {
+      "id": "non-conservative",
+      "label": {
+        "en": "Non-conservative force"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-gravity",
+      "text": {
+        "en": "Earth's gravitational pull"
+      },
+      "correctCategoryId": "conservative"
+    },
+    {
+      "id": "chip-stretched-spring",
+      "text": {
+        "en": "Pull of a stretched spring"
+      },
+      "correctCategoryId": "conservative"
+    },
+    {
+      "id": "chip-desk-friction",
+      "text": {
+        "en": "Sliding friction on a wooden desk"
+      },
+      "correctCategoryId": "non-conservative"
+    },
+    {
+      "id": "chip-air-drag",
+      "text": {
+        "en": "Air drag on a moving cyclist"
+      },
+      "correctCategoryId": "non-conservative"
+    },
+    {
+      "id": "chip-compressed-spring",
+      "text": {
+        "en": "Restoring push of a compressed spring"
+      },
+      "correctCategoryId": "conservative"
+    },
+    {
+      "id": "chip-axle-friction",
+      "text": {
+        "en": "Axle friction inside a dry pulley"
+      },
+      "correctCategoryId": "non-conservative"
+    }
+  ],
+  "explanation": {
+    "en": "Gravity and spring forces are conservative because their work depends only on start and end positions and comes back on a return trip. Solid friction and air drag are non-conservative because they spend energy of motion as lost heat along the path."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the force stores and returns work, or loses energy as heat."
+    }
+  ],
+  "tags": [
+    "conservative-force",
+    "non-conservative-force",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

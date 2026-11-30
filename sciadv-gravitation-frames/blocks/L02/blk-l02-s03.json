@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "_comment": "Activity 2.4 graphical vector addition: 4 units east + 3 units north = 5 units at 36.9 deg N of E via the triangle method, and order swap proving the resultant is unchanged. Leads cleanly into Sita's 3-leg school route on s04.",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "simulation": {
+    "src": "simulations/L02/TriangleAddScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

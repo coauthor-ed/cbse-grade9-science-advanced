@@ -1,0 +1,108 @@
+{
+  "id": "q-bank-006",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "prompt": {
+    "en": "Two students measure the same study table using pencils of different lengths and get different numbers. Explain why both numbers are correct, and why an agreed standard unit is needed."
+  },
+  "rubric": [
+    {
+      "id": "inverse-pencil-lengths",
+      "label": {
+        "en": "Each pencil acts as a different unit, so the shorter pencil fits more times along the unchanged table"
+      },
+      "level1": {
+        "en": "Think about what each pencil acts as, and how pencil length changes the count along the same table."
+      },
+      "clue": {
+        "en": "Each pencil is a different unit of length, so the shorter pencil fits more times and gives a larger number."
+      },
+      "level2Template": {
+        "en": "Both numbers are correct because ___."
+      },
+      "accepted": [
+        "each pencil is a different unit and a shorter pencil fits more times along the table",
+        "the two pencils have different lengths so the shorter unit gives a larger count",
+        "the table stays the same size while the numerical value changes inversely with the unit length"
+      ]
+    },
+    {
+      "id": "need-standard-unit",
+      "label": {
+        "en": "An agreed standard unit ensures everyone gets the same reading for the same table and can compare results"
+      },
+      "level1": {
+        "en": "What happens when people try to compare or share measurements made with different pencils?"
+      },
+      "clue": {
+        "en": "Without one common unit, two people cannot compare their numbers or agree on the table's size."
+      },
+      "level2Template": {
+        "en": "An agreed standard unit is needed so that ___."
+      },
+      "accepted": [
+        "everyone gets the same number for the same length and can compare results clearly",
+        "measurements can be shared and compared without confusion or errors",
+        "all people measure with the same known standard and get the same reading"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Same table"
+      },
+      "text": {
+        "en": "Even when the physical table stays unchanged, two students using different pencils record different counts."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why both are right"
+      },
+      "text": {
+        "en": "Both numbers are correct because ___."
+      },
+      "rubricId": "inverse-pencil-lengths"
+    },
+    {
+      "eyebrow": {
+        "en": "Need for a standard"
+      },
+      "text": {
+        "en": "However, an agreed standard unit is needed so that ___."
+      },
+      "rubricId": "need-standard-unit"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Treat each pencil as a unit of length, then think about how two people can compare readings fairly."
+    }
+  ],
+  "explanation": {
+    "en": "Each pencil acts as a different-sized unit, so the shorter pencil gives a larger count for the same table. A standard unit ensures everyone gets the same number for the same length."
+  },
+  "estimatedTimeSec": 120,
+  "tags": [
+    "measurement",
+    "unit",
+    "standard-unit",
+    "inversely-proportional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

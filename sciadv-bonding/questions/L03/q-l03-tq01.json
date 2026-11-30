@@ -1,0 +1,168 @@
+{
+  "id": "q-l03-tq01",
+  "type": "sequence-order@1",
+  "_comment": "The module's one Teach Quill item: build the 4-step metallic-bonding and malleability chain, reject 2 decoys, and quiz Quill across 3 items.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "simulation": {
+    "src": "simulations/L03/LayerSlideScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Quill is puzzled by how a hard metal sheet flattens under a hammer without cracking. Put the four true steps in order to teach Quill metallic bonding and malleability, and set aside the two decoy cards."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how clearly can you explain why a metal flattens under a hammer instead of cracking?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain, how clearly can you explain why a metal flattens under a hammer instead of cracking?"
+  },
+  "items": [
+    {
+      "id": "m1",
+      "text": {
+        "en": "Metal atoms release their outer electrons easily, leaving fixed positive ions in a regular lattice."
+      }
+    },
+    {
+      "id": "m2",
+      "text": {
+        "en": "The delocalised electrons form a shared sea that attracts all the positive ions in every direction."
+      }
+    },
+    {
+      "id": "m3",
+      "text": {
+        "en": "A hammer blow pushes a layer of positive ions sideways past the layer beneath it."
+      }
+    },
+    {
+      "id": "m4",
+      "text": {
+        "en": "The non-directional electron sea flows with the shifted ions so the sheet flattens without cracking."
+      }
+    }
+  ],
+  "correctOrder": [
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+  ],
+  "decoys": [
+    {
+      "id": "dc1",
+      "text": {
+        "en": "Covalent shared pairs between neighbouring metal atoms stretch like rubber bands under the hammer."
+      }
+    },
+    {
+      "id": "dc2",
+      "text": {
+        "en": "The hammer melts the solid metal into a liquid that refreezes in a thinner shape."
+      }
+    }
+  ],
+  "cardBeat": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 1,
+    "m4": 2
+  },
+  "teach": {
+    "ask": {
+      "en": "Build a clean four-step explanation for Quill so Quill can answer three questions about metals."
+    },
+    "prompt": {
+      "en": "Order the four true steps from lattice structure to layer sliding, and leave out the two decoy cards."
+    },
+    "quiz": [
+      {
+        "id": "tq1",
+        "question": {
+          "en": "In a solid metal, where do the outer electrons sit?"
+        },
+        "needs": [
+          "m1",
+          "m2"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Metal atoms release their outer electrons into a shared delocalised sea surrounding all the fixed positive ions."
+        },
+        "wrong": {
+          "en": "Each outer electron stays held in a fixed covalent pair between two neighbouring metal atoms."
+        },
+        "missingNote": {
+          "en": "Quill missed that metal atoms release outer electrons to form a shared sea around fixed positive ions."
+        },
+        "orderNote": {
+          "en": "Show that metal atoms release outer electrons first before describing the shared sea they form."
+        }
+      },
+      {
+        "id": "tq2",
+        "question": {
+          "en": "What happens to the bonding when a hammer strikes a copper sheet?"
+        },
+        "needs": [
+          "m2",
+          "m3",
+          "m4"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "A layer of ions shifts sideways, and the non-directional electron sea flows with it so the sheet flattens without cracking."
+        },
+        "wrong": {
+          "en": "The bonds between neighbouring atoms snap when the top layer shifts, so the copper sheet shatters."
+        },
+        "missingNote": {
+          "en": "Quill missed the shared sea, the sliding ion layer, or how the sea keeps holding the shifted ions."
+        },
+        "orderNote": {
+          "en": "Explain the shared sea first, then the sideways layer shift, then how the sea holds the flattened sheet."
+        }
+      },
+      {
+        "id": "tq3",
+        "question": {
+          "en": "Why does a solid copper wire conduct electricity?"
+        },
+        "needs": [
+          "m1",
+          "m2"
+        ],
+        "right": {
+          "en": "The positive ions stay fixed in the lattice while the delocalised electrons in the shared sea are free to drift across the whole metal."
+        },
+        "wrong": {
+          "en": "Positive copper ions leave their fixed lattice positions and move along the wire to carry electric current."
+        },
+        "missingNote": {
+          "en": "Quill needs the fixed positive ions and the mobile electron sea to explain how a solid metal conducts."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "First, metal atoms release outer electrons easily, leaving fixed positive ions in a regular lattice. Those delocalised electrons form a shared sea attracting every ion in all directions. When a hammer pushes one ion layer sideways, the non-directional sea flows with the shifted ions so the sheet flattens without cracking."
+  },
+  "hints": [
+    {
+      "en": "Start with how the metal lattice and electron sea form before any hammer hits, then trace what slides and why the bond still holds."
+    }
+  ],
+  "tags": [
+    "metallic-bonding",
+    "malleability",
+    "teach-quill",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

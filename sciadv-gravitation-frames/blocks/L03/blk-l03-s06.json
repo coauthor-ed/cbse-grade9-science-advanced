@@ -1,0 +1,16 @@
+{
+  "id": "blk-l03-s06",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Reading a strobe strip backwards from two 1-second gaps (3 m and 5 m) to recover a = 2 m/s² and u = 2 m/s, separating 2nd-second distance (5 m) from 2-second total (8 m), and noting n must be a positive whole number.",
+  "markdownRef": "blocks/L03/blk-l03-s06.md",
+  "simulation": {
+    "src": "simulations/L03/NthSecondScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

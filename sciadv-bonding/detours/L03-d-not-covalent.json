@@ -1,0 +1,18 @@
+{
+  "id": "L03-d-not-covalent",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L03/blk-l03-d01.json"
+    },
+    {
+      "blockRef": "questions/L03/q-l03-r01.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

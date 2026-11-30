@@ -1,0 +1,90 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "A biological washing powder contains a stain-breaking enzyme (protease) that removes dried egg stains well in warm water around 40 °C. When the same powder is used in boiling water at 100 °C, the egg stain stays behind. Why does the enzyme stop working in boiling water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Boiling water kills the tiny living germs inside the washing powder so they cannot eat stains."
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Enzymes in washing powder are not living germs. They have no cells or DNA; they are non-living protein molecules that unfold in boiling water."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Boiling water uses up every enzyme molecule instantly on the very first tiny speck of egg stain."
+      },
+      "feedback": {
+        "en": "Enzymes are biological catalysts and are not used up by breaking stains. Boiling stops them because high heat unfolds their protein shape."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Heat unfolds the non-living enzyme protein, ruining the pocket shape that breaks stains."
+      },
+      "feedback": {
+        "en": "Correct. A detergent enzyme is a non-living folded protein molecule; boiling water unfolds it and destroys the pocket shape needed to break protein stains."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Boiling water blocks warm-water soap bubbles from touching any protein stain on cloth."
+      },
+      "feedback": {
+        "en": "Ordinary soap still touches cloth in hot water. The egg stain stays because boiling heat unfolds the enzyme protein itself so it can no longer break protein chains."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An enzyme is a non-living folded protein whose pocket shape breaks down in boiling heat."
+      },
+      "feedback": {
+        "en": "Correct. Because enzymes are non-living folded proteins, their cleaning action depends on keeping their folded pocket shape."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Washing-powder enzymes are living microbes that breathe and divide until boiling water kills them."
+      },
+      "feedback": {
+        "en": "Enzymes have no cells or DNA and cannot divide; they are single protein molecules made earlier by microbes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each enzyme molecule gets used up after breaking just one stain piece in hot water."
+      },
+      "feedback": {
+        "en": "Enzymes act as reusable catalysts rather than getting used up; boiling heat stops them by unfolding their shape."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Detergent enzymes such as protease are non-living folded protein molecules originally produced by microbes, not living germs. Each enzyme has a specific pocket shape that breaks down stain molecules; boiling water unfolds that protein shape, so the enzyme stops cleaning."
+  },
+  "hints": [
+    {
+      "en": "Think about what a detergent enzyme actually is: a living microbe with a cell, or a folded protein molecule whose shape depends on temperature."
+    }
+  ],
+  "tags": ["entry-check", "enzymes", "protease", "detergent"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

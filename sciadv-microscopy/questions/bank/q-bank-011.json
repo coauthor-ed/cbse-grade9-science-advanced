@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-011",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "How does a compound microscope differ from a simple microscope such as a dissecting microscope?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Eyepiece magnifies slide alone"
+      },
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "In a compound microscope, the objective lens magnifies the specimen first; the eyepiece magnifies the objective's real image, not the slide directly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Uses objective and eyepiece"
+      },
+      "feedback": {
+        "en": "Correct. A compound microscope uses at least two lens sets (objective and eyepiece), whereas a simple microscope uses a single lens."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Uses one lens for 3D viewing"
+      },
+      "feedback": {
+        "en": "That describes a simple dissecting microscope, which uses a single lens for 3D viewing of small objects."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Uses mirrors, not lenses"
+      },
+      "feedback": {
+        "en": "Both simple and compound light microscopes rely on glass lenses to magnify specimens; a mirror only directs light."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A simple microscope (such as a dissecting microscope used for 3D viewing of small objects) uses a single lens. A compound microscope uses at least two sets of lenses: an objective lens near the slide and an eyepiece (ocular lens) near the eye."
+  },
+  "hints": [
+    {
+      "en": "Count how many lens stages magnify the image in a simple microscope versus a compound microscope."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "compound-microscope",
+    "simple-microscope",
+    "misconception"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

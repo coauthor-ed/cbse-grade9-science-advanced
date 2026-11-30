@@ -1,0 +1,118 @@
+{
+  "id": "q-bank-063",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "A smooth $4\\text{ kg}$ block rests on a horizontal rail carriage floor with no friction. A light horizontal spring balance fixed to the front wall holds the block from sliding backward. This balance measures only a pull (tension) and goes slack if pushed toward the front wall. At first, the carriage speeds up forward at $3\\text{ m/s}^2$. Later, a $2\\text{ kg}$ block is fixed on top, and the carriage brakes evenly at $2\\text{ m/s}^2$. In the braking carriage's frame, what are the pseudo force on the combined block and the spring balance reading?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Backward $12\\text{ N}$ pseudo force on both blocks, with a $12\\text{ N}$ spring reading."
+      },
+      "feedback": {
+        "en": "Braking reverses the carriage's acceleration to backward, so the pseudo force switches to forward and no longer stretches the front spring."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Forward $12\\text{ N}$ pseudo force on both blocks, with a $12\\text{ N}$ spring reading."
+      },
+      "feedback": {
+        "en": "The pseudo force is indeed $12\\text{ N}$ forward, which pushes the block toward the front wall. A pull-only front spring goes slack and reads $0\\text{ N}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Forward $12\\text{ N}$ pseudo force on the pair, and a $0\\text{ N}$ spring reading."
+      },
+      "feedback": {
+        "en": "Correct. Braking accelerates the carriage backward at $2\\text{ m/s}^2$, giving a $12\\text{ N}$ forward pseudo force on the $6\\text{ kg}$ pair, so the pull-only front spring goes slack and reads $0\\text{ N}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Forward $8\\text{ N}$ pseudo force, and a $0\\text{ N}$ spring reading."
+      },
+      "feedback": {
+        "en": "The $2\\text{ kg}$ block is fixed on top of the $4\\text{ kg}$ block, so the combined mass is $6\\text{ kg}$ and the pseudo force is $6 \\times 2 = 12\\text{ N}$, not $8\\text{ N}$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Because the carriage brakes, its acceleration points backward, so the pseudo force also points backward and pulls the spring."
+      },
+      "feedback": {
+        "en": "A pseudo force always points opposite to the frame's acceleration, so backward frame acceleration creates a forward pseudo force."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Backward braking creates a $12\\text{ N}$ forward pseudo force on the $6\\text{ kg}$ pair. Pushing toward the front wall makes the pull-only spring go slack."
+      },
+      "feedback": {
+        "en": "Correct. Because the forward pseudo force pushes the combined mass toward the front wall, the spring loses tension and reads $0\\text{ N}$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the $4\\text{ kg}$ block is hooked to the spring, so the $2\\text{ kg}$ block on top adds no pseudo force."
+      },
+      "feedback": {
+        "en": "Every mass inside an accelerating frame gets a pseudo force, and both blocks are fixed together as one $6\\text{ kg}$ body."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Braking a forward-moving carriage gives a backward acceleration of $2\\text{ m/s}^2$. Inside the carriage's frame, the combined $6\\text{ kg}$ mass experiences a forward pseudo force of $6 \\times 2 = 12\\text{ N}$. That forward push moves the pair toward the front wall, so the pull-only front spring goes slack and reads $0\\text{ N}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First decide the direction of the carriage's acceleration while braking, then take the opposite direction for the pseudo force."
+    },
+    {
+      "en": "Check whether a forward push on the block stretches the front-wall spring or makes it go slack."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "non-inertial-frame",
+    "braking",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

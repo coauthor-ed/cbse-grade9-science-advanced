@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In $\\text{NO}_2$, nitrogen brings $5$ valence electrons and each oxygen brings $6$. Find the total number of valence electrons in one $\\text{NO}_2$ molecule."
+  },
+  "expectedValue": 17,
+  "tolerance": 0,
+  "unit": "electrons",
+  "wrongValues": [
+    {
+      "value": 11,
+      "tol": 0,
+      "feedback": {
+        "en": "You counted only one oxygen atom ($5 + 6 = 11$). $\\text{NO}_2$ has two oxygen atoms, so add $6$ twice."
+      }
+    },
+    {
+      "value": 23,
+      "tol": 0,
+      "feedback": {
+        "en": "That adds all atomic electrons ($7 + 8 + 8 = 23$). Count outer valence electrons only: $5 + 6 + 6 = 17$."
+      }
+    },
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "Do not round down to an even number. Add nitrogen's $5$ and both oxygens' $6$ directly: $5 + 6 + 6 = 17$."
+      }
+    },
+    {
+      "value": 18,
+      "tol": 0,
+      "feedback": {
+        "en": "Do not add an extra electron to make an even count. One $\\text{NO}_2$ molecule has $5 + 6 + 6 = 17$ valence electrons."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "One nitrogen atom brings $5$ valence electrons and two oxygen atoms bring $2 \\times 6 = 12$ valence electrons. Adding them gives $5 + 12 = 17$ valence electrons in one $\\text{NO}_2$ molecule."
+  },
+  "hints": [
+    {
+      "en": "Remember there are two oxygen atoms in $\\text{NO}_2$, so add $5 + 6 + 6$."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "odd-electron-molecule",
+    "valence-electrons"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s10",
+  "type": "content-block@1",
+  "_comment": "Closing bridge: one accelerating bus journey strobed from the road (5 marks at one spot) and from inside the bus (5 widening backward marks with nothing pushing the trolley). Opens the next lesson's puzzle without naming its term.",
+  "markdownRef": "blocks/L03/blk-l03-s10.md",
+  "simulation": {
+    "src": "simulations/L03/TwoStrobeFramesScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

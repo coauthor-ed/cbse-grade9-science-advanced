@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-048",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A research centre holds four instruments: a ₹30,000 basic light microscope, a phase-contrast microscope, a ₹35 lakh SEM, and a ₹60 lakh TEM. It must serve four jobs: live swimming protists, 3D microchip surface cracks, $25\\ \\text{nm}$ internal ribosomes, and 40 urgent hospital sputum smears within one hour. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The ₹60 lakh TEM should track the live swimming protists because its finer resolution shows more cell detail."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A TEM needs vacuum and ultra-thin dead slices, so live swimming protists must be viewed with the phase-contrast light microscope."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The ₹35 lakh SEM should image the $25\\ \\text{nm}$ internal ribosomes, while the TEM should map the 3D microchip surface cracks."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Those roles are swapped: TEM resolves $25\\ \\text{nm}$ internal ribosomes through ultra-thin slices, while SEM scans reflected electrons for 3D microchip surfaces."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The ₹30,000 basic light microscope fits the 40 urgent sputum smears because stained smears need minutes, not hours or days."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "No single instrument in this lab can complete all four jobs because living cells, 3D surfaces, and $25\\ \\text{nm}$ interiors clash."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statements 1 and 2 are false: TEM's vacuum kills live protists (phase-contrast light fits them), and TEM images $25\\ \\text{nm}$ internal ribosomes while SEM maps 3D microchip surfaces. Statements 3 and 4 are true: the ₹30,000 light microscope handles 40 stained smears in minutes at 200 times lower cost than the TEM, and no one instrument meets all four competing needs."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-048-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-048-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-048-step03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-048-step04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Match each of the four jobs against liveness, 2D internal vs 3D surface view, size compared with $0.2\\ \\mu\\text{m}$, and preparation time."
+    }
+  ],
+  "tags": [
+    "olympiad",
+    "choosing-instruments",
+    "phase-contrast",
+    "tem",
+    "sem",
+    "pathology"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

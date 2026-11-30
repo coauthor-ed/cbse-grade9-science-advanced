@@ -1,0 +1,209 @@
+{
+  "id": "q-bank-008",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "passageTitle": {
+    "en": "Measuring a School Verandah with Three Rods"
+  },
+  "passage": {
+    "en": "Students in a Lucknow school measure the same rectangular verandah using three different wooden rods (illustrative data). Each group records the verandah's length and breadth in its own rod's units.\n\n| Rod used | Verandah length (units) | Verandah breadth (units) |\n|---|---|---|\n| Rod 1 | 24 | 16 |\n| Rod 2 | 12 | 8 |\n| Rod 4 | 6 | 4 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-008-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "From the numerical readings in the table, which rod is the longest?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Rod 1, because 24 is the largest reading"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A larger reading means the rod is shorter and had to be laid down more times."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Rod 2, because 12 is halfway between 24 and 6"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Rod 2's readings lie between Rod 1 and Rod 4, so Rod 2 is intermediate in length."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Rod 4, because it gives the smallest readings (6 and 4)"
+            },
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "All three rods are equal in length"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Equal rods would give the exact same length and breadth readings for the same verandah."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "By the inverse rule, the longest unit fits the fewest times along the same verandah, so Rod 4 (readings 6 and 4) is the longest."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-008-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Does the actual physical size of the verandah change from row to row? Choose the best reason."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yes, it shrinks because the numbers drop from 24 to 6"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Only the numerical readings drop; a longer rod simply covers more verandah per unit."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Yes, the floor area changes whenever you switch rods"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The numerical area count changes with the unit, not the physical verandah floor itself."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No, the same verandah is measured each time while only the rod unit changes"
+            },
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No, because every rod gives the same area number"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The physical size stays fixed, but the numerical area count changes whenever the rod length changes."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "The verandah's physical magnitude stays constant; only the chosen unit and its numerical reading change across the rows."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-008-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Using Rod 2's recorded length and breadth, calculate the area of the verandah floor, in square units of Rod 2."
+        },
+        "expectedValue": 96,
+        "tolerance": 0,
+        "unit": "square units",
+        "wrongValues": [
+          {
+            "value": 384,
+            "tol": 0,
+            "feedback": {
+              "en": "384 is the area in square units of Rod 1 ($24 \\times 16$), not Rod 2 ($12 \\times 8$)."
+            }
+          },
+          {
+            "value": 40,
+            "tol": 0,
+            "feedback": {
+              "en": "40 is the perimeter $2(12 + 8)$ of the verandah in Rod 2 units, not its area."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Area of the rectangular verandah = length $\\times$ breadth $= 12 \\times 8 = 96$ square units of Rod 2."
+        }
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-008-i4",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "A fourth rod is 3 times as long as Rod 1. Predict the verandah's length reading using this fourth rod, in units."
+        },
+        "expectedValue": 8,
+        "tolerance": 0,
+        "unit": "units",
+        "wrongValues": [
+          {
+            "value": 72,
+            "tol": 0,
+            "feedback": {
+              "en": "You multiplied $24 \\times 3$. Because the new rod is 3 times longer, the reading becomes 3 times smaller."
+            }
+          },
+          {
+            "value": 4,
+            "tol": 0,
+            "feedback": {
+              "en": "4 comes from dividing Rod 2's reading ($12 \\div 3$), but the fourth rod is 3 times Rod 1 (24)."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "By $Q = n_1 u_1 = n_2 u_2$, a rod 3 times as long as Rod 1 divides Rod 1's length reading by 3: $24 \\div 3 = 8$ units."
+        }
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Remember that a longer rod gives smaller readings along the same verandah, and area equals length times breadth."
+    }
+  ],
+  "explanation": {
+    "en": "Across the table, the verandah stays constant while longer rods yield smaller counts. Area in Rod 2 units is $12 \\times 8 = 96$, and tripling Rod 1 divides its length reading 24 by 3 to give 8."
+  },
+  "estimatedTimeSec": 300,
+  "tags": [
+    "measurement",
+    "unit",
+    "inversely-proportional",
+    "magnitude"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

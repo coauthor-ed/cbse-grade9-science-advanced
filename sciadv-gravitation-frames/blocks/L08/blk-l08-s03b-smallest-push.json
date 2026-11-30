@@ -1,0 +1,44 @@
+{
+  "id": "blk-l08-s03b-smallest-push",
+  "type": "content-block@1",
+  "_comment": "Break-it lab on DoorPushScene (setupMode: breakit_lab, worlds: near_hinge, angled_edge): open a 10 N m heavy door with force <= 15 N by maximizing distance from the hinge and pushing at 90°.",
+  "markdownRef": "blocks/L08/blk-l08-s03b-smallest-push.md",
+  "simulation": {
+    "src": "simulations/L08/DoorPushScene.js",
+    "position": "right",
+    "setupMode": "breakit_lab",
+    "world": "near_hinge",
+    "worlds": [
+      "near_hinge",
+      "angled_edge"
+    ],
+    "config": {
+      "setupMode": "breakit_lab"
+    },
+    "breakIt": [
+      {
+        "id": "smallest-push",
+        "goal": {
+          "en": "Make the door turn open with the smallest push (force ≤ 15 N)"
+        },
+        "world": "near_hinge",
+        "when": {
+          "force": {
+            "max": 15
+          },
+          "torque": {
+            "min": 10
+          }
+        },
+        "done": {
+          "en": "Pushing at the far edge at 90° maximizes d and sin θ, so a small push is enough."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

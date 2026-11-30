@@ -1,0 +1,220 @@
+{
+  "id": "q-bank-034",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A laboratory wants to produce human insulin using *E. coli*. Explain in three points how modern recombinant DNA technology builds the engineered bacteria and supplies usable insulin, and why traditional biotechnology could not achieve this."
+  },
+  "rubric": [
+    {
+      "id": "p-build-plasmid",
+      "kind": "mechanism",
+      "label": {
+        "en": "Uses the same restriction enzyme to cut the human insulin gene and open an internal bacterial plasmid (separate from the main chromosome), then seals them with DNA ligase into a recombinant plasmid"
+      },
+      "level1": {
+        "en": "Start by naming the molecular tools that cut the human insulin gene and bacterial plasmid and join them into recombinant DNA."
+      },
+      "clue": {
+        "en": "A restriction enzyme cuts both the human insulin gene and a small circular plasmid from inside a bacterium to leave matching sticky ends, and DNA ligase seals them into a recombinant plasmid."
+      },
+      "level2Template": {
+        "en": "Scientists build a recombinant plasmid by ___."
+      },
+      "accepted": [
+        "cutting the human insulin gene and an internal bacterial plasmid with the same restriction enzyme and sealing them with DNA ligase",
+        "using a restriction enzyme to cut the insulin gene and a circular plasmid from inside a bacterium, then joining their sticky ends with DNA ligase",
+        "cutting both the human insulin gene and a bacterial plasmid loop with one restriction enzyme and gluing them together with DNA ligase",
+        "isolating the human insulin gene and opening a circular plasmid inside the bacterium with a restriction enzyme, then sealing them with DNA ligase"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-outside-plasmid",
+          "tag": "plasmid-is-outside-cell",
+          "anchors": [
+            "Plasmids are extracellular DNA floating outside the bacterial cell in the broth.",
+            "Scientists scoop free plasmids floating outside the bacteria in the liquid.",
+            "The plasmid stays outside the cell wall in the culture medium."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does a bacterial plasmid float outside the cell in the broth, or is it a small extra circular DNA loop inside the bacterial cell separate from the main chromosome?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Be sure to name both enzymes — the restriction enzyme that cuts matching sticky ends and DNA ligase that seals the insulin gene into the bacterial plasmid."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-transform-purify",
+      "kind": "definition",
+      "label": {
+        "en": "Explains transformation into *E. coli*, rapid multiplication copying the plasmid in a large tank, and collecting and purifying the human insulin from the culture"
+      },
+      "level1": {
+        "en": "Next, explain how the recombinant plasmid enters *E. coli* and how usable human insulin is obtained from the growing culture."
+      },
+      "clue": {
+        "en": "Through transformation, the recombinant plasmid is placed into *E. coli*, the transformed bacteria multiply rapidly in a large tank while copying the gene, and the human insulin is collected from the culture and purified."
+      },
+      "level2Template": {
+        "en": "After building the plasmid, scientists perform transformation so that ___."
+      },
+      "accepted": [
+        "the recombinant plasmid enters E. coli, the bacteria multiply in a large tank, and human insulin is collected from the culture and purified",
+        "E. coli takes in the recombinant plasmid, copies it as cells divide rapidly, and the human insulin is collected and purified for patients",
+        "transformed E. coli cells grow rapidly in a large tank following the insulin gene, and the insulin is collected from the culture and purified",
+        "the sealed plasmid is inserted into E. coli, daughter cells multiply and make human insulin, and the insulin is collected and purified"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Include both transformation into *E. coli* (so dividing cells copy the gene) and the final step of collecting and purifying human insulin from the culture."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-why-not-traditional",
+      "kind": "cause",
+      "label": {
+        "en": "Explains that traditional biotechnology uses only natural microbial activity without deliberate gene transfer, and natural *E. coli* lacks the human insulin gene"
+      },
+      "level1": {
+        "en": "Finish by explaining why traditional biotechnology methods could never get *E. coli* to make human insulin."
+      },
+      "clue": {
+        "en": "Traditional biotechnology relies only on natural microbial processes without moving genes across species, and natural *E. coli* does not carry the human insulin gene."
+      },
+      "level2Template": {
+        "en": "Traditional biotechnology could not achieve this because ___."
+      },
+      "accepted": [
+        "it relies only on natural microbial activity without gene transfer, and natural E. coli lacks the human insulin gene",
+        "it does not transfer genes between organisms, so bacteria never receive the human gene needed to make insulin",
+        "traditional methods only steer natural microbes with no deliberate gene transfer, and bacteria do not naturally carry the human insulin gene",
+        "it cannot cut and insert a human gene into bacteria, so unmodified E. coli cannot synthesize human insulin"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Connect the limit of traditional biotechnology directly to genes: why can unmodified natural *E. coli* not produce human insulin on its own?"
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Modern goal"
+      },
+      "text": {
+        "en": "Modern recombinant DNA technology instructs *E. coli* to synthesize human insulin safely at large scale."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Cut and seal the plasmid"
+      },
+      "text": {
+        "en": "Scientists build a recombinant plasmid by ___."
+      },
+      "rubricId": "p-build-plasmid"
+    },
+    {
+      "eyebrow": {
+        "en": "Transform, grow, and purify"
+      },
+      "text": {
+        "en": "After building the plasmid, scientists perform transformation so that ___."
+      },
+      "rubricId": "p-transform-purify"
+    },
+    {
+      "eyebrow": {
+        "en": "Why traditional biotech cannot"
+      },
+      "text": {
+        "en": "Traditional biotechnology could not achieve this because ___."
+      },
+      "rubricId": "p-why-not-traditional"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-extracellular-plasmid",
+      "label": {
+        "en": "Does not describe a plasmid as extracellular DNA outside the cell"
+      },
+      "mustNot": true,
+      "point": "p-build-plasmid",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|rather\\s+than|instead\\s+of)\\s*(?:\\w+\\s+){0,3})\\b(?:extracellular\\s+(?:dna|plasmids?)|plasmids?\\s+(?:float|sit|live|stay)s?\\s+outside)\\b",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Check where a plasmid sits: it is a small extra circular loop of DNA inside the bacterial cell, separate from the main chromosome — not extracellular DNA outside the cell."
+        }
+      }
+    },
+    {
+      "id": "no-secreted-insulin",
+      "label": {
+        "en": "Does not claim *E. coli* secretes or releases insulin directly into the culture medium"
+      },
+      "mustNot": true,
+      "point": "p-transform-purify",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|don't|doesn't)\\s*(?:\\w+\\s+){0,3})\\b(?:secretes?|secretion|releases?|releasing)\\s+(?:human\\s+)?insulin\\s+(?:protein\\s+)?into\\s+(?:the\\s+)?(?:culture\\s+)?(?:medium|broth)\\b",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Describe the harvest step accurately: engineered *E. coli* makes human insulin, and the insulin is then collected from the culture and purified."
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Modern recombinant DNA technology uses the same restriction enzyme to cut the human insulin gene and open an internal bacterial plasmid (separate from the main chromosome), then seals them with DNA ligase. Through transformation, the recombinant plasmid enters *E. coli*, which multiplies rapidly in a large tank; the human insulin is collected from the culture and purified. Traditional biotechnology could not do this because it relies only on natural microbes without deliberate gene transfer, and natural *E. coli* lacks the human insulin gene."
+  },
+  "hints": [
+    {
+      "en": "List what you need: the human gene, something to carry it, and a fast-growing host. Why could natural methods not move a human gene?"
+    }
+  ],
+  "tags": [
+    "recombinant-dna",
+    "insulin",
+    "plasmid",
+    "transformation",
+    "e-coli"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

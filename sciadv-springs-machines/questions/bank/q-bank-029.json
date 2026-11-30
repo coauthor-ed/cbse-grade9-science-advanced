@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-029",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A steel workshop spring stretches $0.15\\text{ m}$ under a steady $24\\text{ N}$ pull within its elastic limit. Find its spring constant in $\\text{N/m}$."
+  },
+  "expectedValue": 160,
+  "tolerance": 0.1,
+  "unit": "N/m",
+  "wrongValues": [
+    {
+      "value": 3.6,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You multiplied $24 \\times 0.15$ instead of dividing force by extension: $k = F/x$."
+      }
+    },
+    {
+      "value": 0.00625,
+      "tol": 0.0005,
+      "feedback": {
+        "en": "You divided extension by force ($0.15 / 24$) instead of $F/x$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "By Hooke's law, $k = \\frac{F}{x} = \\frac{24}{0.15} = 160\\text{ N/m}$."
+  },
+  "hints": [
+    {
+      "en": "Rearrange $F = kx$ to solve for the spring constant $k$."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "spring-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

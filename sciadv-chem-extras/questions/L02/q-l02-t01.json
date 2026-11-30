@@ -1,0 +1,110 @@
+{
+  "id": "q-l02-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier adsorption-vs-absorption check with confidence, adsorption-is-absorption probe on opt a, and bulk-soaking whatIf on opt c.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "During a column run, leaf pigments cling to the silica gel packing as the solvent flows past. How does this adsorption differ from absorption?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Adsorption and absorption mean the same process: both describe a liquid soaking through a solid."
+      },
+      "isCorrect": false,
+      "misconception": "adsorption-is-absorption",
+      "probe": {
+        "en": "Think of chalk dust sticking to the outside of a slate versus water soaking into a sponge. Do both stay on the surface?"
+      },
+      "feedback": {
+        "en": "They are different processes: adsorption holds particles on a surface, whereas absorption takes a substance throughout the inside of a material."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In adsorption, pigment particles stick to the silica surface, without soaking right inside."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Adsorption is a surface effect — pigments cling to the outside of the silica particles and are washed off again by the eluent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "In adsorption, pigment particles soak deep inside the silica beads the way water fills a sponge."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose the pigments soaked deep inside the silica beads like water in a sponge. Then clean solvent flowing past the outside could not easily wash each band smoothly down the column."
+        }
+      },
+      "feedback": {
+        "en": "Soaking throughout the inside is absorption, not adsorption; in column chromatography the pigments cling only to the surface of the solid."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "In adsorption, the pigment reacts with silica gel to form a new solid compound."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adsorption is a physical surface grip that lets the solvent carry the pigment onward unchanged, not a chemical reaction."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Adsorption and absorption are two spellings of the exact same soaking process."
+      },
+      "feedback": {
+        "en": "The two words describe different actions: ad- refers to sticking onto a surface, while ab- refers to soaking right inside the material."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pigments must soak all the way to the core of every silica bead before the eluent can carry them downward."
+      },
+      "feedback": {
+        "en": "If pigments soaked into the core, the moving solvent could not easily pick them up and carry them into separate bands."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Adsorption holds particles on the outer surface, while absorption means soaking right inside."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Adsorption is a surface process: pigment particles cling to the outside of the silica gel or alumina particles and can be washed onward by the eluent. Absorption is soaking right inside the whole material (its bulk), like water entering a sponge."
+  },
+  "hints": [
+    {
+      "en": "Compare chalk dust sitting on a slate with water soaking right through a sponge. Which one stays on the surface?"
+    }
+  ],
+  "tags": [
+    "adsorption",
+    "absorption",
+    "column-chromatography",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

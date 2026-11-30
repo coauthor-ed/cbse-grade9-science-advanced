@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-d01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-d01.md",
+  "simulation": {
+    "src": "simulations/L02/TwoLensChainScene.js",
+    "position": "below",
+    "world": "screen-in"
+  },
+  "_comment": "Refutation detour block for eyepiece-magnifies-specimen: non-setup mount showing eyepiece above the frosted screen; 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

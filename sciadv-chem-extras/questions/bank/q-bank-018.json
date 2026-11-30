@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "Modern column chromatography relies on which two processes, and where does adsorption hold particles on alumina, unlike absorption?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Adsorption, partition; inside"
+      },
+      "isCorrect": false,
+      "misconception": "adsorption-is-absorption",
+      "feedback": {
+        "en": "Adsorption and partition are the two column processes, but soaking inside describes absorption, not surface adsorption."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Absorption, boiling; surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Column chromatography does not rely on boiling, and selective removal occurs by adsorption or partition."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Condensing, boiling; throughout"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Repeated boiling and condensing belong to fractional distillation, whereas column chromatography works by adsorption or partition."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Adsorption, partition; surface"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Modern column chromatography separates mixtures by adsorption or partition, and adsorption holds particles on the outer surface of alumina."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Column separation uses adsorption or partition; adsorption clings to the surface, not inside."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Column separation uses adsorption or partition, and both terms mean liquid soaking right through the inside of alumina."
+      },
+      "feedback": {
+        "en": "Adsorption and absorption are different: adsorption occurs only at the solid surface, whereas absorption means soaking right through the inside."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Column chromatography relies on boiling and condensing vapours on the alumina surface like a fractionating column."
+      },
+      "feedback": {
+        "en": "Boiling and condensing happen in distillation; column chromatography separates components in a flowing liquid solvent by adsorption or partition."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Modern column chromatography removes components selectively by adsorption or partition. On an adsorbent such as alumina, adsorption holds particles at the solid surface, unlike absorption where liquid soaks through the inside."
+  },
+  "hints": [
+    {
+      "en": "Recall the two selective-removal processes named for modern column chromatography and contrast surface clinging with soaking inside."
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "adsorption",
+    "partition",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "q01-whatif-mine-depth",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "simulation": {
+    "src": "simulations/L07/DepthGravityScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "mine_centre",
+    "config": {
+      "role": "setup",
+      "setupMode": "mine_centre"
+    }
+  },
+  "stem": {
+    "en": "What if you lowered a 10 kg rock down a deep shaft all the way to Earth's centre (d = R = 6400 km)? What happens to its mass and its weight?"
+  },
+  "confidence": true,
+  "recall": "commit",
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both its mass and its weight drop to zero at Earth's centre."
+      },
+      "isCorrect": false,
+      "misconception": "mass-and-weight-same",
+      "probe": {
+        "en": "Does lowering a rock to Earth's centre remove the matter inside it, or only change Earth's gravitational pull on it?"
+      },
+      "feedback": {
+        "en": "Mass is the amount of matter in the rock, so it stays 10 kg anywhere; only weight (m × g) becomes 0 N."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its mass stays 10 kg, and its weight drops to 0 N because g = 0."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — mass stays 10 kg everywhere, while weight W = m × g drops to 0 N because g = 0 m/s² at Earth's centre."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its mass stays 10 kg, and its weight grows huge right at the centre."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Look at Earth's centre: the surrounding layers act equally from every direction and cancel out, leaving g = 0 m/s² and weight 0 N."
+        },
+        "world": "centre"
+      },
+      "feedback": {
+        "en": "At Earth's centre, surrounding layers cancel equally in every direction, so g = 0 m/s² and weight is 0 N, not huge."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Its mass drops to 0 kg, while its weight stays 98 N downward."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Weight depends on g, which is 0 m/s² at the centre, while mass (matter in the rock) never becomes zero."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Mass and weight are two names for the same quantity, so if one drops to zero the other does too."
+      },
+      "feedback": {
+        "en": "Mass counts the matter in the rock and never changes with location; weight is the gravitational pull on that matter, and only weight goes to zero."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At the centre, every bit of Earth's mass lies around and below you, all pulling down, so the pull piles up to a maximum."
+      },
+      "feedback": {
+        "en": "Layers above pull up and layers below pull down; at the centre these pulls cancel equally in every direction, leaving no pull at all."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The matter in the rock travels down with it unchanged, while the pulls of Earth's surrounding layers cancel at the centre, so its weight vanishes there."
+      },
+      "feedback": {
+        "en": "Yes — mass stays 10 kg anywhere, and with the surrounding layers cancelling equally in every direction the pull (g) is zero at the centre, so weight is 0 N."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Mass is the amount of matter in the rock, so it stays 10 kg wherever the rock goes. Weight is W = m × g. At Earth's centre (d = R = 6400 km), Earth's surrounding layers cancel equally in every direction, making g = 0 m/s², so the rock's weight drops to 10 kg × 0 m/s² = 0 N."
+  },
+  "hints": [],
+  "tags": [
+    "mass-and-weight",
+    "depth-gravity",
+    "shell-theorem",
+    "what-if"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

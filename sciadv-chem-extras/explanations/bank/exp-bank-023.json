@@ -1,0 +1,12 @@
+{
+  "id": "exp-bank-023",
+  "type": "content-block@1",
+  "_comment": "Step-by-step worked explanation for q-bank-023 choosing a multi-stage separation plan for J/K/L miscible liquids plus 3 mL dyes.",
+  "markdownRef": "explanations/bank/exp-bank-023.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "blk-l01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s01.md",
+  "simulation": {
+    "src": "simulations/L01/EyeLimitScene.js",
+    "position": "below",
+    "world": "near25",
+    "worlds": [
+      "near25",
+      "closer12",
+      "farther50"
+    ],
+    "whatIf": {
+      "id": "eye-limit-whatif",
+      "ask": {
+        "en": "Starting from 25 cm with two 0.1 mm dots, pick a distance change and predict how the eye angle, smallest splittable gap, and dot view change."
+      },
+      "pick": "learner",
+      "params": {
+        "dist": 25,
+        "gap": 0.1
+      },
+      "levers": [
+        {
+          "id": "closer",
+          "label": {
+            "en": "Hold the page closer, at 12.5 cm"
+          },
+          "world": "closer12",
+          "set": {
+            "dist": 12.5,
+            "gap": 0.1
+          },
+          "why": {
+            "en": "Halving the distance doubles the angle at the eye to 2.75' and halves the smallest splittable gap to 0.05 mm, so the 0.1 mm pair stays split (though the unaided eye blurs inside 25 cm)."
+          }
+        },
+        {
+          "id": "farther",
+          "label": {
+            "en": "Hold the page farther, at 50 cm"
+          },
+          "world": "farther50",
+          "set": {
+            "dist": 50,
+            "gap": 0.1
+          },
+          "why": {
+            "en": "Doubling the distance halves the angle at the eye to 0.69' and doubles the smallest splittable gap to 0.20 mm, so the same 0.1 mm pair fuses into one blob."
+          },
+          "misconceptions": [
+            {
+              "output": "state",
+              "misconception": "eye-limit-fixed-length"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "angleArcMin",
+          "label": {
+            "en": "Angle at the eye"
+          },
+          "kind": "number",
+          "unit": "'"
+        },
+        {
+          "id": "minGapMm",
+          "label": {
+            "en": "Smallest splittable gap"
+          },
+          "kind": "number",
+          "unit": "mm"
+        },
+        {
+          "id": "state",
+          "label": {
+            "en": "How the 0.1 mm pair looks"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "split",
+              "label": {
+                "en": "Split (two dots)"
+              }
+            },
+            {
+              "id": "fused",
+              "label": {
+                "en": "Fused (one blob)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_comment": "Eye limit as smallest visual angle (~1.4' at 25 cm) plus near point in 3 compact beats; carries world lever and spine simulation.whatIf grid (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

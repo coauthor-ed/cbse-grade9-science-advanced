@@ -1,0 +1,113 @@
+{
+  "id": "q01-disp-vs-dist",
+  "type": "mcq-single@2",
+  "topicId": "vectors-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "simulation": {
+    "src": "simulations/L02/WalkLegsScene.js",
+    "role": "setup",
+    "setupMode": "q01_paths"
+  },
+  "stem": {
+    "en": "Can the size of an object's displacement ever be longer than the distance it travelled?"
+  },
+  "confidence": true,
+  "recall": "commit",
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes, whenever a walker follows a long curved path between two spots."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Compare a curved road between two towns with the straight line joining them. Which one is shorter?"
+      },
+      "feedback": {
+        "en": "A curve adds extra length to the path, so distance grows longer than the straight displacement — never shorter."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Yes, whenever a walker goes east first and then turns north."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Test 3 m east followed by 4 m north on the grid: the path walked is 7 m, while the straight displacement across the corner is only 5 m."
+        },
+        "world": "right_angle"
+      },
+      "feedback": {
+        "en": "Turning a corner makes the path longer (7 m) than the straight shortcut across (5 m)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No, displacement can only be equal to or shorter than distance."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — displacement equals distance on a straight one-way path, and is shorter whenever the path bends or turns back."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No, displacement is always strictly shorter than distance."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Almost — what happens if you walk straight east without turning? Then distance and displacement are equal."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Walking along a curve makes the straight-line arrow longer than the path."
+      },
+      "feedback": {
+        "en": "A curved path takes more steps than the straight line, so distance is longer than displacement."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A straight line is the shortest join between any start and finish."
+      },
+      "feedback": {
+        "en": "Yes — because no path between two points can be shorter than the straight line joining them, displacement can never exceed distance."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Displacement drops one leg whenever you make a corner turn."
+      },
+      "feedback": {
+        "en": "Displacement combines both legs straight from start to finish (for 3 m and 4 m it is 5 m, not 3 m or 4 m)."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Displacement is the straight-line shift from start to finish, and a straight line is the shortest possible path between any two points. Therefore displacement equals distance along a straight one-way walk, and is shorter than distance whenever the path bends, curves, or turns back — it can never be longer."
+  },
+  "hints": [],
+  "tags": [
+    "distance",
+    "displacement",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

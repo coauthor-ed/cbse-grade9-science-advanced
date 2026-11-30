@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: Activity 3.2 — ring whirled on a 1 m thread seen from above. Steady circle needs tangential velocity and inward thread pull (T proportional to v^2); below 2.0 rev/s the thread goes slack and the ring drifts inward. No world lever on s01 so s02/s03 stay unspoiled.",
+  "markdownRef": "blocks/L05/blk-l05-s01.md",
+  "simulation": {
+    "src": "simulations/L05/WhirlRingScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

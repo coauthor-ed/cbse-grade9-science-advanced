@@ -1,0 +1,93 @@
+{
+  "id": "q-l02-s02b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A company wants a large batch of human insulin quickly. Human cells already make human insulin correctly, yet the company fills its tank with bacteria. Which is the real reason?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bacteria are much smaller than human cells, so far more cells pack into one tank."
+      },
+      "feedback": {
+        "en": "Tiny size helps millions fit in a small space, but packing alone cannot fill a tank quickly without fast doubling on plain feed."
+      },
+      "probe": {
+        "en": "Fitting many cells into a tank helps only after you grow them. How fast could you fill the tank if those tiny cells still took a full day to divide?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Human cells cannot stay alive or divide at all once removed from a human body."
+      },
+      "feedback": {
+        "en": "Human cells can be grown in laboratory culture, but they divide slowly, need costly complex feed, and are fragile compared with bacteria."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose human cells died the moment they left a body. In fact, laboratories do grow human cells in special culture, yet they divide far too slowly and cost too much for huge insulin tanks."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bacteria naturally build a stronger insulin molecule than human cells can make."
+      },
+      "feedback": {
+        "en": "Bacteria do not naturally make human insulin at all, and once given the human instruction they build the same insulin molecule, not a stronger one."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bacteria double every 20 minutes on cheap plain feed, unlike slow human cells."
+      },
+      "feedback": {
+        "en": "Correct. Fast 20-minute doubling on plain sugar and simple nitrogen lets bacteria fill a factory tank far faster and more cheaply than human cells."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Factory output depends on rapid doubling and cheap feed, not just small cell size."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only bacterial cells can survive inside a metal vessel because human cells die in labs."
+      },
+      "feedback": {
+        "en": "Human cells can survive in laboratory culture, so survival alone is not what rules them out; slow division and costly feed do."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bacteria naturally carry a stronger insulin recipe than human cells already possess."
+      },
+      "feedback": {
+        "en": "Bacteria must be given the human insulin instruction first, and the insulin produced is the same molecule."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A tank needs huge numbers of working cells fast on cheap nutrients. Bacteria double every 20 minutes on plain sugar and a simple nitrogen source, whereas human cells divide slowly on costly feed. Human cells can be grown in culture, and the insulin molecule itself is the same."
+  },
+  "hints": [
+    {
+      "en": "Ask what a factory owner needs most to fill a tank quickly and affordably: doubling speed and simple feed, not smallness alone and not a different molecule."
+    }
+  ],
+  "tags": ["microbes", "chassis-choice", "doubling-time"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

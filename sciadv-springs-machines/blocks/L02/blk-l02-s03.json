@@ -1,0 +1,8 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "poeRole": "explain",
+  "simulation": { "src": "simulations/L02/PulleyBalanceScene.js", "position": "right" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

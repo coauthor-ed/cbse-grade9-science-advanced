@@ -1,0 +1,97 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L02): tests BF3 incomplete octet (6 around B) and row-3-only expanded octet (12 around S in SF6; row-2 atoms stop at 8).",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Boron sits in row 2 with 3 outer electrons and forms BF3, while sulfur sits in row 3 with 6 outer electrons and forms SF6. What do these two molecules show about the octet rule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every stable covalent molecule must reach 8 outer electrons, so BF3 and SF6 both end with 8."
+      },
+      "misconception": "octet-is-hard-ceiling",
+      "feedback": {
+        "en": "The octet rule is a guide, not a strict rule for every molecule. BF3 stays stable with 6 electrons around boron, and SF6 holds 12 around sulfur."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Any atom with over 4 outer electrons, including row-2 nitrogen or oxygen, can hold 12 like SF6."
+      },
+      "misconception": "expanded-octet-any-atom",
+      "feedback": {
+        "en": "Bringing more than 4 outer electrons is not enough on its own. Row-2 atoms like nitrogen and oxygen stop at 8; only row-3 and lower atoms like sulfur can exceed 8."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "BF3 stays stable at 6 around boron, while only row-3 and lower atoms like sulfur in SF6 hold 12."
+      },
+      "feedback": {
+        "en": "Correct. Boron forms three single bonds and stops at 6 electrons in BF3, while row-3 sulfur forms six single bonds to hold 12 electrons in SF6. Row-2 atoms stop at 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Boron in BF3 expands to 12 electrons, while row-3 sulfur in SF6 stops at an incomplete shell of 6."
+      },
+      "feedback": {
+        "en": "The two cases are the other way around: boron in BF3 stops at 6 electrons (incomplete octet), whereas row-3 sulfur in SF6 expands to 12 electrons."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every bonded atom must always reach 8 outer electrons, regardless of its periodic-table row."
+      },
+      "feedback": {
+        "en": "BF3 (6 around B) and SF6 (12 around S) show that real covalent molecules can sit below or above 8."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The octet is a guide: BF3 stops at 6 around B, and only row-3+ atoms like S can exceed 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Row-2 atoms with over 4 outer electrons expand to 12 just as easily as row-3 sulfur."
+      },
+      "feedback": {
+        "en": "Row-2 atoms such as N and O never hold more than 8 electrons; an expanded octet requires row 3 or lower."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The octet rule is a useful guide rather than a strict law. In BF3, boron uses all 3 of its outer electrons in three single bonds and remains stable at 6 electrons. Only atoms from row 3 or lower with more than 4 outer electrons, such as sulfur in SF6 (12 electrons), can exceed 8; row-2 atoms like nitrogen and oxygen stop at 8."
+  },
+  "hints": [
+    {
+      "en": "Count the shared pairs around boron in BF3 and around sulfur in SF6, and check which periodic-table row allows more than 8 electrons."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "incomplete-octet",
+    "expanded-octet"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

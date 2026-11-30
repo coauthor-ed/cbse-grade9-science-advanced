@@ -1,0 +1,8 @@
+{
+  "id": "blk-l03-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L03/FastestRouteScene.js",
+  "objective": { "en": "Choose a route and a surface on each of the three hills so every cart reaches its fastest possible speed at the bottom." },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l03-s02: recalls prediction, shows fixed pairs cracking, introduces 24 cations (+, 1 e/atom model) + 24 delocalised sea electrons, contrasts covalent vs ionic vs metallic bonds, attaches free-sea and trapped-on-atom worlds, and closes with a 4-option ask after Beat 2.",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/ElectronSeaScene.js",
+    "position": "right",
+    "world": "free-sea",
+    "worlds": [
+      "free-sea",
+      "trapped-on-atom"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "In a solid copper lattice, which single positive ion owns a delocalised electron in the sea?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No single ion owns it — all positive ions share the electron sea."
+          },
+          "reply": {
+            "en": "Right. Delocalised electrons move freely around all the positive ions and belong to the whole piece of copper."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Only the original copper atom that first released that electron."
+          },
+          "reply": {
+            "en": "Once released into the sea, the electron is delocalised and no longer belongs to the atom it left."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The two nearest neighbouring copper ions sitting beside that dot."
+          },
+          "reply": {
+            "en": "Holding an electron between two specific neighbours describes a covalent pair, not a metallic electron sea."
+          },
+          "tag": "metal-bond-is-covalent-pairs"
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Only the positive copper ions sitting along the outer metal edge."
+          },
+          "reply": {
+            "en": "The electron sea spreads throughout the entire solid lattice, not only along the outer surface."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blk-l04-d02-inside",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 2: steps inside the braking bus frame (bus_brake world) so the learner sees why the forward pseudo force belongs only to the accelerating bus frame.",
+  "markdownRef": "blocks/L04/blk-l04-d02-inside.md",
+  "simulation": {
+    "src": "simulations/L04/FrameSwitchScene.js",
+    "position": "right",
+    "world": "bus_brake"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

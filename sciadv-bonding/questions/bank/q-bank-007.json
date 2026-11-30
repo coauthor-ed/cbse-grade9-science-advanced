@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-007",
+  "type": "statement-judgment@1",
+  "_comment": "L01 bank: SJ pattern FTFT on Lewis symbols and shared/non-bonding pairs in CH4 (C 2,4) and Cl2 (Cl 2,8,7).",
+  "difficulty": "medium",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Carbon has configuration 2, 4 and chlorine has 2, 8, 7. Judge each statement about $\\text{CH}_4$ and $\\text{Cl}_2$."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The Lewis symbol of a neutral carbon atom draws all 6 electrons around C."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A Lewis symbol draws only outer electrons. Carbon (2, 4) displays 4 dots, leaving its 2 inner electrons out."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "In $\\text{CH}_4$, carbon forms four single bonds with hydrogen and keeps zero non-bonding electrons."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "In $\\text{Cl}_2$, the shared pair between the two chlorine atoms counts toward only one chlorine."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The shared pair between the two chlorine atoms counts toward both atoms, so each chlorine reaches 8 electrons."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "In $\\text{Cl}_2$, each chlorine atom keeps three lone pairs (6 non-bonding electrons) outside the single bond."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "A Lewis symbol omits inner shells, so carbon (2, 4) shows 4 dots and uses all 4 in four C–H bonds in $\\text{CH}_4$ with 0 non-bonding electrons left. In $\\text{Cl}_2$, the shared pair counts toward both chlorines, and each chlorine keeps $7 - 1 = 6$ non-bonding electrons (three lone pairs)."
+  },
+  "hints": [
+    {
+      "en": "Check outer electrons only for Lewis symbols, and remember a shared pair counts toward both bonded atoms."
+    }
+  ],
+  "tags": [
+    "lewis-symbol",
+    "bonding-pair",
+    "lone-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

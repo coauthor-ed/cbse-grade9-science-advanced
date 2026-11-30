@@ -1,0 +1,128 @@
+{
+  "id": "q-bank-001",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "remember",
+  "template": {
+    "en": "Microscope combines micro (small) with skopion ({a}). At a {b} near point, the unaided eye separates dots {c} apart."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "viewing"
+      ],
+      "options": [
+        {
+          "value": "heating",
+          "label": {
+            "en": "heating"
+          }
+        },
+        {
+          "value": "viewing",
+          "label": {
+            "en": "viewing"
+          }
+        },
+        {
+          "value": "weighing",
+          "label": {
+            "en": "weighing"
+          }
+        },
+        {
+          "value": "cutting",
+          "label": {
+            "en": "cutting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "25 cm"
+      ],
+      "options": [
+        {
+          "value": "5 cm",
+          "label": {
+            "en": "$5\\text{ cm}$"
+          }
+        },
+        {
+          "value": "25 cm",
+          "label": {
+            "en": "$25\\text{ cm}$"
+          }
+        },
+        {
+          "value": "50 cm",
+          "label": {
+            "en": "$50\\text{ cm}$"
+          }
+        },
+        {
+          "value": "100 cm",
+          "label": {
+            "en": "$100\\text{ cm}$"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "0.1 mm"
+      ],
+      "options": [
+        {
+          "value": "0.01 mm",
+          "label": {
+            "en": "$0.01\\text{ mm}$"
+          }
+        },
+        {
+          "value": "0.1 mm",
+          "label": {
+            "en": "$0.1\\text{ mm}$"
+          }
+        },
+        {
+          "value": "1.0 mm",
+          "label": {
+            "en": "$1.0\\text{ mm}$"
+          }
+        },
+        {
+          "value": "10 mm",
+          "label": {
+            "en": "$10\\text{ mm}$"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Microscope comes from micro (small) and skopion (means of viewing). At the eye's near point of $25\\text{ cm}$, the unaided human eye can separate two points about $0.1\\text{ mm}$ ($100\\ \\mu\\text{m}$) apart."
+  },
+  "hints": [
+    {
+      "en": "Recall the two word roots of microscope, the eye's closest clear focus distance, and the smallest gap seen there."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "word-roots",
+    "near-point",
+    "eye-limit"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

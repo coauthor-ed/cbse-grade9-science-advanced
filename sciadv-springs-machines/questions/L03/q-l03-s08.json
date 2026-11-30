@@ -1,0 +1,58 @@
+{
+  "id": "q-l03-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a hill, a cart can come down three routes, and each route can be smooth (a little friction) or rough (more friction). Every route starts at the same summit and ends at the same base. Which choice brings the cart to the bottom fastest?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A long zigzag route on the smooth surface, because the extra length gives gravity more time to speed the cart up."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The shortest straight route on the smooth surface: the height fixes gravity's work, and a short smooth path loses least to friction."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A route with a dip in the middle, because the extra fall into the dip adds speed that the cart keeps at the bottom."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Any route on any surface, because hills of the same height always give the same speed at the bottom."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Gravity's work depends only on the drop from summit to base, which is the same for every route. A choice can change only the work lost to friction, which grows with the path length and with the roughness. So the shortest route on the smooth surface loses the least and arrives fastest."
+  },
+  "hints": [
+    {
+      "en": "Two routes from the same summit to the same base get the same work out of gravity. What is different about them?"
+    }
+  ],
+  "tags": [
+    "conservative force",
+    "non-conservative force",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

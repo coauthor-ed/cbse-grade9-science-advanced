@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-040",
+  "type": "fill-blank@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Air resistance grows with an object's {a} facing the air. Falling under Earth's pull alone, with no air drag, is {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "cross-sectional area"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "total mass",
+          "label": {
+            "en": "total mass"
+          }
+        },
+        {
+          "value": "cross-sectional area",
+          "label": {
+            "en": "cross-sectional area"
+          }
+        },
+        {
+          "value": "initial height",
+          "label": {
+            "en": "initial height"
+          }
+        },
+        {
+          "value": "orbital speed",
+          "label": {
+            "en": "orbital speed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "free fall"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "tangential motion",
+          "label": {
+            "en": "tangential motion"
+          }
+        },
+        {
+          "value": "air resistance",
+          "label": {
+            "en": "air resistance"
+          }
+        },
+        {
+          "value": "free fall",
+          "label": {
+            "en": "free fall"
+          }
+        },
+        {
+          "value": "balanced rest",
+          "label": {
+            "en": "balanced rest"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Upward air resistance increases when a larger cross-sectional area meets the air. Motion under gravity alone, with no air drag or floor pushing back, is called free fall."
+  },
+  "hints": [
+    {
+      "en": "Name the front face area that pushes through air, and the chapter term for falling under gravity alone."
+    }
+  ],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "free-fall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

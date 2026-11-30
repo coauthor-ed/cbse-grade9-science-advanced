@@ -1,0 +1,14 @@
+{
+  "id": "blk-l05-s05",
+  "type": "mini-game@1",
+  "src": "simulations/L05/LabBudgetChallengeScene.js",
+  "objective": {
+    "en": "Match all five lab jobs to instruments that can actually do them, and keep the total within the ₹73 lakh budget."
+  },
+  "_comment": "Challenge game, tie L2/L3: constraints (liveness, vacuum, 3D surface topography vs 2D interior slice, 0.2 µm limit) plus ₹73 lakh budget (Light ₹0.5L + Phase-contrast ₹2L teaching figure + SEM ₹20L + TEM ₹50L = ₹72.5L <= ₹73L).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

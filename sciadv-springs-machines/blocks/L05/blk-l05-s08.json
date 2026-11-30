@@ -1,0 +1,7 @@
+{
+  "id": "blk-l05-s08",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s08.md",
+  "simulation": { "src": "simulations/L05/ChapterLedgerScene.js", "position": "right" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

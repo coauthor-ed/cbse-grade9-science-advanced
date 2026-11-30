@@ -1,0 +1,131 @@
+{
+  "id": "q-l01-e01",
+  "type": "evidence-board@1",
+  "_comment": "L01 central-claim case board: weigh hydrogen line spectrum, five series, stability, and exact-gap absorption against helium/Zeeman limits and an irrelevant prism-optics note.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "confidence": true,
+  "claim": {
+    "en": "In a hydrogen atom, the electron orbits only at set distances (fixed energies), never in between."
+  },
+  "cards": [
+    {
+      "id": "line-spec",
+      "text": {
+        "en": "Glowing hydrogen gas through a prism produces thin separate lines with dark gaps between them, never a continuous rainbow."
+      },
+      "source": {
+        "en": "Hydrogen lamp spectrum"
+      }
+    },
+    {
+      "id": "five-series",
+      "text": {
+        "en": "All five hydrogen spectral series (Lyman, Balmer, Paschen, Brackett, and Pfund) match whole-number differences in the Rydberg formula."
+      },
+      "source": {
+        "en": "Hydrogen series measurements"
+      }
+    },
+    {
+      "id": "stable-atom",
+      "text": {
+        "en": "Real hydrogen atoms stay stable instead of spiralling inward and collapsing in a continuous flash of radiation."
+      },
+      "source": {
+        "en": "Atomic stability observation"
+      }
+    },
+    {
+      "id": "exact-photon",
+      "text": {
+        "en": "A hydrogen atom absorbs only photons matching an exact gap between allowed levels, letting near-miss photons pass straight through."
+      },
+      "source": {
+        "en": "Hydrogen absorption check"
+      }
+    },
+    {
+      "id": "helium-zeeman",
+      "text": {
+        "en": "Two-electron neutral helium breaks the simple orbit formula, and a magnetic field splits single hydrogen lines into close groups (Zeeman effect)."
+      },
+      "source": {
+        "en": "Helium and magnetic-field tests"
+      }
+    },
+    {
+      "id": "glass-prism",
+      "text": {
+        "en": "A dense glass prism bends violet light through a larger angle than red light because glass slows violet waves more strongly."
+      },
+      "source": {
+        "en": "Prism optics note"
+      }
+    }
+  ],
+  "answers": {
+    "line-spec": "support",
+    "five-series": "support",
+    "stable-atom": "support",
+    "exact-photon": "support",
+    "helium-zeeman": "against",
+    "glass-prism": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every observation agrees completely with simple flat circular orbits, showing no limits anywhere in multi-electron or field spectra."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Hydrogen's lines, series, stability, and exact absorption support fixed rungs, while helium and Zeeman splitting show limits."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Because a glass prism bends violet light more than red light, hydrogen's line spectrum gives no evidence for fixed rungs."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": [
+      "line-spec",
+      "five-series"
+    ],
+    "feedback": {
+      "en": "Hydrogen's sharp line spectrum and five whole-number series are the key proof of fixed energy levels — if glowing hydrogen gave a continuous rainbow instead of whole-number lines, the fixed-rung case would collapse."
+    }
+  },
+  "explain": {
+    "en": "Thin separate lines, five whole-number Rydberg series, atomic stability, and exact-gap photon absorption all support fixed energy levels in hydrogen. Neutral helium and Zeeman magnetic splitting push against treating simple flat orbits as the complete final picture. How strongly glass bends violet versus red light describes the prism, not the hydrogen atom."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Strong case — you separated the four hydrogen observations that support fixed energy levels from the helium/magnetic-field limits and the irrelevant prism-optics note."
+    },
+    "incorrect": {
+      "en": "Sort the four hydrogen spectrum and stability findings into Supports, the helium and Zeeman limit into Against, and the glass prism property into Not relevant."
+    }
+  },
+  "hints": [],
+  "tags": [
+    "bohr",
+    "line-spectrum",
+    "rydberg",
+    "model-limits",
+    "evidence-board"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

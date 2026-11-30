@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: one hard copper metal hammered into a sheet (malleability), drawn into a wire (ductility), and lit in a circuit (conduction) - three properties needing one bonding model.",
+  "markdownRef": "blocks/L03/blk-l03-s01.md",
+  "simulation": {
+    "src": "simulations/L03/MetalPropertiesScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

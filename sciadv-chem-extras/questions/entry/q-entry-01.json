@@ -1,0 +1,103 @@
+{
+  "id": "q-entry-01",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L01): canal rays and neutral atom — positive charge in tiny dense nucleus; heavier positive gas ion bends less toward negative plate. No probe/whatIf (assess mode).",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "In a discharge tube filled with gas, canal rays form when gas atoms lose electrons. Where is an atom's positive charge located, and how do different positive gas ions bend between charged plates?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Positive charge is spread through a soft jelly ball, and all positive gas ions bend toward the positive plate by the same amount."
+      },
+      "isCorrect": false,
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "Positive charge is packed into a tiny dense nucleus, not spread like jelly, and positive ions bend toward the negative plate by amounts that depend on the gas."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Positive charge sits in a tiny dense nucleus, and heavier positive gas ions bend less toward the negative plate."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. An atom's positive charge sits in a tiny dense nucleus; positive gas ions bend toward the negative plate, and for equal charge a heavier ion bends less."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Positive charge sits in a tiny dense nucleus, and heavier positive gas ions bend farther toward the negative plate."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The positive charge is in a tiny dense nucleus, but greater mass makes an ion harder to deflect, so a heavier positive ion bends less, not farther."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Positive charge sits on the glass tube walls, so changing the gas does not alter the bend."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each neutral gas atom holds its positive charge inside its own tiny nucleus; switching to a heavier gas produces heavier positive ions that bend less."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Positive charge spreads evenly across the whole atom like soft jelly, so every gas produces identical positive particles."
+      },
+      "feedback": {
+        "en": "Gold foil scattering ruled out evenly spread positive charge, and different gases form positive ions of different masses that bend by different amounts."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Opposite charges attract, and for equal charge a heavier gas ion is harder to deflect than a lighter one."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Heavier ions carry more mass, so electric plates always pull them through a sharper curve."
+      },
+      "feedback": {
+        "en": "More mass gives greater resistance to a sideways turn, so for the same charge a heavier ion curves less sharply than a lighter ion."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A neutral atom's positive charge is concentrated in a tiny dense nucleus, balanced by negative electrons around it. When electrons are knocked off gas atoms in a discharge tube, the remaining positive gas ions pass through the perforated cathode as canal rays and bend toward the negative plate. For equal charge, a heavier ion bends less than a lighter one, so hydrogen ions (protons) bend most."
+  },
+  "hints": [
+    {
+      "en": "Recall where Rutherford's gold foil test placed the positive charge, and compare turning a light ion against turning a heavy ion with the same sideways push."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "canal-rays",
+    "nucleus",
+    "positive-ion",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

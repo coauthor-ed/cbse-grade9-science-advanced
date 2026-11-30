@@ -1,0 +1,70 @@
+{
+  "id": "q-l02-s02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "You partly close the diaphragm of a light microscope while viewing a cell. What happens to what you see?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The light cone narrows, cutting stray glare so the cell's edge looks sharper."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Partly closing the diaphragm narrows the cone of light reaching the slide, cutting stray glare so the cell's edge stands out more sharply."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The light cone narrows, making both the field and the cell's edge blur out together."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Partly closing the diaphragm cuts stray glare rather than blurring the cell; its boundary looks sharper, not fuzzier."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The cell's image grows larger, because closing the ring raises total magnification."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The diaphragm only shapes the cone of light under the stage; magnification is controlled by the objective and eyepiece lenses."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The field of view grows wider, bringing more of the slide into sight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Field width depends on the lens magnification, not on how wide the diaphragm opening is."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The diaphragm is an adjustable ring of blades under the stage. Partly closing it narrows the cone of light entering the slide, cutting stray glare so the cell's boundary looks sharper without changing magnification or field width."
+  },
+  "hints": [
+    {
+      "en": "The diaphragm shapes the cone of light under the stage rather than changing size or field width."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "diaphragm",
+    "light-cone"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

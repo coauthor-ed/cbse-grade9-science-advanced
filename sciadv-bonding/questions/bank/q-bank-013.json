@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In gaseous $\\text{LiCl}$, lithium ($1$ outer electron) forms one single bond with chlorine ($7$). What surrounds lithium, and which exception is this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "8 electrons; complete octet"
+      },
+      "feedback": {
+        "en": "Not every bonded atom reaches $8$. Lithium brings only $1$ outer electron, so one single bond puts $2$ electrons around it."
+      },
+      "misconception": "octet-is-hard-ceiling"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1 electron; odd-electron class"
+      },
+      "feedback": {
+        "en": "Total valence electrons are $1 + 7 = 8$ (even), and lithium counts both electrons in the shared pair, giving $2$ around Li."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2 electrons; incomplete octet"
+      },
+      "feedback": {
+        "en": "Correct. One single bond places $2$ shared electrons around lithium, which is below $8$ and shows an incomplete octet."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "10 electrons; expanded octet"
+      },
+      "feedback": {
+        "en": "An expanded octet needs more than $8$ electrons on a row-3 or lower central atom, not $2$ around lithium."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Lithium counts only its own $1$ outer electron inside the single bond, stopping at $1$."
+      },
+      "feedback": {
+        "en": "Both bonded atoms count every electron in a shared pair, so lithium counts $2$ electrons from the single bond."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "One shared pair counts $2$ electrons around lithium, stopping below $8$ as an incomplete octet."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Chlorine shares all $7$ of its outer electrons with lithium so lithium reaches $8$."
+      },
+      "feedback": {
+        "en": "Chlorine shares only $1$ electron in the single bond and keeps $6$ as three lone pairs, leaving $2$ around lithium."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Lithium has $1$ outer electron and forms one single covalent bond with chlorine in gaseous $\\text{LiCl}$. Counting the shared pair gives $2$ valence electrons around lithium, which is fewer than $8$ and illustrates an incomplete octet."
+  },
+  "hints": [
+    {
+      "en": "Lithium has no lone pairs and forms only one single bond; count $2$ electrons for that shared pair."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "incomplete-octet",
+    "lithium"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

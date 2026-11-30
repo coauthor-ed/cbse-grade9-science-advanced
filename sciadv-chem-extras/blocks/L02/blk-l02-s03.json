@@ -1,0 +1,59 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain block catching blk-l02-s02's deferred verdict. Defines stationary phase, mobile phase, eluent. World lever short-high / tall-high; closing 3-option ask on taller packing gap.",
+  "poeRole": "explain",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "simulation": {
+    "src": "simulations/L02/ColumnRunScene.js",
+    "position": "below",
+    "worlds": [
+      "short-high",
+      "tall-high"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "When you switch from short packing to tall packing with enough solvent, what changes for bands b and c?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Band c still leaves first, and the clear gap between bands b and c grows wider."
+          },
+          "reply": {
+            "en": "Right. Taller packing gives the different speeds more distance to pull apart, widening the gap while keeping the same order."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The band order flips so band a reaches the collecting flask before band c."
+          },
+          "reply": {
+            "en": "Height never changes which pigment grips the solid most strongly, so band a still lags near the top and band c still leaves first."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "All three bands crowd closer together and leave the stopcock at the same time."
+          },
+          "reply": {
+            "en": "A longer path lets the faster band pull farther ahead of the slower ones, so the bands spread farther apart rather than crowding."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

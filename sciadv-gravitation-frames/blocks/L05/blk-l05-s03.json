@@ -1,0 +1,17 @@
+{
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l05-s02 (immediately after it): simultaneous double cut of ring thread and Sun's pull, constant-velocity tangent flight, recall slot, centripetal force named once with Latin roots.",
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "simulation": {
+    "src": "simulations/L05/WhirlRingCutScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

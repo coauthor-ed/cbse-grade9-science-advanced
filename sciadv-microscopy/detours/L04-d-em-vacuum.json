@@ -1,0 +1,18 @@
+{
+  "id": "L04-d-em-vacuum",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-d02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-d02.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "Spring A ($k = 80\\text{ N/m}$) and Spring B ($k = 320\\text{ N/m}$) are each pulled by the same steady force of $16\\text{ N}$ within their elastic limits. Which spring stores more elastic potential energy, and by what factor?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Spring A stores $4$ times as much elastic potential energy as Spring B."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — Spring A stretches $0.20\\text{ m}$ ($U_A = 1.6\\text{ J}$) while Spring B stretches $0.05\\text{ m}$ ($U_B = 0.4\\text{ J}$), so Spring A stores $4$ times as much energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Spring B stores $4$ times as much elastic potential energy as Spring A."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At equal force, the stiffer spring ($320\\text{ N/m}$) stretches only a quarter as far ($0.05\\text{ m}$), so it stores four times less energy, not more."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Spring A stores $16$ times as much elastic potential energy as Spring B."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Spring A stretches $4$ times farther, which multiplies $x^2$ by $16$. However, its spring constant $k$ is $4$ times smaller, giving a net factor of $16 / 4 = 4$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both springs store the same elastic potential energy because the pulling force is equal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Equal final force does not mean equal work: the average force $\\frac{16}{2} = 8\\text{ N}$ acts over $0.20\\text{ m}$ in Spring A versus $0.05\\text{ m}$ in Spring B."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Under the same force $F = 16\\text{ N}$, the softer spring stretches $4$ times farther ($0.20\\text{ m}$ vs $0.05\\text{ m}$), giving $U_A = 1.6\\text{ J}$ and $U_B = 0.4\\text{ J}$."
+      },
+      "feedback": {
+        "en": "Yes — combining $x = F/k$ with $U = \\frac{1}{2}kx^2$ gives $U = \\frac{1}{2}Fx$, so smaller $k$ gives larger $x$ and larger $U$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A stiffer spring always stores more elastic potential energy because $U = \\frac{1}{2}kx^2$ is directly proportional to $k$."
+      },
+      "feedback": {
+        "en": "$U$ is proportional to $k$ only when extension $x$ is equal, whereas here the pulling force $F$ is equal and $x = F/k$ changes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The energy ratio depends only on $x^2$, so $4$ times the stretch gives $4^2 = 16$ times the energy."
+      },
+      "feedback": {
+        "en": "You must include both $k$ and $x^2$ in $U = \\frac{1}{2}kx^2$; $k_A$ is a quarter of $k_B$, which reduces $16$ to $4$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "From $x = F/k$, Spring A stretches $16/80 = 0.20\\text{ m}$ and stores $\\frac{1}{2} \\times 80 \\times 0.20^2 = 1.6\\text{ J}$, while Spring B stretches $16/320 = 0.05\\text{ m}$ and stores $\\frac{1}{2} \\times 320 \\times 0.05^2 = 0.4\\text{ J}$. Thus Spring A stores $4$ times as much energy."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find each spring's extension using $x = F/k$ for $F = 16\\text{ N}$."
+    },
+    {
+      "en": "Then substitute each $k$ and $x$ into $U = \\frac{1}{2}kx^2$ and divide $U_A$ by $U_B$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "hookes-law",
+    "spring-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

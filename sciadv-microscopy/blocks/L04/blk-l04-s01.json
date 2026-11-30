@@ -1,0 +1,80 @@
+{
+  "id": "blk-l04-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Magnification is too low — a stronger glass lens would split it.",
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Raising magnification from 1,000× to 5,000× only enlarges the same blurred spot; lens power alone cannot separate gaps smaller than 0.2 µm."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Light itself sets a 0.2 µm limit, so no magnification can cross it.",
+      "feedback": {
+        "en": "Right. A 100 nm (0.1 µm) virus sits below light's 0.2 µm limit, so no light microscope can separate it at any magnification."
+      }
+    },
+    {
+      "id": "c",
+      "text": "The virus is clear, so a dye stain would show its sharp edges.",
+      "feedback": {
+        "en": "Stains improve contrast on cells larger than 0.2 µm, but colouring a 100 nm virus cannot make visible light separate a gap below its limit."
+      }
+    },
+    {
+      "id": "d",
+      "text": "The lamp is too dim — brighter light would make both tiny edges crisp.",
+      "feedback": {
+        "en": "Turning up the lamp only brightens the field and the blur together; brightness never lets visible light split a 100 nm gap."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pushing lens power from 1,000× to 5,000× always splits smaller gaps if the glass is ground well."
+      },
+      "feedback": {
+        "en": "Even perfectly ground glass lenses cannot cross the 0.2 µm barrier set by visible light itself; higher magnification only stretches the smudge."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At 100 nm (0.1 µm), the virus sits below light's 0.2 µm limit, so higher power only stretches blur."
+      },
+      "feedback": {
+        "en": "Right. Since 100 nm is half of light's 0.2 µm (200 nm) limit, turning up magnification only enlarges one overlapping blur."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every tiny specimen looks smudged only because light passes straight through clear parts without dye."
+      },
+      "feedback": {
+        "en": "Low contrast hides transparent cells larger than 0.2 µm, whereas a 100 nm virus stays unseparated in light even if dyed."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/ResolutionLadderScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "_comment": "Setup mount: two-rung ladder (Eye 0.1 mm, Light 0.2 µm) + 100 nm virus + 1,000x-5,000x dial, no Electron rung and no premature wave-limit wording. Balanced plain-string options (62-70 chars, key b 67 mid-length) and reasons (96-101 chars, key r2 99 mid-length).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

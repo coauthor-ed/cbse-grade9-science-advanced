@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-s06",
+  "type": "content-block@1",
+  "_comment": "Compact 2-beat text-only briefing for the Shell Builder mini-game on the next slide (no H2 spoiler, no Work on paper first).",
+  "markdownRef": "blocks/L01/blk-l01-s06.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

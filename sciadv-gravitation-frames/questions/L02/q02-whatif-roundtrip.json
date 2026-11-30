@@ -1,0 +1,106 @@
+{
+  "id": "q02-whatif-roundtrip",
+  "type": "mcq-single@2",
+  "topicId": "vectors-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sita travels 7 km along the road from her house A to her school D (which are 5 km apart in a straight line). What if she travels back from school D to house A along the exact same road? What are her total distance and total displacement for the whole round trip?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Total distance 14 km; displacement 10 km."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Where does Sita start the round trip, and where does she finish? How far apart are those two points?"
+      },
+      "feedback": {
+        "en": "Displacement does not double on a return trip — returning to house A cancels the outbound shift back to 0 km."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Total distance 0 km; displacement 0 km."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose distance dropped back to 0 km when you walked home. Then a school bus's distance meter would reset to 0 every afternoon! Distance counts every kilometre covered on both trips: 7 km + 7 km = 14 km."
+        }
+      },
+      "feedback": {
+        "en": "Only displacement becomes 0 km at the starting point; distance keeps adding up to 7 + 7 = 14 km."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Total distance 7 km; displacement 5 km."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "7 km and 5 km are for the one-way morning trip from A to D only, not the full round trip back to A."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Total distance 14 km; displacement 0 km."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — Sita covers 7 km + 7 km = 14 km of road, and because she ends back at house A, her total displacement is 0 km."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Distance adds up every leg walked, while displacement is only the straight-line shift from the start point to the finish point."
+      },
+      "feedback": {
+        "en": "Yes — the road length keeps piling up leg after leg, but displacement is measured only from where she starts to where she ends, and the return trip carries her back to her start."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Going somewhere and coming back repeats the same kilometres, so every quantity of the trip doubles."
+      },
+      "feedback": {
+        "en": "The road length does double, but displacement never adds leg by leg — walking back to her start cancels the outbound shift instead of doubling it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A round trip that ends at its start means nothing really happened, so nothing should be counted at all."
+      },
+      "feedback": {
+        "en": "She still walked every kilometre of road, and distance counts each one — only the straight-line shift drops back when she reaches her start again."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Distance adds every leg along the road, so going 7 km to school and 7 km back gives 14 km. Displacement measures only the straight-line shift from start to finish; because Sita starts and finishes at house A, her total displacement is 0 km."
+  },
+  "hints": [],
+  "tags": [
+    "distance",
+    "displacement",
+    "round-trip"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

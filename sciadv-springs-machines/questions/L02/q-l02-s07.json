@@ -1,0 +1,52 @@
+{
+  "id": "q-l02-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A 1 kg bob and a 2 kg bob hang one below the other on threads from a support, with the 1 kg bob at the bottom, and the whole chain is lifted upward with acceleration a. The two bobs then swap places, and the lift continues at the same acceleration. What changes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nothing changes, because the same two bobs still hang from the same support at the same acceleration."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The top thread's tension changes, because it now holds the two bobs in the opposite order."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the thread between the bobs changes."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The thread between the bobs now pulls harder than the top thread."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The top thread holds both bobs either way, so its tension is unchanged. The thread between the bobs holds only the lower one, so the swap changes its tension from 1 x (9.8 + a) N to 2 x (9.8 + a) N."
+  },
+  "hints": [],
+  "tags": [
+    "tension"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

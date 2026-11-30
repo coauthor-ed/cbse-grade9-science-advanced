@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s09",
+  "type": "mini-game@1",
+  "_comment": "Challenge mini-game: match three strobe strips (started from rest, already rolling, slowing down) by setting starting speed u (m/s) and acceleration a (m/s²) so all three predicted rings line up with the solid evidence marks. Tie level L2.",
+  "src": "simulations/L03/StrobeMatchGameScene.js",
+  "objective": {
+    "en": "Set starting speed u and acceleration a so your rings match all three strips (from rest, rolling, slowing down)."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

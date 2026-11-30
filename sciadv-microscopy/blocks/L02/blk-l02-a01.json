@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-a01.md",
+  "simulation": {
+    "src": "simulations/L02/PartJobSortScene.js",
+    "position": "below"
+  },
+  "_comment": "Arcade practice slide: one line of prose; PartJobSortScene below sorts six microscope parts across four optical job bins.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

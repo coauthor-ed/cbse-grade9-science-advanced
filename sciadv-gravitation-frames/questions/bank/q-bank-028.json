@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "topicId": "pseudo-forces",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A $40\\text{ kg}$ student (weight $400\\text{ N}$) rides a lift accelerating upward at $3\\text{ m/s}^2$. Find the scale reading, in N."
+  },
+  "expectedValue": 520,
+  "tolerance": 0,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 280,
+      "feedback": {
+        "en": "Upward lift acceleration gives a downward pseudo force, which adds to weight rather than subtracting from it."
+      }
+    },
+    {
+      "value": 120,
+      "feedback": {
+        "en": "That is only the downward pseudo force ($40\\text{ kg} \\times 3\\text{ m/s}^2$); add the $400\\text{ N}$ weight."
+      }
+    },
+    {
+      "value": 400,
+      "feedback": {
+        "en": "That is the resting weight; include the $120\\text{ N}$ downward pseudo force inside the upward-accelerating lift."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Inside the lift accelerating upward at $3\\text{ m/s}^2$, a downward pseudo force of $40\\text{ kg} \\times 3\\text{ m/s}^2 = 120\\text{ N}$ acts on the student. Because the student stays at rest inside the lift, the scale pushes upward with $400\\text{ N} + 120\\text{ N} = 520\\text{ N}$."
+  },
+  "hints": [
+    {
+      "en": "Find the downward pseudo force $m a_{\\text{frame}}$ first, then balance it and the $400\\text{ N}$ weight against the upward push of the scale."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "accelerating-lift",
+    "scale-reading"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

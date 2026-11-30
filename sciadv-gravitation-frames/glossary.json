@@ -1,0 +1,244 @@
+{
+  "terms": [
+    {
+      "id": "reference-point",
+      "term": "reference point",
+      "match": ["reference points"],
+      "plain": { "en": "the fixed point you measure from" },
+      "means": { "en": "The fixed point you measure position or motion from. Choose a different reference point, and the same motion gets a different description." },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "frame-of-reference",
+      "term": "frame of reference",
+      "match": ["frames of reference"],
+      "plain": { "en": "a set of points that move together" },
+      "means": { "en": "A reference point together with everything that moves along with it. Each frame reports its own speeds for the same motion, and every report is true in its own frame." },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "inertial-frame",
+      "term": "inertial frame",
+      "match": ["inertial frames"],
+      "plain": { "en": "a steady-speed frame" },
+      "means": { "en": "A frame at rest or moving at a steady speed in a straight line. Inside it, Newton's laws of motion work directly with no extra forces added." },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "non-inertial-frame",
+      "term": "non-inertial frame",
+      "match": ["non-inertial frames"],
+      "plain": { "en": "a speed-changing or turning frame" },
+      "means": { "en": "A frame that speeds up, slows down, or turns. Inside it, Newton's laws appear to break: an untouched ball can start rolling across the floor." },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "displacement",
+      "term": "displacement",
+      "match": ["displacements"],
+      "plain": { "en": "straight-line shift from start to finish" },
+      "means": { "en": "The straight-line shift from the start point to the finish point, carrying both length and direction. It can be zero even after a long round trip." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "scalar",
+      "term": "scalar",
+      "match": ["scalars"],
+      "plain": { "en": "a quantity with size only, no direction" },
+      "means": { "en": "A quantity fully described by a number and its unit, such as distance, speed, mass, or time. No direction is needed." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "vector",
+      "term": "vector",
+      "match": ["vectors"],
+      "plain": { "en": "a quantity with both size and direction" },
+      "means": { "en": "A quantity with both a magnitude and a direction, such as displacement, velocity, or force. It is drawn as a straight arrow." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "magnitude",
+      "term": "magnitude",
+      "plain": { "en": "the size of a quantity" },
+      "means": { "en": "The size or length of a quantity, without its direction. A 5 km displacement towards the north has a magnitude of 5 km." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "resultant",
+      "term": "resultant",
+      "match": ["resultants"],
+      "plain": { "en": "the single arrow replacing all the arrows combined" },
+      "means": { "en": "The single vector you get when two or more vectors are added together: one straight arrow from the first start point to the final finish point." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "velocity",
+      "term": "velocity",
+      "match": ["velocities"],
+      "plain": { "en": "speed with a direction" },
+      "means": { "en": "Speed stated together with its direction. Two buses can share the same speed and still have different velocities if they head different ways." },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "acceleration",
+      "term": "acceleration",
+      "match": ["accelerations"],
+      "plain": { "en": "how fast velocity changes each second" },
+      "means": { "en": "How much velocity changes during each second, measured in m/s². A car gaining 2 m/s every second has an acceleration of 2 m/s²; slowing down or turning is also acceleration." },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "pseudo-force",
+      "term": "pseudo force",
+      "match": ["pseudo forces"],
+      "roots": [ { "part": "pseudo", "means": { "en": "false" } } ],
+      "plain": { "en": "an invented force added inside an accelerating frame" },
+      "means": { "en": "An extra force added by an observer inside a frame that speeds up, slows down, or turns. It equals mass times the frame's acceleration, points opposite to that acceleration, has no source object or reaction partner, and vanishes in an inertial frame." },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "fictitious-force",
+      "term": "fictitious force",
+      "match": ["fictitious forces"],
+      "roots": [ { "part": "fictitious", "means": { "en": "made up" } } ],
+      "plain": { "en": "another name for a pseudo force" },
+      "means": { "en": "An older name for a pseudo force. Some textbooks write fictitious force and others write pseudo force; both mean a force added only inside a non-inertial frame, not a push or pull from any real object." },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "centripetal-force",
+      "term": "centripetal force",
+      "match": ["centripetal"],
+      "roots": [ { "part": "centri", "means": { "en": "centre" } }, { "part": "petal", "means": { "en": "seeking" } } ],
+      "plain": { "en": "the centre-seeking pull" },
+      "means": { "en": "The real inward pull that keeps a circling object on its curved path, pointing towards the centre at every instant. In circular motion it bends the direction without changing the speed." },
+      "face": { "art": "flower", "tone": 1 },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "centrifugal-force",
+      "term": "centrifugal force",
+      "match": ["centrifugal"],
+      "roots": [ { "part": "centri", "means": { "en": "centre" } }, { "part": "fugal", "means": { "en": "fleeing" } } ],
+      "plain": { "en": "the invented outward push in a spinning frame" },
+      "means": { "en": "The outward pseudo force added by an observer spinning along with a circling object. No real object delivers it, and it disappears as soon as you switch to a non-spinning frame." },
+      "face": { "art": "starfish", "tone": 2 },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "tangent",
+      "term": "tangent",
+      "match": ["tangents", "tangential"],
+      "roots": [ { "part": "tang", "means": { "en": "touching" } } ],
+      "plain": { "en": "the straight line touching a circle at one point" },
+      "means": { "en": "A straight line that touches a circle at just one point. A circling object's velocity points along the tangent at every instant, so if the inward pull ends, the object moves straight along that line." },
+      "face": { "art": "pond", "tone": 3 },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "orbit",
+      "term": "orbit",
+      "match": ["orbits", "orbital", "orbiting"],
+      "plain": { "en": "the curved path one body follows around another" },
+      "means": { "en": "The closed curved path a body follows around another under gravity. Its forward speed keeps carrying it sideways while the steady inward pull keeps curving its path around." },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "air-resistance",
+      "term": "air resistance",
+      "match": ["air-resistance"],
+      "plain": { "en": "the opposing push of air on a moving object" },
+      "means": { "en": "The opposing force that air exerts on an object moving through it. A flat paper sheet meets much more air resistance than a crumpled ball of the same mass, so it falls more slowly in air." },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "cross-sectional-area",
+      "term": "cross-sectional area",
+      "match": ["cross-sectional areas"],
+      "plain": { "en": "the front face meeting the air" },
+      "means": { "en": "The area of the front face an object presents as it moves through air. A flat sheet shows a wide face and meets strong air resistance; a crumpled ball shows a tiny face and falls almost as fast as in an airless tube (vacuum)." },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "free-fall",
+      "term": "free fall",
+      "match": ["free-fall"],
+      "plain": { "en": "falling under gravity alone" },
+      "means": { "en": "Motion under gravity alone, with no air resistance, floor, or cable pushing back. Everything in free fall accelerates downward together, so a released tool floats beside your hand." },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "weightless",
+      "term": "weightless",
+      "match": ["weightlessness"],
+      "plain": { "en": "nothing pushing back" },
+      "means": { "en": "The state where no floor, seat, or scale pushes back against you. Gravity is still pulling you and your surroundings equally, so nothing needs to hold you up." },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "acceleration-due-to-gravity",
+      "term": "acceleration due to gravity",
+      "plain": { "en": "the downward speed gain gravity gives each second (g)" },
+      "means": { "en": "The downward acceleration caused by a planet's gravitational pull alone, written g and measured in m/s². Near Earth's surface g is about 9.8 m/s², and it gets smaller both high above Earth and deep inside it." },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "shell-theorem",
+      "term": "shell theorem",
+      "plain": { "en": "a spherical shell's pulls cancel inside it" },
+      "means": { "en": "The rule that the gravitational pulls of a uniform spherical shell cancel to zero everywhere inside it. So deep inside Earth, only the inner sphere below you pulls you inward; the outer layers above add nothing." },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "moment-of-force",
+      "term": "moment of force",
+      "match": ["moments of force"],
+      "plain": { "en": "the turning effect of a force" },
+      "means": { "en": "The turning effect of a force about a pivot, equal to F × d × sin(θ) and measured in N m. It grows with the force, the distance from the pivot, and the perpendicular share sin(θ), so pushing along the door turns nothing." },
+      "lesson": 8,
+      "group": "concept"
+    },
+    {
+      "id": "torque",
+      "term": "torque",
+      "match": ["torques"],
+      "roots": [ { "part": "torq", "means": { "en": "twist" } } ],
+      "plain": { "en": "another name for moment of force" },
+      "means": { "en": "Another name for moment of force, written τ and measured in newton-metres (N m). Physics and engineering books usually use this shorter name." },
+      "lesson": 8,
+      "group": "concept"
+    },
+    {
+      "id": "pivot",
+      "term": "pivot",
+      "match": ["pivots"],
+      "plain": { "en": "the fixed point an object turns around" },
+      "means": { "en": "The fixed point a turning object rotates around, such as a door's hinge, a seesaw's support, or a nut's centre. Every distance in a moment of force is measured from it, and a force applied at the pivot itself turns nothing." },
+      "lesson": 8,
+      "group": "concept"
+    }
+  ]
+}

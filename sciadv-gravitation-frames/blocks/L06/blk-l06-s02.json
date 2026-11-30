@@ -1,0 +1,45 @@
+{
+  "id": "blk-l06-s02",
+  "type": "poe-predict@1",
+  "_comment": "Predict which equal-mass paper object lands first once all air is pumped out of both tubes on DropRaceScene locked setup (vacuum_predict). Key a strictly mid-length (57 chars in 40..65); option c mentions zero air; option d tagged with kit-valid misconception heavier-falls-faster. deferVerdict hands reveal to blk-l06-s03.",
+  "promptRef": "blocks/L06/blk-l06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Both land at the same instant, with nothing slowing them."
+    },
+    {
+      "id": "b",
+      "text": "The crumpled ball lands first because compact shapes fall faster."
+    },
+    {
+      "id": "c",
+      "text": "The flat sheet lands first because its wide shape gets more pull."
+    },
+    {
+      "id": "d",
+      "text": "It depends on which piece has more mass.",
+      "misconception": "heavier-falls-faster"
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "core": true,
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L06/DropRaceScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "vacuum_predict",
+    "world": "vacuum_both",
+    "config": {
+      "role": "setup",
+      "setupMode": "vacuum_predict"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

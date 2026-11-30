@@ -1,0 +1,18 @@
+{
+  "id": "L06-d-freefall-not-zero",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-d01-freefall-refute.json"
+    },
+    {
+      "blockRef": "questions/L06/q-d01-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "L05-d-plasmid-inside",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    { "blockRef": "blocks/L05/blk-l05-d01.json" },
+    { "blockRef": "questions/L05/q-l05-r01.json" }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

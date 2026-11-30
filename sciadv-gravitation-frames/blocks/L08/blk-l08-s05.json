@@ -1,0 +1,92 @@
+{
+  "id": "blk-l08-s05",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Seesaw equilibrium on SeesawTorqueScene (3 beats + 2 inline asks, 5 host steps): Meena 300 N @ 1.5 m vs Arun 450 N @ 1.0 m (450 N m each), upward pivot force 750 N gives 0 N m (d = 0 m), 30° angled rope halves right torque to 225 N m and drops pivot push to 525 N.",
+  "markdownRef": "blocks/L08/blk-l08-s05.md",
+  "simulation": {
+    "src": "simulations/L08/SeesawTorqueScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "The pivot pushes upward with 750 N — larger than either child's weight. How much torque does this 750 N force add around the pivot?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "750 N m, because it is the biggest force on the plank."
+          },
+          "reply": {
+            "en": "Even a large force creates zero turning if it acts right at the pivot."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "0 N m, because it acts right at the pivot (d = 0 m)."
+          },
+          "reply": {
+            "en": "Right — 750 N × 0 m = 0 N m, so the pivot force never tips the beam."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "450 N m, matching each child's turning effect."
+          },
+          "reply": {
+            "en": "Its distance from the pivot is 0 m, not 1.0 m or 1.5 m."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 1,
+      "ask": {
+        "en": "Arun steps off and a rope pulls at the same 1.0 m spot with 450 N, tilted to 30° (sin 30° = 0.5). What is the right side's torque now?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "450 N m — same force and same 1.0 m distance."
+          },
+          "reply": {
+            "en": "Only the perpendicular share (sin 30° = 0.5) turns the plank."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "225 N m — sin 30° = 0.5 cuts the torque in half."
+          },
+          "reply": {
+            "en": "Correct — 450 × 1.0 × 0.5 = 225 N m, so Meena's 450 N m now tips the plank."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "0 N m — any tilted pull stops turning the wooden plank."
+          },
+          "reply": {
+            "en": "Zero torque happens at 0° or 180°; at 30°, half of the pull still acts across the plank."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

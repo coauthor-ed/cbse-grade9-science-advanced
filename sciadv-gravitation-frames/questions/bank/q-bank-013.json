@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Two vectors share one tail and form a parallelogram. What do the two diagonals of this parallelogram represent?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two copies of the vector sum"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only the diagonal starting from the shared tail gives the sum; the other joins the two heads."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the scalar lengths added"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each diagonal is a directed vector arrow, not a plain sum of lengths without direction."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Their sum and their difference"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — the diagonal from the shared tail is their sum, and the cross diagonal is their difference."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The two original vectors doubled"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Opposite sides repeat the two vectors; the diagonals combine them into sum and difference."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "One diagonal follows head-to-tail addition from the shared tail, while the other joins the two heads."
+      },
+      "feedback": {
+        "en": "Yes — the shared-tail diagonal gives the vector sum, and the head-to-head diagonal gives the difference."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Both diagonals begin at the shared tail, so both measure the same resultant sum."
+      },
+      "feedback": {
+        "en": "Only one diagonal begins at the shared tail; the second diagonal runs between the two vector heads."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Parallelogram diagonals ignore arrow direction and compare only the two side lengths."
+      },
+      "feedback": {
+        "en": "Both diagonals depend directly on the angle and directions of the two vectors."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In the parallelogram method, opposite sides copy the two vectors head to tail. Therefore, the diagonal starting from their shared tail represents the resultant sum, while the diagonal linking their two heads represents their difference."
+  },
+  "hints": [
+    {
+      "en": "Trace along one side and the opposite parallel side to see which diagonal is the sum."
+    }
+  ],
+  "tags": [
+    "vectors",
+    "parallelogram-method",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A company grows bacteria that carry a copied human gene and collects insulin from the culture. A dairy sets curd overnight using bacteria that no one ever designed. What makes the insulin modern biotechnology and the curd traditional?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Insulin is made in a modern factory with steel tanks, whereas curd is set in a kitchen."
+      },
+      "feedback": {
+        "en": "The building or equipment never decides between traditional and modern biotechnology. A steel tank full of natural curd bacteria is still traditional."
+      },
+      "misconception": "biotech-means-lab-only",
+      "probe": {
+        "en": "Suppose a large dairy sets curd inside giant stainless-steel tanks. Did moving into steel tanks change the DNA inside those curd bacteria?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Insulin is a medical product sold in glass vials, whereas curd is an everyday food."
+      },
+      "feedback": {
+        "en": "Both food and medicine can come from either branch. What separates modern from traditional biotechnology is whether a chosen gene was deliberately moved into the organism."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Living cells produce the insulin, whereas curd thickens by a plain chemical change alone."
+      },
+      "feedback": {
+        "en": "Both insulin and curd are made by living bacteria. The difference is that insulin bacteria carry a moved-in human gene, while curd bacteria are natural."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose curd formed by a plain chemical change with no living cells. Then boiling the curd starter spoon first would not stop milk from setting — yet boiled starter leaves milk completely liquid."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Scientists deliberately moved a chosen gene into insulin bacteria, not curd bacteria."
+      },
+      "feedback": {
+        "en": "Correct. Modern biotechnology begins when a chosen gene is deliberately moved into an organism, whereas traditional biotechnology uses natural microbes."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Biotechnology becomes modern as soon as a company replaces kitchen bowls with factory tanks."
+      },
+      "feedback": {
+        "en": "Large steel tanks change the scale of work, not the biology inside the cells. Only deliberate gene transfer makes it modern."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Making a medicine always counts as modern biotechnology, while making food stays traditional."
+      },
+      "feedback": {
+        "en": "Product type does not draw the line; both food crops and medicines can use modern gene transfer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Deliberate gene transfer marks modern biotech; steering natural microbes is traditional."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Modern biotechnology is marked by deliberately moving a chosen gene into an organism, not by the room, the machines or the product type. Both products are made by living cells; only the insulin bacteria had a human gene moved into them on purpose."
+  },
+  "hints": [
+    {
+      "en": "Ask what a human hand deliberately did in one case and not in the other. It is not about the room or the machines."
+    }
+  ],
+  "tags": ["biotechnology", "traditional-vs-modern", "gene-transfer"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

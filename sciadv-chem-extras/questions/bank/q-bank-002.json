@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-002",
+  "type": "mcq-single@2",
+  "_comment": "L01 bank easy daily: element identification in starlight via characteristic line spectra, with confidence, misconception tag, and reasons.",
+  "difficulty": "easy",
+  "topicId": "canal-rays-and-spectra",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Scientists pass starlight through a prism and match its bright lines with laboratory gas spectra. What can they identify?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The star's distance from Earth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Matching bright lines against laboratory gas spectra tells what elements are present, not how far away the star is."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nothing; gases give a rainbow"
+      },
+      "isCorrect": false,
+      "misconception": "gas-spectrum-is-continuous",
+      "feedback": {
+        "en": "A glowing gas does not produce a continuous rainbow smear; it emits thin, separate lines at fixed positions."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The elements in the star"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The exact mass of the star"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A line spectrum identifies chemical elements in the star rather than measuring its total mass."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each element emits its own characteristic set of bright lines."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All glowing gases emit the exact same set of bright lines."
+      },
+      "feedback": {
+        "en": "If every gas gave the same lines, matching them could never tell one element from another."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A prism adds new colours that were missing from the starlight."
+      },
+      "feedback": {
+        "en": "A prism only spreads out the radiations already present in the light."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every element produces its own distinct line spectrum. By matching bright lines in starlight with laboratory spectra of known gases, scientists identify the elements present in distant stars."
+  },
+  "hints": [
+    {
+      "en": "Recall what makes a glowing gas's line spectrum useful like a fingerprint."
+    }
+  ],
+  "tags": ["line-spectrum", "stars", "element-identification"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

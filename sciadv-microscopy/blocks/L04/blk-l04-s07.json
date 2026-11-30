@@ -1,0 +1,53 @@
+{
+  "id": "blk-l04-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s07.md",
+  "simulation": {
+    "src": "simulations/L04/MicroscopeCompareScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Which row of the comparison table immediately rules out both TEM and SEM for a living pond cell?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Living cells (and vacuum), because both electron columns kill living samples."
+          },
+          "reply": {
+            "en": "Right. Both TEM and SEM require a vacuum and dead prepared specimens, ruling them out for any living cell."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Magnification, because a pond cell is far too large to fit inside an electron column."
+          },
+          "reply": {
+            "en": "Size is not the immediate blocker — the living-cells and vacuum rows rule out both TEM and SEM before magnification enters."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Resolution, because electron microscopes cannot resolve structures as large as a cell."
+          },
+          "reply": {
+            "en": "Electron microscopes easily resolve cell parts; what immediately rules them out for a living pond cell is the living-cells / vacuum requirement."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "Queryable 10-row comparison table distinguishing general EM (0.2 nm = 1,000x finer than light) from best TEM (0.1 nm = 2,000x finer) while preserving chapter table figures; closing ask after beat 2.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

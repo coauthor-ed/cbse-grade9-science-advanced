@@ -1,0 +1,49 @@
+{
+  "bundleManifestId": "cbse-grade9-science-advanced",
+  "title": {
+    "en": "Class 9 Science (Advanced)"
+  },
+  "description": {
+    "en": "The CBSE Advanced Class 9 science curriculum (https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceAd_SecP1_2026-27.pdf): measurement, frames of reference and gravitation, springs and simple machines, chemical bonding, atomic spectra and chromatography, microscopy and biotechnology. Things to try, short questions and review games. Works offline."
+  },
+  "blurb": {
+    "en": "Seven CBSE Advanced Class 9 science modules, from measurement and gravitation to bonding, microscopy and biotechnology."
+  },
+  "highlights": [
+    {
+      "en": "Follows the CBSE Advanced Class 9 science curriculum"
+    },
+    {
+      "en": "Move, zoom and test things in small simulations"
+    },
+    {
+      "en": "Short questions after each idea, with a hint when you need one"
+    },
+    {
+      "en": "Works offline once a lesson is opened"
+    }
+  ],
+  "sources": [
+    {
+      "manifestUrl": "sciadv-measurement/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-gravitation-frames/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-springs-machines/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-bonding/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-chem-extras/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-microscopy/manifest.json"
+    },
+    {
+      "manifestUrl": "sciadv-biotech/manifest.json"
+    }
+  ]
+}

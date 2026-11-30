@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-038",
+  "type": "sequence-order@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Arrange these five microscopy lengths in order from LARGEST to SMALLEST."
+  },
+  "items": [
+    {
+      "id": "len-light-res",
+      "text": {
+        "en": "Light microscope resolution ($0.2\\ \\mu\\text{m}$)"
+      }
+    },
+    {
+      "id": "len-em-res",
+      "text": {
+        "en": "Electron microscope resolution ($0.2\\text{ nm}$)"
+      }
+    },
+    {
+      "id": "len-eye",
+      "text": {
+        "en": "Human eye resolution limit ($0.1\\text{ mm}$)"
+      }
+    },
+    {
+      "id": "len-tem-slice",
+      "text": {
+        "en": "TEM ultra-thin section ($70\\text{ nm}$)"
+      }
+    },
+    {
+      "id": "len-light-slice",
+      "text": {
+        "en": "Light-microscope tissue section ($5\\ \\mu\\text{m}$)"
+      }
+    }
+  ],
+  "correctOrder": [
+    "len-eye",
+    "len-light-slice",
+    "len-light-res",
+    "len-tem-slice",
+    "len-em-res"
+  ],
+  "explanation": {
+    "en": "Converting every length to nanometres ($1\\text{ mm} = 1000\\ \\mu\\text{m}$, $1\\ \\mu\\text{m} = 1000\\text{ nm}$) gives $100000\\text{ nm} > 5000\\text{ nm} > 200\\text{ nm} > 70\\text{ nm} > 0.2\\text{ nm}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Convert every length into nanometres first using $1\\text{ mm} = 1000\\ \\mu\\text{m}$ and $1\\ \\mu\\text{m} = 1000\\text{ nm}$."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "unit-conversion",
+    "tem"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

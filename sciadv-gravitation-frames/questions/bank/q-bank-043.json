@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-043",
+  "type": "assertion-reason@1",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Opening a wide parachute slows a falling skydiver in air even though Earth's gravitational pull stays unchanged."
+  },
+  "reason": {
+    "en": "The wide canopy increases cross-sectional area, raising upward air resistance and reducing the net downward force."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "The Reason directly explains the Assertion: greater cross-sectional area increases upward air drag, cutting the net downward force."
+    },
+    "c": {
+      "en": "The Reason is true: a wider canopy exposes a larger cross-sectional area to air, increasing upward air resistance."
+    },
+    "d": {
+      "en": "The Assertion is true: opening the parachute slows the skydiver while mass and Earth's downward pull remain unchanged."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is true because the skydiver's mass and Earth's downward pull stay constant while the open parachute slows the fall. Reason R is true and directly explains A: the wide canopy increases cross-sectional area, producing stronger upward air resistance and a smaller net downward force."
+  },
+  "hints": [
+    {
+      "en": "Ask how a wider canopy changes upward air drag while Earth's downward pull stays the same."
+    }
+  ],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "parachute"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

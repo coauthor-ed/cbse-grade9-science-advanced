@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "A lab tests three restriction enzymes to place the human insulin gene into an *E. coli* plasmid. Enzyme X cuts on both sides of the insulin gene and opens the circular plasmid once with matching sticky ends. Enzyme Y cuts once right inside the insulin gene and once in the plasmid. Enzyme Z opens the plasmid once, leaving sticky ends that do not match Enzyme X. Which plan yields transformed *E. coli* that make working human insulin for collection and purification?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Cut both human DNA and the plasmid with Enzyme X, seal with DNA ligase, then transform *E. coli*."
+      },
+      "feedback": {
+        "en": "Correct. Enzyme X keeps the insulin gene intact and leaves matching sticky ends on both pieces, DNA ligase seals a closed plasmid loop, and transformed *E. coli* copy that loop inside each cell to make human insulin for collection and purification."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cut human DNA with Enzyme X and the plasmid with Enzyme Z, seal with DNA ligase, then transform *E. coli*."
+      },
+      "feedback": {
+        "en": "Enzyme X and Enzyme Z leave different sticky ends that cannot base-pair, so DNA ligase cannot join the human insulin gene into the opened plasmid."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cut both human DNA and the plasmid with Enzyme Y, seal with DNA ligase, then transform *E. coli*."
+      },
+      "feedback": {
+        "en": "Even though Enzyme Y leaves matching sticky ends, it cuts right inside the insulin gene itself, breaking the genetic instruction for working human insulin."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cut both pieces with Enzyme X, skip DNA ligase, and leave the plasmid outside *E. coli* in the liquid broth."
+      },
+      "feedback": {
+        "en": "Without DNA ligase the plasmid ring is never sealed closed, and a plasmid works inside the bacterial cell separate from the main chromosome, never outside in the liquid broth."
+      },
+      "misconception": "plasmid-is-outside-cell"
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any enzyme that cuts both human DNA and the plasmid once will build a working insulin gene."
+      },
+      "feedback": {
+        "en": "Cutting right inside the insulin gene (as Enzyme Y does) breaks the instruction even if the sticky ends match."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Enzyme X keeps the insulin gene whole with matching sticky ends, DNA ligase seals the loop, and transformation puts it inside *E. coli*."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "DNA ligase can join mismatched sticky ends from Enzymes X and Z while the plasmid floats outside *E. coli* in broth."
+      },
+      "feedback": {
+        "en": "DNA ligase only seals sticky ends that base-pair cleanly, and plasmids must be placed inside *E. coli* by transformation."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Only cutting both human DNA and the plasmid with Enzyme X keeps the human insulin gene whole while giving both pieces matching sticky ends. DNA ligase then seals the DNA strand into a closed circular recombinant plasmid, and transformation places that loop inside *E. coli* (separate from the main chromosome) so the growing culture makes human insulin that is collected and purified."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-053-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-053-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-053-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check three requirements in order: keep the insulin gene uncut inside, create matching sticky ends on both pieces, and seal the loop before placing it inside E. coli."
+    }
+  ],
+  "tags": [
+    "restriction-enzyme",
+    "sticky-ends",
+    "dna-ligase",
+    "plasmid",
+    "transformation",
+    "insulin",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

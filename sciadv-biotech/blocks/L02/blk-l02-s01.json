@@ -1,0 +1,75 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "_comment": "Cold POE wager for L02: why fill an insulin tank with bacteria instead of human cells? Keyed b (fast doubling on plain food vs slow human cells on costly feed); balanced plain-string options (76-82 chars, key b not longest), true feedback per option, confidence + balanced reasons (key r2). ChassisChoiceScene is spoiler-free setup only.",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Bacteria are much smaller than human cells, so far more cells pack into one tank.",
+      "feedback": {
+        "en": "Bacteria really are much smaller than human cells, so more fit in a drop, yet packing space alone is not the main reason—their rapid doubling on plain food matters most."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Bacteria double fast on plain food, while human cells grow slowly on rich feed.",
+      "feedback": {
+        "en": "Right. Bacteria double every 20 minutes on plain sugar and simple nitrogen, while human cells divide slowly, need costly complex feed, and die easily if conditions drift."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Human cells cannot survive or divide outside a living body in any laboratory tank.",
+      "feedback": {
+        "en": "Human cells can be grown outside the body in careful lab cultures, but they divide slowly and need expensive nutrients, which makes large-scale tank production impractical."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Bacteria naturally make a stronger form of insulin than human cells produce.",
+      "feedback": {
+        "en": "Bacteria do not make a stronger insulin; scientists add the human gene so bacteria build the exact same human insulin molecule much faster."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Fitting more tiny cells into a fixed tank volume is the only thing that raises total insulin output."
+      },
+      "feedback": {
+        "en": "Small cell size helps save floor space, but fast division and simple feed are also essential to produce large amounts."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A factory needs cells that multiply rapidly on simple, low-cost food without needing fussy care."
+      },
+      "feedback": {
+        "en": "Fast doubling on cheap sugar and simple nitrogen lets a tiny starting culture quickly fill a steel tank."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Human cells never divide once removed from a body, so no laboratory tank can keep them alive."
+      },
+      "feedback": {
+        "en": "Human cells do divide in specialist lab dishes, but they grow too slowly and demand costly feed for bulk factory work."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/ChassisChoiceScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

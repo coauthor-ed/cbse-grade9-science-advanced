@@ -1,0 +1,13 @@
+{
+ "id": "blk-l01-s05",
+ "type": "mini-game@1",
+ "src": "simulations/L01/UnitMatchChallengeScene.js",
+ "objective": {
+  "en": "Send each of the three reports to the stick that made it."
+ },
+ "authoring": {
+  "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+  "flags": [],
+  "reviewedAt": "2026-11-12"
+ }
+}

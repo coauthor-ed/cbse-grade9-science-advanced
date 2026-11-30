@@ -1,0 +1,83 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "_comment": "Predict what happens in BF3 when boron stops at 6 and every fluorine reads 8. Keyed 'b' (stable at 6, no outer electron left to share), balanced plain-string options (69-76 chars, key not longest), confidence + reasons (key r2). BoronCountScene mounts in predict-setup mode with role setup; verdict deferred to blk-l02-s02.",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Boron shares a second pair with one fluorine, raising its outer count to 8.",
+      "misconception": "octet-is-hard-ceiling",
+      "feedback": {
+        "en": "On paper a fluorine lone pair could be drawn in the gap, yet chemists draw real BF3 with only three single bonds and six electrons around boron."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Boron stays stable at 6 electrons, having no outer electron left to share.",
+      "feedback": {
+        "en": "Right. Boron brought only three outer electrons, all three are already shared in single bonds, and real BF3 is stable with six electrons around boron."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Boron pulls a spare electron from outside the molecule to reach 8 electrons.",
+      "feedback": {
+        "en": "A neutral BF3 molecule holds only the 24 outer electrons its four atoms brought; no spare electron waits outside to join boron."
+      }
+    },
+    {
+      "id": "d",
+      "text": "A fourth fluorine joins boron so four shared pairs give a count of 8.",
+      "feedback": {
+        "en": "Boron has already shared all three of its outer electrons with three fluorines, so it has no fourth electron left to pair with another fluorine."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every covalently bonded atom must always reach 8 outer electrons, so boron must find two more."
+      },
+      "feedback": {
+        "en": "Eight is a useful guide for many molecules, but boron brings only three outer electrons and stops at six in BF3."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All 24 outer electrons are already placed, and boron has no electron left to share."
+      },
+      "feedback": {
+        "en": "Right. Boron brought three outer electrons, all three are shared, and real BF3 stays stable at six."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fluorine atoms have no outer electrons left to form any bond with another atom."
+      },
+      "feedback": {
+        "en": "Each fluorine still holds three lone pairs (six unshared electrons), yet real BF3 is drawn with only three single bonds."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/BoronCountScene.js",
+    "position": "right",
+    "role": "setup",
+    "config": {
+      "mode": "predict-setup"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

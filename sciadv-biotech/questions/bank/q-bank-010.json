@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A bacterial culture doubles every 20 minutes under ideal conditions. Starting from 5 bacteria, how many bacteria are present after 100 minutes?"
+  },
+  "expectedValue": 160,
+  "tolerance": 0,
+  "unit": "bacteria",
+  "wrongValues": [
+    {
+      "value": 25,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied $5$ bacteria by $5$ cycles. Doubling multiplies the entire count by $2$ each cycle, not adds $5$."
+      }
+    },
+    {
+      "value": 32,
+      "tol": 0,
+      "feedback": {
+        "en": "$2^5 = 32$ is the count starting from $1$ bacterium. Multiply by the $5$ starting bacteria to get $160$."
+      }
+    },
+    {
+      "value": 50,
+      "tol": 0,
+      "feedback": {
+        "en": "Each 20-minute interval doubles the whole count. Trace all five cycles from $5$: $10, 20, 40, 80, 160$."
+      }
+    },
+    {
+      "value": 80,
+      "tol": 0,
+      "feedback": {
+        "en": "$80$ bacteria is the count after $80$ minutes ($4$ doublings). One more doubling at $100$ minutes gives $160$ bacteria."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In $100\\text{ min}$ there are $100 \\div 20 = 5$ doublings. Starting from $5$ bacteria, the count doubles five times: $5 \\to 10 \\to 20 \\to 40 \\to 80 \\to 160$ bacteria ($5 \\times 2^5 = 160$ bacteria)."
+  },
+  "hints": [
+    {
+      "en": "First divide 100 minutes by 20 minutes to find the number of doublings, then double 5 that many times."
+    }
+  ],
+  "tags": [
+    "doubling-time",
+    "bacteria",
+    "exponential-growth"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

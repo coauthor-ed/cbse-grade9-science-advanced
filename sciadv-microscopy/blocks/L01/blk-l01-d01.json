@@ -1,0 +1,16 @@
+{
+  "id": "blk-l01-d01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-d01.md",
+  "simulation": {
+    "src": "simulations/L01/EyeLimitScene.js",
+    "position": "below",
+    "world": "closer12"
+  },
+  "_comment": "Refutation detour block for eye-limit-fixed-length: closer12 world shows angle widening inside 25 cm near point while unaided eye blurs; 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

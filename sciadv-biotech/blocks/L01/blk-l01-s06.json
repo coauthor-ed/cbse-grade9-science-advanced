@@ -1,0 +1,7 @@
+{
+  "id": "blk-l01-s06",
+  "type": "content-block@1",
+  "_comment": "Briefing slide for the control budget mini-game (curd, bread dough, bollworm-proof cotton; budget 5; steer=1, move gene=3). Text only because the operated scene is blk-l01-game.",
+  "markdownRef": "blocks/L01/blk-l01-s06.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

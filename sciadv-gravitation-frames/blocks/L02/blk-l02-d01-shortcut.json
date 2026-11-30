@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-d01-shortcut",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: directly compares straight walk (7 m distance = 7 m displacement) against right turn (7 m distance > 5 m displacement) on WalkLegsScene.",
+  "markdownRef": "blocks/L02/blk-l02-d01-shortcut.md",
+  "simulation": {
+    "src": "simulations/L02/WalkLegsScene.js",
+    "position": "right",
+    "world": "straight",
+    "worlds": [
+      "straight",
+      "right_angle"
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "practice": "weekly",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "Rohan says density ($\\text{kg/m}^3$) uses $4$ different base units because of the power $3$ on metre. How many different base units do density and force ($\\text{kg}\\cdot\\text{m/s}^2$) actually use?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Density uses $4$ and force uses $4$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A power counts how many times the same base unit is multiplied, not a new base unit."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Density uses $2$ and force uses $2$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Density uses $2$ different base units (kilogram and metre), while force uses $3$ (kilogram, metre and second)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Density uses $2$ and force uses $3$."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Density uses $3$ and force uses $4$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Count only distinct base units: $\\text{kg/m}^3$ uses kg and m ($2$), and $\\text{kg}\\cdot\\text{m/s}^2$ uses kg, m and s ($3$)."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A power repeats the same base unit rather than adding a new base unit."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each power on a base unit adds one more distinct base unit to the total."
+      },
+      "feedback": {
+        "en": "Writing $\\text{m}^3$ means $\\text{m} \\times \\text{m} \\times \\text{m}$, which still uses only one base unit: the metre."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Kilogram and metre count as one combined MKS unit rather than separate base units."
+      },
+      "feedback": {
+        "en": "Kilogram and metre are two separate SI base units, one for mass and one for length."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Write $\\text{m}^3$ as $\\text{m} \\times \\text{m} \\times \\text{m}$ and $\\text{s}^2$ as $\\text{s} \\times \\text{s}$."
+    },
+    {
+      "en": "List each distinct SI base unit symbol in $\\text{kg/m}^3$ and in $\\text{kg}\\cdot\\text{m/s}^2$ without counting repeats."
+    }
+  ],
+  "explanation": {
+    "en": "Density ($\\text{kg/m}^3$) uses $2$ different base units (kilogram and metre, with metre multiplied three times). Force ($\\text{kg}\\cdot\\text{m/s}^2$) uses $3$ different base units (kilogram, metre and second, with second multiplied twice)."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-024-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-024-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-024-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "derived-unit",
+    "power"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

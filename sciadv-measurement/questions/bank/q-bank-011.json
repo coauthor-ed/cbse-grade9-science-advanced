@@ -1,0 +1,106 @@
+{
+  "id": "q-bank-011",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Which physical quantity has the same unit in all three older systems (CGS, FPS and MKS)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Length"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Length changes across the three systems: centimetre in CGS, foot in FPS and metre in MKS."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Mass"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mass changes across the three systems: gram in CGS, pound in FPS and kilogram in MKS."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Temperature"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Temperature is not one of the three quantities in CGS, FPS or MKS."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Time"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — all three systems end with S for second, the unit of time."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "All three systems use the second to measure time."
+      },
+      "feedback": {
+        "en": "Yes — CGS, FPS and MKS all share the second for time."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All three systems use the kilogram to measure mass."
+      },
+      "feedback": {
+        "en": "Only MKS uses the kilogram; CGS uses the gram and FPS uses the pound."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "All three systems use the metre to measure length."
+      },
+      "feedback": {
+        "en": "Only MKS uses the metre; CGS uses the centimetre and FPS uses the foot."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Look at the last letter in CGS, FPS and MKS."
+    }
+  ],
+  "explanation": {
+    "en": "CGS, FPS and MKS all end with S because each one uses the second for time. Their units for length and mass are different in every system."
+  },
+  "tags": [
+    "unit-systems",
+    "time",
+    "CGS",
+    "FPS",
+    "MKS",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

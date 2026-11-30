@@ -1,0 +1,10 @@
+{
+  "id": "L06-d-growth-balance",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    { "blockRef": "blocks/L06/blk-l06-d01.json" },
+    { "blockRef": "questions/L06/q-l06-r01.json" }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

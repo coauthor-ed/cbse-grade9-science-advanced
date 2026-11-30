@@ -1,0 +1,7 @@
+{
+  "id": "blk-l02-s06",
+  "type": "content-block@1",
+  "_comment": "Briefing slide for the overnight factory race challenge game (mini-game@1 carries no prose). Text only by design; drops undefined term 'inoculum' in favour of 'starting cell count'.",
+  "markdownRef": "blocks/L02/blk-l02-s06.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

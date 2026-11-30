@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A school noticeboard has an area of $3\\text{ m}^2$. Using $1\\text{ m} = 100\\text{ cm}$, what is this area in $\\text{cm}^2$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$300\\text{ cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You multiplied by $100$ only once. An area is $\\text{m} \\times \\text{m}$, so apply the factor $100$ twice."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3{,}000\\text{ cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Multiplying by $1{,}000$ mixes up the kilo factor with the centi factor squared ($100 \\times 100$)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$30{,}000\\text{ cm}^2$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$300{,}000\\text{ cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You multiplied by $10^5$ instead of $100^2 = 10^4$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The unit $\\text{m}^2$ is $\\text{m} \\times \\text{m}$, so the factor $100$ applies twice: $3 \\times 100 \\times 100$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Since $1\\text{ m} = 100\\text{ cm}$, any area in $\\text{m}^2$ only multiplies by $100$ once."
+      },
+      "feedback": {
+        "en": "Only a single length multiplies by $100$ once; an area has two length factors."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Converting $\\text{m}^2$ to $\\text{cm}^2$ multiplies by $1000$ because area is bigger than length."
+      },
+      "feedback": {
+        "en": "Area conversion squares the $100$ factor ($100 \\times 100 = 10{,}000$), not $1000$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Write $3\\text{ m}^2$ as $3 \\times (1\\text{ m}) \\times (1\\text{ m})$ and replace each $1\\text{ m}$ with $100\\text{ cm}$."
+    }
+  ],
+  "explanation": {
+    "en": "Because $\\text{m}^2 = \\text{m} \\times \\text{m}$, converting to $\\text{cm}^2$ applies $100$ twice: $3 \\times 100 \\times 100 = 30{,}000\\text{ cm}^2$."
+  },
+  "tags": [
+    "conversion",
+    "power",
+    "centimetre"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

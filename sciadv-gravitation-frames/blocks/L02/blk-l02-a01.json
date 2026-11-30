@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-a01",
+  "type": "content-block@1",
+  "_comment": "Arcade practice: scalar-vs-vector sort using GravitationFramesDeck.js (7 taught quantities, no acceleration). Concise one-line intro prose.",
+  "markdownRef": "blocks/L02/blk-l02-a01.md",
+  "simulation": {
+    "src": "simulations/L02/QuantityKindSortScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

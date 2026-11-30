@@ -1,0 +1,94 @@
+{
+  "id": "q-l06-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Both a batch culture in stationary phase and a continuous culture in steady state show a flat population line. What is actually happening to cell division in each case?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "In both cultures, cells have stopped dividing completely and simply stay alive without growing or dying."
+      },
+      "feedback": {
+        "en": "A flat line means gains equal losses, not zero division. Cells still divide in both cases, at very different speeds."
+      },
+      "misconception": "stationary-means-no-division",
+      "whatIf": {
+        "text": {
+          "en": "If zero new cells were made while spent broth kept draining out of a continuous tank, would the population line stay flat or drop toward zero?"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In stationary phase cells divide faster than ever, while in continuous culture cells slowly die off to stay level."
+      },
+      "feedback": {
+        "en": "That reverses the two conditions: scarce food slows division in stationary phase, whereas fresh broth drives fast division in continuous culture."
+      },
+      "probe": {
+        "en": "In stationary phase, food is running out and waste is piling up. Does a shortage of food make cells divide faster or slower?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "In stationary phase every cell dies at once, while in continuous culture cells divide without any broth leaving."
+      },
+      "feedback": {
+        "en": "If every cell died in stationary phase the count would drop to zero, and continuous culture removes spent broth continuously."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "In stationary phase division equals death in spent broth; in continuous culture fast division matches harvest."
+      },
+      "feedback": {
+        "en": "Correct. Both lines stay flat because gains match losses, but stationary phase balances slow division with death while continuous culture balances rapid division with harvest."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A flat curve always means no cells are dividing and no cells are dying anywhere inside the fermenter."
+      },
+      "feedback": {
+        "en": "A flat count shows a balance between new cells and lost cells, not frozen cells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A flat line means gains equal losses: continuous broth keeps division fast while harvest matches it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Continuous culture prevents cell death by sealing the bottom outlet so no broth can leave the vessel."
+      },
+      "feedback": {
+        "en": "Continuous culture keeps the outlet open to remove waste and harvest cells at a steady rate."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A flat population count does not mean division has stopped. In stationary phase, scarce food and rising waste mean new cells only match dying cells. In continuous culture, fresh broth lets cells keep dividing rapidly while steady harvesting removes the extra cells."
+  },
+  "hints": [
+    {
+      "en": "Ask what balances new cells in each tank: in a sealed batch tank cells die in spent broth, while in a continuous tank broth is harvested out."
+    }
+  ],
+  "tags": ["stationary phase", "continuous culture", "cell division"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

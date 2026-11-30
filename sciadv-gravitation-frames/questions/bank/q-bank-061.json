@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-061",
+  "type": "numeric-value@1",
+  "topicId": "frames-of-reference",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Two express trains travel on parallel straight tracks in opposite directions. Train A moves east at a steady speed of $15\\text{ m/s}$. Train B moves west at a steady speed of $14\\text{ m/s}$. Inside Train A, a passenger walks forward (east) along the aisle at $1\\text{ m/s}$ relative to her train. Train B is $180\\text{ m}$ long. Find the exact time, in s, from when the front of Train B reaches her until its rear clears her."
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "unit": "s",
+  "wrongValues": [
+    {
+      "value": 90,
+      "feedback": {
+        "en": "You subtracted the two speeds instead of adding them. Because the passenger and Train B move in opposite directions, their speeds add to $30\\text{ m/s}$."
+      }
+    },
+    {
+      "value": 30,
+      "feedback": {
+        "en": "That is the relative speed in $\\text{m/s}$, not the passing time. Divide Train B's length ($180\\text{ m}$) by $30\\text{ m/s}$."
+      }
+    },
+    {
+      "value": 12,
+      "feedback": {
+        "en": "You divided by Train A's speed ($15\\text{ m/s}$) alone. Include both the passenger's $1\\text{ m/s}$ walk and Train B's opposite $14\\text{ m/s}$ motion."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Relative to the ground, the passenger moves east at $15 + 1 = 16\\text{ m/s}$. Train B moves west at $14\\text{ m/s}$, so its speed in the passenger's frame is $16 + 14 = 30\\text{ m/s}$. Clearing its $180\\text{ m}$ length takes $180 / 30 = 6\\text{ s}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find the passenger's velocity relative to the ground by adding her walking speed to Train A's speed."
+    },
+    {
+      "en": "Then find Train B's speed relative to the passenger (opposite directions add) and divide $180\\text{ m}$ by that relative speed."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "relative-velocity",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

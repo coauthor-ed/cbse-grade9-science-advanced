@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-005",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "At $25\\text{ cm}$, the eye resolves $100\\ \\mu\\text{m}$ ($0.1\\text{ mm}$). What least magnification lifts a $5\\ \\mu\\text{m}$ yeast cell to this limit?"
+  },
+  "expectedValue": 20,
+  "tolerance": 0,
+  "unit": "times",
+  "wrongValues": [
+    {
+      "value": 500,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied $100$ by $5$. Divide the eye's $100\\ \\mu\\text{m}$ limit by the $5\\ \\mu\\text{m}$ cell size instead."
+      }
+    },
+    {
+      "value": 0.02,
+      "tol": 0.005,
+      "feedback": {
+        "en": "You divided $0.1\\text{ mm}$ by $5\\ \\mu\\text{m}$ without matching units. Convert $0.1\\text{ mm}$ to $100\\ \\mu\\text{m}$ first."
+      }
+    },
+    {
+      "value": 0.05,
+      "tol": 0.005,
+      "feedback": {
+        "en": "You divided $5\\ \\mu\\text{m}$ by $100\\ \\mu\\text{m}$ backwards. Magnification must enlarge the $5\\ \\mu\\text{m}$ cell up to $100\\ \\mu\\text{m}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At $25\\text{ cm}$, the eye's resolution limit is $0.1\\text{ mm} = 100\\ \\mu\\text{m}$. Dividing $100\\ \\mu\\text{m}$ by $5\\ \\mu\\text{m}$ gives a least magnification of $20$ times."
+  },
+  "hints": [
+    {
+      "en": "Keep both lengths in micrometres, then divide the eye's limit ($100\\ \\mu\\text{m}$) by the yeast cell's width ($5\\ \\mu\\text{m}$)."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "eye-limit"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

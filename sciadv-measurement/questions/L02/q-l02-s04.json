@@ -1,0 +1,50 @@
+{
+  "id": "q-l02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "centi- means hundredth, and the metre is the length unit of CGS and MKS. Which unit is a hundredth of a metre?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "kilogram - because kilo- is a prefix too."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "metre - because any part of a metre is still a metre."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "centimetre - centi (hundredth) + metre (measure), a hundredth of the length unit."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "second - because it is the one unit of time that all three systems share."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "centi- means hundredth, so centimetre (centi + metre) is a hundredth of a metre. kilo- means thousand, so a kilogram is a thousand grams - that is a mass, not a length."
+  },
+  "hints": [
+    {
+      "en": "Match the prefix to its meaning first: centi- = hundredth, kilo- = thousand. Then keep to units of length."
+    }
+  ],
+  "tags": ["unit-systems", "prefixes", "CGS", "MKS"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

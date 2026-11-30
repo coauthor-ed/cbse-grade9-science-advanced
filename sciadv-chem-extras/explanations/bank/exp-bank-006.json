@@ -1,0 +1,12 @@
+{
+  "id": "exp-bank-006",
+  "type": "content-block@1",
+  "_comment": "Step-by-step worked explanation for q-bank-006 ranking four canal-ray ions by electric-field deflection using q/m.",
+  "markdownRef": "explanations/bank/exp-bank-006.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

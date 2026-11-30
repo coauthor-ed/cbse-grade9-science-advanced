@@ -1,0 +1,21 @@
+{
+  "id": "L04-d-pseudo-force",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-d01-suppose.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-d02-inside.json"
+    },
+    {
+      "blockRef": "questions/L04/q-d01-partner-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

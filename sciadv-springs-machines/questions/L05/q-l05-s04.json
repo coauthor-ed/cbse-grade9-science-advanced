@@ -1,0 +1,21 @@
+{
+  "id": "q-l05-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A spring with spring constant 100 N/m is stretched from the 2 cm mark to the 8 cm mark. How much work does that change of stretch take?"
+  },
+  "expectedValue": 0.3,
+  "tolerance": 0.005,
+  "unit": "J",
+  "explanation": {
+    "en": "With x measured from the rest length both times, the work of the change is 1/2 k(x2^2 - x1^2) = 1/2 x 100 x (0.08^2 - 0.02^2) = 50 x (0.0064 - 0.0004) = 0.30 J. Using only the change, 1/2 x 100 x 0.06^2 = 0.18 J, would undercount, because this stretch starts from an already stretched spring."
+  },
+  "hints": [
+    { "en": "Measure each stretch from the rest length: 2 cm and 8 cm become 0.02 m and 0.08 m." },
+    { "en": "The work of a change is a difference of squares: 1/2 k(x2^2 - x1^2)." }
+  ],
+  "tags": ["elastic potential energy", "difference of squares", "work"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

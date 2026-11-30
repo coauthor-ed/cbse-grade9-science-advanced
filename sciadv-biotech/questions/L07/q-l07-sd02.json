@@ -1,0 +1,223 @@
+{
+  "id": "q-l07-sd02",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "prompt": {
+    "en": "A firm uses genes from a traditional local crop to build a drought-tolerant seed and patents it so farmers must buy fresh seed each year. Give one argument for the company's patent, one concern for local farmers or communities, and one ethical principle involved."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p-firm",
+      "kind": "perspective",
+      "label": {
+        "en": "Gives a fair argument for the company's patent — recovering years of costly laboratory research and development so innovation can continue"
+      },
+      "level1": {
+        "en": "Start from the company's side: why do developers ask for a patent after spending years building a new seed?"
+      },
+      "clue": {
+        "en": "Developing and testing a drought-tolerant seed takes years of costly lab research; a patent lets the firm recover its research and development investment and fund future work."
+      },
+      "level2Template": {
+        "en": "A company argues it needs a patent to recover years of costly ___ investment spent developing the drought-tolerant seed."
+      },
+      "accepted": [
+        "research",
+        "R&D",
+        "laboratory research",
+        "research and development",
+        "lab research"
+      ],
+      "probes": {
+        "missing": {
+          "kind": "ask",
+          "text": {
+            "en": "Look from the company's side: what money did it spend before the seed reached farms, and why does it ask for a patent?"
+          }
+        },
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Be specific about why the patent matters to the firm — tie it to recovering years of research and testing costs."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-community",
+      "kind": "perspective",
+      "label": {
+        "en": "Raises a concrete concern for local farmers or communities — higher yearly costs from losing seed saving, or biopiracy if communities who preserved the traditional crop get no fair share"
+      },
+      "level1": {
+        "en": "Now look at the farm and community side: what yearly cost do farmers face if they cannot save seed, and what about the people who preserved the local crop?"
+      },
+      "clue": {
+        "en": "Barring traditional seed saving forces farmers to pay for fresh seed every season, and patenting genes from a traditional local crop without fair benefit-sharing raises biopiracy concerns."
+      },
+      "level2Template": {
+        "en": "Local farmers lose traditional ___ and face yearly costs, while communities who preserved the crop risk biopiracy without a fair share."
+      },
+      "accepted": [
+        "seed saving",
+        "saving seed",
+        "seed-saving",
+        "saved seed",
+        "replanting saved seed"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-no-farmer-downside",
+          "anchors": [
+            "Patents have no downside for farmers because buying patented seed each year costs them nothing extra.",
+            "Farmers are unaffected by the patent because patents always let them save and replant seed for free.",
+            "Local communities have no stake in the deal because the firm built the new seed entirely on its own."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "If the patent requires buying fresh seed every season instead of saving harvest seed, how does that affect a small farmer's budget — and who preserved the original local crop?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "missing": {
+          "kind": "ask",
+          "text": {
+            "en": "What specific concern does this patent raise for local farmers who normally save seed, or for the community that preserved the traditional crop?"
+          }
+        },
+        "partial": {
+          "kind": "contrast",
+          "text": {
+            "en": "Which sentence states a stronger, concrete concern for farmers or communities?"
+          },
+          "samples": [
+            {
+              "text": {
+                "en": "Barring seed saving raises farmers' yearly costs, and taking genes from a traditional crop without sharing profits raises biopiracy concerns."
+              },
+              "earns": true
+            },
+            {
+              "text": {
+                "en": "Local farmers and communities might feel unhappy about the company."
+              },
+              "earns": false
+            }
+          ],
+          "why": {
+            "en": "The first answer identifies concrete issues — lost seed saving, yearly seed costs, and fair sharing for the community's traditional crop — rather than a vague feeling."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-principle",
+      "kind": "point",
+      "label": {
+        "en": "Names an ethical principle involved (Justice, Autonomy, Beneficence, or Non-maleficence) and connects it to the case"
+      },
+      "level1": {
+        "en": "Connect this deal to one of the four ethical principles — Justice, Autonomy, Beneficence, or Non-maleficence."
+      },
+      "clue": {
+        "en": "Justice applies to fair sharing of profits and seed costs; Autonomy applies to farmers' freedom to choose seeds; Beneficence applies to helping farms survive drought."
+      },
+      "level2Template": {
+        "en": "This case directly raises the principle of ___, which asks whether benefits, costs, and community payments are shared fairly."
+      },
+      "accepted": [
+        "Justice",
+        "justice",
+        "fairness",
+        "Autonomy",
+        "autonomy",
+        "Beneficence",
+        "beneficence"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name one of the four principles — Justice, Autonomy, Beneficence, or Non-maleficence — and state in one phrase how it fits this seed deal."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A patented drought-tolerant seed built from a traditional local crop pulls company, farmer, and community stakes in different directions."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The company's case"
+      },
+      "text": {
+        "en": "A company argues it needs a patent to recover years of costly ___ investment spent developing the drought-tolerant seed."
+      },
+      "rubricId": "p-firm"
+    },
+    {
+      "eyebrow": {
+        "en": "Farmer and community concerns"
+      },
+      "text": {
+        "en": "Local farmers lose traditional ___ and face yearly costs, while communities who preserved the crop risk biopiracy without a fair share."
+      },
+      "rubricId": "p-community"
+    },
+    {
+      "eyebrow": {
+        "en": "The ethical principle"
+      },
+      "text": {
+        "en": "This case directly raises the principle of ___, which asks whether benefits, costs, and community payments are shared fairly."
+      },
+      "rubricId": "p-principle"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-patent-free-saving",
+      "label": {
+        "en": "Does not falsely claim that the patent guarantees free seed saving or creates no cost for farmers"
+      },
+      "mustNot": true,
+      "point": "p-community",
+      "pattern": "(?<!\\b(?:not|never|no|nor|false|wrong|untrue|myth|don't|doesn't|didn't|cannot|can't|won't|aren't|isn't|wasn't|weren't)(?:\\s+[a-z'-]+){0,4}\\s+)(?:\\bpatents?\\s+(?:always\\s+)?(?:guarantee|allow|let)s?\\s+(?:farmers?\\s+to\\s+)?(?:free\\s+)?seed[\\s-]saving\\b|\\bfree\\s+to\\s+(?:save|replant)\\s+patented\\s+seed\\b|\\bno\\s+(?:cost|downside|burden)\\s+(?:for|to)\\s+(?:local\\s+)?farmers?\\b)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Re-read the case: the patent requires farmers to buy fresh seed each year. Does that allow free seed saving, or raise yearly farm costs?"
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "A balanced answer weighs both sides. For the company, building and testing a drought-tolerant seed requires years of costly laboratory research, and a patent helps recover research and development spending. For local farmers and communities, barring seed saving adds a yearly seed cost, and using a traditional crop's genes without sharing profits raises biopiracy concerns. The debate engages Justice (fair sharing of costs and community benefits), alongside Autonomy (farmer choice) and Beneficence (drought protection)."
+  },
+  "tags": ["patent", "seed saving", "biopiracy", "justice", "autonomy", "beneficence"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-012",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each unit into the system it belongs to: CGS, FPS or MKS."
+  },
+  "categories": [
+    {
+      "id": "cgs",
+      "label": {
+        "en": "CGS"
+      }
+    },
+    {
+      "id": "fps",
+      "label": {
+        "en": "FPS"
+      }
+    },
+    {
+      "id": "mks",
+      "label": {
+        "en": "MKS"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-cm",
+      "text": {
+        "en": "centimetre"
+      },
+      "correctCategoryId": "cgs"
+    },
+    {
+      "id": "chip-g",
+      "text": {
+        "en": "gram"
+      },
+      "correctCategoryId": "cgs"
+    },
+    {
+      "id": "chip-ft",
+      "text": {
+        "en": "foot"
+      },
+      "correctCategoryId": "fps"
+    },
+    {
+      "id": "chip-lb",
+      "text": {
+        "en": "pound"
+      },
+      "correctCategoryId": "fps"
+    },
+    {
+      "id": "chip-m",
+      "text": {
+        "en": "metre"
+      },
+      "correctCategoryId": "mks"
+    },
+    {
+      "id": "chip-kg",
+      "text": {
+        "en": "kilogram"
+      },
+      "correctCategoryId": "mks"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Each system's letters stand for its length, mass and time units in order."
+    }
+  ],
+  "explanation": {
+    "en": "CGS pairs centimetre and gram, FPS pairs foot and pound, and MKS pairs metre and kilogram. All three share the second for time."
+  },
+  "tags": [
+    "unit-systems",
+    "CGS",
+    "FPS",
+    "MKS"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

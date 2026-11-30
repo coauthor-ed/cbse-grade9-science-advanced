@@ -1,0 +1,70 @@
+{
+  "id": "q-l01-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Hans and Zacharias Janssen's 1590 instrument is classed as an early compound microscope, whereas Antony van Leeuwenhoek's stronger 1670s glass bead (~300×) is still a simple microscope. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The Janssens added an oil lamp and water flask beneath their viewing tube."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The oil lamp and water-flask condenser belonged to Robert Hooke's 1665 microscope, and lighting does not decide whether a microscope is simple or compound."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Leeuwenhoek studied pond water while the Janssens read print."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Simple and compound describe how many lenses work together in the optical path, not which specimen the observer placed under the glass."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A compound microscope combines two lenses in one tube; power alone does not."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Compound means two (or more) lenses working in sequence inside one tube; Leeuwenhoek's ~300× instrument used one tiny glass bead, so it stayed a simple microscope."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Any brass instrument mounted upright on a tall stand counts as a compound microscope."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A stand holds the instrument steady, but the word compound refers to combining two lenses in one tube rather than the shape of the frame."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A microscope is called compound when it combines two lenses inside one tube, as Hans and Zacharias Janssen did in 1590. Even though Antony van Leeuwenhoek's 1670s glass bead reached about 300× magnification, it used only a single lens and therefore remained a simple microscope."
+  },
+  "hints": [
+    {
+      "en": "Compare the number of lenses in Janssen's 1590 tube with the number of lenses in Leeuwenhoek's 1670s plate."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "compound-microscope"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

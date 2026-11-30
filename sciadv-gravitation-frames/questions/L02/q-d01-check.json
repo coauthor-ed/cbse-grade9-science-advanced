@@ -1,0 +1,56 @@
+{
+  "id": "q-l02-d01-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Ravi walks 6 m straight north without turning back. Compare his distance walked and the size of his displacement."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both are 6 m, because he walked in one straight direction."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — without any bend or turn-back, the path and the straight line from start to finish are identical (6 m). Now try the question again."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "His displacement is longer than 6 m because direction adds length."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding a direction never stretches the arrow past the path; a straight line is the shortest join."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "His displacement is 0 m because he stayed on one line."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Displacement is 0 m only when you return to your starting point; Ravi stopped 6 m north of start."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When a walker moves in one straight direction without bending or turning back, the walked path lies right on top of the straight line from start to finish. Both Ravi's distance and the size of his displacement are 6 m."
+  },
+  "hints": [],
+  "tags": [
+    "distance",
+    "displacement",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

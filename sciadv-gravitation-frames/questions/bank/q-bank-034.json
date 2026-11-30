@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two space probes keep their masses unchanged, while their centre-to-centre distance triples. By $F = \\frac{GMm}{r^2}$, what is the new gravitational pull?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Three times as large ($3F$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Distance is in the denominator, so moving the probes farther apart weakens the gravitational pull instead of strengthening it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One-third as large ($F/3$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Remember to square the distance factor: tripling $r$ changes $r^2$ by $3^2 = 9$, not $3$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nine times as large ($9F$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Squaring $3$ gives $9$, but $r^2$ is in the denominator, so the pull becomes nine times smaller, not larger."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One-ninth as large ($F/9$)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — replacing $r$ with $3r$ puts $(3r)^2 = 9r^2$ in the denominator, making the pull $F/9$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "According to $F = \\frac{GMm}{r^2}$, gravitational pull varies inversely with the square of the centre-to-centre distance. When $r$ triples to $3r$ with both masses unchanged, the denominator becomes $(3r)^2 = 9r^2$, so the pull drops to $F/9$."
+  },
+  "hints": [
+    {
+      "en": "Replace $r$ with $3r$ inside the denominator $r^2$ and square the factor $3$."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "gravitation",
+    "inverse-square"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

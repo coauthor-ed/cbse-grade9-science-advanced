@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-011",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each hanging-object situation into Equilibrium or Accelerating."
+  },
+  "categories": [
+    {
+      "id": "equilibrium",
+      "label": {
+        "en": "Equilibrium"
+      }
+    },
+    {
+      "id": "accelerating",
+      "label": {
+        "en": "Accelerating"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-equal-rest",
+      "text": {
+        "en": "Equal weights at rest on a pulley"
+      },
+      "correctCategoryId": "equilibrium"
+    },
+    {
+      "id": "chip-unequal-release",
+      "text": {
+        "en": "Unequal weights released on a pulley"
+      },
+      "correctCategoryId": "accelerating"
+    },
+    {
+      "id": "chip-steady-rise",
+      "text": {
+        "en": "A load rising at constant speed"
+      },
+      "correctCategoryId": "equilibrium"
+    },
+    {
+      "id": "chip-speeding-up",
+      "text": {
+        "en": "A bucket speeding up as a rope lifts it"
+      },
+      "correctCategoryId": "accelerating"
+    },
+    {
+      "id": "chip-added-weight",
+      "text": {
+        "en": "Small weight added to one balanced bob"
+      },
+      "correctCategoryId": "accelerating"
+    },
+    {
+      "id": "chip-lamp-cord",
+      "text": {
+        "en": "A ceiling lamp hanging still on a cord"
+      },
+      "correctCategoryId": "equilibrium"
+    }
+  ],
+  "explanation": {
+    "en": "An object is in equilibrium when forces balance, so it stays at rest or moves at constant speed. Whenever weights are unequal or the object speeds up, the net force is non-zero and it accelerates."
+  },
+  "hints": [
+    {
+      "en": "Ask whether upward tension and downward weight cancel to zero, including motion at constant speed."
+    }
+  ],
+  "tags": [
+    "equilibrium",
+    "tension",
+    "pulley"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

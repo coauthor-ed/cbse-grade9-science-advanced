@@ -1,0 +1,113 @@
+{
+  "id": "q-l01-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier neutral-atom check after s01: locates positive charge in the tiny dense nucleus and links electron loss to a positive gas ion without spoiling s02 deflection.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Every neutral atom contains negatively charged electrons, yet the whole atom carries zero net charge. Where is the atom's positive charge located, and what happens when a gas atom loses an electron?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The positive charge is spread evenly through a soft ball like jelly, so losing an electron turns the whole jelly negative."
+      },
+      "isCorrect": false,
+      "misconception": "plum-pudding-atom",
+      "probe": {
+        "en": "In Rutherford's gold foil test, a few alpha particles bounced straight back. Could a soft ball of evenly spread positive charge ever bounce an alpha particle back?"
+      },
+      "feedback": {
+        "en": "Rutherford's gold foil test showed positive charge is not spread out like jelly — it sits in a tiny dense nucleus, and losing a negative electron leaves a positive ion."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The positive charge sits in a tiny dense nucleus, and losing an electron leaves a positively charged gas ion."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Removing a negatively charged electron from a neutral atom leaves the tiny positive nucleus unbalanced, producing a positively charged gas ion."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Electrons themselves carry equal positive and negative charges, so removing one electron leaves the gas atom unchanged."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose electrons carried equal positive and negative charges. Then cathode rays in a discharge tube would either split in opposite directions or travel straight instead of bending toward the positive plate."
+        }
+      },
+      "feedback": {
+        "en": "Electrons carry only negative charge; they bend toward the positive plate, and removing one from a neutral atom leaves a positive ion."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The positive charge sits outside the atom in the glass tube wall, while every gas atom inside remains negatively charged."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each gas atom is electrically neutral on its own because its internal positive nucleus balances the negative charge of its electrons."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Positive charge is spread evenly across the whole atom like soft jelly so that electrons can stay embedded inside the ball."
+      },
+      "feedback": {
+        "en": "Gold foil scattering ruled out spread-out positive charge; alpha particles bounced back only because the positive charge is packed in a tiny dense nucleus."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A tiny positive nucleus balances the negative electrons, so losing one electron leaves the gas atom net positive."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Removing an electron makes the atom negative because electrons cancel positive charge on the glass wall."
+      },
+      "feedback": {
+        "en": "Taking away a negative charge leaves more positive charge than negative charge inside the atom, producing a positive ion."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A neutral atom has its positive charge packed inside a tiny dense nucleus, exactly balanced by the negatively charged electrons around it. Removing one negative electron upsets that balance, leaving the atom with net positive charge — a positive ion."
+  },
+  "hints": [
+    {
+      "en": "Recall what Rutherford's gold foil test showed about where an atom's positive charge sits."
+    },
+    {
+      "en": "Start with zero total charge and take away one negative charge — what sign is left behind?"
+    }
+  ],
+  "tags": [
+    "neutral-atom",
+    "nucleus",
+    "positive-ion",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

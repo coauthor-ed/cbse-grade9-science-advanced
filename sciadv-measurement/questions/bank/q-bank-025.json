@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Consider area ($\\text{m}^2$), speed ($\\text{m/s}$), density ($\\text{kg/m}^3$) and force ($\\text{kg}\\cdot\\text{m/s}^2$). Which combination simplifies to the same SI base-unit expression as $\\text{force} \\div \\text{area}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\text{density} \\times (\\text{speed})^2$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\text{density} \\times \\text{speed}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Multiplying $\\text{kg/m}^3$ by $\\text{m/s}$ gives $\\frac{\\text{kg}}{\\text{m}^2\\cdot\\text{s}}$, which is missing one $\\text{s}$ in the denominator and one $\\text{m}$ cancellation."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\text{density} \\div (\\text{speed})^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dividing $\\text{kg/m}^3$ by $\\text{m}^2/\\text{s}^2$ puts $\\text{s}^2$ in the numerator, giving $\\frac{\\text{kg}\\cdot\\text{s}^2}{\\text{m}^5}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(\\text{density} \\times \\text{area}) \\div \\text{speed}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Simplifying $\\frac{(\\text{kg/m}^3) \\times \\text{m}^2}{\\text{m/s}}$ gives $\\frac{\\text{kg}\\cdot\\text{s}}{\\text{m}^2}$, not $\\frac{\\text{kg}}{\\text{m}\\cdot\\text{s}^2}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "First write $\\text{force} \\div \\text{area}$ in base units and cancel the common power of metre."
+    },
+    {
+      "en": "Look for the combination that gives $\\text{kg}$ on top and $\\text{s}^2$ on the bottom."
+    }
+  ],
+  "explanation": {
+    "en": "First, $\\text{force} \\div \\text{area} = \\frac{\\text{kg}\\cdot\\text{m/s}^2}{\\text{m}^2} = \\frac{\\text{kg}}{\\text{m}\\cdot\\text{s}^2}$. Expanding $\\text{density} \\times (\\text{speed})^2$ gives $\\frac{\\text{kg}}{\\text{m}^3} \\times \\frac{\\text{m}^2}{\\text{s}^2} = \\frac{\\text{kg}}{\\text{m}\\cdot\\text{s}^2}$, an exact match."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "derived-unit",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-037",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Right after inoculum enters fresh fermenter medium, microbes adapt before dividing rapidly. Which growth phase is this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Exponential log phase"
+      },
+      "feedback": {
+        "en": "During the exponential log phase, cells are already dividing at their fastest rate rather than first adapting."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Survival stationary phase"
+      },
+      "feedback": {
+        "en": "Stationary phase comes later when nutrients run low and cell division balances cell death."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Lag phase"
+      },
+      "feedback": {
+        "en": "Correct. The lag phase (acclimatization phase) occurs first when the new inoculum adapts to the nutrient medium before rapid division begins."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Decline or death phase"
+      },
+      "feedback": {
+        "en": "The decline phase happens at the end of a batch run when toxic waste causes the population to fall."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The lag phase, also called the acclimatization phase, is the initial stretch right after adding inoculum when microbes adjust to the fresh medium before rapid division starts."
+  },
+  "hints": [
+    {
+      "en": "Look for the very first stage of the growth curve, also known as the acclimatization phase."
+    }
+  ],
+  "tags": [
+    "lag-phase",
+    "growth-curve",
+    "inoculum",
+    "fermenter"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

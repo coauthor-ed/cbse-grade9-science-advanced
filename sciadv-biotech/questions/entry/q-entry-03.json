@@ -1,0 +1,90 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "Bt cotton plants carry an added gene that makes an insect-killing protein inside their own leaves. When farmers grow only Bt cotton across whole fields for several seasons with no ordinary cotton plants nearby, many bollworm caterpillars eventually survive on the crop. What best explains this change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Rare caterpillars with an inherited survival trait lived, bred, and passed it to offspring."
+      },
+      "feedback": {
+        "en": "Correct. A few caterpillars already carried an inherited trait that let them survive Bt protein; without ordinary cotton nearby, mostly resistant survivors mated and passed that trait to the next generation."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Eating Bt leaves taught ordinary caterpillars to invent a defence because they needed to survive."
+      },
+      "misconception": "evolution-is-needs-driven",
+      "feedback": {
+        "en": "The Bt protein cannot teach or force caterpillars to invent a new defence. Survival spreads across seasons only when some caterpillars already carry an inherited resistance trait."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "After several seasons, the cotton plants wear out their added gene and stop making the protein."
+      },
+      "feedback": {
+        "en": "Fresh Bt cotton seeds still carry the working gene and make the protein in their leaves. Resistance rises because the caterpillar population changes across generations, not because the crop stops making the protein."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Warm field soil weakened the Bt protein inside the cotton stems before leaves opened."
+      },
+      "feedback": {
+        "en": "Field soil does not switch off the Bt protein made inside the leaves. Caterpillars survive because resistant individuals already carrying an inherited trait reproduced over several seasons."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Facing a deadly leaf protein forces ordinary pests to invent a new defence and pass it on."
+      },
+      "feedback": {
+        "en": "Insects cannot invent new inherited traits just because they need them to survive a harmful protein."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Variation already exists, so surviving caterpillars pass an inherited trait to young."
+      },
+      "feedback": {
+        "en": "Correct. Natural selection works on inherited variation already present in the pest population."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Added genes inside crop plants always wear out after a few warm harvest seasons."
+      },
+      "feedback": {
+        "en": "Fresh Bt cotton seeds still carry the active gene; the change happens in the surviving pest population."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Resistance grows through natural selection across generations, not because pests learn or try to adapt. When a few caterpillars already carry an inherited trait that lets them survive the Bt leaf protein, planting only Bt cotton lets those survivors breed with each other so more offspring inherit resistance each season."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the leaf protein created a new defence inside ordinary caterpillars, or whether a few caterpillars already carried an inherited trait that let them survive and breed."
+    }
+  ],
+  "tags": ["entry-check", "bt-cotton", "resistance", "natural-selection"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

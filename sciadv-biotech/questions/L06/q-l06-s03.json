@@ -1,0 +1,93 @@
+{
+  "id": "q-l06-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A fermenter is cleaned, filled with nutrient medium and sealed. Why must the medium and the vessel be made sterile before the inoculum goes in?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A sterilised vessel holds warmth longer, so the starter culture grows fastest while the broth stays very hot."
+      },
+      "feedback": {
+        "en": "Sterilising removes living microbes rather than keeping broth hot; the medium is cooled to safe growth temperature before adding the inoculum."
+      },
+      "probe": {
+        "en": "Most fermenter microbes are damaged by boiling heat rather than helped by it. What else inside an unsterilised tank would compete for the rich broth?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sterilising hardens the steel tank walls so the fast-turning impeller cannot crack them during the run."
+      },
+      "feedback": {
+        "en": "Stainless steel walls do not need sterilisation for strength; sterilising removes unwanted living microbes inside the tank and broth."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Any stray microbe left inside would feed on the rich nutrient medium, multiply quickly and spoil the batch."
+      },
+      "feedback": {
+        "en": "Correct. Rich medium feeds any living microbe, so the vessel must hold no stray cells before the chosen inoculum enters."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Sterilising drives all air out of the tank so the starter cells use only oxygen already dissolved in the broth."
+      },
+      "feedback": {
+        "en": "A fermenter actively pumps sterile air through the sparger during growth; sterilising removes stray microbes, not oxygen."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose sterilising were meant to keep air out of the tank. Then why does the fermenter have a sparger bubbling sterile air through the broth during growth?"
+        }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sterilising seals tiny leaks in the steel tank walls so no liquid escapes while the impeller turns."
+      },
+      "feedback": {
+        "en": "Mechanical seals stop leaks, while sterilising kills stray microbes inside the vessel and medium."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The starter culture needs boiling-hot broth at the beginning to wake up from its early warm-up stage."
+      },
+      "feedback": {
+        "en": "Boiling heat would kill the inoculum too; the sterilised medium is cooled before the starter culture enters."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Rich broth feeds any living microbe, so stray cells would compete with the starter culture."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Sterile means completely free of living microbes. Because the medium is rich food, even a few stray microbes left inside would multiply quickly, compete with the chosen culture and spoil the batch. That is why the vessel and medium are sterilised before the inoculum is added."
+  },
+  "hints": [
+    {
+      "en": "The question is not about heat or wall strength. Ask what else, besides your starter culture, would feed on a tank full of nutrient medium."
+    }
+  ],
+  "tags": ["fermenter", "sterile", "inoculum"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

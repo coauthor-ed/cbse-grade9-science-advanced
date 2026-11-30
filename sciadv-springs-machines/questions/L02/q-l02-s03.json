@@ -1,0 +1,53 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A 200 g bob hangs still from a thread. Which statement about the pull inside the thread is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It acts only at the top end of the thread, because that is the end the stand holds."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It pulls the bob up along the thread and, while the bob hangs still, balances its weight."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is an extra downward force on top of the bob's weight, so the bob feels two downward pulls."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It belongs to the bob rather than the thread, which is why a heavier bob stretches it more."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "While the bob hangs still it is in equilibrium: the thread's tension pulls straight up along the thread and exactly cancels the bob's downward weight."
+  },
+  "hints": [],
+  "tags": [
+    "tension",
+    "equilibrium"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

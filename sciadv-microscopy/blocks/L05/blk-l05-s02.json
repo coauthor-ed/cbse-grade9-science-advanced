@@ -1,0 +1,80 @@
+{
+  "id": "blk-l05-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L05/blk-l05-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Only the purchase price; once funded, a TEM works well in any school lab.",
+      "misconception": "em-always-better-choice",
+      "feedback": {
+        "en": "Price is only the start — even a donated TEM still demands a vacuum, hours of slicing, dead specimens, and trained operators."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Price plus vacuum, long prep, dead specimens, and trained operators.",
+      "feedback": {
+        "en": "Right. Owning a TEM brings the whole package: ₹50 lakh+ cost, vacuum chamber, hours of slicing, dead specimens, and trained operators."
+      }
+    },
+    {
+      "id": "c",
+      "text": "A TEM gives no sharper image than a good school light microscope.",
+      "feedback": {
+        "en": "A TEM actually reaches ~0.1–0.2 nm — about 1,000× finer than light's 0.2 µm limit — so image sharpness is not what holds schools back."
+      }
+    },
+    {
+      "id": "d",
+      "text": "A TEM needs huge glass lenses and bright sunlight that most schools lack.",
+      "feedback": {
+        "en": "A TEM uses neither glass lenses nor sunlight; it focuses a beam of electrons with electromagnet coils inside a sealed vacuum column."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Buying the machine solves every barrier, because a TEM handles ordinary wet slides straight on a desk."
+      },
+      "feedback": {
+        "en": "A TEM cannot take wet slides on an open desk; its vacuum boils water off, and specimens must be dead and sliced to 50–90 nm."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A TEM requires ₹50 lakh+, vacuum, hours of prep, dead samples, and trained staff for every run."
+      },
+      "feedback": {
+        "en": "Right. Schools need rapid, affordable viewing of living and prepared slides, which a TEM's vacuum, prep, and staffing rule out."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Light microscopes separate finer detail than a TEM, so schools never need an electron beam."
+      },
+      "feedback": {
+        "en": "Electron beams separate ~1,000× finer detail than visible light, yet schools choose light because of cost, speed, simplicity, and live samples."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L05/TwoLabsScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "_comment": "Blind setup mount: two benches with cost/vacuum/prep tags hidden and route timers disabled. Balanced plain-string options (c=65, b=68 KEY mid-length, a=73, d=73) and reasons (r3=91, r2=95 KEY mid-length, r1=102); misconception em-always-better-choice on a.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

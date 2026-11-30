@@ -1,0 +1,30 @@
+{
+  "id": "q-l01-s05",
+  "type": "numeric-value@1",
+  "_comment": "Checks the lone-pair count in HF: 7 outer electrons on F minus 1 placed into the single bonding pair = 6.",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In hydrogen fluoride (H–F), a fluorine atom (configuration 2, 7) forms one single covalent bond with hydrogen. How many non-bonding electrons remain on the fluorine atom?"
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "unit": "electrons",
+  "explanation": {
+    "en": "Fluorine brings 7 outer electrons and places 1 of them into the H–F bonding pair, leaving 7 - 1 = 6 non-bonding electrons (three lone pairs) on fluorine."
+  },
+  "hints": [
+    {
+      "en": "Start from fluorine's 7 outer electrons, then subtract the 1 electron it places into the shared pair."
+    }
+  ],
+  "tags": [
+    "lewis-formula",
+    "lone-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

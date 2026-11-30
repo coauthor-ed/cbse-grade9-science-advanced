@@ -1,0 +1,109 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "_comment": "L01 olympiad test: rank four positive canal-ray ions (H+, He2+, He+, N2+) by electric-field deflection using q/m; paired with exp-bank-006.",
+  "difficulty": "olympiad",
+  "topicId": "canal-rays-and-spectra",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "Four positive canal-ray ions enter the same electric field at equal speed. Their masses and charges are $\\text{H}^+$ ($1\\text{ u}, +1$), $\\text{He}^+$ ($4\\text{ u}, +1$), $\\text{He}^{2+}$ ($4\\text{ u}, +2$), and $\\text{N}_2^+$ ($28\\text{ u}, +1$). Ignoring gravity, deflection toward the negative plate increases with charge-to-mass ratio $q/m$. Which order lists them from greatest bend to least bend?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\text{He}^{2+} > \\text{H}^+ > \\text{He}^+ > \\text{N}_2^+$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Although $\\text{He}^{2+}$ has twice the charge of $\\text{H}^+$, it also has four times the mass, so its $q/m$ ratio is only half as large."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\text{H}^+ > \\text{He}^{2+} > \\text{He}^+ > \\text{N}_2^+$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\text{H}^+ > \\text{He}^+ = \\text{He}^{2+} > \\text{N}_2^+$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mass alone does not set the bend. Because $\\text{He}^{2+}$ carries twice the charge of $\\text{He}^+$ at the same mass, it bends more strongly."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\text{N}_2^+ > \\text{He}^{2+} > \\text{He}^+ > \\text{H}^+$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Heavier ions resist deflection more strongly, so $\\text{N}_2^+$ has the smallest $q/m$ ratio and bends the least, not the most."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Electric bend depends only on ion mass, so ions of equal mass bend equally."
+      },
+      "feedback": {
+        "en": "Both charge and mass matter: twice the charge at the same mass doubles $q/m$ and increases the bend."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Greater charge increases the pull and larger mass resists bending, so $q/m$ sets the order."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any doubly charged ion always bends more than every singly charged ion, regardless of mass."
+      },
+      "feedback": {
+        "en": "Mass also enters the ratio: $\\text{He}^{2+}$ has $q/m = 2/4 = 0.5$, which is still less than $\\text{H}^+$ at $1/1 = 1$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The $q/m$ ratios are $\\text{H}^+ = 1$, $\\text{He}^{2+} = 0.5$, $\\text{He}^+ = 0.25$, and $\\text{N}_2^+ \\approx 0.036$. Deflection toward the negative plate therefore follows $\\text{H}^+ > \\text{He}^{2+} > \\text{He}^+ > \\text{N}_2^+$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-006.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Divide each ion's charge $q$ by its mass $m$ first, then rank the four ratios from largest to smallest."
+    }
+  ],
+  "tags": [
+    "test",
+    "olympiad",
+    "canal-rays",
+    "deflection",
+    "charge-to-mass"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-016",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "Use the coarse adjustment knob for rough focus at low power and the fine knob at high power."
+  },
+  "reason": {
+    "en": "Turning the coarse adjustment knob rotates the nosepiece to change the objective lens magnification."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason carefully: the coarse adjustment knob only shifts focus, while the revolving nosepiece changes objective lenses."
+    },
+    "b": {
+      "en": "The Reason is false, not true: the coarse adjustment knob does not rotate the nosepiece or change magnification."
+    },
+    "d": {
+      "en": "The Assertion is true: the large coarse knob is used for rough focus at low power, and the small fine knob sharpens high-power focus."
+    }
+  },
+  "explanation": {
+    "en": "Assertion is true because the coarse adjustment knob handles rough low-power focusing and the fine adjustment knob sharpens high-power focus. Reason is false because the revolving nosepiece — not the coarse knob — switches objectives to change magnification."
+  },
+  "hints": [
+    {
+      "en": "Check which part focuses the image and which rotating part switches between objective lenses."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "focusing",
+    "microscope-parts",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

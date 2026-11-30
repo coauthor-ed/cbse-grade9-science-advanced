@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-002",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In 1665, Robert Hooke coined the term 'cell' for honeycomb-like spaces. Which specimen and book recorded this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Cheek cells in Micrographia"
+      },
+      "feedback": {
+        "en": "Micrographia is the right book, but Hooke examined thin slices of oak bark cork, not cheek cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oak cork in Micrographia"
+      },
+      "feedback": {
+        "en": "Correct. Hooke viewed thin slices of oak bark cork in 1665 and published his honeycomb drawings in Micrographia."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Onion cells in Micrographia"
+      },
+      "feedback": {
+        "en": "Micrographia is the right book, but Hooke observed dry oak cork slices rather than onion cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Oak cork in Microscopy"
+      },
+      "feedback": {
+        "en": "Hooke did observe thin slices of oak cork, but he published his drawings in Micrographia."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In 1665, Robert Hooke viewed thin slices of oak tree cork under his microscope, saw hexagonal box-like spaces, named them cells, and published his drawings in Micrographia."
+  },
+  "hints": [
+    {
+      "en": "Match Hooke's 1665 bark specimen with the title of his illustrated book."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "robert-hooke",
+    "cork-cells"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "blk-l04-s05",
+  "type": "content-block@1",
+  "_comment": "Lift pseudo-force worked cases: going up and speeding up (600 N), cable cut (0 N, breakIt goal), and going up and braking (400 N). No g symbol, no weightless or free fall.",
+  "markdownRef": "blocks/L04/blk-l04-s05.md",
+  "simulation": {
+    "src": "simulations/L04/LiftPseudoScene.js",
+    "position": "right",
+    "breakIt": [
+      {
+        "id": "zero-scale",
+        "goal": {
+          "en": "Make the scale read 0 N without changing the passenger's weight"
+        },
+        "world": "steady",
+        "when": {
+          "acc": {
+            "min": -10,
+            "max": -9.5
+          }
+        },
+        "done": {
+          "en": "When the cable snaps, the lift accelerates downward at 10 m/s², so the 500 N upward pseudo force cancels her 500 N weight and the scale drops to 0 N."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-032",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each electron-microscopy feature into TEM or SEM."
+  },
+  "categories": [
+    {
+      "id": "tem",
+      "label": {
+        "en": "TEM"
+      }
+    },
+    {
+      "id": "sem",
+      "label": {
+        "en": "SEM"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-slice",
+      "text": {
+        "en": "50–90 nm slices cut with glass knife"
+      },
+      "correctCategoryId": "tem"
+    },
+    {
+      "id": "chip-stains",
+      "text": {
+        "en": "Uranyl acetate and lead citrate stains"
+      },
+      "correctCategoryId": "tem"
+    },
+    {
+      "id": "chip-2d",
+      "text": {
+        "en": "2D images of internal organelles"
+      },
+      "correctCategoryId": "tem"
+    },
+    {
+      "id": "chip-coat",
+      "text": {
+        "en": "Conductive gold or palladium coating"
+      },
+      "correctCategoryId": "sem"
+    },
+    {
+      "id": "chip-scan",
+      "text": {
+        "en": "Scanned beam reflected off surface"
+      },
+      "correctCategoryId": "sem"
+    },
+    {
+      "id": "chip-3d",
+      "text": {
+        "en": "3D-like views of pollen and insect legs"
+      },
+      "correctCategoryId": "sem"
+    }
+  ],
+  "explanation": {
+    "en": "TEM transmits electrons through glass-knife $50\\text{-}90\\text{ nm}$ slices stained with uranyl acetate and lead citrate to produce 2D internal views. SEM scans electrons across a gold- or palladium-coated surface and collects reflected electrons for 3D-like surface images."
+  },
+  "hints": [
+    {
+      "en": "Ask whether each feature helps electrons pass through a thin interior slice (TEM) or bounce off an outer surface (SEM)."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "tem",
+    "sem",
+    "electron-microscope"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

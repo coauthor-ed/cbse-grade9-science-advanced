@@ -1,0 +1,133 @@
+{
+  "id": "q01-cut-four-points",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Seen from above, a ring whirls anticlockwise on a thread. If the thread is cut at each of these four points on the circle, which way does the ring fly right after the cut?"
+  },
+  "columns": [
+    {
+      "id": "top",
+      "label": {
+        "en": "Cut at top"
+      },
+      "world": "cut_top"
+    },
+    {
+      "id": "right",
+      "label": {
+        "en": "Cut at right"
+      },
+      "world": "cut_right"
+    },
+    {
+      "id": "bottom",
+      "label": {
+        "en": "Cut at bottom"
+      },
+      "world": "cut_bottom"
+    },
+    {
+      "id": "left",
+      "label": {
+        "en": "Cut at left"
+      },
+      "world": "cut_left"
+    }
+  ],
+  "rows": [
+    {
+      "id": "dir",
+      "text": {
+        "en": "Flight direction right after the cut"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "left",
+      "text": {
+        "en": "Straight left"
+      }
+    },
+    {
+      "id": "up",
+      "text": {
+        "en": "Straight up"
+      }
+    },
+    {
+      "id": "right",
+      "text": {
+        "en": "Straight right"
+      }
+    },
+    {
+      "id": "down",
+      "text": {
+        "en": "Straight down"
+      }
+    },
+    {
+      "id": "outward",
+      "text": {
+        "en": "Straight outward from centre"
+      }
+    }
+  ],
+  "answers": {
+    "top": {
+      "dir": "left"
+    },
+    "right": {
+      "dir": "up"
+    },
+    "bottom": {
+      "dir": "right"
+    },
+    "left": {
+      "dir": "down"
+    }
+  },
+  "reveal": "worlds",
+  "skin": "table",
+  "confidence": true,
+  "explain": {
+    "top": {
+      "en": "Moving anticlockwise across the top, the ring is heading straight left, so cutting the thread sends it straight left along the tangent."
+    },
+    "right": {
+      "en": "Moving anticlockwise up the right side, the ring is heading straight up, so cutting the thread sends it straight up along the tangent."
+    },
+    "bottom": {
+      "en": "Moving anticlockwise across the bottom, the ring is heading straight right, so cutting the thread sends it straight right along the tangent."
+    },
+    "left": {
+      "en": "Moving anticlockwise down the left side, the ring is heading straight down, so cutting the thread sends it straight down along the tangent."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L05/WhirlRingScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "cut_four_points",
+    "config": {
+      "role": "setup",
+      "setupMode": "cut_four_points"
+    }
+  },
+  "explanation": {
+    "en": "An object whirling anticlockwise in a circle always heads along the tangent: straight left at the top, straight up on the right, straight right at the bottom, and straight down on the left. Once the thread is cut, nothing pulls it inward or pushes it outward, so it flies straight along its tangent."
+  },
+  "tags": [
+    "centripetal-force",
+    "tangent",
+    "circular-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

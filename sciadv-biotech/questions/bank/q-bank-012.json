@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-012",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Under ideal conditions, a bacterial population can double every 20 minutes and reach huge numbers quickly."
+  },
+  "reason": {
+    "en": "Each 20-minute cycle adds the same fixed number of new bacteria as the first cycle did."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason closely: doubling multiplies the entire current population by 2, so each cycle adds more new cells than the previous one."
+    },
+    "b": {
+      "en": "The Reason is false, not true: adding a fixed number each cycle would be steady linear growth, not doubling."
+    },
+    "d": {
+      "en": "The Assertion is true: under ideal conditions, bacteria really can double their population every 20 minutes."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true because bacteria can double every 20 minutes under ideal conditions. The Reason is false because doubling multiplies the whole existing count by 2 each cycle instead of adding a fixed number of cells."
+  },
+  "hints": [
+    {
+      "en": "Compare 1, 2, 4, 8, 16 with adding 1 each time (1, 2, 3, 4, 5): does each cycle add the same number of cells?"
+    }
+  ],
+  "tags": [
+    "doubling-time",
+    "exponential-growth",
+    "bacteria"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

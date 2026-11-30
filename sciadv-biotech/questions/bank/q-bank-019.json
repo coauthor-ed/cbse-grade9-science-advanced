@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-019",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Read each statement about everyday biotechnology applications. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Bio-enzyme drain openers dissolve organic clogs safely without damaging household pipes."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "*Pseudomonas* bacteria help clean industrial waste by breaking down hydrocarbons."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Biodiesel is made by microbial fermentation of sugar in the same way as ethanol."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Biodiesel is made from plant or algae oil via a chemical step, whereas ethanol and biogas are made by microbial fermentation."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Controlled fermentation gives foods like yoghurt and buttermilk longer shelf life and added vitamins."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Bio-enzyme drain cleaners clear organic clogs without harming pipes, *Pseudomonas* degrades hydrocarbons in waste, and fermented dairy foods gain longer shelf life and added vitamins. Only the biodiesel statement is false: ethanol and biogas come from microbial fermentation, while biodiesel comes from plant or algae oil through a chemical step."
+  },
+  "hints": [
+    {
+      "en": "Check how each renewable fuel is actually made: which fuels come from microbial fermentation, and which comes from plant oil?"
+    }
+  ],
+  "tags": [
+    "bio-enzymes",
+    "bioremediation",
+    "biofuels",
+    "food-processing"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

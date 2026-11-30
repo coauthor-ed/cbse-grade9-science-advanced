@@ -1,0 +1,35 @@
+{
+ "id": "blk-l01-s02",
+ "type": "poe-predict@1",
+ "promptRef": "blocks/L01/blk-l01-s02.md",
+ "options": [
+  {
+   "id": "a",
+   "text": "7.5 - a shorter stick covers less wall, so the count is smaller."
+  },
+  {
+   "id": "b",
+   "text": "15 - the wall did not change, so the number stays the same."
+  },
+  {
+   "id": "c",
+   "text": "30 - a shorter stick fits more times along the same wall."
+  },
+  {
+   "id": "d",
+   "text": "60 - half the stick means four times the count."
+  }
+ ],
+ "correctOptionId": "c",
+ "deferVerdict": true,
+ "simulation": {
+  "src": "simulations/L01/StickWallScene-predict.js",
+  "position": "below",
+  "role": "setup"
+ },
+ "authoring": {
+  "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+  "flags": [],
+  "reviewedAt": "2026-11-12"
+ }
+}

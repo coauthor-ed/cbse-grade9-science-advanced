@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-005",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Decide whether each statement about biotechnology is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Biotechnology uses living organisms, or their cellular components, to make products useful to humans."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Making curd and kanji at home does not count as biotechnology because no laboratory is used."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Making curd and kanji at home relies on living natural microbes, so both count as traditional biotechnology."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "In 1973, scientists found that genes can be taken from one organism and inserted into another."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Red Biotechnology deals with medical products such as vaccines, antibiotics, and insulin."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Biotechnology covers any judicious use of living organisms or their cellular parts for human benefit. Kitchen curd and kanji rely on living microbes, so they are traditional biotechnology even outside a lab. The 1973 gene-transfer milestone launched modern biotechnology, and Red Biotechnology covers medical products like vaccines and insulin."
+  },
+  "hints": [
+    {
+      "en": "Check whether biotechnology is defined by the building it happens in or by living organisms doing useful work."
+    }
+  ],
+  "tags": [
+    "biotechnology-definition",
+    "traditional-vs-modern",
+    "red-biotechnology",
+    "1973-milestone"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

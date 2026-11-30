@@ -1,0 +1,11 @@
+{
+  "id": "blk-l02-s04",
+  "type": "content-block@1",
+  "_comment": "Decode puzzle for biotechnology, microbe, and fermentation via NameDecoderScene; prose deliberately withholds root splits and answers so the learner decodes them in the scene.",
+  "markdownRef": "blocks/L02/blk-l02-s04.md",
+  "simulation": {
+    "src": "simulations/L02/MicrobeNamesDecodeScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

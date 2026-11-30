@@ -1,0 +1,347 @@
+{
+  "terms": [
+    {
+      "id": "mechanical-advantage",
+      "term": "mechanical advantage",
+      "plain": {
+        "en": "the force gain a machine gives"
+      },
+      "means": {
+        "en": "How many times a machine multiplies your push: the load it moves divided by the effort you apply."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "wheel-and-axle",
+      "term": "wheel and axle",
+      "means": {
+        "en": "Two levers fixed to one shaft: a large wheel and a smaller axle that turn together, so a push at the rim arrives at the axle multiplied by the ratio of the two radii."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "axle",
+      "term": "axle",
+      "plain": {
+        "en": "the round bar a wheel turns on"
+      },
+      "means": {
+        "en": "The round bar at the centre of a wheel, fixed to it, so both turn as one piece."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "torque",
+      "term": "torque",
+      "match": [
+        "torques"
+      ],
+      "plain": {
+        "en": "the turning effect of a force"
+      },
+      "roots": [
+        {
+          "part": "torq",
+          "means": {
+            "en": "twist"
+          }
+        }
+      ],
+      "means": {
+        "en": "The turning effect a force has about a shaft. It grows when the force grows, or when the force acts farther from the shaft."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "effort",
+      "term": "effort",
+      "match": [
+        "efforts"
+      ],
+      "plain": {
+        "en": "the push or pull you put into a machine"
+      },
+      "means": {
+        "en": "The force a person applies to a machine, such as the push on a steering wheel's rim or on a winch handle."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "load",
+      "term": "load",
+      "match": [
+        "loads"
+      ],
+      "plain": {
+        "en": "the force a machine works against"
+      },
+      "means": {
+        "en": "The force a machine has to overcome or lift, such as the mud's resistance at the steering column or the weight hanging from a winch rope."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "gear-train",
+      "term": "gear train",
+      "match": [
+        "gear trains"
+      ],
+      "plain": {
+        "en": "a line of gears that pass a turn along"
+      },
+      "means": {
+        "en": "A set of meshing gears in which each gear turns the next. Each step changes how fast the turn goes, so a small motor can drive hands at very different speeds."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "tension",
+      "term": "tension",
+      "match": [
+        "tensions"
+      ],
+      "plain": {
+        "en": "the pull inside a stretched string"
+      },
+      "roots": [
+        {
+          "part": "tens",
+          "means": {
+            "en": "stretched"
+          }
+        }
+      ],
+      "means": {
+        "en": "The pulling force that travels through a stretched string, rope or cable, acting along its length and pulling away from the object it holds. It is measured in newtons."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "equilibrium",
+      "term": "equilibrium",
+      "plain": {
+        "en": "all the forces cancel, so nothing changes"
+      },
+      "roots": [
+        {
+          "part": "equi",
+          "means": {
+            "en": "equal"
+          }
+        },
+        {
+          "part": "libr",
+          "means": {
+            "en": "balance, from libra, the scales"
+          }
+        }
+      ],
+      "means": {
+        "en": "The state where the forces on an object cancel to zero, so it stays at rest or keeps moving at constant speed in a straight line."
+      },
+      "face": {
+        "art": "starfish",
+        "tone": 5
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "weight",
+      "term": "weight",
+      "plain": {
+        "en": "the pull of gravity on a mass"
+      },
+      "means": {
+        "en": "The pull of gravity on a mass: w = mg, with g = 9.8 m/s^2 near Earth's surface."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "conservative-force",
+      "term": "conservative force",
+      "match": [
+        "conservative"
+      ],
+      "plain": {
+        "en": "a force that hands back all the work it takes"
+      },
+      "roots": [
+        {
+          "part": "con",
+          "means": {
+            "en": "together"
+          }
+        },
+        {
+          "part": "serv",
+          "means": {
+            "en": "to keep, from servare"
+          }
+        }
+      ],
+      "means": {
+        "en": "A force whose work depends only on the start and end points, so any closed trip nets zero: it takes work on one leg and hands the same work back on the other. Gravity and a spring's pull are conservative."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 2
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "potential-energy",
+      "term": "potential energy",
+      "plain": {
+        "en": "energy kept ready because of position or shape"
+      },
+      "means": {
+        "en": "Energy stored in an object because of its position or shape: a lifted load or a stretched band holds it, ready to hand it back."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "efficiency",
+      "term": "efficiency",
+      "plain": {
+        "en": "the share of the paid work that comes out as useful work"
+      },
+      "means": {
+        "en": "The useful output work divided by the total input work, times 100%. Real machines are below 100% because friction takes a share."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "elastic",
+      "term": "elastic",
+      "match": [
+        "elastic"
+      ],
+      "plain": {
+        "en": "comes back to its shape after you let go"
+      },
+      "roots": [
+        {
+          "part": "elast",
+          "means": {
+            "en": "drive, from the Greek elaunein"
+          }
+        }
+      ],
+      "means": {
+        "en": "A material is elastic if it returns to its original shape when the stretching force is removed, the way a rubber band or a spring does."
+      },
+      "face": {
+        "art": "frog",
+        "tone": 7
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "work",
+      "term": "work done",
+      "match": [
+        "work"
+      ],
+      "plain": {
+        "en": "force times the distance moved along it"
+      },
+      "means": {
+        "en": "The work done by a force is the force multiplied by the distance its point of action moves in the direction of the force. It is measured in joules."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "non-conservative-force",
+      "term": "non-conservative force",
+      "match": [
+        "non-conservative"
+      ],
+      "plain": {
+        "en": "a force that never hands back the work it takes"
+      },
+      "means": {
+        "en": "A force such as friction whose work depends on the path taken. On a closed trip its work does not add to zero: the energy goes into heat and does not come back."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "elastic-limit",
+      "term": "elastic limit",
+      "plain": {
+        "en": "the biggest stretch it can take and still come back"
+      },
+      "means": {
+        "en": "The largest extension a spring can take and still return to its natural length when the load is removed. Past it, the spring stays partly stretched and F = kx no longer holds."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "hooke-s-law",
+      "term": "Hooke's law",
+      "plain": {
+        "en": "stretch grows in step with the load"
+      },
+      "means": {
+        "en": "Inside the elastic limit, a spring's extension is proportional to the force stretching it: F = kx. Shown by the observation table, where every row gives the same F/x."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "spring-constant",
+      "term": "spring constant",
+      "plain": {
+        "en": "how many newtons stretch it one metre"
+      },
+      "means": {
+        "en": "The constant k in F = kx, in N/m: the force needed to stretch that spring by one metre. A large k is a stiff spring, a small k a soft one, and it belongs to the spring, not the load."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "elastic-potential-energy",
+      "term": "elastic potential energy",
+      "match": [
+        "elastic PE"
+      ],
+      "plain": {
+        "en": "the work a stretched spring holds, ready to hand back"
+      },
+      "means": {
+        "en": "The work done to stretch or compress a spring, stored in it and ready to be handed back: U = 1/2 kx^2 for a spring of constant k stretched x from its rest length."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "kinetic-energy",
+      "term": "kinetic energy",
+      "plain": {
+        "en": "the energy a body has because it moves"
+      },
+      "means": {
+        "en": "The energy of motion. A body of mass m moving at speed v has kinetic energy 1/2 mv^2, measured in joules."
+      },
+      "lesson": 5,
+      "group": "concept"
+    }
+  ]
+}

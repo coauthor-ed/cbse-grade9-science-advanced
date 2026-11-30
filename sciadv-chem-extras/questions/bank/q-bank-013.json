@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Who developed chromatography in 1906 on chlorophyll pigments, and what do Greek chroma and graphein mean?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Mikhail Tswett; light, split"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mikhail Tswett introduced chromatography in 1906, but chroma means colour and graphein means to write."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Mikhail Tswett; colour, write"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Russian botanist Mikhail Tswett introduced chromatography in 1906 to separate chlorophyll pigments, naming it from Greek chroma (colour) and graphein (to write)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Eugen Goldstein; colour, write"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Eugen Goldstein discovered canal rays in 1886, whereas Mikhail Tswett developed chromatography in 1906."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Niels Bohr; light, colour"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Niels Bohr proposed the orbit model of the atom, whereas Mikhail Tswett developed chromatography and named it for colour and writing."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Russian botanist Mikhail Tswett first developed chromatography in 1906 to separate the coloured components of chlorophyll; the name comes from Greek chroma (colour) and graphein (to write)."
+  },
+  "hints": [
+    {
+      "en": "Recall the botanist who separated plant pigments in 1906 and the literal meaning of the two Greek roots."
+    }
+  ],
+  "tags": [
+    "chromatography",
+    "history",
+    "chlorophyll"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

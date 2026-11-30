@@ -1,0 +1,345 @@
+{
+  "terms": [
+    {
+      "id": "measurement",
+      "term": "measurement",
+      "match": [
+        "measuring"
+      ],
+      "means": {
+        "en": "Comparing an unknown quantity with a known standard of the same kind, and writing the result as a number with a unit."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "unit",
+      "term": "unit",
+      "match": [
+        "units"
+      ],
+      "means": {
+        "en": "The known standard you count with when you measure, such as the metre or the kilogram."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "inaccuracy",
+      "term": "inaccuracy",
+      "means": {
+        "en": "The gap between an estimate and the measured value - how far the estimate ended up from the real length."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "CGS",
+      "term": "CGS",
+      "cs": true,
+      "means": {
+        "en": "The centimetre-gram-second system: a fixed set of units with the centimetre for length, the gram for mass and the second for time. Used in laboratories and scientific calculations."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "FPS",
+      "term": "FPS",
+      "cs": true,
+      "means": {
+        "en": "The foot-pound-second system: a fixed set of units with the foot for length, the pound for mass and the second for time. Commonly used in the United States."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "MKS",
+      "term": "MKS",
+      "cs": true,
+      "means": {
+        "en": "The metre-kilogram-second system: a fixed set of units with the metre for length, the kilogram for mass and the second for time."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "centi",
+      "term": "centi-",
+      "means": {
+        "en": "A prefix from an old word meaning hundredth. Put before a unit name, it makes a unit one hundredth of the base: a centimetre is a hundredth of a metre."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "kilo",
+      "term": "kilo-",
+      "means": {
+        "en": "A prefix from an old word meaning thousand. Put before a unit name, it makes a unit a thousand of the base: a kilogram is a thousand grams."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "centimetre",
+      "term": "centimetre",
+      "match": [
+        "centimetres"
+      ],
+      "roots": [
+        {
+          "part": "centi",
+          "means": {
+            "en": "hundredth"
+          }
+        },
+        {
+          "part": "metre",
+          "means": {
+            "en": "measure"
+          }
+        }
+      ],
+      "means": {
+        "en": "A length unit: a hundredth of a metre. The length unit of the CGS system."
+      },
+      "face": {
+        "art": "snail",
+        "tone": 3
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "kilogram",
+      "term": "kilogram",
+      "match": [
+        "kilograms"
+      ],
+      "roots": [
+        {
+          "part": "kilo",
+          "means": {
+            "en": "thousand"
+          }
+        },
+        {
+          "part": "gram",
+          "means": {
+            "en": "a small weight"
+          }
+        }
+      ],
+      "means": {
+        "en": "A mass unit: a thousand grams. The mass unit of the MKS system."
+      },
+      "face": {
+        "art": "tiger",
+        "tone": 6
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "SI",
+      "term": "SI",
+      "cs": true,
+      "means": {
+        "en": "Short for Systeme International d'Unites - the international system of units. SI grew out of MKS, which is why its length unit is still the metre and its mass unit the kilogram."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "base-quantity",
+      "term": "base quantity",
+      "match": [
+        "base quantities"
+      ],
+      "means": {
+        "en": "One of the seven quantities a system fixes first: length, mass, time, temperature, electric current, luminous intensity and amount of substance. Every other quantity is built from these."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "base-unit",
+      "term": "base unit",
+      "match": [
+        "base units"
+      ],
+      "means": {
+        "en": "The unit a system fixes for a base quantity. SI fixes seven: metre, kilogram, second, kelvin, ampere, candela and mole."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "symbol",
+      "term": "symbol",
+      "match": [
+        "symbols"
+      ],
+      "means": {
+        "en": "The short form written for a unit, such as m for metre, kg for kilogram and cd for candela."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "derived-unit",
+      "term": "derived unit",
+      "match": [
+        "derived units"
+      ],
+      "means": {
+        "en": "A unit built from base units, such as m/s for speed or the newton for force. It needs no slot of its own on the rack."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "kelvin",
+      "term": "kelvin",
+      "match": [
+        "kelvins"
+      ],
+      "means": {
+        "en": "The SI base unit of temperature, with symbol K. Named after Lord Kelvin, a British scientist."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "ampere",
+      "term": "ampere",
+      "match": [
+        "amperes"
+      ],
+      "means": {
+        "en": "The SI base unit of electric current - how much electricity flows - with symbol A. Named after Andre-Marie Ampere, a French scientist."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "candela",
+      "term": "candela",
+      "means": {
+        "en": "The SI base unit of luminous intensity - how brightly a light source shines - with symbol cd. Candela is the old Latin word for candle."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "mole",
+      "term": "mole",
+      "match": [
+        "moles"
+      ],
+      "means": {
+        "en": "The SI base unit for amount of substance - it says how much of a substance is present, counted in one fixed, very large batch at a time - with symbol mol."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "conversion",
+      "term": "conversion",
+      "match": [
+        "convert",
+        "converting"
+      ],
+      "means": {
+        "en": "Changing the number and the unit of a quantity into an equal reading in another unit, while the quantity itself stays the same."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "dyne",
+      "term": "dyne",
+      "match": [
+        "dynes"
+      ],
+      "means": {
+        "en": "The CGS unit of force: 1 g cm/s². The name comes from the Greek dynamis, force. 1 N = 100,000 dyne."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "standard-unit",
+      "term": "standard unit",
+      "match": [
+        "standard units"
+      ],
+      "means": {
+        "en": "A unit that everyone agrees to use, so the same thing gets the same number everywhere."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "magnitude",
+      "term": "magnitude",
+      "means": {
+        "en": "The size of a quantity. Magnitude = numerical value × unit, and it stays the same when the unit changes."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "inversely-proportional",
+      "term": "inversely proportional",
+      "means": {
+        "en": "When one thing gets bigger the other gets smaller in the same ratio: twice the unit, half the number."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "system-of-units",
+      "term": "system of units",
+      "match": [
+        "systems of units"
+      ],
+      "means": {
+        "en": "A fixed set of units, one for each quantity, such as CGS, FPS, MKS or SI."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "milli",
+      "term": "milli",
+      "means": {
+        "en": "A prefix meaning thousandth. A milligram (mg) is a thousandth of a gram."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "newton",
+      "term": "newton",
+      "match": [
+        "newtons"
+      ],
+      "means": {
+        "en": "The SI unit of force, with symbol N: 1 N = 1 kg m/s²."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "power",
+      "term": "power",
+      "means": {
+        "en": "The small number written after a unit, as in m² or m³. It says how many times the unit is multiplied."
+      },
+      "group": "concept",
+      "lesson": 4
+    }
+  ]
+}

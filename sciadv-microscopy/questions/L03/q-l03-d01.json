@@ -1,0 +1,100 @@
+{
+  "id": "q-l03-d01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check after blk-l03-d01: verifies why an onion peel turns yellow-brown in iodine and pink in safranin; tags stains-show-true-colour on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two identical slices from the same colourless onion peel are tested in class: one turns yellow-brown in iodine, and the other turns pink-red in safranin. What does this show about stains?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Each stain uncovers a different natural colour already hidden inside the living onion cells without harming them."
+      },
+      "isCorrect": false,
+      "misconception": "stains-show-true-colour",
+      "feedback": {
+        "en": "The two slices came from the exact same colourless peel; they changed colour because different chemical dyes were added, and those dyes kill the cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The colours come from the artificial dyes themselves, added to build contrast at the cost of killing the cells."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because the same colourless peel turns yellow-brown in iodine and pink-red in safranin, the colour clearly comes from the artificial dye added for contrast, not from the cell itself."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Iodine and safranin change the microscope's glass lenses so the peel reflects brighter light in different colours."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Stains touch the specimen on the slide, not the microscope lenses; the dye molecules bind to cell parts and absorb light directly."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Onion cells naturally change from yellow-brown to pink-red whenever water touches them on a glass slide."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In plain water or phase contrast, onion peel cells stay colourless; only adding iodine or safranin turns them yellow-brown or pink-red."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A colourless onion cell actually stores hidden pink and brown pigments that stains uncover while it stays alive."
+      },
+      "feedback": {
+        "en": "Unstained onion peel cells have no pink or yellow-brown pigment; each colour matches the specific dye dropped onto the slice."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Glass microscope lenses tint the peel yellow-brown or pink-red depending on the lamp brightness."
+      },
+      "feedback": {
+        "en": "The microscope lenses and lamp stayed the same on both slides; only the chemical stain changed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same peel takes on each dye's colour yet stays colourless in phase contrast, so the dye supplies colour."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Identical slices from one colourless onion peel turn yellow-brown in iodine, pink-red in safranin, and stay colourless under phase contrast. That proves stains supply artificial colour to create contrast between cell parts and the background — and chemical staining kills the living cell."
+  },
+  "hints": [
+    {
+      "en": "Both slices came from the exact same colourless onion peel — what was the only thing changed between the two slides?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "staining",
+    "contrast",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

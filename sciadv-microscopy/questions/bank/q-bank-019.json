@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "In a compound microscope, the specimen sits just outside the objective's front focus $F_o'$. Its intermediate image $A'B'$ falls inside the eyepiece's front focus $F_e'$. Why are both placements needed to view a large virtual final image?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Objective forms real $A'B'$, then eyepiece magnifies $A'B'$ into a virtual image."
+      },
+      "feedback": {
+        "en": "Correct. Outside $F_o'$, the objective builds an enlarged real inverted image $A'B'$; inside $F_e'$, the eyepiece magnifies $A'B'$ into a large virtual final image."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both lenses look straight at the slide, so the eyepiece directly magnifies the specimen twice."
+      },
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "The eyepiece never views the specimen on the stage directly; it magnifies the real intermediate image $A'B'$ formed inside the tube by the objective."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Objective forms a virtual image inside the tube, then the eyepiece projects it as a real image."
+      },
+      "feedback": {
+        "en": "The stages are reversed here: the objective forms a real inverted image $A'B'$ inside the tube, and the eyepiece creates the final virtual image."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Specimen stays inside $F_o'$ so rays never cross until leaving the eye."
+      },
+      "feedback": {
+        "en": "The specimen must sit outside $F_o'$ so rays cross to form the real image $A'B'$ inside the tube, not inside $F_o'$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Outside $F_o'$ the objective forms real $A'B'$; inside $F_e'$ the eyepiece acts as a magnifier."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Putting the specimen inside $F_o'$ lets the eyepiece bypass the objective and magnify the specimen directly."
+      },
+      "feedback": {
+        "en": "The eyepiece always magnifies the objective's intermediate image $A'B'$, never the specimen directly."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every convex lens forms only virtual images, so placing $A'B'$ beyond $F_e'$ keeps the final image virtual."
+      },
+      "feedback": {
+        "en": "A convex lens forms a real image for an object outside its focal point and a virtual image only when the object sits inside its focal point."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Placing the specimen just outside $F_o'$ makes the objective lens form a magnified, inverted real image $A'B'$ inside the tube. Because $A'B'$ falls inside the eyepiece's front focal point $F_e'$, the eyepiece acts like a magnifying glass and produces an enlarged virtual final image $A''B''$ (still inverted relative to the original specimen)."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-019-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-019-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-019-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Recall what kind of image a convex lens forms when its object sits outside its focal point versus inside its focal point."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "ray-optics",
+    "real-image",
+    "virtual-image",
+    "misconception"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

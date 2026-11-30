@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-002",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "To judge if a scooter moves, pick a fixed {a}. A whole viewpoint with its own axes and clock is a {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "reference point"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "reference point",
+          "label": {
+            "en": "reference point"
+          }
+        },
+        {
+          "value": "starting speed",
+          "label": {
+            "en": "starting speed"
+          }
+        },
+        {
+          "value": "frame of reference",
+          "label": {
+            "en": "frame of reference"
+          }
+        },
+        {
+          "value": "curved path",
+          "label": {
+            "en": "curved path"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "frame of reference"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "reference point",
+          "label": {
+            "en": "reference point"
+          }
+        },
+        {
+          "value": "frame of reference",
+          "label": {
+            "en": "frame of reference"
+          }
+        },
+        {
+          "value": "scalar quantity",
+          "label": {
+            "en": "scalar quantity"
+          }
+        },
+        {
+          "value": "straight line",
+          "label": {
+            "en": "straight line"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A reference point is the single fixed spot you measure position from, such as a roadside lamp post. A frame of reference is the full viewpoint, including axes and a clock, used to describe motion."
+  },
+  "hints": [
+    {
+      "en": "One term names a single spot; the other names the full observer viewpoint."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "reference-point"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

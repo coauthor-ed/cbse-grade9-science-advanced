@@ -1,0 +1,116 @@
+{
+  "id": "blk-l05-s05",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Textbook 'Let us think' speed dial on OrbitBalanceScene: 3 beats + 2 inline asks (5 host steps), world lever (circle, slow_ellipse, escape), and breakIt escape goal (speed 1.42-1.50). Fast orbit closes an outer ellipse; escapes only past ~1.41 times circular speed; never spirals in.",
+  "markdownRef": "blocks/L05/blk-l05-s05.md",
+  "simulation": {
+    "src": "simulations/L05/OrbitBalanceScene.js",
+    "position": "right",
+    "world": "circle",
+    "worlds": [
+      "circle",
+      "slow_ellipse",
+      "escape"
+    ],
+    "breakIt": [
+      {
+        "id": "escape-sun",
+        "goal": {
+          "en": "Launch the planet fast enough to escape so the loop never closes"
+        },
+        "world": "circle",
+        "when": {
+          "speed": {
+            "min": 1.42,
+            "max": 1.5
+          }
+        },
+        "done": {
+          "en": "Past 1.41 times circular speed, gravity can no longer bend the path shut — the planet opens out and escapes."
+        }
+      }
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "Suppose Earth suddenly slowed to 0.80 times its circular speed while the Sun's pull stayed just as strong. What path would Earth follow?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It would spiral inward round and round until it crashed into the Sun."
+          },
+          "reply": {
+            "en": "Careful — gravity does not make a planet spiral in; watch what happens when it speeds up near the Sun."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It would dip closer on a closed stretched loop (ellipse) and return."
+          },
+          "reply": {
+            "en": "Yes — as Earth dips closer it speeds up, swings around the Sun, and climbs right back out on a closed ellipse."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It would stay on the exact same circle, just moving more slowly."
+          },
+          "reply": {
+            "en": "A slower speed needs less inward pull, so the same strong pull bends the path sharply inward."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 1,
+      "ask": {
+        "en": "Now suppose Earth sped up to 1.20 times its circular speed. What happens to its path?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It escapes into deep space immediately because it is faster than circular speed."
+          },
+          "reply": {
+            "en": "Not yet — escape requires passing about 1.41 times circular speed; 1.20 still closes a wider ellipse."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It drops closer to the Sun on a tighter inner loop, just like 0.80 did."
+          },
+          "reply": {
+            "en": "Faster speed bends less tightly, so the path swings farther out, not closer in."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It swings farther out on a wider closed ellipse and returns to the start."
+          },
+          "reply": {
+            "en": "Right — between 1.00 and 1.41, the planet still orbits on a wider closed ellipse."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

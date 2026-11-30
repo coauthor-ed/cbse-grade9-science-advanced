@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-039",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "When acidic metabolic waste builds up inside a fermenter, pH sensors trigger the automatic addition of a base."
+  },
+  "reason": {
+    "en": "Pumping extra acid into acidic broth neutralises the liquid and brings the pH back to a safe level."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Read the Reason again carefully: adding extra acid makes acidic broth even more acidic instead of neutralising it."
+    },
+    "b": {
+      "en": "Both statements are not true here. Check what substance neutralises an acidic broth: an acid or a base?"
+    },
+    "d": {
+      "en": "You reversed the two statements. The Assertion is true because fermenter pH sensors dose a base when broth turns acidic, while the Reason is false."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is true, and Reason R is false. When growing microbes release acidic waste, the fermenter's pH sensor automatically adds a base — not more acid — to neutralise the broth and maintain stable growth conditions."
+  },
+  "hints": [
+    {
+      "en": "Check each statement separately: what does the pH sensor add to acidic broth, and what actually neutralises an acid?"
+    }
+  ],
+  "tags": [
+    "ph-sensor",
+    "fermenter",
+    "neutralisation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "blk-l06-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L06-d-growth-balance: contrasts stationary balance (division equals high death in spent broth) with continuous log steady state (fast division equals steady harvest out in fresh broth).",
+  "markdownRef": "blocks/L06/blk-l06-d01.md",
+  "simulation": {
+    "src": "simulations/L06/GrowthCurveScene.js",
+    "position": "below",
+    "world": "continuous"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

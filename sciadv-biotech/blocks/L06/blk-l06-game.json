@@ -1,0 +1,11 @@
+{
+  "id": "blk-l06-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge: 24-hour continuous culture with adjustable feed-in and harvest-out sliders; Stationary plateau sits above the Log band and Washout sits below it, so balancing both flows is the win condition.",
+  "src": "simulations/L06/HoldTheLogChallengeScene.js",
+  "objective": {
+    "en": "Adjust feed in and harvest out so the culture stays inside the log band for all 24 hours, without climbing into stationary above or washing out below."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

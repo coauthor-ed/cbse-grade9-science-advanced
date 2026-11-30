@@ -1,0 +1,16 @@
+{
+  "id": "blk-l08-s08",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Whole-chapter closing synthesis on OneIdeaScene (DomSimulation, 3 beats): reference point (frames & motion), centre (orbits & gravity), pivot (turning forces), uniting the chapter around choosing the key point and tracking vectors and forces from it (D07 accurate).",
+  "markdownRef": "blocks/L08/blk-l08-s08.md",
+  "simulation": {
+    "src": "simulations/L08/OneIdeaScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

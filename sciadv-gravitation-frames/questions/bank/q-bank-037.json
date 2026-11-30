@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-037",
+  "type": "sequence-order@1",
+  "topicId": "orbital-motion",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A rocket launches a satellite horizontally from the same high altitude above Earth. Arrange these four outcomes from smallest launch speed to largest launch speed."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": {
+        "en": "The satellite curves down and hits Earth's surface."
+      }
+    },
+    {
+      "id": "i2",
+      "text": {
+        "en": "The satellite dips closer to Earth on a smaller closed ellipse."
+      }
+    },
+    {
+      "id": "i3",
+      "text": {
+        "en": "The satellite stays at constant distance on a circular orbit."
+      }
+    },
+    {
+      "id": "i4",
+      "text": {
+        "en": "The satellite escapes Earth permanently on an open path."
+      }
+    }
+  ],
+  "correctOrder": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+  ],
+  "explanation": {
+    "en": "At very low horizontal launch speed, the satellite drops onto Earth's surface. Faster speeds clear Earth on a dipping closed ellipse, then reach the exact circular orbit speed. Passing about $1.41$ times circular speed requires the highest launch speed and lets the satellite escape Earth completely."
+  },
+  "hints": [
+    {
+      "en": "Start with the launch that cannot even clear Earth's surface, and end with the launch that breaks free of Earth altogether."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "launch-speed",
+    "escape-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

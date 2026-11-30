@@ -1,0 +1,99 @@
+{
+  "bundleId": "sciadv-gravitation-frames",
+  "title": {
+    "en": "Frames of Reference, Gravitation and Torque"
+  },
+  "subject": "science",
+  "simSetting": "lab",
+  "grade": 9,
+  "modules": [
+    "modules/sciadv-gravitation-frames.json"
+  ],
+  "lessons": [
+    "lessons/les-01.json",
+    "lessons/les-02.json",
+    "lessons/les-03.json",
+    "lessons/les-04.json",
+    "lessons/les-05.json",
+    "lessons/les-06.json",
+    "lessons/les-07.json",
+    "lessons/les-08.json"
+  ],
+  "tests": [],
+  "banks": [
+    "banks/bank-sciadv-gravitation-frames.json"
+  ],
+  "glossary": "glossary.json",
+  "generatedAt": "2026-11-22T17:45:00.000Z",
+  "schemaVersion": 1,
+  "audience": "school",
+  "board": "CBSE",
+  "subjects": [
+    "science"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": {
+    "url": "https://github.com/coauthor-ed/cbse-grade9-science-advanced",
+    "issues": "https://github.com/coauthor-ed/cbse-grade9-science-advanced/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "features": {
+    "story": false,
+    "games": true,
+    "practice": true
+  },
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "sciadv-gravitation-frames",
+        "title": "Frames of Reference, Gravitation and Torque",
+        "lessons": [
+          {
+            "ref": "lessons/les-01.json",
+            "title": "Who says you're moving?"
+          },
+          {
+            "ref": "lessons/les-02.json",
+            "title": "Path walked, straight line from home"
+          },
+          {
+            "ref": "lessons/les-03.json",
+            "title": "The speedometer never sits still"
+          },
+          {
+            "ref": "lessons/les-04.json",
+            "title": "The force that isn't there"
+          },
+          {
+            "ref": "lessons/les-05.json",
+            "title": "Why the Moon doesn't fall"
+          },
+          {
+            "ref": "lessons/les-06.json",
+            "title": "A sheet, a ball, and no air"
+          },
+          {
+            "ref": "lessons/les-07.json",
+            "title": "Gravity has a shape"
+          },
+          {
+            "ref": "lessons/les-08.json",
+            "title": "A push that turns"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 8,
+    "narrated": false,
+    "chapterIds": [
+      "gravitation-frames"
+    ]
+  },
+  "sizeMB": 1.7,
+  "estHours": 2.5
+}

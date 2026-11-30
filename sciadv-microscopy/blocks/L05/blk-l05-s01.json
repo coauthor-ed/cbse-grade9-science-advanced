@@ -1,0 +1,110 @@
+{
+  "id": "blk-l05-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s01.md",
+  "simulation": {
+    "src": "simulations/L05/TwoLabsScene.js",
+    "position": "right",
+    "world": "hospital-route",
+    "worlds": [
+      "hospital-route",
+      "tem-route",
+      "tem-live"
+    ],
+    "whatIf": {
+      "id": "two-labs-whatif",
+      "ask": {
+        "en": "Pick a route: wait, cost, and result?"
+      },
+      "pick": "learner",
+      "params": {
+        "route": "hospital-route"
+      },
+      "levers": [
+        {
+          "id": "send-smear-tem",
+          "label": {
+            "en": "Smear → TEM"
+          },
+          "world": "tem-route",
+          "set": {
+            "route": "tem-route"
+          },
+          "why": {
+            "en": "The stained smear is still readable on a TEM, so the lab still gets an answer — but travel, embedding, ultra-thin slicing, and vacuum push wait time to 72 hours and machine cost to ₹50 lakh+."
+          },
+          "misconceptions": [
+            {
+              "output": "canAnswer",
+              "misconception": "em-always-better-choice"
+            }
+          ]
+        },
+        {
+          "id": "send-live-tem",
+          "label": {
+            "en": "Live protist → TEM"
+          },
+          "world": "tem-live",
+          "set": {
+            "route": "tem-live"
+          },
+          "why": {
+            "en": "Electrons scatter in air, so the TEM runs in a vacuum — water boils off and living protists die at once, leaving the lab unable to watch them swim."
+          },
+          "misconceptions": [
+            {
+              "output": "canAnswer",
+              "misconception": "em-sees-living-cells"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "waitHours",
+          "label": {
+            "en": "Wait time"
+          },
+          "kind": "number",
+          "unit": "h"
+        },
+        {
+          "id": "costLakh",
+          "label": {
+            "en": "Machine cost"
+          },
+          "kind": "number",
+          "unit": "lakh"
+        },
+        {
+          "id": "canAnswer",
+          "label": {
+            "en": "Answers the question?"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "yes",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "id": "no",
+              "label": {
+                "en": "No"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_comment": "Hook comparing district hospital light bench (15 min, ₹10k-50k) vs 300 km TEM (3 days, ₹50L+) and a living protist in vacuum; 3 beats <= 42w each, consistent stained-smear biology, no s02 spoiler; carries world lever and spine simulation.whatIf (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

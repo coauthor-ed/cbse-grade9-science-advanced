@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "_comment": "L03 olympiad: counterfactual synthesis on electron sea model — locking outer electrons into localised covalent pairs removes all 4 metal properties while keeping a rigid solid.",
+  "difficulty": "olympiad",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A solid metal conducts electricity, spreads heat rapidly via free electrons, flattens into sheets, and stretches into wires. Which single change to the electron sea model removes all four properties while keeping the atoms bonded in a rigid solid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Lock all outer electrons into localised covalent pairs between fixed neighbour atoms."
+      },
+      "feedback": {
+        "en": "Correct. Localised covalent pairs still bind atoms in a rigid solid, but remove free electron drift and heat travel and snap when layers try to slide."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Keep a mobile electron sea while adding fixed covalent pairs between neighbour atoms."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "A metal does not mix covalent pairs with an electron sea; besides, keeping a mobile electron sea would still allow electric current and rapid electron heat transfer."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stop the positive cations from vibrating while leaving the electron sea free to move."
+      },
+      "feedback": {
+        "en": "With the electron sea still free to move, electric current, rapid electron-carried heat transfer, malleability, and ductility would all remain."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Remove all electrical attraction between the positive cations and the free outer electrons."
+      },
+      "feedback": {
+        "en": "Attraction between positive cations and electrons is what holds the solid together; removing it would break the solid apart instead of keeping a rigid solid."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Metals already rely on fixed neighbour covalent pairs, so adding more pairs stops current flow."
+      },
+      "feedback": {
+        "en": "Metallic bonding is non-directional across a shared electron sea, not fixed neighbour pairs; keeping any mobile sea still conducts electricity."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Localised pairs still bind atoms tightly, but end free electron motion and break when layers slide."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Removing all attraction between cations and electrons keeps a rigid solid while halting electron drift."
+      },
+      "feedback": {
+        "en": "Without attraction between cations and electrons, no force remains to hold the atoms together in a rigid solid."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "All four metallic properties rely on delocalised electrons forming a non-directional shared sea. Locking all outer electrons into localised covalent pairs between fixed neighbours keeps the atoms bonded as a rigid solid, while simultaneously removing mobile charge and heat carriers and replacing non-directional attraction with directional pairs that break when layers slide."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-029-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-029-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-029-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check each change against all five tests: no electric current, no rapid electron heat transfer, no bending, no wire-drawing, yet still a bonded rigid solid."
+    }
+  ],
+  "tags": [
+    "metallic-bonding",
+    "electron-sea",
+    "non-directional",
+    "malleability",
+    "ductility",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

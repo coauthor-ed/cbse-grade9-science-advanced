@@ -1,0 +1,653 @@
+{
+  "terms": [
+    {
+      "id": "ion",
+      "term": "ion",
+      "match": [
+        "ions"
+      ],
+      "plain": {
+        "en": "a charged atom or group of atoms"
+      },
+      "means": {
+        "en": "An atom or small group of atoms that has lost or gained one or more electrons, leaving it with an electric charge. Losing an electron leaves a positive ion such as H⁺, Ne⁺, or N₂⁺."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "canal-rays",
+      "term": "canal rays",
+      "match": [
+        "canal ray"
+      ],
+      "plain": {
+        "en": "rays through the holes"
+      },
+      "means": {
+        "en": "Glowing beams of positive gas ions that travel through the holes (canals) in a discharge tube's cathode. Goldstein found them in 1886 travelling the opposite way from cathode rays."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "proton",
+      "term": "proton",
+      "match": [
+        "protons"
+      ],
+      "plain": {
+        "en": "hydrogen's positive particle"
+      },
+      "roots": [
+        {
+          "part": "prot",
+          "means": {
+            "en": "first (Greek protos)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The positive particle inside every atom's nucleus, shown by Rutherford in 1919 to belong to all atoms. A hydrogen atom without its electron is a single proton — the lightest particle found in canal rays."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "wavelength",
+      "term": "wavelength",
+      "match": [
+        "wavelengths"
+      ],
+      "plain": {
+        "en": "length of one light wave"
+      },
+      "means": {
+        "en": "The distance from one crest of a light wave to the next. Different colours of light have different wavelengths — red light has a longer wavelength, and violet light has a shorter wavelength."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "continuous-spectrum",
+      "term": "continuous spectrum",
+      "match": [
+        "continuous spectra"
+      ],
+      "plain": {
+        "en": "an unbroken band of colour"
+      },
+      "means": {
+        "en": "A spread of light with every colour present and no dark gaps — red through violet in one smooth fan, as when white light passes through a prism."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "line-spectrum",
+      "term": "line spectrum",
+      "match": [
+        "line spectra",
+        "spectral line",
+        "spectral lines"
+      ],
+      "plain": {
+        "en": "light reduced to separate lines"
+      },
+      "means": {
+        "en": "Light from a glowing gas reduced to sharp, separate coloured lines on a dark background. Every element always produces the same set of lines, like a fingerprint."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "spectral-series",
+      "term": "spectral series",
+      "plain": {
+        "en": "families of lines"
+      },
+      "means": {
+        "en": "Families into which an element's spectral lines fall. Hydrogen's lines form five series — Lyman, Balmer, Paschen, Brackett, and Pfund — named after the scientists who charted them."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "wavenumber",
+      "term": "wavenumber",
+      "match": [
+        "wavenumbers"
+      ],
+      "plain": {
+        "en": "waves packed into 1 cm"
+      },
+      "means": {
+        "en": "The number of light waves that fit in 1 centimetre, measured in cm⁻¹ (per centimetre) and written as ν̄. A higher wavenumber means a shorter wavelength and higher energy."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "ultraviolet",
+      "term": "ultraviolet",
+      "plain": {
+        "en": "invisible light beyond violet"
+      },
+      "roots": [
+        {
+          "part": "ultra",
+          "means": {
+            "en": "beyond (Latin ultra)"
+          }
+        },
+        {
+          "part": "violet",
+          "means": {
+            "en": "violet light"
+          }
+        }
+      ],
+      "means": {
+        "en": "Invisible light with shorter wavelength and higher energy than violet light. Hydrogen's Lyman series lies in the ultraviolet region."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "infrared",
+      "term": "infrared",
+      "plain": {
+        "en": "invisible light below red"
+      },
+      "roots": [
+        {
+          "part": "infra",
+          "means": {
+            "en": "below (Latin infra)"
+          }
+        },
+        {
+          "part": "red",
+          "means": {
+            "en": "red light"
+          }
+        }
+      ],
+      "means": {
+        "en": "Invisible light with longer wavelength and lower energy than red light. Hydrogen's Paschen, Brackett, and Pfund series lie in the infrared region."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "rydberg-constant",
+      "term": "Rydberg constant",
+      "plain": {
+        "en": "the number that fixes hydrogen's lines"
+      },
+      "means": {
+        "en": "The constant in the hydrogen-line formula, 109,677 cm⁻¹. It is a wavenumber (not energy in joules); multiplying it by the difference between 1/n_low² and 1/n_high² gives any hydrogen line's position."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "classical-physics",
+      "term": "classical physics",
+      "plain": {
+        "en": "older laws of moving charges"
+      },
+      "means": {
+        "en": "The laws of motion and electricity worked out before quantum ideas. Classical physics predicts that an orbiting electron must lose energy continuously and spiral into the nucleus, which real atoms do not do."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "orbit",
+      "term": "orbit",
+      "match": [
+        "orbits",
+        "energy level",
+        "energy levels"
+      ],
+      "plain": {
+        "en": "energy level"
+      },
+      "means": {
+        "en": "In Bohr's model, one of the fixed energy levels an electron may occupy around the nucleus (such as the K, L, M, and N shells). While the electron stays in one orbit, it gives off no energy."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "photon",
+      "term": "photon",
+      "match": [
+        "photons"
+      ],
+      "plain": {
+        "en": "a single packet of light"
+      },
+      "roots": [
+        {
+          "part": "photo",
+          "means": {
+            "en": "light (Greek phos)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A single packet of light carrying one fixed amount of energy. In Bohr's model, an electron absorbs or emits one photon only when it jumps between two orbits."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "absorption",
+      "term": "absorption",
+      "match": [
+        "absorbed"
+      ],
+      "plain": {
+        "en": "taking in"
+      },
+      "roots": [
+        {
+          "part": "ab",
+          "means": {
+            "en": "in, away (Latin ab)"
+          }
+        },
+        {
+          "part": "sorp",
+          "means": {
+            "en": "suck in (Latin sorbere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "Taking in. In Bohr's model, an electron absorbs a photon whose energy matches the exact gap to a higher orbit. In materials, absorption means liquid soaking right through the inside (like a sponge), unlike surface-only adsorption."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "emission",
+      "term": "emission",
+      "match": [
+        "emit",
+        "emitted"
+      ],
+      "plain": {
+        "en": "giving out"
+      },
+      "roots": [
+        {
+          "part": "e",
+          "means": {
+            "en": "out (Latin ex)"
+          }
+        },
+        {
+          "part": "miss",
+          "means": {
+            "en": "send (Latin mittere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "An electron falling from a higher orbit to a lower one and giving out one photon that carries the exact energy of the gap it fell across."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "fine-structure",
+      "term": "fine structure",
+      "plain": {
+        "en": "close pairs inside one line"
+      },
+      "means": {
+        "en": "Under a sharper instrument, some single hydrogen spectral lines turn out to be two or three very close lines sitting together. Bohr's model gives each jump one energy, so it cannot explain these close pairs."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "zeeman-effect",
+      "term": "Zeeman effect",
+      "plain": {
+        "en": "a magnetic field splits a line"
+      },
+      "means": {
+        "en": "The splitting of one spectral line into several close lines when the light source sits in a magnetic field. Bohr's model cannot explain it, because each jump has only one energy."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "stark-effect",
+      "term": "Stark effect",
+      "plain": {
+        "en": "an electric field splits a line"
+      },
+      "means": {
+        "en": "The splitting of one spectral line into several close lines when the light source sits in a strong electric field. Like the Zeeman effect, Bohr's fixed orbits cannot explain it."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "chromatography",
+      "term": "chromatography",
+      "match": [
+        "chromatographies"
+      ],
+      "plain": {
+        "en": "writing a mixture in colours"
+      },
+      "roots": [
+        {
+          "part": "chroma",
+          "means": {
+            "en": "colour (Greek chroma)"
+          }
+        },
+        {
+          "part": "graphy",
+          "means": {
+            "en": "writing (Greek graphein, to write)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A way to separate a mixture by letting its parts move through a still medium at different speeds, so they pull apart and can be told apart or collected. Tswett named it in 1906 from Greek chroma (colour) and graphein (to write)."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "stopcock",
+      "term": "stopcock",
+      "match": [
+        "stopcocks"
+      ],
+      "plain": {
+        "en": "a glass tap"
+      },
+      "means": {
+        "en": "A small turnable tap built into the bottom of a glass chromatography column. Turning it opens, slows, or stops liquid from dripping into the collecting flask."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "stationary-phase",
+      "term": "stationary phase",
+      "match": [
+        "stationary phases"
+      ],
+      "plain": {
+        "en": "the part that stays put"
+      },
+      "means": {
+        "en": "The medium that stays still while a mixture's parts travel through it. In column chromatography it is the packed solid; in paper chromatography it is the paper strip."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "mobile-phase",
+      "term": "mobile phase",
+      "match": [
+        "mobile phases"
+      ],
+      "plain": {
+        "en": "the part that moves"
+      },
+      "means": {
+        "en": "The moving liquid that carries a mixture's parts across the stationary phase. In column chromatography it is the solvent flowing downward under gravity."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "eluent",
+      "term": "eluent",
+      "match": [
+        "elute",
+        "eluted",
+        "elution"
+      ],
+      "plain": {
+        "en": "the washing-out liquid"
+      },
+      "roots": [
+        {
+          "part": "e",
+          "means": {
+            "en": "out (Latin ex)"
+          }
+        },
+        {
+          "part": "lu",
+          "means": {
+            "en": "wash (Latin eluere, to wash out)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The clean solvent poured into a chromatography column to wash the mixture's parts downward; in a column it is the mobile phase. From Latin eluere, to wash out."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "glass-wool",
+      "term": "glass wool",
+      "plain": {
+        "en": "a soft plug of fine glass fibres"
+      },
+      "means": {
+        "en": "Very fine strands of glass packed into a soft cotton-like plug. Chemists place a glass wool plug above the stopcock to hold the solid packing in place while letting liquid drip cleanly through."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "adsorbent",
+      "term": "adsorbent",
+      "match": [
+        "adsorbents"
+      ],
+      "plain": {
+        "en": "the solid that grips"
+      },
+      "roots": [
+        {
+          "part": "ad",
+          "means": {
+            "en": "onto, at (Latin ad)"
+          }
+        },
+        {
+          "part": "sorb",
+          "means": {
+            "en": "suck in (Latin sorbere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The solid packed into a chromatography column that grips a mixture's parts on its outer surface, each to a different degree. Silica gel and alumina are two common lab adsorbents."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "silica-gel",
+      "term": "silica gel",
+      "plain": {
+        "en": "fine white powder full of tiny pores"
+      },
+      "means": {
+        "en": "A fine white powder full of tiny pores, made of silicon dioxide and packed into chromatography columns as an adsorbent. Its outer surface grips different parts of a mixture to different degrees."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "alumina",
+      "term": "alumina",
+      "plain": {
+        "en": "white aluminium oxide powder"
+      },
+      "means": {
+        "en": "A white powdered form of aluminium oxide used as an adsorbent packing in column chromatography. Like silica gel, its outer surface grips each component of a mixture differently."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "adsorption",
+      "term": "adsorption",
+      "match": [
+        "adsorb",
+        "adsorbed",
+        "adsorbing"
+      ],
+      "plain": {
+        "en": "holding at a surface"
+      },
+      "roots": [
+        {
+          "part": "ad",
+          "means": {
+            "en": "onto, at (Latin ad)"
+          }
+        },
+        {
+          "part": "sorp",
+          "means": {
+            "en": "sucking in (Latin sorbere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "Particles clinging to a solid's outer surface, each substance with a different grip. Adsorption works at the surface only — unlike absorption, where liquid soaks through the inside of a sponge."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "fraction",
+      "term": "fraction",
+      "match": [
+        "fractions"
+      ],
+      "plain": {
+        "en": "one collected portion"
+      },
+      "means": {
+        "en": "In chromatography, one portion of liquid collected in a flask as a separated band leaves the column. A clean fraction holds one separated substance."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "chlorophyll",
+      "term": "chlorophyll",
+      "plain": {
+        "en": "the green pigment in leaves"
+      },
+      "roots": [
+        {
+          "part": "chloro",
+          "means": {
+            "en": "green (Greek chloros)"
+          }
+        },
+        {
+          "part": "phyll",
+          "means": {
+            "en": "leaf (Greek phyllon)"
+          }
+        }
+      ],
+      "means": {
+        "en": "The green pigment in plant leaves that absorbs light. Tswett introduced column chromatography in 1906 to separate the pigments inside leaf chlorophyll extract."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "partition",
+      "term": "partition",
+      "match": [
+        "partition chromatography"
+      ],
+      "plain": {
+        "en": "dividing between two liquids"
+      },
+      "means": {
+        "en": "A chromatography method where a mixture's parts divide themselves differently between two liquids — one held still as the stationary phase and one moving past it."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "miscible",
+      "term": "miscible",
+      "match": [
+        "miscibility"
+      ],
+      "plain": {
+        "en": "mixing into one layer"
+      },
+      "means": {
+        "en": "Two liquids that mix completely into one uniform layer with no boundary between them, such as alcohol and water. Separating them requires a difference like boiling point."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "decomposition",
+      "term": "decomposition",
+      "plain": {
+        "en": "breaking down into other substances"
+      },
+      "means": {
+        "en": "A chemical change in which a substance breaks down into simpler or different substances when heated. Distillation works only when the liquids boil without decomposition."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "simple-distillation",
+      "term": "simple distillation",
+      "plain": {
+        "en": "one boil-and-condense step"
+      },
+      "means": {
+        "en": "Separating two miscible liquids by boiling the mixture once and condensing the vapour, used when their boiling points differ by 25 °C or more and both boil without decomposition."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "fractional-distillation",
+      "term": "fractional distillation",
+      "match": [
+        "fractional distillations"
+      ],
+      "plain": {
+        "en": "distilling through a packed tube"
+      },
+      "means": {
+        "en": "Distillation through a packed fractionating tube between the flask and condenser, used when two miscible liquids' boiling points differ by less than 25 °C: vapour condenses and re-boils repeatedly inside the packing."
+      },
+      "lesson": 2,
+      "group": "concept"
+    }
+  ]
+}

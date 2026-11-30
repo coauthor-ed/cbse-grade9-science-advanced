@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A smooth marble rests on the flat floor of a closed trolley. Which marble motion proves the trolley is a non-inertial frame?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stays completely still on floor"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Staying at rest with no push matches Newton's First Law inside an inertial frame."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Rolls at steady speed in a line"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Moving at steady speed in a straight line needs no push in an inertial frame."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stops after hitting a side wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wall applies a real contact force, so stopping there can happen in any frame."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Speeds up with no visible push"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — an unpushed marble speeds up across the floor only when the trolley itself accelerates."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In an inertial frame, a moving marble always needs a steady push to keep rolling."
+      },
+      "feedback": {
+        "en": "By Newton's First Law, an object on a smooth floor keeps moving steadily with no push."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "In an inertial frame, a free marble cannot accelerate without a real external force."
+      },
+      "feedback": {
+        "en": "Yes — spontaneous acceleration with no real push shows the frame itself is accelerating."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A marble always speeds up whenever a closed trolley moves at constant velocity."
+      },
+      "feedback": {
+        "en": "Constant velocity is an inertial frame, so a free marble does not speed up there."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Newton's First Law holds strictly in inertial frames, where an unpushed marble stays at rest or moves at constant velocity. If the marble suddenly speeds up with no visible push, the trolley itself is accelerating and is a non-inertial frame."
+  },
+  "hints": [
+    {
+      "en": "Recall what Newton's First Law allows when no real force acts on a free marble."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "non-inertial-frame",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

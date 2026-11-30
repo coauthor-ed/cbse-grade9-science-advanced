@@ -1,0 +1,180 @@
+{
+  "id": "q-bank-059",
+  "type": "semantic-descriptive@2",
+  "topicId": "torque-and-moments",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Explain how a mechanic loosens a tight axle nut using a long spanner without applying a huge force. Refer to the torque formula $\\tau = F \\times d \\times \\sin\\theta$ and the push angle."
+  },
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "equation",
+      "label": {
+        "en": "Torque follows τ = F × d × sin θ, and pushing perpendicular to the spanner (θ = 90°, sin 90° = 1) gives the maximum turning effect"
+      },
+      "level1": {
+        "en": "Write the torque formula and state which angle between the push and the spanner handle makes the turning effect largest."
+      },
+      "clue": {
+        "en": "Torque equals $\\tau = F \\times d \\times \\sin\\theta$, so pushing perpendicular to the spanner ($\\theta = 90^\\circ$, $\\sin 90^\\circ = 1$) gives maximum turning effect."
+      },
+      "level2Template": {
+        "en": "According to $\\tau = F \\times d \\times \\sin\\theta$, the mechanic gets the largest turning effect by ___."
+      },
+      "accepted": [
+        "pushing perpendicular to the spanner handle at ninety degrees where sine is one",
+        "applying the force at 90 degrees to the spanner so sin 90 equals 1",
+        "pushing at a right angle to the handle to maximize sin theta",
+        "keeping the force perpendicular to the spanner arm at 90 degrees"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "angle-does-not-matter",
+          "anchors": [
+            "The push angle does not change the torque as long as you pull hard on the handle.",
+            "Pulling straight along the spanner handle turns the nut just as easily as pushing sideways.",
+            "Only force and spanner length decide torque, so pushing at any angle gives the same turning."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "What happens to $\\sin\\theta$ if the mechanic pulls straight along the spanner at $0^\\circ$ instead of pushing at $90^\\circ$?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Include $\\tau = F \\times d \\times \\sin\\theta$ and state the angle $\\theta$ that makes $\\sin\\theta$ as large as possible."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "A longer spanner increases the distance d from the nut, so a much smaller force F still produces the large torque needed to turn the nut"
+      },
+      "level1": {
+        "en": "Look at $F \\times d$: if a fixed large torque is needed to turn the nut, how does making $d$ larger affect the force $F$?"
+      },
+      "clue": {
+        "en": "A long spanner increases distance $d$ from the nut, so a much smaller force $F$ can still produce the large torque $\\tau$ needed."
+      },
+      "level2Template": {
+        "en": "Using a long spanner increases distance $d$ from the nut, which lets the mechanic loosen it with ___."
+      },
+      "accepted": [
+        "a much smaller force to produce the same large torque",
+        "less force because larger distance d multiplies the turning effect",
+        "a smaller applied force while still creating enough torque to turn the nut",
+        "less effort since increasing lever arm d raises torque for any force"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "longer-means-bigger-hand-force",
+          "anchors": [
+            "A longer spanner makes the mechanic's hand push with a bigger force.",
+            "The long handle creates extra force inside the metal so the force F increases.",
+            "A shorter spanner gives more torque because it stays closer to the tight nut."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does a longer handle make your hand push harder, or does it increase $d$ so a smaller force $F$ gives the same $F \\times d$?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Connect the larger distance $d$ of a long spanner directly to why the required force $F$ becomes smaller."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Loosening a tight axle nut requires a large turning effect (torque) around the nut."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Torque rule and push angle"
+      },
+      "text": {
+        "en": "According to $\\tau = F \\times d \\times \\sin\\theta$, the mechanic gets the largest turning effect by ___."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Why a long handle helps"
+      },
+      "text": {
+        "en": "Using a long spanner increases distance $d$ from the nut, which lets the mechanic loosen it with ___."
+      },
+      "rubricId": "p2"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-shorter-better",
+      "label": {
+        "en": "Does not claim that a shorter spanner or smaller distance gives more torque"
+      },
+      "mustNot": true,
+      "point": "p2",
+      "pattern": "(shorter\\s+spanner|smaller\\s+distance)\\s+(gives|produces|creates)\\s+(more|greater|larger)\\s+torque",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that a shorter distance gives more torque. Check $\\tau = F \\times d \\times \\sin\\theta$: does torque grow when $d$ shrinks or when $d$ grows?"
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Torque follows $\\tau = F \\times d \\times \\sin\\theta$. By using a long spanner, the mechanic increases the distance $d$ from the nut, and by pushing perpendicular to the handle ($\\theta = 90^\\circ$, $\\sin 90^\\circ = 1$), all of the push turns the nut. Together these allow a much smaller force $F$ to produce the large torque needed to loosen the nut."
+  },
+  "hints": [
+    {
+      "en": "Look at which quantities in the formula you can increase without increasing F."
+    },
+    {
+      "en": "Think about the angle at which the push is best used."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "spanner",
+    "lever-arm"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

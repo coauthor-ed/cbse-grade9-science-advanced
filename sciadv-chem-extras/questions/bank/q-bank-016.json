@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-016",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "In column chromatography, a plug of glass wool is placed at the bottom of the column and a small amount above the mixture."
+  },
+  "reason": {
+    "en": "Glass wool is added so it can dissolve the mixture into the eluent."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is true, but check the Reason: glass wool does not dissolve the mixture into the eluent."
+    },
+    "b": {
+      "en": "Both statements are not true here because glass wool is a solid fibre plug and does not dissolve the mixture."
+    },
+    "d": {
+      "en": "The Assertion is true: column chromatography places glass wool at the bottom and a small layer above the mixture."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true because the bottom plug supports the stationary solid above the stopcock and the thin top layer protects the mixture when solvent is poured in. The Reason is false because the eluent, not glass wool, carries the mixture downward."
+  },
+  "hints": [
+    {
+      "en": "Check each statement on its own: where is glass wool placed in the column, and can glass fibres dissolve a sample?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "glass-wool",
+    "procedure"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blk-l04-d01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-d01.md",
+  "simulation": {
+    "src": "simulations/L04/WavelengthScene.js",
+    "position": "right",
+    "world": "light-high-zoom"
+  },
+  "_comment": "Refutation detour block for more-mag-more-detail: pushing zoom to 5,000x under 550 nm visible light only stretches overlapping blur discs without splitting them; 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

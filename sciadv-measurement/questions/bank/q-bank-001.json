@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "A tailor in Jaipur writes only 3 on a cloth slip. Why does this bare number have no clear meaning?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No known unit is named"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Small numbers are inaccurate"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A small number like 3 is completely clear once paired with a unit, such as 3 metres."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cloth must be in centimetres"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Tailors commonly measure cloth in metres too; the slip fails because no unit is written."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Only estimates need a unit"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every measurement needs a unit, whether it is an estimate or read from a scale."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Without a unit, 3 could mean 3 metres or 3 centimetres."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Measurement always needs a round whole number."
+      },
+      "feedback": {
+        "en": "A measurement can be any number; it is the missing unit that hides the true length."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A tailor cannot measure cloth with a metre scale."
+      },
+      "feedback": {
+        "en": "Tailors do measure cloth in metres; the slip fails because the unit is missing."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Ask what the slip leaves out: could 3 stand for 3 metres or 3 centimetres?"
+    }
+  ],
+  "explanation": {
+    "en": "Measurement compares an unknown quantity with a known standard unit. Without naming that unit, a bare number like 3 does not tell anyone the cloth's length."
+  },
+  "estimatedTimeSec": 60,
+  "tags": [
+    "measurement",
+    "unit",
+    "standard-unit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

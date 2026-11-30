@@ -1,0 +1,32 @@
+{
+  "id": "q-l03-s05b",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 5 kg box is lifted from the ground to a shelf 30 m up, at a steady speed. By how much does its potential energy increase? Use g = 9.8 m/s^2."
+  },
+  "expectedValue": 1470,
+  "tolerance": 1,
+  "unit": "J",
+  "explanation": {
+    "en": "The increase in potential energy is mgh = 5 x 9.8 x 30 = 1470 J. It equals the work done against gravity, and gravity's own work on the box is -1470 J."
+  },
+  "hints": [
+    {
+      "en": "The increase in potential energy is m x g x h."
+    },
+    {
+      "en": "Multiply 5 x 9.8 x 30."
+    }
+  ],
+  "tags": [
+    "potential energy",
+    "work against gravity"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

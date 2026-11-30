@@ -1,0 +1,54 @@
+{
+  "id": "blk-l02-s05",
+  "type": "content-block@1",
+  "_comment": "Hard-word decode (NameDecoderScene): chromatography, adsorption (contrasted with absorption), eluent. Three beats, closing 3-option ask on adsorption vs absorption.",
+  "markdownRef": "blocks/L02/blk-l02-s05.md",
+  "simulation": {
+    "src": "simulations/L02/ChromatoNamesScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "How is adsorption on silica gel different from absorption in a wet sponge?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "In adsorption particles soak right through the solid's centre, while in absorption they stay on the rim."
+          },
+          "reply": {
+            "en": "That is the reverse: adsorption stays strictly on the outer surface of the grains, whereas absorption soaks through the inside."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Both words describe the exact same soaking process, just with different lab names."
+          },
+          "reply": {
+            "en": "Their prefixes tell them apart: ad- means onto the surface, while ab- in absorption describes soaking right through the inside."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "In adsorption particles cling only to the outer surface, while in absorption liquid soaks through the inside."
+          },
+          "reply": {
+            "en": "Right. Pigments cling to the surface of silica grains during adsorption, so the flowing eluent can wash each band smoothly downward."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

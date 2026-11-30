@@ -1,0 +1,58 @@
+{
+  "id": "q-l03-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A box slides from one corner of a room to the opposite one, and friction acts on it the whole way. Why is friction called a non-conservative force?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Because the energy that friction turns into heat is destroyed, so the total energy goes down."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Because friction always points opposite to gravity, so it can never store energy in the box."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Because friction does no work when the box returns to its start, so a closed trip nets zero."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Because its work depends on the path taken."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Friction's work grows with the length of the path, so it depends on the route and not only on the endpoints; on a closed trip it has taken energy that it never hands back, which is exactly what non-conservative means. The energy is not destroyed - it leaves as heat."
+  },
+  "hints": [
+    {
+      "en": "Ask what changes between two different routes joining the same two corners. Gravity's work does not; friction's does."
+    }
+  ],
+  "tags": [
+    "conservative force",
+    "non-conservative force",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

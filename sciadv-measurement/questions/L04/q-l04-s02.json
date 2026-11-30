@@ -1,0 +1,58 @@
+{
+  "id": "q-l04-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A square plot of land measures 1 km on each side, so its area is 1 km². How many m² is that?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "1,000 m²"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "10,000 m²"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "100,000 m²"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1,000,000 m²"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A squared unit squares its factor. 1 km² = 1 km × 1 km = 1,000 m × 1,000 m = 1,000,000 m², because both sides of the square are converted."
+  },
+  "hints": [
+    {
+      "en": "Write the squared unit as two lengths multiplied: 1 km × 1 km. Convert each length, then multiply the two results."
+    }
+  ],
+  "tags": [
+    "conversion",
+    "area",
+    "squared-units"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "q-l03-r01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check for detours/L03-d-not-covalent.json: confirms metallic bonding is a non-directional electron sea rather than fixed covalent pairs.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Why does a metal bend under a hammer instead of cracking like a solid built from fixed covalent pairs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Metallic bonding uses extra-long covalent pairs that stretch when hit."
+      },
+      "feedback": {
+        "en": "Metallic bonding is not made of fixed covalent pairs; directional pairs snap when layers shift past one another."
+      },
+      "misconception": "metal-bond-is-covalent-pairs"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Delocalised electrons hold ions in every direction as layers slide."
+      },
+      "feedback": {
+        "en": "Correct. Because the shared electron sea attracts positive ions in every direction, layers can slide without breaking the bonding."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Hammering deletes every bond until the solid metal cools down."
+      },
+      "feedback": {
+        "en": "The metallic attraction stays active throughout the blow; the sea flows around shifted ions rather than vanishing."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Covalent shared pairs only exist inside gases and never in solids."
+      },
+      "feedback": {
+        "en": "Covalent bonds can occur in solids too, yet directional neighbour pairs crack when layers are forced to slide."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Covalent bonds between neighbouring metal atoms can stretch far without breaking."
+      },
+      "feedback": {
+        "en": "Directional covalent pairs link two specific neighbours and break when layers shift."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Hammer impact turns the solid metal briefly into a liquid with no fixed bonds."
+      },
+      "feedback": {
+        "en": "Hammering bends solid metal without melting it; the electron sea keeps holding the shifted ion layers."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Because the electron sea is non-directional, shifting layers does not break it."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Fixed covalent pairs link specific neighbouring atoms in set directions, so shifting a layer snaps them. In a metal, delocalised electrons form a non-directional sea that attracts positive ions from every direction even as layers slide."
+  },
+  "hints": [
+    {
+      "en": "Compare a bond tied to two specific neighbours with a shared sea that attracts ions from every direction."
+    }
+  ],
+  "tags": [
+    "malleability",
+    "non-directional",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

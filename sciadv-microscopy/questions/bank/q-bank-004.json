@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-004",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each early microscopy milestone into the group or scientist linked with it."
+  },
+  "categories": [
+    {
+      "id": "spectacle-janssens",
+      "label": {
+        "en": "Spectacle makers & Janssens"
+      }
+    },
+    {
+      "id": "hooke",
+      "label": {
+        "en": "Robert Hooke"
+      }
+    },
+    {
+      "id": "leeuwenhoek",
+      "label": {
+        "en": "Antony van Leeuwenhoek"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-spectacles",
+      "text": {
+        "en": "Simple spectacle lenses"
+      },
+      "correctCategoryId": "spectacle-janssens"
+    },
+    {
+      "id": "chip-two-lenses",
+      "text": {
+        "en": "Two lenses in one tube"
+      },
+      "correctCategoryId": "spectacle-janssens"
+    },
+    {
+      "id": "chip-cork",
+      "text": {
+        "en": "Thin oak-bark cork slices"
+      },
+      "correctCategoryId": "hooke"
+    },
+    {
+      "id": "chip-micrographia",
+      "text": {
+        "en": "Book titled Micrographia"
+      },
+      "correctCategoryId": "hooke"
+    },
+    {
+      "id": "chip-single-lens",
+      "text": {
+        "en": "$300\\times$ single glass lens"
+      },
+      "correctCategoryId": "leeuwenhoek"
+    },
+    {
+      "id": "chip-animalcules",
+      "text": {
+        "en": "Living pond animalcules"
+      },
+      "correctCategoryId": "leeuwenhoek"
+    }
+  ],
+  "explanation": {
+    "en": "Spectacle makers made early magnifying glasses, and Hans and Zacharias Janssen combined two lenses in one tube in 1590. Robert Hooke examined thin oak-bark cork slices and published Micrographia in 1665. Antony van Leeuwenhoek used a $300\\times$ single glass lens in the 1670s to see living pond animalcules."
+  },
+  "hints": [
+    {
+      "en": "Link two lenses in a tube to the 1590 Dutch duo, oak cork to 1665, and living pond organisms to the 1670s."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "milestones"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

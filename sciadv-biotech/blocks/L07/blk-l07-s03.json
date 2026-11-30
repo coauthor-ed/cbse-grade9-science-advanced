@@ -1,0 +1,60 @@
+{
+  "id": "blk-l07-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l07-s02 (3 beats, stripped below/fullWidth): recalls prediction, balances lower-spray benefit with three biosafety risks (evolutionary resistance + refuge strip; gene flow + border band catching pollen [Q-63b]; non-target butterfly caterpillars, bees safe). Worlds: unmanaged, biosafety-on. Perspective Pair 1 AFTER ask after Beat 2.",
+  "markdownRef": "blocks/L07/blk-l07-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L07/ThreeRisksScene.js",
+    "position": "right",
+    "worlds": ["unmanaged", "biosafety-on"]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "How far do you agree: if a lab test shows a GM crop works, it is ready to plant across every farm?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Strongly agree"
+          },
+          "reply": {
+            "en": "Noted. Controlled laboratory tests show clearly that the engineered trait works in the crop."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Mostly agree"
+          },
+          "reply": {
+            "en": "Noted. Laboratory proof is a strong base, though people weigh how much extra field testing is needed."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Mostly disagree"
+          },
+          "reply": {
+            "en": "Noted. Open farms include wind, wild plants, and insects that a closed laboratory cannot fully match."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Strongly disagree"
+          },
+          "reply": {
+            "en": "Noted. Moving from a closed laboratory to open farmland adds outdoor ecological effects that need separate checks."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

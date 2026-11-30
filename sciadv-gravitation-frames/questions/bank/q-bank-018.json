@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "topicId": "equations-of-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An auto-rickshaw has known starting speed, steady deceleration, and zero final speed. Which equation directly finds its braking distance without time?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$v^2 = u^2 + 2as$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — this equation links $u$, $v$, $a$, and $s$ directly without needing time $t$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$v = u + at$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This equation does not contain distance $s$ and requires time $t$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$s = ut + \\frac{1}{2}at^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This equation needs the braking time $t$, which is not given."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$s_n = u + \\frac{a}{2}(2n - 1)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This equation finds distance in one specific second $n$, not total braking distance without time."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When $u$, $v$, and $a$ are known and time $t$ is unknown, $v^2 = u^2 + 2as$ connects the three known quantities straight to the braking distance $s$."
+  },
+  "hints": [
+    {
+      "en": "Look for the equation of motion that contains $u$, $v$, $a$, and $s$, with no $t$."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "formula-selection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

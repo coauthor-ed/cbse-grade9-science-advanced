@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-041",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "prompt": {
+    "en": "Using average force or the force-extension graph, explain why stretching a spring by $x$ takes $\\frac{1}{2}kx^2$ work instead of $kx^2$. State how that work is stored."
+  },
+  "rubric": [
+    {
+      "id": "why-half-not-full",
+      "label": {
+        "en": "Force grows linearly from $0$ to $kx$, so average force is $\\frac{kx}{2}$ (or the graph area is a triangle), giving work $\\frac{1}{2}kx^2$."
+      },
+      "level1": {
+        "en": "Ask whether the full force $kx$ acts across the whole extension $x$, or only at the end."
+      },
+      "clue": {
+        "en": "The force starts at $0$ and rises linearly to $kx$, so the average force is $\\frac{kx}{2}$ (and the graph area is a triangle of base $x$ and height $kx$)."
+      },
+      "level2Template": {
+        "en": "The work done is $\\frac{1}{2}kx^2$ rather than $kx^2$ because ___."
+      },
+      "accepted": [
+        "the stretching force grows linearly from 0 to kx giving an average force of kx/2",
+        "the force is not constant at kx and averages half its final value over the stretch",
+        "the area under the force-extension graph is a triangle of base x and height kx",
+        "the triangular area under the linear force-extension graph equals half of kx times x"
+      ]
+    },
+    {
+      "id": "how-work-stored",
+      "label": {
+        "en": "The work done in stretching the spring is stored in it as elastic potential energy."
+      },
+      "level1": {
+        "en": "Name the form of energy held inside the stretched spring."
+      },
+      "clue": {
+        "en": "This stored energy can be handed back when the spring is released."
+      },
+      "level2Template": {
+        "en": "This work done in stretching the spring is stored inside it as ___."
+      },
+      "accepted": [
+        "elastic potential energy",
+        "elastic potential energy ready to be handed back",
+        "potential energy due to its stretched shape"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Why the factor of half appears"
+      },
+      "text": {
+        "en": "The work done is $\\frac{1}{2}kx^2$ rather than $kx^2$ because ___."
+      },
+      "rubricId": "why-half-not-full"
+    },
+    {
+      "eyebrow": {
+        "en": "Where the energy goes"
+      },
+      "text": {
+        "en": "This work done in stretching the spring is stored inside it as ___."
+      },
+      "rubricId": "how-work-stored"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Include both why the $\\frac{1}{2}$ factor appears (average force or triangle area) and what form of energy stores the work."
+    }
+  ],
+  "explanation": {
+    "en": "The force rises linearly from $0$ to $kx$, so the average force is $\\frac{kx}{2}$ (and the $F$-$x$ graph area is a triangle). This gives work $W = \\frac{1}{2}kx^2$, which is stored in the spring as elastic potential energy."
+  },
+  "tags": [
+    "elastic-potential-energy",
+    "average-force",
+    "force-extension-graph"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

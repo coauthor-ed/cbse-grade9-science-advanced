@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-023",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A $2\\text{ kg}$ mango basket is carried up a zigzag staircase to a height of $4\\text{ m}$ ($g = 9.8\\text{ m/s}^2$). Using $W = -\\Delta U$, find gravity's work with sign, in J."
+  },
+  "expectedValue": -78.4,
+  "tolerance": 0.1,
+  "unit": "J",
+  "wrongValues": [
+    {
+      "value": 78.4,
+      "feedback": {
+        "en": "$+78.4\\text{ J}$ is the gain in potential energy $\\Delta U = mgh$. Because gravity pulls downward as the basket rises, $W = -\\Delta U = -78.4\\text{ J}$."
+      }
+    },
+    {
+      "value": -8,
+      "feedback": {
+        "en": "You multiplied mass by height ($2 \\times 4$) without multiplying by $g = 9.8\\text{ m/s}^2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Gravity is conservative, so the zigzag path does not change its work; only the $4\\text{ m}$ height rise matters. Since $\\Delta U = mgh = 2 \\times 9.8 \\times 4 = 78.4\\text{ J}$, gravity's work is $W = -\\Delta U = -78.4\\text{ J}$."
+  },
+  "hints": [
+    {
+      "en": "Because gravity is conservative, only the vertical height $4\\text{ m}$ affects $\\Delta U$, not the zigzag path."
+    },
+    {
+      "en": "Compute $\\Delta U = mgh$ with $g = 9.8\\text{ m/s}^2$, then apply $W = -\\Delta U$."
+    }
+  ],
+  "tags": [
+    "conservative-force",
+    "potential-energy",
+    "work"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

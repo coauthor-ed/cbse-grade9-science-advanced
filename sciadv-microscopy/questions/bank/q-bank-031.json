@@ -1,0 +1,160 @@
+{
+  "id": "q-bank-031",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "In an electron microscope, a heated {a} emits electrons inside a {b}, and {c} focus the beam. For TEM, an {d} cuts ultra-thin slices."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "tungsten filament"
+      ],
+      "options": [
+        {
+          "value": "glass mirror",
+          "label": {
+            "en": "glass mirror"
+          }
+        },
+        {
+          "value": "tungsten filament",
+          "label": {
+            "en": "tungsten filament"
+          }
+        },
+        {
+          "value": "halogen lamp",
+          "label": {
+            "en": "halogen lamp"
+          }
+        },
+        {
+          "value": "diamond knife",
+          "label": {
+            "en": "diamond knife"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "vacuum"
+      ],
+      "options": [
+        {
+          "value": "water drop",
+          "label": {
+            "en": "water drop"
+          }
+        },
+        {
+          "value": "coverslip",
+          "label": {
+            "en": "coverslip"
+          }
+        },
+        {
+          "value": "vacuum",
+          "label": {
+            "en": "vacuum"
+          }
+        },
+        {
+          "value": "resin layer",
+          "label": {
+            "en": "resin layer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "electromagnets"
+      ],
+      "options": [
+        {
+          "value": "glass lenses",
+          "label": {
+            "en": "glass lenses"
+          }
+        },
+        {
+          "value": "stage clips",
+          "label": {
+            "en": "stage clips"
+          }
+        },
+        {
+          "value": "coverslips",
+          "label": {
+            "en": "coverslips"
+          }
+        },
+        {
+          "value": "electromagnets",
+          "label": {
+            "en": "electromagnets"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "expected": [
+        "ultramicrotome"
+      ],
+      "options": [
+        {
+          "value": "ultramicrotome",
+          "label": {
+            "en": "ultramicrotome"
+          }
+        },
+        {
+          "value": "revolving nosepiece",
+          "label": {
+            "en": "revolving nosepiece"
+          }
+        },
+        {
+          "value": "substage diaphragm",
+          "label": {
+            "en": "substage diaphragm"
+          }
+        },
+        {
+          "value": "condenser lens",
+          "label": {
+            "en": "condenser lens"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "An electron microscope uses a tungsten filament to emit electrons inside a vacuum chamber, focuses the beam with electromagnets, and prepares $50\\text{-}90\\text{ nm}$ TEM sections with an ultramicrotome."
+  },
+  "hints": [
+    {
+      "en": "Match each slot to the electron source, chamber condition, beam-focusing coils, and TEM slicing tool."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "electron-microscope",
+    "tem",
+    "ultramicrotome"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

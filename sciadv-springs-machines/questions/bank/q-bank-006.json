@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "A sugarcane crusher has a $4\\text{ cm}$ axle. Ignoring friction, what wheel radius lets a $45\\text{ N}$ effort overcome a $540\\text{ N}$ load?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$12\\text{ cm}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$12$ is the required mechanical advantage ($540 / 45$), not the wheel radius. Multiply by the $4\\text{ cm}$ axle radius."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3\\text{ cm}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You divided the mechanical advantage ($12$) by $4\\text{ cm}$ instead of multiplying $12 \\times 4\\text{ cm}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$48\\text{ cm}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — $\\text{MA} = 540 / 45 = 12$, so the wheel radius is $12 \\times 4\\text{ cm} = 48\\text{ cm}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$135\\text{ cm}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You divided the $540\\text{ N}$ load by $4\\text{ cm}$ and left out the $45\\text{ N}$ effort."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Required $\\text{MA} = \\text{load} / \\text{effort} = 12$, and wheel radius equals $\\text{MA}$ times axle radius."
+      },
+      "feedback": {
+        "en": "Yes — $\\text{MA} = R / r$ rearranges to $R = \\text{MA} \\times r = 12 \\times 4\\text{ cm} = 48\\text{ cm}$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Required $\\text{MA} = \\text{load} / \\text{effort} = 12$, and wheel radius equals axle radius divided by $\\text{MA}$."
+      },
+      "feedback": {
+        "en": "The wheel must be larger than the axle, so $R$ is $\\text{MA}$ multiplied by $r$, not divided."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Wheel radius equals the load divided directly by the axle radius."
+      },
+      "feedback": {
+        "en": "That ignores the $45\\text{ N}$ effort and mixes force in newtons with length in centimetres."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The required mechanical advantage is $\\text{load} / \\text{effort} = 540\\text{ N} / 45\\text{ N} = 12$. Since $\\text{MA} = R / r$, the wheel radius is $R = 12 \\times 4\\text{ cm} = 48\\text{ cm}$."
+  },
+  "hints": [
+    {
+      "en": "First find the mechanical advantage from load divided by effort, then use $\\text{MA} = R / r$."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

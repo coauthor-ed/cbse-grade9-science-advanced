@@ -1,0 +1,104 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L03-L04): phase contrast for a transparent living pond protozoan vs 200 nm light wavelength limit on a 100 nm virus at 1,000x. Tags more-light-reveals-ghost-cell (a), more-mag-more-detail (b). No probe/whatIf (assess mode).",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "You want to watch a transparent living pond protozoan swimming, and later you try to view a 100 nm virus that looks like a grey smudge at 1,000× under a light microscope. What makes the living protozoan clear, and why does the virus stay blurred?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Turn the lamp up to full brightness so the living protozoan stands out, while light's 0.2 µm limit blurs the 100 nm virus."
+      },
+      "isCorrect": false,
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "Light's 0.2 µm limit does blur the 100 nm virus, but turning up the lamp brightens the water and the transparent protozoan equally without creating contrast; phase contrast reveals it alive."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Use phase contrast for the living protozoan, and raise magnification past 1,000× so the lenses can sharpen the 100 nm virus."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Phase contrast is right for a living transparent protozoan, but higher magnification cannot beat light's 0.2 µm (200 nm) wavelength limit; magnifying a 100 nm virus past 1,000× enlarges the same blur."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fix and stain the drop to watch the protozoan swim, while the glass slide blurs the 100 nm virus."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fixing and staining kill the protozoan so it stops swimming, and a clean glass slide is not the cause of the blur; visible light's wavelength sets a 0.2 µm limit that a 100 nm virus sits below."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Use phase contrast for the living protozoan, while visible light's 0.2 µm wavelength limit blurs the 100 nm virus."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Phase contrast turns small light-path delays into sharp contrast without killing the living protozoan, and visible light's 0.2 µm (200 nm) wavelength limit leaves a 100 nm virus unresolved at any magnification."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Phase contrast adds optical contrast without killing live cells, and light cannot separate details smaller than 0.2 µm."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A brighter lamp darkens transparent cell edges against water, whereas a 100 nm virus needs a thicker glass lens."
+      },
+      "feedback": {
+        "en": "A brighter lamp washes out the background and the clear cell together, and no glass lens can push visible light past its 0.2 µm resolution wall."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pushing total magnification far past 1,000× splits overlapping light waves so a light microscope can sharpen a 100 nm virus."
+      },
+      "feedback": {
+        "en": "Resolution is set by the beam's wavelength and aperture, not lens power; magnifying above light's 0.2 µm limit spreads the same blurred disc wider without adding detail."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A transparent living pond protozoan lets through nearly as much light as water, so turning up the lamp brightens both together while staining kills it; phase contrast creates sharp dark edges optically and keeps the cell alive. For the 100 nm (0.1 µm) virus, visible light has a resolution limit near 0.2 µm (200 nm) set by its wavelength (~550 nm), so raising magnification past 1,000× enlarges the smudge without resolving the virus."
+  },
+  "hints": [
+    {
+      "en": "Separate the two problems: first, how to create contrast in a clear living cell without killing it; second, how a 100 nm (0.1 µm) virus compares with visible light's 0.2 µm resolution limit."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "contrast",
+    "phase-contrast",
+    "resolution-limit",
+    "wavelength",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

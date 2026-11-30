@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-023",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "The insect-killing gene placed into Bt cotton comes from the soil bacterium {a}. Golden Rice grains store the yellow-orange pigment {b}, which our bodies convert into vitamin A."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "Bacillus thuringiensis"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "Lactobacillus",
+          "label": {
+            "en": "*Lactobacillus*"
+          }
+        },
+        {
+          "value": "Pseudomonas",
+          "label": {
+            "en": "*Pseudomonas*"
+          }
+        },
+        {
+          "value": "Bacillus thuringiensis",
+          "label": {
+            "en": "*Bacillus thuringiensis*"
+          }
+        },
+        {
+          "value": "yeast",
+          "label": {
+            "en": "yeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "beta-carotene"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "Bt toxin",
+          "label": {
+            "en": "Bt toxin"
+          }
+        },
+        {
+          "value": "beta-carotene",
+          "label": {
+            "en": "beta-carotene"
+          }
+        },
+        {
+          "value": "protease",
+          "label": {
+            "en": "protease"
+          }
+        },
+        {
+          "value": "amylase",
+          "label": {
+            "en": "amylase"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Bt crops carry a toxin gene from the soil bacterium *Bacillus thuringiensis* (Bt). Golden Rice grains accumulate the yellow-orange pigment beta-carotene, a precursor that the human body converts into vitamin A."
+  },
+  "hints": [
+    {
+      "en": "Match 'Bt' to the soil bacterium's full name, and remember the carrot-coloured pigment that gives Golden Rice its golden colour."
+    }
+  ],
+  "tags": [
+    "bacillus-thuringiensis",
+    "beta-carotene",
+    "gm-crops"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

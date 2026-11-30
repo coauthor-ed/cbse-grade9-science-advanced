@@ -1,0 +1,101 @@
+{
+  "id": "q-l05-d01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check after blk-l05-d01: matches an urgent >1 µm hospital malaria smear to a local light microscope and refutes em-always-better-choice (opt a); key c mid-length, reason r2 mid-length.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A clinic doctor needs an urgent reading of a stained malaria blood smear (parasites ~1.5 µm wide inside ~7 µm red blood cells). Which microscope choice fits this patient, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Send the smear to a ₹50 lakh TEM, because 0.1 nm resolution gives the strongest and safest result for every medical sample."
+      },
+      "isCorrect": false,
+      "misconception": "em-always-better-choice",
+      "feedback": {
+        "en": "Sending the smear 300 km to a ₹50 lakh TEM adds embedding, ultra-thin slicing, vacuum prep, and three days of delay while the patient waits — with zero diagnostic gain for 1.5 µm parasites."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Wait for an SEM, because scanning a coated blood drop builds a three-dimensional view of red blood cells."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Malaria parasites sit inside red blood cells, not on the outer surface; an SEM reads only a coated exterior and adds high cost and delay."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Use the clinic's light microscope, because 1.5 µm parasites sit far above 0.2 µm and are read in 15 minutes."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. At ~1.5 µm inside ~7 µm red blood cells, malaria parasites are well above light's 0.2 µm limit, so the clinic's affordable light microscope answers the doctor in 15 minutes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Use a simple hand lens, because a 4× reading lens already separates 1.5 µm parasites clearly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At 25 cm the eye's limit is 100 µm, so a 4× hand lens only reaches ~25 µm — far too weak to reveal 1.5 µm malaria parasites."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Choosing the highest-resolution instrument in existence gives the best medical outcome regardless of delay or machine cost."
+      },
+      "feedback": {
+        "en": "In clinical work, a three-day delay and ₹50 lakh overhead harm patient care when an on-site light microscope already resolves the parasites in 15 minutes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "When features exceed 0.2 µm, a local light microscope gives rapid low-cost answers without TEM delays."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A light microscope separates finer detail than a TEM, so sending blood smears away wastes time."
+      },
+      "feedback": {
+        "en": "A TEM separates ~1,000× finer detail than light, yet light is the right choice here because 1.5 µm parasites already sit well above 0.2 µm."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Malaria parasites (~1.5 µm) inside red blood cells (~7 µm) are far larger than light's 0.2 µm limit. The clinic's ₹10,000–50,000 light microscope gives the doctor an answer in 15 minutes, whereas shipping the smear to a ₹50 lakh+ TEM burns three days on embedding, slicing, and vacuum prep for unneeded extra resolution."
+  },
+  "hints": [
+    {
+      "en": "Compare the 1.5 µm parasite size with light's 0.2 µm limit, and compare 15 minutes on site against three days by courier."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "choosing-instruments",
+    "hospital",
+    "trade-off",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "exp-bank-012",
+  "type": "content-block@1",
+  "_comment": "Step-by-step worked explanation for q-bank-012 matching a He+ (Z=2) transition to hydrogen's first Balmer line (3->2).",
+  "markdownRef": "explanations/bank/exp-bank-012.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l08-s07",
+  "type": "mini-game@1",
+  "_comment": "Challenge game (BeamBalanceGameScene): three rounds on a slotted beam (place a weight, set the rope angle, find the missing pull force). Won only when left and right torque readings match within ±2.0 N m; tie level L2.",
+  "src": "simulations/L08/BeamBalanceGameScene.js",
+  "objective": {
+    "en": "Win all 3 rounds by matching left and right torques: place a weight, set the rope angle, and find the missing pull."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

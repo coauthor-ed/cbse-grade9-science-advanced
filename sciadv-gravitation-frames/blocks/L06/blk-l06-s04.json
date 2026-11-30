@@ -1,0 +1,16 @@
+{
+  "id": "blk-l06-s04",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Explains why astronauts float inside an orbiting space station on FallingAroundScene: station, astronaut, and released tool are all in free fall around Earth, so weightless means nothing pushes back, never zero gravity.",
+  "markdownRef": "blocks/L06/blk-l06-s04.md",
+  "simulation": {
+    "src": "simulations/L06/FallingAroundScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

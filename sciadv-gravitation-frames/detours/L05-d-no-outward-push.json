@@ -1,0 +1,18 @@
+{
+  "id": "L05-d-no-outward-push",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-d01-tangent-vs-outward.json"
+    },
+    {
+      "blockRef": "questions/L05/q-d01-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

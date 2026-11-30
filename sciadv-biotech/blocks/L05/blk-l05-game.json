@@ -1,0 +1,11 @@
+{
+  "id": "blk-l05-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge: inspect cut-site overhang patterns on Enzymes A, B, and C, pick the one cutting both insulin gene flanks and plasmid with matching overhangs without slicing inside the gene, seal the recombinant loop with DNA ligase, and transform E. coli to make insulin. No answer-printing hints; no timer; retries free.",
+  "src": "simulations/L05/BuildThePlasmidChallengeScene.js",
+  "objective": {
+    "en": "Pick the enzyme that cuts the DNA ends on both sides of the gene and the plasmid to match—never inside the gene—then seal with DNA ligase and transform E. coli."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

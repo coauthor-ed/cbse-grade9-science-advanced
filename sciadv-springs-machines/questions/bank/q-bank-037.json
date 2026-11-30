@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A spring with spring constant $160\\text{ N/m}$ stretches by $0.25\\text{ m}$ within its elastic limit. Find the stored elastic potential energy in joules."
+  },
+  "expectedValue": 5,
+  "tolerance": 0.05,
+  "unit": "J",
+  "wrongValues": [
+    {
+      "value": 10,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$10\\text{ J}$ comes from $kx^2$ without the $\\frac{1}{2}$ factor; use $U = \\frac{1}{2}kx^2$."
+      }
+    },
+    {
+      "value": 20,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$20\\text{ J}$ comes from $\\frac{1}{2}kx$ without squaring the extension $0.25\\text{ m}$."
+      }
+    },
+    {
+      "value": 40,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$40\\text{ N}$ is the final spring force $F = kx$, not the stored elastic potential energy $\\frac{1}{2}kx^2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Using $U = \\frac{1}{2}kx^2$, we get $U = \\frac{1}{2} \\times 160 \\times 0.25^2 = 80 \\times 0.0625 = 5\\text{ J}$."
+  },
+  "hints": [
+    {
+      "en": "Use the formula $U = \\frac{1}{2}kx^2$ with $k = 160\\text{ N/m}$ and $x = 0.25\\text{ m}$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "spring-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: Activity 3.1 standing-passenger pull-away lurch + sharp-turn nod + roof-hung bob settling at 11 deg. Leaves force count completely open for the s02 predict.",
+  "markdownRef": "blocks/L04/blk-l04-s01.md",
+  "simulation": {
+    "src": "simulations/L04/BusLurchScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

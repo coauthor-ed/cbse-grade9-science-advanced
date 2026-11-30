@@ -1,0 +1,109 @@
+{
+  "id": "q-l04-s02",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier magnification vs resolution check with confidence, probe + Fork 1 trigger (more-mag-more-detail) on opt a, and whatIf on opt d.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Two photographs show the same bacterium. In the first photograph the image is very large, yet the bacterium's edge is one soft blur. In the second photograph the image is smaller, and two tiny spots inside the bacterium show clearly as two separate dots. Which statement describes the two photographs accurately?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The first photograph has higher magnification and higher resolution, because making a picture larger always sharpens it."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "probe": {
+        "en": "The first photo is larger, yet can you separate the two dots inside it? Does stretching a blur add detail?"
+      },
+      "feedback": {
+        "en": "A bigger picture is not automatically sharper. The first photograph only enlarged a blur, so it has higher magnification but lower resolution than the second."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The first has higher magnification and lower resolution; the second has lower magnification and higher resolution."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Magnification measures image enlargement, whereas resolution is the smallest gap shown as two separate points. The first stretched a blur; the second actually separated two dots."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The first photograph has lower magnification and higher resolution, because soft blur shows a weak lens."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first photograph is much larger, so its magnification is higher, not lower; because the dots stay blurred together, its resolution is lower."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both photographs share the same resolution, because resolution always rises and falls with magnification."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "If resolution always rose with magnification, magnifying a light-microscope blur to 10,000× would clearly reveal a 100 nm virus — yet it stays one smudge."
+        }
+      },
+      "feedback": {
+        "en": "Resolution and magnification are independent. An instrument can enlarge an image greatly while still failing to separate two close points."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Enlarging a photograph more times always splits finer gaps inside a specimen once the microscope is focused cleanly."
+      },
+      "feedback": {
+        "en": "Focusing and magnifying only stretch whatever detail the beam already separated; once a gap sits below the resolution limit, more magnification just enlarges the blur."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Magnification measures enlargement, while resolution is the smallest gap still shown as two separate dots."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Resolution is just image width, so a smaller photograph must always carry weaker detail."
+      },
+      "feedback": {
+        "en": "Image width reflects magnification, not resolution; a smaller sharp image that separates two close dots has higher resolution than a huge blurred one."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Magnification is only how many times larger the image appears; resolution is the smallest gap still shown as two separate points. The large blurred image stretched detail the instrument never separated, giving high magnification with low resolution, whereas the smaller sharp image keeps two dots apart and therefore has higher resolution."
+  },
+  "hints": [
+    {
+      "en": "Ask of each photograph: did the instrument separate two real gaps, or did it only stretch a blur?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "resolution",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

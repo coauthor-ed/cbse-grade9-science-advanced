@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-s09",
+  "type": "content-block@1",
+  "_comment": "Closing synthesis across L01 and L02: prism (red top -> violet bottom), column (downward gravity, surface grip), charged plates (positive ions bending downward toward negative plate by charge and mass), shuffled property-chip matching, shared separation rule.",
+  "markdownRef": "blocks/L02/blk-l02-s09.md",
+  "simulation": {
+    "src": "simulations/L02/ThreeSeparatorsScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

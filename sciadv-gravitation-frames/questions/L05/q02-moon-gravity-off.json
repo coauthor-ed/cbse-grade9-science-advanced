@@ -1,0 +1,119 @@
+{
+  "id": "q02-moon-gravity-off",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "simulation": {
+    "src": "simulations/L05/OrbitBalanceScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "moon_gravity_off",
+    "config": {
+      "role": "setup",
+      "setupMode": "moon_gravity_off"
+    }
+  },
+  "stem": {
+    "en": "What if Earth's gravity suddenly switched off while the Moon was orbiting Earth? Which path would the Moon follow right after?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Fly straight away from Earth, outward along the line joining them."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose an outward push threw the Moon away from Earth. Watch what actually happens when gravity switches off: nothing pushes outward, so the Moon glides straight along its tangent."
+        },
+        "world": "gravity_off"
+      },
+      "feedback": {
+        "en": "Nothing pushes the Moon straight outward — without gravity, it keeps moving along the tangent direction it already had."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Move in a straight line along the tangent at its current speed."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — with Earth's inward pull gone, inertia keeps the Moon moving straight along its tangent at constant speed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fall straight inward toward Earth because nothing holds it up."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity was the only pull drawing the Moon inward. With gravity switched off, nothing pulls it toward Earth."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Slow down and stop in place where it was when gravity ended."
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "probe": {
+        "en": "Does an object moving in empty space need a force to keep moving, or only to change its speed or direction?"
+      },
+      "feedback": {
+        "en": "By inertia, a moving object in empty space does not need a force to keep moving — it continues at constant speed along its tangent."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A moving body needs a steady push to keep going; take the pull away and it slows down and stops."
+      },
+      "feedback": {
+        "en": "In empty space nothing slows the Moon — by inertia it keeps its speed; a force is needed only to change motion, never to sustain it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With no force left acting on it, a moving body just coasts on in a straight line at its current speed."
+      },
+      "feedback": {
+        "en": "Yes — gravity was the only force on the Moon, the inward bend of its orbit; once it switches off, inertia keeps the Moon gliding straight ahead."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Whatever was holding you in a circle flings you straight outward the moment it lets go."
+      },
+      "feedback": {
+        "en": "Nothing ever pulled the Moon outward, so there is nothing to fling it — removing the inward pull simply leaves its straight-ahead motion."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Earth's gravity is the inward pull that bends the Moon's path into an orbit. If that inward pull suddenly switched off, nothing would pull the Moon inward or push it outward, so by inertia it would keep moving in a straight line along its tangent at its current speed."
+  },
+  "hints": [],
+  "tags": [
+    "orbit",
+    "inertia",
+    "tangent",
+    "centripetal-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

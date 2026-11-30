@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-020",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "In the electron sea model of solid aluminium, which particles stay fixed and which move freely?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Fixed electrons; mobile cations"
+      },
+      "feedback": {
+        "en": "This reverses the two roles: in a solid metal, the positive metal cations stay in fixed lattice sites while the outer electrons move freely."
+      },
+      "misconception": "ions-move-in-metal-current"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Fixed cations; mobile electrons"
+      },
+      "feedback": {
+        "en": "Correct. Positive aluminium cations stay arranged in a regular fixed pattern while delocalised outer electrons move freely throughout the solid."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fixed atoms; no mobile particles"
+      },
+      "feedback": {
+        "en": "Outer electrons in metals are not held tightly by one nucleus; they become delocalised and move throughout the whole piece of aluminium."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No fixed lattice; mobile cations"
+      },
+      "feedback": {
+        "en": "In solid aluminium, positive cations form a regular fixed lattice rather than wandering freely around the solid."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Positive aluminium ions leave their lattice places while electrons hold fixed sites."
+      },
+      "feedback": {
+        "en": "Positive ions remain fixed in the solid lattice, and the delocalised outer electrons are the mobile particles."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All outer electrons remain tightly bound to single aluminium atoms inside the solid."
+      },
+      "feedback": {
+        "en": "Metal atoms do not hold their outer electrons tightly; those electrons become delocalised across the whole metal."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Metal cations stay in a regular lattice while outer electrons form a mobile sea."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "According to the electron sea model, solid aluminium consists of positive metal cations arranged in fixed positions in a regular pattern, surrounded by a mobile sea of delocalised outer electrons that move freely throughout the metal."
+  },
+  "hints": [
+    {
+      "en": "Outer electrons in a metal atom are not held tightly by the nucleus, so they leave their individual atoms while the positive ions stay arranged in a fixed grid."
+    }
+  ],
+  "tags": [
+    "electron-sea",
+    "cations",
+    "delocalised",
+    "lattice"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

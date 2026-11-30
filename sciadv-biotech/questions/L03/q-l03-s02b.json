@@ -1,0 +1,59 @@
+{
+  "id": "q-l03-s02b",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Three enzyme chips sit by the wash board: protease, amylase and lipase. Sort each stain below into the enzyme that lifts it - or into 'none of these three' if no chip works on it."
+  },
+  "categories": [
+    {
+      "id": "protease",
+      "label": { "en": "Protease" }
+    },
+    {
+      "id": "amylase",
+      "label": { "en": "Amylase" }
+    },
+    {
+      "id": "lipase",
+      "label": { "en": "Lipase" }
+    },
+    {
+      "id": "none",
+      "label": { "en": "None of these three" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-egg",
+      "text": { "en": "A dried egg-white stain" },
+      "correctCategoryId": "protease"
+    },
+    {
+      "id": "chip-rice",
+      "text": { "en": "A cooked rice-starch stain" },
+      "correctCategoryId": "amylase"
+    },
+    {
+      "id": "chip-curry",
+      "text": { "en": "An oily curry-grease stain" },
+      "correctCategoryId": "lipase"
+    },
+    {
+      "id": "chip-fruit",
+      "text": { "en": "A fruit-juice stain (sugar and colour, no starch)" },
+      "correctCategoryId": "none"
+    }
+  ],
+  "explanation": {
+    "en": "Each enzyme grips only the bond its shape fits: protease cuts protein, amylase cuts starch, lipase splits fat. A fruit stain is sugar and colour, so none of the three has a bond to grip - it comes out with soaking and soap instead."
+  },
+  "hints": [
+    {
+      "en": "Ask what each stain is made of first, then match the material to the enzyme that cuts that material."
+    }
+  ],
+  "tags": ["enzymes", "substrate-match", "stains"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

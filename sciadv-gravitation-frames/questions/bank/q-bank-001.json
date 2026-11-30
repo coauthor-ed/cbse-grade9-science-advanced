@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Meera and Kabir cycle side by side at the same steady speed in Jaipur. How does Meera see Kabir and a roadside tree?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both Kabir and tree at rest"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Meera moves past the roadside tree, so the tree's position changes relative to her."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Kabir at rest, tree moving"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — Kabir stays beside Meera, while the roadside tree shifts backward past her."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Kabir moving, tree stays still"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is how a roadside viewer sees them, not how Meera sees them from her bicycle."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both Kabir and the tree moving"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kabir matches Meera's speed and direction, so his position relative to her stays fixed."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Motion depends on the observer's frame of reference. Because Kabir stays right beside Meera at the same steady speed, he appears at rest to her. Meanwhile, the roadside tree changes position relative to Meera, so it appears to move backward."
+  },
+  "hints": [
+    {
+      "en": "Check whose position changes relative to Meera as she cycles."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "relative-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

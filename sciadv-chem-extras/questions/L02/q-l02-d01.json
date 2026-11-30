@@ -1,0 +1,102 @@
+{
+  "id": "q-l02-d01",
+  "type": "mcq-single@2",
+  "_comment": "Litre-detour check after blk-l02-d01: contrasts sample scale and boiling-point gap across column, simple distillation, and fractional distillation; tags column-replaces-distillation on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "You have two lab jobs: 1 litre of two miscible liquids boiling at 78 °C and 86 °C (an 8 °C gap), and a 2 mL drop of plant pigments. Which plan fits both?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Run both jobs on a glass chromatography column, because a tall column replaces distillation well."
+      },
+      "isCorrect": false,
+      "misconception": "column-replaces-distillation",
+      "feedback": {
+        "en": "A lab column fits the 2 mL pigment drop, but cannot practically process 1 litre of miscible liquids."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Use simple distillation for the 1-litre pair and a chromatography column for the pigment drop."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An 8 °C gap (86 - 78 = 8 °C) is below 25 °C, so simple distillation will not cleanly separate the 1-litre pair."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Use fractional distillation for both the 1-litre pair and the 2 mL pigment mixture."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fractional distillation fits the 1-litre close-boiling pair, whereas a 2 mL pigment drop is separated gently on a column."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Use fractional distillation for the 1-litre pair and a column for the 2 mL pigment drop."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Sample size and boiling-point gap match the 1-litre close-boiling pair to fractional distillation and the 2 mL pigment drop to column chromatography."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any tall column handles a full litre just as easily as a few millilitres when enough solvent is poured."
+      },
+      "feedback": {
+        "en": "Processing a full litre through a lab column would consume huge amounts of packing and solvent, whereas distillation handles litres directly."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Because both liquids boil under 100 °C, one simple boil-and-condense separates the 1-litre pair."
+      },
+      "feedback": {
+        "en": "The 25 °C rule checks the gap between the two boiling points (8 °C < 25 °C), not whether each boils under 100 °C."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A 1-litre batch with an 8 °C gap needs fractional distillation; a 2 mL drop fits a column."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Match each job by sample size and boiling-point gap. A 1-litre batch of miscible liquids with an 8 °C gap (below 25 °C) requires fractional distillation, while a small 2 mL drop of plant pigments is suited to column chromatography."
+  },
+  "hints": [
+    {
+      "en": "Match the 1-litre batch to distillation first using the 25 °C gap rule, then match the 2 mL drop to the small-sample separator."
+    }
+  ],
+  "tags": [
+    "distillation",
+    "fractional-distillation",
+    "column-chromatography",
+    "scale-choice",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "blk-l03-s01",
+  "type": "poe-predict@1",
+  "_comment": "Cold POE wager for L03: three stains on a shirt, three unlabelled bottles A/B/C, hot dial. No 'protein' spoiler in prompt; balanced plain-string options (a:60, b:55 key, c:54, d:53), true feedback per option, confidence + balanced reasons (key r2), deferVerdict: true.",
+  "promptRef": "blocks/L03/blk-l03-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Wash the shirt in the hottest water available, near boiling.",
+      "feedback": {
+        "en": "Very hot water sets egg white harder — just like a boiled egg turning firm — so heat alone makes the stain grip the fabric tighter."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Use protease, an enzyme that breaks down food proteins.",
+      "feedback": {
+        "en": "Right. Egg white is rich in protein, so protease cuts it into tiny pieces that rinse cleanly out of the shirt without harming the cloth."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Use amylase, an enzyme that breaks down cooked starch.",
+      "feedback": {
+        "en": "Amylase is a real laundry enzyme, yet it cuts starch chains such as rice marks and leaves an egg-white stain untouched."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Use strong bleach that strips colour and stains away.",
+      "feedback": {
+        "en": "Strong bleach attacks fabric colours and fibres along with the mark, damaging the shirt instead of lifting only the stain."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Hot water and strong bleach always clean faster because harsher force breaks every mark at once."
+      },
+      "feedback": {
+        "en": "Boiling heat sets egg white tighter and strong bleach weakens cloth, so brute force damages the shirt here."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All laundry enzymes cut every food stain equally well as long as the wash water stays near boiling."
+      },
+      "feedback": {
+        "en": "Laundry enzymes match only one bond type each, and near-boiling water destroys their working shape."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each wash enzyme matches one stain type, so protease cuts egg white gently without harming cloth."
+      },
+      "feedback": {
+        "en": "Right. Protease fits the protein bonds in egg white and cleans in warm water without damaging the fabric."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/StainLabScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

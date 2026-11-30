@@ -1,0 +1,101 @@
+{
+  "id": "q-l01-d01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check after blk-l01-d01: verifies why a 20 µm pollen ridge needs a ~5× lens at 25 cm rather than holding it 5 cm from the nose; tags eye-limit-fixed-length on opt b.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A pollen grain has a 0.02 mm (20 µm; 1 mm = 1,000 µm) ridge across its surface. Why does seeing that ridge clearly need a ~5× lens at 25 cm instead of holding the grain 5 cm from your nose?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "At 5 cm the unaided eye blurs inside its 25 cm near point; a 5× lens lifts 0.02 mm to 0.10 mm sharply."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Bringing the grain to 5 cm widens its angle enough, yet 5 cm is far inside the 25 cm near point where the eye blurs; a 5× lens lifts 0.02 mm (20 µm) to 0.10 mm (100 µm) in sharp focus."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Moving the pollen grain closer from 25 cm to 5 cm leaves its visual angle unchanged, since 0.1 mm is a fixed length."
+      },
+      "isCorrect": false,
+      "misconception": "eye-limit-fixed-length",
+      "feedback": {
+        "en": "Moving the grain five times closer actually widens its visual angle five times — matching 0.10 mm (100 µm) at 25 cm. The real obstacle at 5 cm is that the eye cannot focus inside 25 cm."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Holding the grain at 5 cm shrinks the ridge's visual angle five times smaller than at 25 cm."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bringing an object closer makes its visual angle wider, not smaller. The problem at 5 cm is loss of focus inside the eye's near point."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A 5× glass lens works mainly by making the pollen grain five times brighter than daylight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A lens does not create extra brightness; it bends light to widen the visual angle while keeping the view in sharp focus."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The eye's limit is a fixed 0.1 mm length on the specimen, so changing viewing distance never alters the angle."
+      },
+      "feedback": {
+        "en": "The eye's limit is a smallest angle, not a fixed length: moving closer widens the angle, but inside 25 cm the eye's lens can no longer focus."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A glass lens shrinks the ridge's visual angle at 25 cm so it fits neatly on the eye."
+      },
+      "feedback": {
+        "en": "To split a 0.02 mm (20 µm) ridge past the eye's angle limit, the lens must widen the visual angle five times, not shrink it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Inside 25 cm the eye cannot focus sharply, so a 5× lens widens the angle while keeping sharp focus."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "At 5 cm, a 0.02 mm (20 µm) ridge makes the same visual angle as a 0.10 mm (100 µm) mark at 25 cm, yet 5 cm is well inside the eye's 25 cm near point so the view turns blurry. A 5× lens (0.10 mm ÷ 0.02 mm = 5×) bends light to widen the ridge's visual angle while keeping it in sharp focus."
+  },
+  "hints": [
+    {
+      "en": "Check both requirements for seeing a tiny ridge: wide enough visual angle AND sharp focus at or beyond the 25 cm near point."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "near-point",
+    "visual-angle",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-d01-tangent-vs-outward",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: contrasts the radially outward guess against the Moon's actual constant-velocity tangent flight when Earth's gravity switches off on OrbitBalanceScene (world: gravity_off, no world lever).",
+  "markdownRef": "blocks/L05/blk-l05-d01-tangent-vs-outward.md",
+  "simulation": {
+    "src": "simulations/L05/OrbitBalanceScene.js",
+    "position": "right",
+    "world": "gravity_off",
+    "setupMode": "detour_moon",
+    "config": {
+      "setupMode": "detour_moon"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

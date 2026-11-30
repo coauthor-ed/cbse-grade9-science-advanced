@@ -1,0 +1,13 @@
+{
+  "id": "blk-l01-s05",
+  "type": "mini-game@1",
+  "src": "simulations/L01/SplitThePairChallengeScene.js",
+  "objective": {
+    "en": "Pair all six specimens with the least lens power that splits each pair of dots at the card's viewing distance (25 cm or 50 cm)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

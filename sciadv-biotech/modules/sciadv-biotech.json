@@ -1,0 +1,85 @@
+{
+  "id": "sciadv-biotech",
+  "moduleId": "sciadv-biotech",
+  "type": "module",
+  "authorId": "sciadv-biotech",
+  "title": {
+    "en": "Engineering Life: Miracles in Biotechnology"
+  },
+  "curriculumAlignment": "advanced",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "biotechnology",
+      "fermentation",
+      "microbes",
+      "bio-enzymes",
+      "bioremediation",
+      "gm-crops",
+      "recombinant-dna",
+      "fermenters",
+      "bioethics"
+    ]
+  },
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01.json",
+      "questions/entry/q-entry-02.json",
+      "questions/entry/q-entry-03.json"
+    ],
+    "compress": {
+      "lessons/les-01.json": [
+        "blocks/L01/blk-l01-s05.json"
+      ],
+      "lessons/les-02.json": [
+        "blocks/L02/blk-l02-s05.json"
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "From curd to recombinant DNA"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "The perfect factory: why microbes"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Curd, detergent and oil spills"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Engineering the field: Bt cotton and Golden Rice"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "The medicine factory: insulin from bacteria"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "Growing by the tonne: fermenters"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "Who pays, who decides: the ethics of biotechnology"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)"
+  }
+}

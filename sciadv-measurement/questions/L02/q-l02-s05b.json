@@ -1,0 +1,30 @@
+{
+  "id": "q-l02-s05b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A ruler has centimetres on one edge and inches on the other. A book measures 25.4 cm. If 1 inch = 2.54 cm, how long is the book in inches?"
+  },
+  "expectedValue": 10,
+  "tolerance": 0.05,
+  "unit": "inches",
+  "explanation": {
+    "en": "Each inch is 2.54 cm, so count how many 2.54 cm fit in 25.4 cm: 25.4 / 2.54 = 10 inches. The book did not change; only the unit did."
+  },
+  "hints": [
+    {
+      "en": "Divide the length in cm by the size of one inch in cm."
+    }
+  ],
+  "tags": [
+    "unit",
+    "conversion",
+    "activity-1.3"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

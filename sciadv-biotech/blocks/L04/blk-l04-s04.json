@@ -1,0 +1,11 @@
+{
+  "id": "blk-l04-s04",
+  "type": "content-block@1",
+  "_comment": "Golden Rice (3 beats, side-by-side right mount with fullWidth stripped): white vs golden rice bowls, two added genes (maize + soil bacterium) building enzymes that manufacture beta-carotene pigment (not a protein), and biofortification measured in bowls/day vitamin A.",
+  "markdownRef": "blocks/L04/blk-l04-s04.md",
+  "simulation": {
+    "src": "simulations/L04/GoldenRiceScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

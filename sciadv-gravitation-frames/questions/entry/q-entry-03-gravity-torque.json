@@ -1,0 +1,98 @@
+{
+  "id": "q-entry-03-gravity-torque",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Earth has radius R and surface acceleration due to gravity g. A small probe rises to a height h = R above Earth's surface (distance 2R from Earth's centre). What is the acceleration due to gravity at that height?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "g/4, because doubling the distance from Earth's centre divides gravity by 2² = 4."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — at height h = R, the centre distance doubles to 2R, so g drops by a factor of 2² = 4 to g/4."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "g/2, because moving one Earth radius higher cuts the pull of gravity exactly in half."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Outside Earth, gravity weakens with the square of the centre distance, not linearly, so doubling r divides g by 4."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero, because once a probe leaves the atmosphere it floats outside Earth's gravity."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity extends far beyond the atmosphere; floating in orbit happens from free fall, not because gravity stops."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "g, because Earth's total mass has not changed beneath the rising probe."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Even though Earth's mass stays the same, increasing the distance from Earth's centre weakens the gravitational pull."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Gravity drops evenly with height h, so rising by R cuts g in half."
+      },
+      "feedback": {
+        "en": "That linear drop happens inside a uniform-density Earth with depth, not outside Earth with height."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Earth's gravitational pull stops completely as soon as an object rises above the atmosphere."
+      },
+      "feedback": {
+        "en": "Air ends well before space, but Earth's gravity reaches all the way to the Moon and beyond."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Outside Earth, g varies as 1/r² measured from Earth's centre, so r = R + h = 2R."
+      },
+      "feedback": {
+        "en": "Yes — substituting r = 2R into g = GM/r² gives GM/(4R²), which is one-fourth of surface g."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Above Earth's surface, acceleration due to gravity depends on the square of the distance r from Earth's centre: g at height h equals g / (1 + h/R)². At height h = R, the centre distance is r = 2R, so g at height R equals g / 2² = g/4."
+  },
+  "hints": [],
+  "tags": [
+    "entry-check",
+    "gravitation",
+    "height-variation",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "topicId": "torque-and-moments",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Meera pushes a school gate perpendicularly at $20\\text{ cm}$ from the hinge, while Aarav uses equal force at $80\\text{ cm}$. Whose torque is larger?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Meera, $4$ times as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Meera pushes closer to the hinge ($20\\text{ cm}$), so her lever arm and torque are four times smaller."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Aarav, $60$ times as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Compare the ratio $80\\text{ cm} / 20\\text{ cm} = 4$, not the difference $80 - 20 = 60$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Aarav, $4$ times as large"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — both use the same force at $90^\\circ$, and Aarav's distance ($80\\text{ cm}$) is $4$ times Meera's ($20\\text{ cm}$)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both give equal turning effect"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Equal forces produce different torques when applied at different distances from the hinge."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "For a perpendicular push, torque is $\\tau = F \\times d$. Since both students apply equal force $F$, Aarav's distance of $80\\text{ cm}$ is $4$ times Meera's distance of $20\\text{ cm}$, so Aarav produces $4$ times more torque."
+  },
+  "hints": [
+    {
+      "en": "Divide the two distances from the hinge ($80\\text{ cm}$ and $20\\text{ cm}$) because both forces are equal and perpendicular."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "lever-arm",
+    "ratio"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

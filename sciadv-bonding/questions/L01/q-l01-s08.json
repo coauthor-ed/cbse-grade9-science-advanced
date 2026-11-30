@@ -1,0 +1,102 @@
+{
+  "id": "q-l01-s08",
+  "type": "mcq-single@2",
+  "_comment": "Checks per-atom counts in BF3: boron stops at 6, while each fluorine still counts 6 lone-pair + 2 shared = 8.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "In a BF₃ molecule, boron (3 outer electrons) forms one single covalent bond with each of three fluorine atoms (7 outer electrons each). How many outer electrons does each fluorine atom count around itself?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "8 — six lone-pair electrons on F plus two in the shared B–F pair."
+      },
+      "feedback": {
+        "en": "Correct. Each fluorine keeps 6 lone-pair electrons and counts both electrons of its shared B–F pair: 6 + 2 = 8."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "6 — every atom in BF₃ must stop at the same count as the boron atom."
+      },
+      "feedback": {
+        "en": "Only boron stops at 6 because it brought only 3 outer electrons. Each fluorine brought 7 and reaches 8 by sharing one pair."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose fluorine stopped at 6 electrons as boron does. Fluorine starts with 7 outer electrons of its own, so stopping at 6 would mean losing an electron instead of sharing."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2 — each fluorine counts only the two shared electrons in B–F."
+      },
+      "feedback": {
+        "en": "Each fluorine also keeps six lone-pair electrons on its other three sides, which add to the two shared electrons."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "7 — each fluorine counts only the seven outer electrons it brought."
+      },
+      "feedback": {
+        "en": "Sharing includes boron's electron in the B–F pair too, so each fluorine counts 6 lone-pair electrons plus 2 shared electrons, giving 8."
+      },
+      "misconception": "shared-pair-belongs-to-one",
+      "probe": {
+        "en": "Each fluorine kept 6 unshared electrons and shared 1 with boron. If fluorine still counted only 7, what happened to boron's electron in that shared pair?"
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Because boron stops at 6, every fluorine bonded to it also stops at 6."
+      },
+      "feedback": {
+        "en": "Each atom's count depends on its own lone pairs plus its shared pairs; fluorine still reaches 8 even when boron stops at 6."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each fluorine counts only the 7 electrons it brought, ignoring boron's shared electron."
+      },
+      "feedback": {
+        "en": "A shared bonding pair counts toward both atoms, so fluorine counts boron's shared electron as well."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each fluorine keeps 6 lone-pair electrons and counts 2 from the B–F bond, giving 8."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Each fluorine brings 7 outer electrons, places 1 into its shared B–F bonding pair, and keeps 6 as three lone pairs. Counting its 6 lone-pair electrons plus both electrons of the shared pair gives 6 + 2 = 8 around each fluorine, even though boron stops at 6."
+  },
+  "hints": [
+    {
+      "en": "Count one fluorine on its own: add its six unshared electrons to the two electrons in its shared pair with boron."
+    }
+  ],
+  "tags": [
+    "lewis-formula",
+    "shared-pair"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

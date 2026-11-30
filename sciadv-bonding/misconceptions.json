@@ -1,0 +1,78 @@
+{
+  "version": "sciadv-bonding-2026-11-25",
+  "status": "provisional",
+  "note": "Misconceptions museum for sciadv-bonding: 2 kit cards copied verbatim from docs/misconceptions-science.json plus 5 bonding-specific cards.",
+  "ids": [
+    {
+      "id": "valency-equals-electrons",
+      "topic": "atomic-structure",
+      "en": "Valency is the total number of electrons in the atom",
+      "example": "Valency of oxygen given as 8",
+      "provisional": true,
+      "card": {
+        "title": "Valency as all electrons",
+        "killedBy": "Oxygen has 8 electrons but valency 2: valency comes from the outer shell only."
+      }
+    },
+    {
+      "id": "bond-is-a-stick",
+      "topic": "bonding",
+      "en": "A covalent bond is a stick or rod between two atoms",
+      "example": "Lines drawn as sticks",
+      "card": {
+        "title": "Stick-bond idea",
+        "killedBy": "A covalent bond is a pair of electrons shared between two atoms."
+      }
+    },
+    {
+      "id": "shared-pair-belongs-to-one",
+      "topic": "bonding",
+      "en": "A shared electron pair belongs to only one of the two bonded atoms",
+      "example": "In HF all eight dots around fluorine belong only to fluorine",
+      "card": {
+        "title": "One-owner pair",
+        "killedBy": "A shared pair sits between two atoms and counts toward both shells — in HF, H reaches 2 and F reaches 8."
+      }
+    },
+    {
+      "id": "octet-is-hard-ceiling",
+      "topic": "bonding",
+      "en": "Every bonded atom must always end with exactly eight outer electrons",
+      "example": "Boron in BF3 or nitrogen in NO must reach eight electrons",
+      "card": {
+        "title": "Rigid-eight ceiling",
+        "killedBy": "BF3 stops at 6 around B, SF6 reaches 12 around S, and NO leaves N at 7; the octet is a guide, not a law."
+      }
+    },
+    {
+      "id": "expanded-octet-any-atom",
+      "topic": "bonding",
+      "en": "Any atom with more than four outer electrons can hold more than eight electrons",
+      "example": "Row-2 nitrogen or oxygen forming five or six bonds like sulfur",
+      "card": {
+        "title": "Any-row expansion",
+        "killedBy": "Only row-3 and lower atoms (S, P, Cl) can hold over 8 electrons; row-2 atoms like N and O stop at 8."
+      }
+    },
+    {
+      "id": "metal-bond-is-covalent-pairs",
+      "topic": "bonding",
+      "en": "Metallic bonding consists of fixed covalent shared pairs between neighbour atoms",
+      "example": "Metal atoms held together by stretchy covalent pairs when hammered",
+      "card": {
+        "title": "Giant-covalent metal",
+        "killedBy": "Fixed covalent pairs snap when layers shift; metals bend because a non-directional electron sea flows with the ions."
+      }
+    },
+    {
+      "id": "ions-move-in-metal-current",
+      "topic": "bonding",
+      "en": "Positive metal ions travel along a wire to carry electric current",
+      "example": "Copper ions marching down a wire when a battery is connected",
+      "card": {
+        "title": "Marching-ion current",
+        "killedBy": "Positive ions stay fixed in the metal lattice; drifting delocalised electrons carry electric current."
+      }
+    }
+  ]
+}

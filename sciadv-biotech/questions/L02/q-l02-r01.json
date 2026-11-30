@@ -1,0 +1,94 @@
+{
+  "id": "q-l02-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "One bacterium doubles every 20 minutes. After 40 minutes there are 4 cells. How many cells will there be after 80 minutes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "6 cells, adding one cell each 20-minute cycle"
+      },
+      "feedback": {
+        "en": "Doubling multiplies the whole count by 2 each cycle rather than adding 1 cell at a time."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "8 cells, doubling the count when time doubles"
+      },
+      "feedback": {
+        "en": "Doubling the elapsed time from 40 to 80 minutes adds two more 20-minute doublings (4 -> 8 -> 16), not one multiplication by 2."
+      },
+      "misconception": "doubling-grows-linearly",
+      "whatIf": {
+        "text": {
+          "en": "Suppose doubling the time only doubled 4 cells to 8 cells. That counts the 60-minute split and leaves the 80-minute split uncounted."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "16 cells, multiplying by 2 at 60 and 80 min"
+      },
+      "feedback": {
+        "en": "Correct. Two more 20-minute intervals pass between 40 and 80 minutes: 4 cells double to 8 at 60 minutes, then 8 double to 16 at 80 minutes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "12 cells, adding four cells each 20-minute cycle"
+      },
+      "feedback": {
+        "en": "At 60 minutes there are 8 cells, and all 8 split at 80 minutes (giving 16), not just 4 of them."
+      },
+      "probe": {
+        "en": "At 60 minutes the 4 cells have become 8 cells. At 80 minutes, do only 4 of those cells split, or do all 8 cells split?"
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two more 20-minute cycles pass between 40 and 80 min, turning 4 into 8 then 16."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Doubling the elapsed time from 40 to 80 minutes simply multiplies 4 cells by two."
+      },
+      "feedback": {
+        "en": "Doubling the time adds two more 20-minute doublings, not a single factor of 2."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every 20-minute interval adds a fixed batch of 4 new cells onto the existing four."
+      },
+      "feedback": {
+        "en": "Each cycle doubles every cell currently present, so the number of new cells grows from 4 to 8 on the next step."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "From 40 minutes to 80 minutes is 40 extra minutes, which holds two more 20-minute doublings. The 4 cells double to 8 cells at 60 minutes and double again to 16 cells at 80 minutes."
+  },
+  "hints": [
+    {
+      "en": "Count how many 20-minute intervals pass between 40 minutes and 80 minutes, then double the population once for each interval."
+    }
+  ],
+  "tags": ["microbes", "doubling-time", "exponential-growth", "detour-check"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "blk-l08-s04",
+  "type": "content-block@1",
+  "compressible": true,
+  "challenge": "questions/L08/qc-l08-s04.json",
+  "_comment": "Worked example (Fig 3.3 spanner and crowbar): 20 N on 0.25 m spanner vs 3.0 N m rust grip (30° -> 2.50 N m stuck, 60° -> 4.33 N m turns, 90° -> 5.00 N m turns; 0.40 m -> 8.00 N m), plus crowbar lifting a rock over a close pivot. WrenchTorqueScene worlds: short_angled, long_perp, zero_along.",
+  "markdownRef": "blocks/L08/blk-l08-s04.md",
+  "simulation": {
+    "src": "simulations/L08/WrenchTorqueScene.js",
+    "position": "right",
+    "world": "short_angled",
+    "worlds": [
+      "short_angled",
+      "long_perp",
+      "zero_along"
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l07-d01-shell-test",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: refutes 'closer to centre means stronger gravity' on DepthGravityScene (setupMode: detour_shell, world: half_depth, no world lever) by showing outer shell cancellation and 1/8 mass times 4x inverse-square equals 1/2 g.",
+  "markdownRef": "blocks/L07/blk-l07-d01-shell-test.md",
+  "simulation": {
+    "src": "simulations/L07/DepthGravityScene.js",
+    "position": "right",
+    "world": "half_depth",
+    "setupMode": "detour_shell",
+    "config": {
+      "setupMode": "detour_shell"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

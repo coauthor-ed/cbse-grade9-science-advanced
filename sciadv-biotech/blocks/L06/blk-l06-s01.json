@@ -1,0 +1,11 @@
+{
+  "id": "blk-l06-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: the same inoculum in an open bucket and a sealed steel fermenter. Bucket fixes (stir, air tube, cool tray) only dip readings briefly; the tank holds steady. Control, not size, makes a factory.",
+  "markdownRef": "blocks/L06/blk-l06-s01.md",
+  "simulation": {
+    "src": "simulations/L06/BucketVsFermenterScene.js",
+    "position": "below"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

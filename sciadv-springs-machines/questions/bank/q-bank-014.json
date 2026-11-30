@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-014",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "When a crane accelerates a loaded bucket straight upward, cable tension $T$ is greater than the bucket's weight $mg$."
+  },
+  "reason": {
+    "en": "By Newton's second law, upward acceleration occurs only when upward tension equals downward weight."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason again: if tension equalled weight, the forces would balance and the bucket could not accelerate upward."
+    },
+    "b": {
+      "en": "The Reason is false, not true: equal tension and weight give equilibrium with zero acceleration, not upward acceleration."
+    },
+    "d": {
+      "en": "The Assertion is true, not false: an upward acceleration requires $T - mg = ma$, so $T$ must exceed $mg$."
+    }
+  },
+  "explanation": {
+    "en": "For upward acceleration $a$, Newton's second law gives $T - mg = ma$, so $T = m(g + a) > mg$. Equal tension and weight ($T = mg$) would leave zero net force and zero acceleration."
+  },
+  "hints": [
+    {
+      "en": "Apply $F_{\\text{net}} = ma$ upward to the bucket and ask what happens if $T = mg$."
+    }
+  ],
+  "tags": [
+    "tension",
+    "acceleration",
+    "weight"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "poeRole": "explain",
+  "_comment": "Verdict for blk-l04-s02: road frame shows only two real forces (weight W and tilted string pull) forming a closed right triangle with forward part m x a. No g symbol, no Class-10 tangent trig or accelerometer (D05). Two Socratic asks after beats 1 and 2.",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "simulation": {
+    "src": "simulations/L04/RoadFrameScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 1,
+      "ask": {
+        "en": "From the road, which force gives the bob its forward acceleration?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The upward part of the string pull"
+          },
+          "reply": {
+            "en": "Upward only cancels the downward weight."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The forward part of the tilted string pull"
+          },
+          "reply": {
+            "en": "Right — that forward part equals m × a and speeds the bob up with the bus."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "A backward push from the air inside the bus"
+          },
+          "reply": {
+            "en": "Air does not push forward — nothing else pushes the bob."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 2,
+      "ask": {
+        "en": "Slide the acceleration from 2 to 4 m/s² while the bob's weight stays the same. What happens to the string's tilt and total pull?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Tilt grows, but the string pull stays the same"
+          },
+          "reply": {
+            "en": "Look at the slanted side of the triangle — stretching the forward side makes the slanted side longer too."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Both the tilt angle and the string pull grow"
+          },
+          "reply": {
+            "en": "Right — the triangle stays closed, so a larger m × a means a larger tilt and a stronger string pull."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Both the tilt angle and the string pull shrink"
+          },
+          "reply": {
+            "en": "Larger acceleration needs a larger forward part, which leans the string further."
+          }
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

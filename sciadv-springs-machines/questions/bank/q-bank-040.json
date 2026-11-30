@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-040",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange these four steps in order to derive $U = \\frac{1}{2}kx^2$ for stretching a spring from natural length to extension $x$."
+  },
+  "items": [
+    {
+      "id": "s3",
+      "text": {
+        "en": "Compute the average force over the stretch: $F_{\\text{average}} = \\frac{0 + kx}{2} = \\frac{kx}{2}$."
+      }
+    },
+    {
+      "id": "s1",
+      "text": {
+        "en": "By Hooke's law, the force at extension $x$ within the elastic limit is $F = kx$."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Multiply average force by extension to get work $W = \\frac{kx}{2} \\times x = \\frac{1}{2}kx^2$, stored as elastic potential energy $U$."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "As the spring stretches from $0$ to $x$, the force grows linearly from $0$ to $kx$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "explanation": {
+    "en": "Start from Hooke's law $F = kx$ within the elastic limit. As the spring stretches, the force rises linearly from $0$ to $kx$, so the average force is $\\frac{0 + kx}{2} = \\frac{kx}{2}$. Multiplying by $x$ gives $W = \\frac{1}{2}kx^2$, stored as elastic potential energy $U$."
+  },
+  "hints": [
+    {
+      "en": "Begin with Hooke's law and how the force varies from $0$ to $x$, then find the average force before multiplying by $x$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "derivation",
+    "average-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

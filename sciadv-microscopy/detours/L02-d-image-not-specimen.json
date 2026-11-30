@@ -1,0 +1,18 @@
+{
+  "id": "L02-d-image-not-specimen",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L02/blk-l02-d01.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-d01.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

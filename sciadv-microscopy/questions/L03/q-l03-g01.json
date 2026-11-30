@@ -1,0 +1,150 @@
+{
+  "id": "q-l03-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship L03 predict-grid across brightfield, phase, and fluorescence worlds of ContrastModesScene (5 shared outcomes within predictGrid LIMITS).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "You inspect the same transparent cheek cells under three microscope modes: plain brightfield, phase contrast, and fluorescence. Predict what each mode shows and whether it needs a chemical dye."
+  },
+  "columns": [
+    {
+      "id": "brightfield",
+      "label": {
+        "en": "Brightfield"
+      },
+      "world": "brightfield"
+    },
+    {
+      "id": "phase",
+      "label": {
+        "en": "Phase contrast"
+      },
+      "world": "phase"
+    },
+    {
+      "id": "fluorescence",
+      "label": {
+        "en": "Fluorescence"
+      },
+      "world": "fluorescence"
+    }
+  ],
+  "rows": [
+    {
+      "id": "background",
+      "text": {
+        "en": "Does the background stay bright (not jet-black)?"
+      },
+      "outcomes": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "cell-look",
+      "text": {
+        "en": "How does the transparent cheek cell appear?"
+      },
+      "outcomes": [
+        "faint-ghost",
+        "dark-edges",
+        "glowing-parts"
+      ]
+    },
+    {
+      "id": "dye",
+      "text": {
+        "en": "Is a chemical dye added to the cell?"
+      },
+      "outcomes": [
+        "no",
+        "yes"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "yes",
+      "text": {
+        "en": "Yes"
+      }
+    },
+    {
+      "id": "no",
+      "text": {
+        "en": "No"
+      }
+    },
+    {
+      "id": "faint-ghost",
+      "text": {
+        "en": "Faint, near-invisible ghost"
+      }
+    },
+    {
+      "id": "dark-edges",
+      "text": {
+        "en": "Sharp dark edges and halo"
+      }
+    },
+    {
+      "id": "glowing-parts",
+      "text": {
+        "en": "Bright glowing nuclei only"
+      }
+    }
+  ],
+  "answers": {
+    "brightfield": {
+      "background": "yes",
+      "cell-look": "faint-ghost",
+      "dye": "no"
+    },
+    "phase": {
+      "background": "yes",
+      "cell-look": "dark-edges",
+      "dye": "no"
+    },
+    "fluorescence": {
+      "background": "no",
+      "cell-look": "glowing-parts",
+      "dye": "yes"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "brightfield": {
+      "en": "Plain brightfield uses a bright background and no dye, so a clear cheek cell stays a faint ghost with almost no contrast."
+    },
+    "phase": {
+      "en": "Phase contrast keeps a bright field and adds no chemical dye; its optics convert light-path delays into sharp dark edges and haloes while keeping cells alive."
+    },
+    "fluorescence": {
+      "en": "Fluorescence adds a glowing dye that binds one structure (the nuclei) and shines brightly against a jet-black background."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L03/ContrastModesScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Brightfield leaves unstained clear cells faint on a bright field. Phase contrast needs no dye and keeps a bright field, using optics to build sharp dark edges and haloes. Fluorescence uses a chemical dye so only the tagged nuclei shine brightly against a jet-black background."
+  },
+  "tags": [
+    "microscopy",
+    "contrast",
+    "brightfield",
+    "phase-contrast",
+    "fluorescence",
+    "predict-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

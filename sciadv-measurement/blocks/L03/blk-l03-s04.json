@@ -1,0 +1,14 @@
+{
+  "id": "blk-l03-s04",
+  "type": "mini-game@1",
+  "src": "simulations/L03/UnitRecipeChallengeScene.js",
+  "_comment": "Challenge-slot game: the judge reads base-unit blocks and row powers, never the card's name; win = all four recipes dimensionally right (tie L2).",
+  "objective": {
+    "en": "Build the units of area, speed, force and density from base-unit blocks."
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

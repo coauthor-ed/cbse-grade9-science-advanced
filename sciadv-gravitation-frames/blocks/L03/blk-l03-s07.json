@@ -1,0 +1,91 @@
+{
+  "id": "blk-l03-s07",
+  "type": "content-block@1",
+  "_comment": "Book 2.6 Reflect and Discuss across three everyday motions (lift starting upward, braking car, ball thrown straight up) showing frames, direction, slowing down, and non-zero downward acceleration at the apex, with two inline asks.",
+  "markdownRef": "blocks/L03/blk-l03-s07.md",
+  "simulation": {
+    "src": "simulations/L03/EverydayAccelerationScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 1,
+      "ask": {
+        "en": "The braking car keeps moving forward while its speed drops from 12 m/s to 0 m/s. Is the car accelerating?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No — acceleration only means speeding up"
+          },
+          "reply": {
+            "en": "In physics, acceleration means any change in velocity — speeding up, slowing down, or turning."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes — its velocity changes by 3 m/s every second"
+          },
+          "reply": {
+            "en": "Yes — its speed drops steadily every second, so its acceleration is non-zero."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Only during the first second"
+          },
+          "reply": {
+            "en": "Look at the car's readout: its speed keeps dropping every single second until it stops."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 2,
+      "ask": {
+        "en": "At the very top of its flight, the ball's speed is 0 m/s for one instant. What is its downward acceleration at that exact instant?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "0 m/s², because the ball is at 0 m/s"
+          },
+          "reply": {
+            "en": "Its velocity is changing from upward to downward right at that instant, so acceleration cannot be zero."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "10 m/s² downward, just like on the way up and down"
+          },
+          "reply": {
+            "en": "Right — Earth's pull never switches off at the top, so velocity keeps changing by 10 m/s downward every second."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Half as much until it starts falling"
+          },
+          "reply": {
+            "en": "Earth's downward pull stays steady through the entire flight, including the top."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

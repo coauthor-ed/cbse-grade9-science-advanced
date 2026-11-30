@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s10",
+  "type": "content-block@1",
+  "_comment": "Chapter synthesis and closing hook: five structures side by side (HF, BF3, SF6, NO, metal sea), unifying all three lessons around where outer electrons sit.",
+  "markdownRef": "blocks/L03/blk-l03-s10.md",
+  "simulation": {
+    "src": "simulations/L03/OneIdeaScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

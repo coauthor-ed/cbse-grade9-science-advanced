@@ -1,0 +1,108 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Which statement accurately describes what the objective lens forms inside a compound microscope tube?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No image forms inside the tube, because the eyepiece magnifies the specimen on the stage directly."
+      },
+      "isCorrect": false,
+      "misconception": "eyepiece-magnifies-specimen",
+      "probe": {
+        "en": "A frosted screen hung inside the tube catches a sharp inverted picture before rays ever reach the eyepiece. If the eyepiece magnified the specimen directly, why would that picture be there?"
+      },
+      "feedback": {
+        "en": "The objective does form a real, inverted image inside the tube — a frosted screen catches it there, and the eyepiece magnifies that image, not the specimen directly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A real, inverted image forms inside the tube where rays from the specimen truly cross."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The objective bends rays from each specimen point so they genuinely cross inside the tube, forming a real, inverted, magnified image."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A real, upright image forms because the objective enlarges without flipping."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The objective's image is real, but rays from the specimen tip cross below the optical axis, so the image forms upside down (inverted)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A virtual, inverted image forms inside the tube, so no frosted screen could ever catch it."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose the objective's image inside the tube were virtual. Then a frosted screen placed at the focus would stay completely blank — yet the screen catches a sharp inverted picture."
+        }
+      },
+      "feedback": {
+        "en": "Because rays actually meet inside the tube and a screen catches the picture, the objective's image is real; it is the eyepiece that later forms a virtual image."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Rays only seem to spread out behind the objective, so they never truly meet in the tube."
+      },
+      "feedback": {
+        "en": "Rays that only appear to trace back form a virtual image (as in the eyepiece). After the objective, real rays truly cross inside the tube."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Real rays truly cross below the axis in the tube, so a frosted screen catches an inverted picture."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The objective passes rays straight up unchanged so that the eyepiece can magnify the stage specimen directly."
+      },
+      "feedback": {
+        "en": "The objective strongly refracts rays to build a magnified real image first; the eyepiece only magnifies that intermediate image."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The objective bends rays from the specimen tip so they truly cross below the axis between the two lenses: that meeting point is a real, inverted image that a frosted screen can catch. The eyepiece then magnifies that real image into a large virtual image for your eye."
+  },
+  "hints": [
+    {
+      "en": "A real image forms where light rays genuinely cross and can be caught on a frosted screen inside the tube."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "real-image",
+    "ray-diagram",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

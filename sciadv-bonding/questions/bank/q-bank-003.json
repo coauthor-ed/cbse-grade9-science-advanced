@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-003",
+  "type": "mcq-single@2",
+  "_comment": "L01 bank: single dash in H2O represents one shared bonding pair counted by both O and H; tests stick-bond and one-owner misconceptions.",
+  "difficulty": "easy",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In water ($\\text{H}_2\\text{O}$), oxygen has 6 outer electrons and each hydrogen has 1. What does each O–H dash represent?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A solid stick with no electrons"
+      },
+      "misconception": "bond-is-a-stick",
+      "feedback": {
+        "en": "A bond dash is not a physical stick. Each single dash stands for a shared pair of two bonding electrons."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A shared pair counted by O only"
+      },
+      "misconception": "shared-pair-belongs-to-one",
+      "feedback": {
+        "en": "A shared bonding pair does not belong to oxygen alone. Both oxygen and hydrogen count that pair in their outer shells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "1 electron shared by O and H"
+      },
+      "feedback": {
+        "en": "Each single covalent bond dash represents two shared electrons (one bonding pair), not a single electron."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A shared pair counted by both"
+      },
+      "feedback": {
+        "en": "Correct. Each O–H dash represents one shared pair of two electrons counted toward both oxygen (reaching 8) and hydrogen (reaching 2)."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each dash stands for two shared electrons counted in both O and H shells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each dash is a rigid stick holding the two atoms together without electrons."
+      },
+      "feedback": {
+        "en": "Each Lewis dash stands for a shared bonding pair of electrons, never a rigid stick."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Oxygen takes both electrons in the dash, leaving zero shared dots for H."
+      },
+      "feedback": {
+        "en": "In a covalent bond, both atoms count the shared pair so hydrogen completes its duplet of 2."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In $\\text{H}_2\\text{O}$, each single dash between O and H represents one shared bonding pair (2 electrons). Both bonded atoms count that pair, so each H reaches 2 electrons and O reaches 8 (4 shared plus 4 non-bonding)."
+  },
+  "hints": [
+    {
+      "en": "Think about how many electrons a single dash replaces and which atoms count them."
+    }
+  ],
+  "tags": [
+    "bonding-pair",
+    "lewis-formula",
+    "covalent-bond"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

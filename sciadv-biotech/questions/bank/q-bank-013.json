@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-013",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Decide whether each statement about microbes in biotechnology is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "All bacteria and fungi harm humans and can only cause disease or spoil food."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Many bacteria, yeasts, and fungi are helpful and are widely used to make foods and medicines."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Millions of bacteria can grow inside a very small space."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Microbial DNA is self-replicating and can be easily manipulated."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Not all bacteria and fungi are harmful: helpful microbes make curd, bread, kanji, and medicines. Biotechnology relies on microbes because millions fit in a small space and their DNA is both easy to manipulate and self-replicating."
+  },
+  "hints": [
+    {
+      "en": "Recall curd and bread yeast when judging the first statement, then check the five properties of microbes."
+    }
+  ],
+  "tags": [
+    "microbes",
+    "five-properties",
+    "bacteria",
+    "fungi"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

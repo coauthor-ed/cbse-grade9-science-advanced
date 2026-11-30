@@ -1,0 +1,11 @@
+{
+  "id": "blk-l02-s07",
+  "type": "content-block@1",
+  "_comment": "Closing shelf of 9 biotech items and accurate bridge to L03: distinguishes living microbes in curd from non-living helper molecules made earlier by microbes in detergent and drain cleaner (without using 'enzyme' before L03).",
+  "markdownRef": "blocks/L02/blk-l02-s07.md",
+  "simulation": {
+    "src": "simulations/L02/ProductShelfScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

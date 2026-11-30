@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "With a $5\\times$ eyepiece and $20\\times$ objective, $18$ identical cells span a $1.8\\text{ mm}$ field diameter edge-to-edge. You switch to a $40\\times$ objective and a $15\\times$ eyepiece. What is the magnified image width of one cell, in $\\text{mm}$, at the new setting?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "unit": "mm",
+  "wrongValues": [
+    {
+      "value": 10,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied one cell's real width ($0.1\\text{ mm}$) by the old $100\\times$ magnification instead of the new $600\\times$ magnification."
+      }
+    },
+    {
+      "value": 20,
+      "tol": 0,
+      "feedback": {
+        "en": "You used $200\\times$ ($40 \\times 5$, forgetting the eyepiece changed from $5\\times$ to $15\\times$). The new total magnification is $40 \\times 15 = 600\\times$."
+      }
+    },
+    {
+      "value": 0.1,
+      "tol": 0.01,
+      "feedback": {
+        "en": "$0.1\\text{ mm}$ is the real width of one cell. Multiply by the new $600\\times$ total magnification to get its magnified image width."
+      }
+    },
+    {
+      "value": 0.3,
+      "tol": 0.02,
+      "feedback": {
+        "en": "$0.3\\text{ mm}$ is the narrowed field diameter at $600\\times$, not the magnified image width of one cell."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At $5\\times$ by $20\\times$ ($100\\times$), one cell's real width is $1.8\\text{ mm} \\div 18 = 0.1\\text{ mm}$. At the new setting ($40 \\times 15 = 600\\times$), the field narrows to $0.3\\text{ mm}$ ($3$ cells across), and one cell's magnified image width is $0.1\\text{ mm} \\times 600 = 60\\text{ mm}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-020-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-020-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-020-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find one cell's real width from the $1.8\\text{ mm}$ field, then multiply that real width by the new total magnification $m_o \\times m_e$."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "field-of-view",
+    "magnification",
+    "real-size",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

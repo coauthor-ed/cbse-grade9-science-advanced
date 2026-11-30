@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "_comment": "L01 olympiad: electron budget of CO2 (16 outer electrons split into 8 bonding and 8 non-bonding) using shared-pair double counting.",
+  "difficulty": "olympiad",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "In carbon dioxide ($\\text{CO}_2$), carbon has $4$ outer electrons and each oxygen has $6$. If every atom completes an octet by sharing pairs, how many bonding and non-bonding electrons sit in the whole molecule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$4$ bonding electrons and $12$ non-bonding electrons"
+      },
+      "feedback": {
+        "en": "Using only $4$ bonding electrons gives two single bonds ($\\text{O}-\\text{C}-\\text{O}$), leaving carbon with only $4$ electrons instead of an octet."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$12$ bonding electrons and $4$ non-bonding electrons"
+      },
+      "feedback": {
+        "en": "Six shared pairs ($12$ bonding electrons) around carbon would exceed its octet; two double bonds use only $4$ shared pairs ($8$ bonding electrons)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$8$ bonding electrons and $8$ non-bonding electrons"
+      },
+      "feedback": {
+        "en": "Correct. From $16$ total outer electrons, two double bonds ($\\text{O}=\\text{C}=\\text{O}$) use $8$ bonding electrons and leave $8$ non-bonding electrons ($4$ on each oxygen)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$16$ bonding electrons and $0$ non-bonding electrons"
+      },
+      "misconception": "shared-pair-belongs-to-one",
+      "feedback": {
+        "en": "Each shared pair counts toward both bonded atoms at once, not just one atom. Carbon and oxygen do not need all $16$ electrons placed in bonds."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each shared pair counts toward only one atom, so all $16$ electrons must enter bonds."
+      },
+      "feedback": {
+        "en": "A shared pair sits between two atoms and counts toward both shells, so only $4$ shared pairs ($8$ electrons) are needed."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Carbon reaches an octet with two single bonds, leaving $12$ non-bonding electrons on oxygen."
+      },
+      "feedback": {
+        "en": "Two single bonds give carbon only $4$ electrons; carbon needs two double bonds ($8$ shared electrons) to complete its octet."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two double bonds use $8$ of the $16$ outer electrons, leaving $8$ non-bonding electrons."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "One carbon ($4$) and two oxygens ($6 + 6$) supply $16$ outer electrons in total. Forming two double bonds ($\\text{O}=\\text{C}=\\text{O}$) uses $4$ shared pairs ($8$ bonding electrons) so carbon counts $8$ and each oxygen counts $4$ shared plus $4$ non-bonding ($8$ in all), leaving $16 - 8 = 8$ non-bonding electrons across the molecule."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-009-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-009-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-009-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Add the outer electrons of all three atoms first, then count how many shared pairs carbon needs to reach eight electrons."
+    }
+  ],
+  "tags": [
+    "octet-rule",
+    "lewis-formula",
+    "bonding-pair",
+    "lone-pairs",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

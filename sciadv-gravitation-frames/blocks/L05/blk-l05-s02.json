@@ -1,0 +1,74 @@
+{
+  "id": "blk-l05-s02",
+  "type": "poe-predict@1",
+  "_comment": "Two-tier predict on the Sun-Earth orbit with pull switch locked until prediction. Key b (along the tangent) strictly mid-length with confidence, reasons (key r2 strictly mid-length), and misconception force-needed-to-keep-moving on option d. deferVerdict hands reveal to blk-l05-s03.",
+  "promptRef": "blocks/L05/blk-l05-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Straight away from the Sun, along the line joining them."
+    },
+    {
+      "id": "b",
+      "text": "Along the tangent, in the direction it was heading."
+    },
+    {
+      "id": "c",
+      "text": "Straight into the Sun, pulled in by its own mass."
+    },
+    {
+      "id": "d",
+      "text": "It stops in place and stays there without moving.",
+      "misconception": "force-needed-to-keep-moving"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "core": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A circling object is always pushed straight outward from the centre."
+      },
+      "feedback": {
+        "en": "No real object pushes the Earth outward; the only pull acting on it pointed inward toward the Sun."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With no inward pull left, inertia keeps its straight-line motion."
+      },
+      "feedback": {
+        "en": "Right — without an inward pull to bend the path, inertia keeps the Earth moving straight along its tangent."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Moving objects always slow down and stop once a pull ends."
+      },
+      "feedback": {
+        "en": "In empty space with no friction, an object does not need a force to keep moving — it keeps its velocity."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L05/OrbitBalanceScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "predict_sun_earth",
+    "config": {
+      "role": "setup",
+      "setupMode": "predict_sun_earth"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

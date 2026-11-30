@@ -1,0 +1,19 @@
+{
+  "id": "blk-l08-s01",
+  "type": "content-block@1",
+  "_comment": "Hook (Activity 3.3): classroom door from above with left hinge, open puzzle before s02 prediction. DoorPushScene in hook_open mode (top-level + config): zero dragging, zero numbers, zero hinge-vs-handle outcome spoiler.",
+  "markdownRef": "blocks/L08/blk-l08-s01.md",
+  "simulation": {
+    "src": "simulations/L08/DoorPushScene.js",
+    "position": "right",
+    "setupMode": "hook_open",
+    "config": {
+      "setupMode": "hook_open"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

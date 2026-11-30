@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-056",
+  "type": "assertion-reason@1",
+  "topicId": "torque-and-moments",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Pushing a door right at its hinge or straight along the door toward the hinge produces zero turning effect."
+  },
+  "reason": {
+    "en": "The SI unit of moment of force is newton-metre ($\\text{N m}$)."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but naming the SI unit $\\text{N m}$ does not explain why pushing at $d = 0$ or $\\theta = 180^\\circ$ gives zero torque."
+    },
+    "c": {
+      "en": "The Reason is also true: because torque multiplies force in newtons by distance in metres, its SI unit is newton-metre ($\\text{N m}$)."
+    },
+    "d": {
+      "en": "The Assertion is true: either $d = 0$ at the hinge or $\\sin 180^\\circ = 0$ along the door makes $\\tau = F \\times d \\times \\sin\\theta$ equal to zero."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is true because pushing at the hinge makes $d = 0$ and pushing along the door makes $\\sin 180^\\circ = 0$, giving zero torque in both cases. Reason R is also true because the SI unit of torque is $\\text{N m}$, yet the unit does not explain why those two pushes fail to turn the door."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then ask if the unit explains why the torque is zero."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "zero-torque",
+    "units"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

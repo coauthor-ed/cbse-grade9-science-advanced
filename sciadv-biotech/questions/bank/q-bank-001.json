@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Scientists use marine organisms to make new drugs and control water-borne seafood diseases. Which branch of biotechnology is this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Green Biotechnology"
+      },
+      "feedback": {
+        "en": "Green Biotechnology focuses on crops, nutrition, and eco-friendly farm products rather than marine organisms."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Blue Biotechnology"
+      },
+      "feedback": {
+        "en": "Correct. Blue Biotechnology applies biotechnology to marine and freshwater organisms for seafood, disease control, and new drugs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Red Biotechnology"
+      },
+      "feedback": {
+        "en": "Red Biotechnology covers medical drugs such as vaccines and insulin, not seafood supply and marine disease control."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Traditional Biotechnology"
+      },
+      "feedback": {
+        "en": "Traditional biotechnology refers to ancient natural-microbe methods like curd or bread, not the marine colour category."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Blue Biotechnology covers marine and freshwater organisms used to increase seafood supply, control water-borne diseases, and develop new drugs. Green Biotechnology focuses on crops, and Red Biotechnology focuses on medical pharmaceuticals."
+  },
+  "hints": [
+    {
+      "en": "Think of the colour linked with oceans, rivers, and water-dwelling organisms."
+    }
+  ],
+  "tags": [
+    "blue-biotechnology",
+    "biotechnology-branches",
+    "marine-organisms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

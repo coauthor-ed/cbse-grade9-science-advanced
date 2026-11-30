@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-026",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Fluorescence microscopy uses high-intensity light to excite specialised dyes so chosen cell structures glow against a dark background."
+  },
+  "reason": {
+    "en": "Phase-contrast microscopy raises contrast optically so transparent living cells stay clear without chemical stains that kill them."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but phase contrast is a separate stain-free technique and does not explain how fluorescent dyes glow."
+    },
+    "c": {
+      "en": "The Reason is also true: phase-contrast microscopy indeed makes living transparent cells visible without staining."
+    },
+    "d": {
+      "en": "The Assertion is true: fluorescence microscopy uses strong light and specialised dyes to make target cell structures glow on a dark field."
+    }
+  },
+  "explanation": {
+    "en": "Both Assertion and Reason are individually true, yet they describe two different advanced optical techniques: fluorescence relies on glowing dyes excited by strong light, while phase contrast enhances living-cell contrast optically without stains."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then ask if phase contrast causes fluorescence."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "fluorescence",
+    "phase-contrast",
+    "contrast"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

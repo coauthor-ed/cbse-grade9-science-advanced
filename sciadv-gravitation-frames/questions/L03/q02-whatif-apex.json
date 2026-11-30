@@ -1,0 +1,106 @@
+{
+  "id": "q02-whatif-apex",
+  "type": "mcq-single@2",
+  "topicId": "equations-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A ball thrown straight upward reaches 0 m/s at the very top of its flight. What if its downward acceleration also became 0 m/s² at that exact instant and stayed 0?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It would fall straight back down at the usual rate."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Wait — if acceleration is 0 m/s², how much can the ball's velocity change from 0 m/s during the next second?"
+      },
+      "feedback": {
+        "en": "Without downward acceleration, the ball's velocity cannot change from 0 m/s, so it could never start falling back down."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It would stay floating at the top instead of falling."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — with both 0 m/s velocity and 0 m/s² acceleration, its velocity would stay 0 m/s forever and it would float right there. Falling back down proves its acceleration is not zero at the top."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It would pause at the top for 2 seconds, then start falling."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose acceleration became 0 m/s² at the top. Nothing could turn the velocity downward after 2 seconds either — it would stay at 0 m/s indefinitely. In reality, Earth's steady downward pull never pauses at the top at all."
+        }
+      },
+      "feedback": {
+        "en": "A thrown ball never pauses at the top, and if acceleration were truly zero, nothing could start it falling after 2 seconds either."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It would keep rising upward at a steady speed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its upward speed has already reached 0 m/s at the top, so zero acceleration would hold it at 0 m/s rather than rising."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Acceleration is how much the velocity changes each second. With 0 m/s² the velocity stays at the 0 m/s it has at the top, so nothing makes the ball move."
+      },
+      "feedback": {
+        "en": "Yes — 0 m/s² means the velocity never changes, so 0 m/s stays 0 m/s and the ball floats there. A real ball falls back, so in real life its acceleration is not zero at the top."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Gravity still pulls on the ball, so it falls back the usual way whatever its acceleration is."
+      },
+      "feedback": {
+        "en": "The usual fall is that acceleration. Here it is 0 m/s², so the velocity can never change from 0 m/s and the ball cannot start falling."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A thrown ball keeps the motion it had, so it carries on going up."
+      },
+      "feedback": {
+        "en": "The motion it has at the top is 0 m/s. With 0 m/s² that 0 m/s is what it keeps, so it neither rises nor falls."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Acceleration measures how much velocity changes each second. If both velocity and acceleration were 0 at the top of the flight, the ball's velocity would stay 0 m/s forever and it would float right there instead of falling. Because a real thrown ball immediately turns around and falls back down, Earth's downward acceleration must remain non-zero even during that instant of 0 m/s speed."
+  },
+  "hints": [],
+  "tags": [
+    "acceleration",
+    "apex",
+    "what-if"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

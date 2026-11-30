@@ -1,0 +1,22 @@
+{
+  "id": "q-l02-s02",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bacterium doubles every 20 minutes. A tank of such bacteria is left undisturbed for a 6-hour shift. How many generations of doubling does the population complete in that shift?"
+  },
+  "expectedValue": 18,
+  "tolerance": 0,
+  "unit": "generations",
+  "explanation": {
+    "en": "Six hours is 6 x 60 = 360 minutes. One generation takes 20 minutes, so the shift holds 360 / 20 = 18 doublings."
+  },
+  "hints": [
+    {
+      "en": "Convert the shift length into minutes first, then divide by the time one generation takes."
+    }
+  ],
+  "tags": ["microbes", "doubling-time", "generations"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

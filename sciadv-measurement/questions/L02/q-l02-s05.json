@@ -1,0 +1,30 @@
+{
+  "id": "q-l02-s05",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A sack of rice hangs on a dial scale with two rings. The needle points at 5 on the kg ring and at 11 on the lb ring. How many different masses of rice do these two readings describe?"
+  },
+  "expectedValue": 1,
+  "tolerance": 0,
+  "unit": "mass",
+  "explanation": {
+    "en": "1 mass. 5 kg and 11 lb are the same rice counted in two units: one needle, one sack, one mass."
+  },
+  "hints": [
+    {
+      "en": "Count the sacks and the needles."
+    }
+  ],
+  "tags": [
+    "measurement",
+    "unit",
+    "unit-systems"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

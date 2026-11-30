@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-035",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Specimens for a transmission electron microscope must be cut into ultra-thin sections about $50\\text{-}90\\text{ nm}$ thick."
+  },
+  "reason": {
+    "en": "In a TEM, the electron beam must pass straight through the specimen slice to form a 2D interior image."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and the need for electrons to pass through the specimen directly explains why slices must be $50\\text{-}90\\text{ nm}$ thin."
+    },
+    "c": {
+      "en": "The Reason is true: a TEM works by transmitting an electron beam through the specimen to image its interior."
+    },
+    "d": {
+      "en": "The Assertion is true: TEM specimens are cut to $50\\text{-}90\\text{ nm}$ using an ultramicrotome with a glass knife."
+    }
+  },
+  "explanation": {
+    "en": "Because a TEM builds a 2D image of cell interiors from electrons transmitted through the specimen, thick slices block the beam. Cutting sections $50\\text{-}90\\text{ nm}$ thin on an ultramicrotome lets electrons pass through cleanly."
+  },
+  "hints": [
+    {
+      "en": "Recall what the word 'transmission' means and what happens if an electron beam hits a thick sample."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "tem",
+    "ultramicrotome",
+    "transmission"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

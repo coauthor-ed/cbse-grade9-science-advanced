@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A town compares three renewable fuel routes: ethanol from sugar, biogas from organic waste, and biodiesel from algae oil. Which statement accurately compares these routes and the role of growing algae?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Microbes ferment waste into ethanol and biogas, while biodiesel uses a chemical step on oil; growing algae also capture $\\text{CO}_2$."
+      },
+      "feedback": {
+        "en": "Correct. Ethanol and biogas are microbial fermentation products, biodiesel is made from plant or algae oil through a chemical step, and growing algae capture $\\text{CO}_2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Microbial fermentation directly produces ethanol, biogas, and biodiesel from plant oils, while growing algae release extra $\\text{CO}_2$ into the air."
+      },
+      "feedback": {
+        "en": "Two errors here: biodiesel comes from plant or algae oil via a chemical step rather than microbial fermentation, and growing algae capture $\\text{CO}_2$ instead of adding it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only biodiesel comes from microbial fermentation of oil, while ethanol and biogas need chemical steps that prevent algae from capturing $\\text{CO}_2$."
+      },
+      "feedback": {
+        "en": "This reverses the routes. Ethanol and biogas are made by microbial fermentation, whereas biodiesel comes from pressing plant or algae oil and running a chemical step."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Algae oil becomes biodiesel only when *Pseudomonas* bacteria ferment it, and the growing algae add fossil-fuel greenhouse gases to the air."
+      },
+      "feedback": {
+        "en": "*Pseudomonas* breaks down oil spills in bioremediation rather than making biodiesel, and growing algae capture $\\text{CO}_2$ to aid cleaner energy."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every renewable fuel made from plant or algae material must be produced directly by microbial fermentation."
+      },
+      "feedback": {
+        "en": "Ethanol and biogas come from microbial fermentation, but biodiesel is made from plant or algae oil by a chemical step."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ethanol and biogas are fermentation products, biodiesel uses a chemical step on oil, and growing algae capture $\\text{CO}_2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Growing algae add greenhouse gases to air while *Pseudomonas* bacteria ferment algae oil into biodiesel."
+      },
+      "feedback": {
+        "en": "Growing algae capture $\\text{CO}_2$ rather than adding fossil greenhouse gases, and *Pseudomonas* degrades oil waste rather than making biodiesel."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Renewable biofuels use two distinct routes: microbes ferment sugars and organic waste into ethanol and biogas, whereas biodiesel is made from plant or algae oil through a chemical step. Meanwhile, algae systems capture $\\text{CO}_2$ as they grow, helping lower greenhouse gas emissions."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Separate the two fuel-making routes first: which two biofuels come from microbes fermenting waste, and how is biodiesel made from oil?"
+    }
+  ],
+  "tags": [
+    "biofuels",
+    "biodiesel",
+    "ethanol",
+    "biogas",
+    "algae"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

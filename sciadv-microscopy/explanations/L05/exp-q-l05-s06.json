@@ -1,0 +1,11 @@
+{
+  "id": "exp-q-l05-s06",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L05/exp-q-l05-s06.md",
+  "_comment": "Worked solution for q-l05-s06 in 2 compact beats <= 48w each: magnification vs resolution, 0.2 µm light wall, empty magnification, and what crossing 0.2 µm actually requires.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

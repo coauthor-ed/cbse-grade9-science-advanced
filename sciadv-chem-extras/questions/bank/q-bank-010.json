@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-010",
+  "type": "sequence-order@1",
+  "_comment": "L01 bank hard weekly: order 4 hydrogen emission jumps by increasing emitted wavenumber using inverse-square differences; paired with exp-bank-010.",
+  "difficulty": "hard",
+  "topicId": "rydberg-and-bohr-model",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange these four atomic-hydrogen downward transitions from smallest to largest emitted wavenumber using the Rydberg formula."
+  },
+  "items": [
+    {
+      "id": "j3",
+      "text": {
+        "en": "Drop from $n = 4$ to $n = 2$ (second Balmer line)"
+      }
+    },
+    {
+      "id": "j1",
+      "text": {
+        "en": "Drop from $n = 5$ to $n = 3$ (second Paschen line)"
+      }
+    },
+    {
+      "id": "j4",
+      "text": {
+        "en": "Drop from $n = 2$ to $n = 1$ (first Lyman line)"
+      }
+    },
+    {
+      "id": "j2",
+      "text": {
+        "en": "Drop from $n = 3$ to $n = 2$ (first Balmer line)"
+      }
+    }
+  ],
+  "correctOrder": [
+    "j1",
+    "j2",
+    "j3",
+    "j4"
+  ],
+  "explanation": {
+    "en": "Compare the Rydberg factor $\\frac{1}{n_{\\text{low}}^2} - \\frac{1}{n_{\\text{high}}^2}$: $5 \\to 3$ gives $\\frac{16}{225} \\approx 0.071$, $3 \\to 2$ gives $\\frac{5}{36} \\approx 0.139$, $4 \\to 2$ gives $\\frac{3}{16} = 0.1875$, and $2 \\to 1$ gives $\\frac{3}{4} = 0.750$. Emitted wavenumber rises in the order $5 \\to 3$, $3 \\to 2$, $4 \\to 2$, $2 \\to 1$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-010.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Do not rank by $n_{\\text{high}} - n_{\\text{low}}$ alone; compare $\\frac{1}{n_{\\text{low}}^2} - \\frac{1}{n_{\\text{high}}^2}$ for each jump."
+    }
+  ],
+  "tags": ["rydberg", "wavenumber", "hydrogen-transitions", "bohr-model"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

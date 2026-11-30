@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-047",
+  "type": "numeric-value@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "plan": {
+    "tools": [
+      {
+        "id": "inside-depth-rule",
+        "label": {
+          "en": "Inside-Earth depth rule"
+        },
+        "asks": {
+          "en": "Does the point sit inside the Earth, where g falls in direct proportion to depth?"
+        }
+      },
+      {
+        "id": "altitude-rule",
+        "label": {
+          "en": "Altitude rule"
+        },
+        "asks": {
+          "en": "Does the point sit above the surface, where altitude (not depth) sets g?"
+        }
+      },
+      {
+        "id": "surface-value",
+        "label": {
+          "en": "Surface value"
+        },
+        "asks": {
+          "en": "Is g asked for at the surface itself, with no depth or height to account for?"
+        }
+      }
+    ],
+    "need": "inside-depth-rule",
+    "ask": {
+      "en": "Which rule fits a probe inside a uniform Earth?"
+    }
+  },
+  "stem": {
+    "en": "A probe descends down a shaft inside a uniform-density Earth ($R = 6400\\text{ km}$). Find the depth in km where $g_d$ equals half of $9.8\\text{ m/s}^2$."
+  },
+  "expectedValue": 3200,
+  "tolerance": 0,
+  "unit": "km",
+  "wrongValues": [
+    {
+      "value": 1600,
+      "feedback": {
+        "en": "A depth of $1600\\text{ km}$ is only one quarter of $R$, where $g_d$ is still three quarters of $g$."
+      }
+    },
+    {
+      "value": 4800,
+      "feedback": {
+        "en": "A depth of $4800\\text{ km}$ is three quarters of $R$, where $g_d$ falls to one quarter of $g$."
+      }
+    },
+    {
+      "value": 6400,
+      "feedback": {
+        "en": "At depth $6400\\text{ km}$ you reach Earth's centre, where $g_d$ drops all the way to zero."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Inside a uniform-density Earth, $g_d = g(1 - d/R)$. Setting $g_d = g/2$ gives $1 - d/R = 1/2$, so $d = R/2 = 6400\\text{ km} / 2 = 3200\\text{ km}$."
+  },
+  "hints": [
+    {
+      "en": "Use $g_d = g(1 - d/R)$ and set $g_d / g = 1/2$."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "depth-gravity",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

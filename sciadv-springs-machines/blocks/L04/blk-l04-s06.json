@@ -1,0 +1,8 @@
+{
+  "id": "blk-l04-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L04/SpringScaleGameScene.js",
+  "objective": { "en": "Calibrate each blank spring balance with the 1 N, 2 N and 3 N weights, then read all three unknown loads to within half a newton." },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

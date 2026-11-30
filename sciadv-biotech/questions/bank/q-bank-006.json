@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Meera places chopped carrot and beetroot in a glass jar with water, salt, and mustard powder. After three days in sunlight, bubbles rise, the colour deepens, and a tangy aroma develops. What do these changes show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sunlight alone heated the spices, so no living organisms took part in making the drink."
+      },
+      "feedback": {
+        "en": "Sunlight warmed the jar to help microbes grow, but the bubbles, aroma, and colour shifts come from living microbes at work."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Kitchen kanji is only home cooking, because true biotechnology requires a modern laboratory."
+      },
+      "feedback": {
+        "en": "Biotechnology depends on living organisms making a useful product, not on working inside a laboratory."
+      },
+      "misconception": "biotech-means-lab-only"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Natural living microbes are active in the jar, making kanji traditional biotechnology."
+      },
+      "feedback": {
+        "en": "Correct. Bubbles, tangy aroma, and deeper colour show living natural microbes at work without any gene transfer."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Mustard powder moved new genes into the carrots, making kanji modern biotechnology."
+      },
+      "feedback": {
+        "en": "Adding salt and mustard steers natural microbes from outside; no chosen gene was cut or moved into any organism."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Biotechnology applies only when scientists use laboratory tools to edit DNA."
+      },
+      "feedback": {
+        "en": "Using natural living microbes at home to make a useful drink also counts as traditional biotechnology."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bubbles, aroma, and colour shifts show natural microbes acting with no gene transfer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Warm sunlight and salt change vegetables chemically without any living microbes acting."
+      },
+      "feedback": {
+        "en": "Warmth and salt only create good conditions; living microbes in the jar produce the bubbles and tangy taste."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In carrot-and-beetroot kanji, bubbles, a tangy aroma, and deeper colour are direct signs of living natural microbes at work. Because living organisms produce a useful drink without any deliberate gene transfer, kanji is an example of traditional biotechnology."
+  },
+  "hints": [
+    {
+      "en": "Ask what living workers produce bubbles and aroma in the sunlit jar, and whether any gene was moved."
+    }
+  ],
+  "tags": [
+    "kanji",
+    "traditional-biotechnology",
+    "microbial-activity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

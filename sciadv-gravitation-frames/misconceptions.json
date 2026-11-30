@@ -1,0 +1,43 @@
+{
+  "ids": [
+    {
+      "id": "heavier-falls-faster",
+      "topic": "motion",
+      "en": "A heavier object falls faster than a lighter one in the same place",
+      "card": {
+        "title": "Heavy-falls-first rule",
+        "killedBy": "On the airless Moon, a heavy metal hammer and a light bird feather dropped together land side by side.",
+        "who": "Aristotle, about 350 BCE"
+      }
+    },
+    {
+      "id": "force-needed-to-keep-moving",
+      "topic": "motion",
+      "en": "A force is always needed to keep an object moving",
+      "card": {
+        "title": "Pushing-to-move rule",
+        "killedBy": "When a whirling ring's thread is cut, it flies straight along the tangent with no forward push at all.",
+        "who": "Aristotle, about 350 BCE"
+      }
+    },
+    {
+      "id": "mass-and-weight-same",
+      "topic": "motion",
+      "en": "Mass and weight are the same thing",
+      "card": {
+        "title": "Mass-equals-weight idea",
+        "killedBy": "At Earth's centre a 10 kg rock still has 10 kg of mass, yet its weight drops to zero because g is zero."
+      }
+    },
+    {
+      "id": "gravity-proportional-to-distance-from-surface",
+      "topic": "motion",
+      "en": "Gravity weakens in direct proportion to the distance from Earth's surface, so the same distance up and down gives the same g",
+      "example": "The depth rule g(1 - h/R) used above the ground; the twin of a reading placed at the same distance below the surface",
+      "card": {
+        "title": "Same distance, same gravity",
+        "killedBy": "Above the surface g falls with the square of R/(R+h) and never reaches zero; below it, g falls in a straight line with depth to zero at the centre. So the same distance up and down gives two different readings."
+      }
+    }
+  ]
+}

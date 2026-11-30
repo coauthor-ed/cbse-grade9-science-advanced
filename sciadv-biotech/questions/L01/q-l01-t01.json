@@ -1,0 +1,96 @@
+{
+  "id": "q-l01-t01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "Your grandmother stirs a spoon of old curd into warm milk to make fresh curd at home. Is making curd biotechnology?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No, because biotechnology happens only inside laboratories with modern machines."
+      },
+      "feedback": {
+        "en": "Biotechnology is defined by using living organisms to make useful substances, not by working in a lab. Kitchen curd uses living bacteria, so it counts."
+      },
+      "misconception": "biotech-means-lab-only",
+      "probe": {
+        "en": "Does biotechnology depend on the room you stand in, or on whether living organisms make something useful for humans?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No, because microbes only spoil food and cannot help people make useful products."
+      },
+      "feedback": {
+        "en": "Many microbes are helpful, not harmful. Living bacteria from the starter spoon turn warm milk into thick, safe curd overnight."
+      },
+      "misconception": "all-microbes-are-harmful",
+      "whatIf": {
+        "text": {
+          "en": "Suppose microbes only spoiled milk and never made curd. Then boiling the starter spoon to kill its microbes should give cleaner curd — yet boiled starter leaves the milk liquid."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Yes, it is traditional biotechnology using natural living microbes to set milk."
+      },
+      "feedback": {
+        "en": "Correct. Living bacteria from the old curd turn warm milk into a useful food without any gene transfer, which is traditional biotechnology."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Yes, it is modern biotechnology because warm milk moves chosen genes into cells."
+      },
+      "feedback": {
+        "en": "Warming milk only helps natural bacteria grow faster; nobody cut or moved a chosen gene into them, so curd making is traditional, not modern."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Living bacteria turn milk into useful curd with no deliberate gene transfer."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only processes run inside a science laboratory with machines count as biotech."
+      },
+      "feedback": {
+        "en": "The room does not decide. Any process where living organisms make something useful for humans is biotechnology."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Stirring warm milk copies and moves new genes into the natural curd bacteria."
+      },
+      "feedback": {
+        "en": "Warmth helps natural microbes multiply, but it never moves a chosen gene into their DNA."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Biotechnology means using living organisms, or parts of them, to make substances useful to humans. Because living bacteria in the starter spoon convert warm milk into curd without any deliberate gene transfer, making curd at home is traditional biotechnology."
+  },
+  "hints": [
+    {
+      "en": "Check two questions: are living organisms doing useful work here, and did anyone deliberately move a chosen gene into them?"
+    }
+  ],
+  "tags": ["biotechnology", "traditional-vs-modern", "curd", "two-tier"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

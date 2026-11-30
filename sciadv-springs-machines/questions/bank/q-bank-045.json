@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-045",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A horizontal spring ($k = 450\\text{ N/m}$) is compressed by $20\\text{ cm}$ and launches a $0.4\\text{ kg}$ wooden puck across a flat bench. Due to friction, only $80\\%$ of the stored elastic potential energy becomes the puck's kinetic energy. The remaining $20\\%$ turns into heat. Ignoring air drag and spring mass, find the puck's launch speed in m/s."
+  },
+  "expectedValue": 6,
+  "tolerance": 0.05,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 6.71,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$6.71\\text{ m/s}$ assumes $100\\%$ conversion into kinetic energy. Only $80\\%$ of the $9\\text{ J}$ stored energy becomes kinetic energy ($7.2\\text{ J}$)."
+      }
+    },
+    {
+      "value": 36,
+      "tol": 0.5,
+      "feedback": {
+        "en": "$36$ is $v^2$; take the square root to get the speed $v = 6\\text{ m/s}$."
+      }
+    },
+    {
+      "value": 3,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$3\\text{ m/s}$ uses the $20\\%$ lost to heat ($1.8\\text{ J}$) instead of the $80\\%$ converted to kinetic energy ($7.2\\text{ J}$)."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Converting $20\\text{ cm} = 0.20\\text{ m}$, the spring stores $U = \\frac{1}{2} \\times 450 \\times 0.20^2 = 9\\text{ J}$. Eighty percent becomes kinetic energy ($0.80 \\times 9 = 7.2\\text{ J}$), so $\\frac{1}{2} \\times 0.4 \\times v^2 = 7.2$ gives $v^2 = 36$ and $v = 6\\text{ m/s}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-045-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-045-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-045-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the stored elastic potential energy $U = \\frac{1}{2}kx^2$ in joules first, remembering to convert $20\\text{ cm}$ to metres."
+    },
+    {
+      "en": "Take $80\\%$ of $U$ as the puck's kinetic energy $\\frac{1}{2}mv^2$, then solve for $v$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "kinetic-energy",
+    "efficiency",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

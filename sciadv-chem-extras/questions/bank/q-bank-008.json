@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-008",
+  "type": "assertion-reason@1",
+  "_comment": "L01 bank easy daily: AR key d — false claim that Bohr explains the Zeeman effect paired with true stationary-orbit postulate.",
+  "difficulty": "easy",
+  "topicId": "rydberg-and-bohr-model",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "Bohr's model explains why spectral lines split in a magnetic field (the Zeeman effect)."
+  },
+  "reason": {
+    "en": "In Bohr's model, electrons move only in certain allowed circular orbits without radiating energy."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Assertion again: magnetic-field line splitting (the Zeeman effect) is one of the limitations Bohr's model could not explain."
+    },
+    "b": {
+      "en": "The Assertion is false, not true: Bohr's model failed to explain the splitting of spectral lines in a magnetic field."
+    },
+    "c": {
+      "en": "You reversed the two statements: Bohr's model cannot explain the Zeeman effect, while its allowed-orbit postulate is true."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false because Bohr's model cannot explain the Zeeman effect (splitting of spectral lines in a magnetic field). The Reason is true: it states Bohr's postulate of fixed allowed circular orbits without energy loss."
+  },
+  "hints": [
+    {
+      "en": "Test each statement separately: recall the list of observations that Bohr's model could not explain."
+    }
+  ],
+  "tags": ["bohr-model", "zeeman-effect", "limitations"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

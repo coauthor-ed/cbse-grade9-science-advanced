@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Dairy plants ferment milk on a large scale into probiotic yoghurt and buttermilk. Which helpful microbe is selected for this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "*Pseudomonas* soil bacteria"
+      },
+      "feedback": {
+        "en": "*Pseudomonas* bacteria break down hydrocarbons in oil spills and industrial waste, not milk sugar in dairy foods."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Disease-causing microbes"
+      },
+      "feedback": {
+        "en": "Not all microbes cause disease. Food processing selects safe, helpful bacteria that improve taste and gut health."
+      },
+      "misconception": "all-microbes-are-harmful"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "*Lactobacillus* bacteria"
+      },
+      "feedback": {
+        "en": "Correct. *Lactobacillus* is carefully selected to ferment milk under controlled conditions into probiotic yoghurt and buttermilk."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fuel-producing green algae"
+      },
+      "feedback": {
+        "en": "Algae systems capture carbon dioxide and help make cleaner biofuels rather than fermenting milk into yoghurt."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "*Lactobacillus* is the helpful rod-shaped bacterium selected for large-scale milk fermentation into yoghurt and buttermilk, adding taste, longer shelf life, and probiotics for gut health."
+  },
+  "hints": [
+    {
+      "en": "Think of the milk-fermenting bacterium whose name starts with 'Lacto-' for milk."
+    }
+  ],
+  "tags": [
+    "food-processing",
+    "lactobacillus",
+    "probiotics"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

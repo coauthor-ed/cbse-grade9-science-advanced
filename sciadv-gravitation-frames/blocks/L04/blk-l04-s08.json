@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s08",
+  "type": "mini-game@1",
+  "_comment": "Challenge game: four frame situations (two buses, two lifts); deduce frame acceleration from travel plus speeding-up or slowing-down, then set each pseudo-force arrow's direction and magnitude (m x a) simultaneously.",
+  "src": "simulations/L04/PseudoArrowGameScene.js",
+  "objective": {
+    "en": "Set the direction and size of the pseudo-force arrow on both bus cards and both lift cards, and get all four right at the same time."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

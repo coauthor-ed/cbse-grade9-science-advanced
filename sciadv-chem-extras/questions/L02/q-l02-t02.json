@@ -1,0 +1,111 @@
+{
+  "id": "q-l02-t02",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier 1-litre 80/88 deg C separation check with confidence, column-replaces-distillation fork trigger on opt a, 8 deg C probe on opt b, and paper-strip whatIf on opt d.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "You need to separate 1 litre of two miscible liquids that boil without decomposing at 80 °C and 88 °C. Which method should you choose?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Column chromatography, because a tall packed column separates any liquid mixture cleanly."
+      },
+      "isCorrect": false,
+      "misconception": "column-replaces-distillation",
+      "feedback": {
+        "en": "A lab column handles only a few millilitres at a time; separating a full litre of two miscible liquids requires distillation."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Simple distillation, because one round of boiling and condensing separates any two liquids."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Find the boiling-point gap first: 88 - 80 = 8 °C. Is 8 °C at least 25 °C, or is it below the 25 °C cutoff?"
+      },
+      "feedback": {
+        "en": "The boiling-point gap is 88 - 80 = 8 °C, which is below 25 °C, so one simple boil-and-condense leaves the vapour still mixed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fractional distillation, because the batch is 1 litre and the gap is under 25 °C."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. A 1-litre batch needs distillation, and the 8 °C boiling-point gap (below 25 °C) calls for fractional distillation."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Paper chromatography, because dipping a paper strip separates a litre quickly."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose you tried to separate 1 litre on a paper strip. A strip holds only a tiny spotted drop, so separating a full litre would take thousands of strips."
+        }
+      },
+      "feedback": {
+        "en": "Paper chromatography works only on tiny spotted drops for analysis, not on a 1-litre liquid batch."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A glass chromatography column scales easily to full-litre batches whenever two liquids mix completely."
+      },
+      "feedback": {
+        "en": "A school column handles a few millilitres; a litre would demand repeated refills of packing and solvent."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Distillation handles a 1-litre batch, and an 8 °C gap is below the 25 °C simple cutoff."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Simple distillation works for every gap as long as both liquids boil under 100 °C."
+      },
+      "feedback": {
+        "en": "The choice depends on the gap between the two boiling points (25 °C cutoff), not whether they boil below 100 °C."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "First check the sample size: 1 litre of miscible liquids is far too large for a small lab column or paper strip, so distillation is needed. Next check the boiling-point gap: 88 - 80 = 8 °C, which is below 25 °C, so fractional distillation is required so the vapour condenses and re-boils repeatedly."
+  },
+  "hints": [
+    {
+      "en": "Check two facts in order: how large is the sample (1 litre vs a few drops), and is the boiling-point gap at least 25 °C?"
+    }
+  ],
+  "tags": [
+    "distillation",
+    "fractional-distillation",
+    "25-deg-rule",
+    "scale-choice",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

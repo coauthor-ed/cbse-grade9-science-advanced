@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s07",
+  "type": "content-block@1",
+  "_comment": "Closing hook: as atoms with 1 outer electron each multiply (2 -> 4 -> 16 -> 24 in a 4x6 grid), localised shared pairs fall far short of neighbour edges, leading into L03 without naming metallic bonding.",
+  "markdownRef": "blocks/L02/blk-l02-s07.md",
+  "simulation": {
+    "src": "simulations/L02/ManyAtomsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

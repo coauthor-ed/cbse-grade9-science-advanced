@@ -1,0 +1,30 @@
+{
+  "id": "q-l03-s04",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In the game, the area card was built as metre with power 2 (m²). How many different base units does m² use?"
+  },
+  "expectedValue": 1,
+  "tolerance": 0,
+  "unit": "base units",
+  "explanation": {
+    "en": "1 base unit: the metre, used twice. The power 2 says how many times; it is not a second unit. m² is built from the metre alone."
+  },
+  "hints": [
+    {
+      "en": "m² is m × m. Is that one block used twice, or two different blocks?"
+    }
+  ],
+  "tags": [
+    "derived-unit",
+    "area",
+    "SI"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

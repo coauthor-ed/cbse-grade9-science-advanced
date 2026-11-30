@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-d01",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block for expanded-octet-any-atom: contrasts row-2 oxygen (stops at 8 in OF2) with row-3 sulfur (reaches 12 in SF6). Strictly 1 beat and no asks.",
+  "markdownRef": "blocks/L02/blk-l02-d01.md",
+  "simulation": {
+    "src": "simulations/L02/ExpandedOctetScene.js",
+    "position": "right",
+    "world": "limit-8",
+    "worlds": [
+      "sf6-12",
+      "limit-8"
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

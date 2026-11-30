@@ -1,0 +1,97 @@
+{
+  "id": "q-entry-01",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L01): tests fluorine (2, 7) 7 outer Lewis dots and shared-pair counting for both H (2) and F (8, with 6 lone-pair dots) in H-F.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Hydrogen has 1 electron and fluorine has the electronic configuration 2, 7. When they form an H–F covalent molecule, how many dots does a fluorine atom show before bonding, and how is the shared pair counted?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Fluorine shows all 9 electrons as dots, and the shared pair counts for both H (2) and F (10)."
+      },
+      "misconception": "valency-equals-electrons",
+      "feedback": {
+        "en": "A Lewis symbol draws only the outer-shell electrons, leaving out the 2 inner electrons. From 2, 7, fluorine shows 7 outer dots and reaches 8 in H–F."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Fluorine shows 7 outer dots, and the shared pair counts for both H (2) and F (8, with 6 lone dots)."
+      },
+      "feedback": {
+        "en": "Correct. Fluorine (2, 7) shows only its 7 outer electrons as dots. In H–F, the shared bonding pair counts toward both atoms: H counts 2 and F counts 8 (one shared pair plus 6 lone-pair dots)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fluorine shows 7 outer dots, and the shared pair counts only for fluorine while H counts zero dots."
+      },
+      "misconception": "shared-pair-belongs-to-one",
+      "feedback": {
+        "en": "A shared bonding pair does not belong to fluorine alone. Both bonded atoms count the shared pair, giving H a full shell of 2 and F a full shell of 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fluorine shows 7 outer dots, and all 8 dots around fluorine are shared equally between H and F atoms."
+      },
+      "feedback": {
+        "en": "Only the one pair between H and F is shared. The other 6 dots stay on fluorine alone as three lone pairs."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Lewis symbols show only outer electrons (7 for F), and a shared pair counts in both shells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Lewis symbols draw every electron of the atom, including inner shells, before any bond forms."
+      },
+      "feedback": {
+        "en": "Inner-shell electrons are never drawn in a Lewis symbol; only the 7 outer electrons of fluorine appear."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A shared electron pair sits only in fluorine's shell and cannot count toward hydrogen."
+      },
+      "feedback": {
+        "en": "A covalent bond shares a pair between both atoms, so both H (2) and F (8) count that pair."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "From the configuration 2, 7, a neutral fluorine atom has 7 outer electrons and shows 7 dots in its Lewis symbol (its 2 inner electrons stay hidden). In H–F, the single shared bonding pair sits between the atoms and counts toward both shells, giving H 2 electrons and F 8 electrons (the shared pair plus 6 lone-pair dots)."
+  },
+  "hints": [
+    {
+      "en": "Use only the outer shell from 2, 7 for the Lewis dots, and remember that a shared pair counts for both bonded atoms."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "lewis-symbol",
+    "shared-pair"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

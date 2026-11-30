@@ -1,0 +1,98 @@
+{
+  "id": "q-l07-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Pollen from a herbicide-resistant crop drifts to a wild plant at the field's edge, and the wild plant's offspring now survive the same weed-killer. Which biosafety risk is this, and why does every passing year make it worse?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Non-target organisms, because the wild plant was not the crop target and spray keeps hitting edges."
+      },
+      "feedback": {
+        "en": "Non-target harm is when a crop trait injures helpful wildlife such as butterfly larvae; here, a crop gene entered a wild plant and made its offspring survive the spray."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the spray harmed the wild plant as a non-target organism. Would its offspring next season die from the weed-killer, or survive it?"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Resistance, because repeated spraying trains the wild plant's seeds to tolerate weed-killer locally."
+      },
+      "misconception": "acquired-traits-inherited",
+      "probe": {
+        "en": "Can weed-killer spray rewrite DNA inside a plant's seeds, or did a resistance gene have to arrive on drifting crop pollen?"
+      },
+      "feedback": {
+        "en": "Spraying cannot train a plant or rewrite its seed DNA. The wild plant survived because drifting crop pollen delivered the engineered resistance gene into its seeds."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gene flow, because crop pollen passed the resistance gene into wild seeds that multiply yearly."
+      },
+      "feedback": {
+        "en": "Right. Cross-pollination carrying a crop gene into a wild relative is gene flow; each season, surviving hybrid seeds multiply into a growing super-weed problem."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Spray breakdown, because rain and soil bacteria weaken the weed-killer formula over five seasons."
+      },
+      "feedback": {
+        "en": "Even freshly mixed weed-killer fails on these wild plants because their seeds inherited the herbicide-tolerance gene from drifting crop pollen."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Repeated spraying slowly rewrites the wild plant's own seed DNA so every generation grows tougher."
+      },
+      "feedback": {
+        "en": "Spraying cannot edit seed DNA; the herbicide-tolerance gene arrived on drifting pollen from the GM crop."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Rain and warm soil break down the weed-killer each year until ordinary wild weeds stop dying off."
+      },
+      "feedback": {
+        "en": "Fresh spray still kills ordinary weeds; these field-edge weeds survive because they inherited the crop's gene."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pollen carried the crop's resistance gene into wild relatives, and surviving seeds spread it."
+      },
+      "feedback": {
+        "en": "Right. Inherited genes arriving on drifting pollen pass to hybrid seeds and multiply across seasons."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A resistance gene crossing into wild plants through cross-pollination is gene flow. The wild plant did not learn to tolerate the spray and was not harmed as a non-target organism; it inherited a gene. Once the first surviving wild plants set seed, each season adds more of their offspring, so the weed-killer works on fewer and fewer of them — the start of a super-weed."
+  },
+  "hints": [
+    {
+      "en": "Ask how the wild plant gained the resistance: did spraying train it, or did a gene arrive on drifting pollen?"
+    }
+  ],
+  "tags": ["gene flow", "biosafety", "super-weed"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A pest-control toxin harms helpful bees and butterflies, upsetting the food web. Which biosafety risk is this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Pollen gene flow to wild weeds"
+      },
+      "feedback": {
+        "en": "Gene flow happens when crop pollen passes an engineered gene into wild relatives, creating herbicide-resistant super-weeds rather than harming pollinators."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Blanket Bt spray harming bees"
+      },
+      "misconception": "bt-sprayed-or-harms-all",
+      "feedback": {
+        "en": "Bt cotton makes the protein inside its own leaves rather than being sprayed, and Bt toxin acts only in pests with an alkaline midgut and matching receptor, not honeybees."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Evolutionary pest resistance"
+      },
+      "feedback": {
+        "en": "Evolutionary resistance occurs when rare tolerant target pests survive and multiply into super-bugs across seasons, not when helpful pollinators are harmed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Non-target organism harm"
+      },
+      "feedback": {
+        "en": "Correct. When a pest-control toxin accidentally injures beneficial insects such as bees or butterflies, it harms non-target organisms and disrupts the food web."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Accidentally harming helpful insects like bees or butterflies with a pest-control toxin is targeting non-target organisms, which can disrupt an entire food web. Note that Bt cotton itself is not sprayed and acts specifically on target larvae with an alkaline midgut and matching receptor, so it does not harm honeybees."
+  },
+  "hints": [
+    {
+      "en": "Bees and butterflies were not the pests the toxin was designed to kill."
+    }
+  ],
+  "tags": [
+    "biosafety",
+    "non-target-organisms",
+    "food-web",
+    "pollinators"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "blk-l05-s06",
+  "type": "content-block@1",
+  "_comment": "Briefing slide for BuildThePlasmidChallengeScene (mini-game@1 carries no prose). Explains the deduction task — inspect cut-site overhang patterns on Enzymes A/B/C, pick the cutter that opens both gene flanks and plasmid with matching overhangs without cutting inside the gene, seal with ligase, and transform E. coli — with zero answer spoilers.",
+  "markdownRef": "blocks/L05/blk-l05-s06.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

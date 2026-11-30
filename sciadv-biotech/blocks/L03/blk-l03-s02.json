@@ -1,0 +1,60 @@
+{
+  "id": "blk-l03-s02",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l03-s01: settles the wash wager with recall, defines non-living reusable enzymes, presents the 3-enzyme family in a compact 2-row horizontal table, animates heat unfolding at 95-100 C with warm-fit/denatured worlds, and closes with an ask after Beat 2.",
+  "markdownRef": "blocks/L03/blk-l03-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/EnzymeLockScene.js",
+    "position": "right",
+    "worlds": ["warm-fit", "denatured"]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What if you cooled the boiled protease back down to 35 °C?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It snaps back into its original pocket shape and cleans normally."
+          },
+          "reply": {
+            "en": "Once boiling heat unfolds a laundry enzyme, cooling cannot refold its pocket back into working shape."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It stays permanently unfolded and can no longer grip the stain."
+          },
+          "reply": {
+            "en": "Right. Boiling ruins the folded pocket permanently, so even after cooling the enzyme stays inactive."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It works twice as fast because boiling energized the protein."
+          },
+          "reply": {
+            "en": "Boiling never energizes an enzyme to clean faster; heat destroys the exact shape needed to grip the stain."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "It turns into chemical bleach that strips every colour away."
+          },
+          "reply": {
+            "en": "Heating a protein never turns it into bleach; it simply unfolds the protein chain so it stops working."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

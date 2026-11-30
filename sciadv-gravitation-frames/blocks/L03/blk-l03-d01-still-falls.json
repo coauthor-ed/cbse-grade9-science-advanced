@@ -1,0 +1,10 @@
+{
+  "id": "blk-l03-d01-still-falls",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: takes the learner's answer (with acceleration 0 m/s^2 the ball still falls straight back down) as a hypothesis and derives the contradiction - falling means the velocity changes from 0 m/s, and acceleration is exactly that change - then checks it against the lesson's steady-speed ramp and a resting ball. Prose only: no existing L03 scene draws this rest-case evidence without replaying spine content out of context or spoiling the s09 closing scene.",
+  "markdownRef": "blocks/L03/blk-l03-d01-still-falls.md",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

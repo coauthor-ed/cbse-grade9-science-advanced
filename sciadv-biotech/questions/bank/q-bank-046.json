@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-046",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Seed patents give companies ownership over new varieties to help recover costly research expenses."
+  },
+  "reason": {
+    "en": "Preventing small farmers from saving harvested seeds raises equity concerns in developing countries."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but equity concerns for small farmers do not explain why companies seek patents to recover research costs."
+    },
+    "c": {
+      "en": "The Reason is also true: when patents bar farmers from saving harvested seed, small farmers face recurring yearly seed costs."
+    },
+    "d": {
+      "en": "The Assertion is true: biotechnology research is costly, so firms use patents to protect new varieties and recover development spending."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, yet the Reason does not explain the Assertion. Companies apply for patents to recover expensive research and development costs, while barring small farmers from saving harvested seeds is a separate equity concern that creates tension between innovation funding and fair farm access."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then ask if the second statement states the cause of the first."
+    }
+  ],
+  "tags": [
+    "patents",
+    "equity",
+    "seed-saving",
+    "biotech-divide"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

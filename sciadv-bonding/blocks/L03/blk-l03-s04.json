@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s04",
+  "type": "content-block@1",
+  "_comment": "Electrical conductivity: random electron wandering cancels out; connecting a battery adds a steady negative-to-positive drift while positive ions stay fixed. First mount of SeaUnderLoadScene (config.mode = field).",
+  "markdownRef": "blocks/L03/blk-l03-s04.md",
+  "simulation": {
+    "src": "simulations/L03/SeaUnderLoadScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

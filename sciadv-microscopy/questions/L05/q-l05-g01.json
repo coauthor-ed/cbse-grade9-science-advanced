@@ -1,0 +1,155 @@
+{
+  "id": "q-l05-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship L05 predict-grid mapping 5 section 9.7 workplace jobs against Light, SEM, and TEM worlds of WhereMicroscopesWorkScene (2 shared outcomes).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Five real workplaces each face one specific microscopy job. Predict which of the three instruments — light microscope, SEM, or TEM — is the right tool for each job, and which would be a wrong match or unnecessary overkill."
+  },
+  "columns": [
+    {
+      "id": "light",
+      "label": {
+        "en": "Light microscope"
+      },
+      "world": "light-jobs"
+    },
+    {
+      "id": "sem",
+      "label": {
+        "en": "SEM"
+      },
+      "world": "sem-jobs"
+    },
+    {
+      "id": "tem",
+      "label": {
+        "en": "TEM"
+      },
+      "world": "tem-jobs"
+    }
+  ],
+  "rows": [
+    {
+      "id": "hospital",
+      "text": {
+        "en": "Hospital: rapid malaria blood smear"
+      },
+      "outcomes": [
+        "fits",
+        "not-fit"
+      ]
+    },
+    {
+      "id": "research",
+      "text": {
+        "en": "Science lab: 2D membranes inside a 70 nm cell slice"
+      },
+      "outcomes": [
+        "fits",
+        "not-fit"
+      ]
+    },
+    {
+      "id": "industry",
+      "text": {
+        "en": "Industry: 3D surface cracks on a microchip or alloy"
+      },
+      "outcomes": [
+        "fits",
+        "not-fit"
+      ]
+    },
+    {
+      "id": "forensics",
+      "text": {
+        "en": "Forensics: quick fibre and hair comparison"
+      },
+      "outcomes": [
+        "fits",
+        "not-fit"
+      ]
+    },
+    {
+      "id": "environment",
+      "text": {
+        "en": "Environment: algae and living protists in river water"
+      },
+      "outcomes": [
+        "fits",
+        "not-fit"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "fits",
+      "text": {
+        "en": "Right tool"
+      }
+    },
+    {
+      "id": "not-fit",
+      "text": {
+        "en": "Wrong match / overkill"
+      }
+    }
+  ],
+  "answers": {
+    "light": {
+      "hospital": "fits",
+      "research": "not-fit",
+      "industry": "not-fit",
+      "forensics": "fits",
+      "environment": "fits"
+    },
+    "sem": {
+      "hospital": "not-fit",
+      "research": "not-fit",
+      "industry": "fits",
+      "forensics": "not-fit",
+      "environment": "not-fit"
+    },
+    "tem": {
+      "hospital": "not-fit",
+      "research": "fits",
+      "industry": "not-fit",
+      "forensics": "not-fit",
+      "environment": "not-fit"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "light": {
+      "en": "A light microscope separates malaria parasites (~1.5 µm), fibres, hair, and river algae (5 µm or wider) quickly, affordably, and without a vacuum — but cannot resolve 70 nm internal membranes or high-magnification 3D microchip surface cracks."
+    },
+    "sem": {
+      "en": "An SEM sweeps electrons over a coated surface to map fine 3D cracks on microchips and alloys, whereas it cannot see through a 70 nm interior slice and is slow, costly overkill (or vacuum-lethal for live drops) for routine hospital, forensic, and river checks."
+    },
+    "tem": {
+      "en": "A TEM sends electrons through a 50–90 nm ultra-thin slice to reveal flat 2D interior membranes at ~0.1–0.2 nm, whereas it cannot map a 3D chip surface and brings unneeded ₹50 lakh+ cost, vacuum, and days of prep to routine hospital, forensic, and river checks."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L05/WhereMicroscopesWorkScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Each workplace picks the microscope that matches the specimen's size, liveness, and required view (2D interior vs 3D exterior) without wasting cost or time. Light microscopes fit rapid hospital smears, forensic fibres and hair, and river-water algae and protists; SEM maps 3D microchip and alloy cracks; TEM resolves fine 2D membranes inside a 70 nm cell slice."
+  },
+  "tags": [
+    "microscopy",
+    "choosing-instruments",
+    "workplaces",
+    "predict-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

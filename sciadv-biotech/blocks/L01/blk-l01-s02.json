@@ -1,0 +1,77 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE predict: living cells make products on both benches; what makes insulin modern biotechnology and curd traditional? Spoiler-free setup scene, balanced plain-string options, confidence + reasons two-tier.",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The room decides: insulin is made in a lab, while curd is at home.",
+      "misconception": "biotech-means-lab-only",
+      "feedback": {
+        "en": "A laboratory can set curd and a factory can run clean rooms, so the building itself never decides the branch."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Scientists moved a chosen gene into insulin cells, unlike curd cells.",
+      "feedback": {
+        "en": "Deliberately transferring a chosen gene into living cells is what separates modern biotechnology from traditional methods."
+      }
+    },
+    {
+      "id": "c",
+      "text": "The product decides: insulin is a medicine, while curd is daily food.",
+      "feedback": {
+        "en": "Both food and medicine can come from living microbes; the method used on the cells, not the product, sets them apart."
+      }
+    },
+    {
+      "id": "d",
+      "text": "The machines decide: modern work uses steel tanks, not kitchen jars.",
+      "misconception": "biotech-means-lab-only",
+      "feedback": {
+        "en": "Large dairies use steel tanks to make curd too, yet curd still relies on natural microbes without gene transfer."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Changing a cell by transferring a chosen gene marks modern work, not the building or product."
+      },
+      "feedback": {
+        "en": "Right. Deliberate gene transfer gives modern biotechnology direct control over what the living cell makes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Modern biotechnology requires laboratory rooms and steel machines that kitchens do not have."
+      },
+      "feedback": {
+        "en": "Rooms and machines only change the scale of work, not whether a chosen gene was moved into the cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only hospital medicines belong to modern biotechnology, whereas foods belong to traditional work."
+      },
+      "feedback": {
+        "en": "Modern biotechnology produces crops and foods as well as medicines, so the product type is not the rule."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/TwoBenchesScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

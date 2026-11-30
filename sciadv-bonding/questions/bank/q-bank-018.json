@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "_comment": "L02 olympiad: deducing largest single-bonded fluorides for X (row 2, 3 e), Y (row 2, 6 e), Z (row 3, 6 e) under incomplete-octet and row-3 expansion rules.",
+  "difficulty": "olympiad",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "Three atoms form single covalent bonds only with fluorine ($7$ outer electrons). Atom X is in row 2 ($3$ outer electrons), Y is in row 2 ($6$), and Z is in row 3 ($6$). Which set shows the largest single-bonded fluoride and central-atom electron count for X, Y, and Z?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\text{XF}_3$ ($6$ on X), $\\text{YF}_2$ ($8$ on Y), $\\text{ZF}_6$ ($12$ on Z)"
+      },
+      "feedback": {
+        "en": "Correct. X stops at $6$ (incomplete octet), row-2 Y caps at $8$ ($\\text{YF}_2$), and row-3 Z expands to $12$ across six single bonds ($\\text{ZF}_6$)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\text{XF}_3$ ($6$ on X), $\\text{YF}_6$ ($12$ on Y), $\\text{ZF}_6$ ($12$ on Z)"
+      },
+      "misconception": "expanded-octet-any-atom",
+      "feedback": {
+        "en": "Even though Y brings $6$ outer electrons ($> 4$), Y sits in row 2 and cannot hold more than $8$ electrons, so $\\text{YF}_6$ cannot form."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\text{XF}_4$ ($8$ on X), $\\text{YF}_2$ ($8$ on Y), $\\text{ZF}_6$ ($12$ on Z)"
+      },
+      "feedback": {
+        "en": "Atom X has only $3$ outer electrons (fewer than $4$), so it cannot form $4$ single bonds to reach an octet; it stops at $\\text{XF}_3$ with $6$ electrons."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\text{XF}_3$ ($6$ on X), $\\text{YF}_2$ ($8$ on Y), $\\text{ZF}_2$ ($8$ on Z)"
+      },
+      "feedback": {
+        "en": "Atom Z has $6$ outer electrons and sits in row 3, so it is not limited to $8$; it can share all $6$ outer electrons in $\\text{ZF}_6$ ($12$ electrons)."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any atom with more than four outer electrons can form six bonds, whether in row 2 or row 3."
+      },
+      "feedback": {
+        "en": "More than four outer electrons is not enough on its own: row-2 atoms like Y stop at $8$ electrons."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Atom X stops at $6$, row-2 Y stops at $8$, and row-3 Z can expand to $12$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every atom with six outer electrons must stop at an octet of eight, even in row 3."
+      },
+      "feedback": {
+        "en": "Row-3 atoms with more than four outer electrons (such as sulfur) can hold an expanded octet up to $12$ electrons in $\\text{ZF}_6$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Atom X has only $3$ outer electrons ($< 4$), so it forms $3$ single bonds in $\\text{XF}_3$ and stops at an incomplete octet of $6$. Atom Y has $6$ outer electrons but sits in row 2, where the outer shell cannot exceed $8$, so its largest fluoride is $\\text{YF}_2$ ($8$ electrons). Atom Z also has $6$ outer electrons but sits in row 3, so it can expand past $8$ to form $\\text{ZF}_6$ ($12$ electrons)."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-018-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-018-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-018-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check both conditions for each atom: fewer than 4 outer electrons gives an incomplete octet, and expanding past 8 requires row 3 or lower."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "incomplete-octet",
+    "expanded-octet",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

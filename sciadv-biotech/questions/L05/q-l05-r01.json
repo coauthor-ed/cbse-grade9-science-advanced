@@ -1,0 +1,97 @@
+{
+  "id": "q-l05-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "After transformation, where does the recombinant plasmid sit in a growing culture of *E. coli*?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Floating loose in the liquid broth outside the *E. coli* membrane so nearby cells share it."
+      },
+      "feedback": {
+        "en": "Plasmids never float outside in the liquid broth; *E. coli* can read and copy the insulin gene only when the plasmid sits inside the cell."
+      },
+      "misconception": "plasmid-is-outside-cell",
+      "probe": {
+        "en": "In the bacterium diagram you just checked, were the small plasmid loops enclosed inside the cell or floating outside in the broth?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stuck onto the outside of the cell wall, where it sends signals through the wall to the cell."
+      },
+      "feedback": {
+        "en": "DNA stuck outside the cell wall cannot be read by the cell's protein-making machinery or copied into daughter cells during division."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the plasmid stayed stuck outside the cell wall. Could the bacterium copy it and pass one to each daughter when it divides?"
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Inside the *E. coli* cell, as a small extra loop of DNA separate from the main chromosome."
+      },
+      "feedback": {
+        "en": "Correct. Plasmids are small extra loops of DNA enclosed inside the *E. coli* cell, separate from the main chromosome."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fused into the centre of the main chromosome so no separate DNA loop exists anymore."
+      },
+      "feedback": {
+        "en": "The recombinant plasmid remains a small extra loop of DNA separate from the main chromosome rather than fusing into it."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bacteria read DNA loops directly from the warm broth outside the membrane before cells divide."
+      },
+      "feedback": {
+        "en": "Bacteria cannot read DNA floating in the broth; the plasmid must be enclosed inside the cell to be read and copied."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A plasmid is an extra DNA loop inside the cell, so *E. coli* can read and copy it safely."
+      },
+      "feedback": {
+        "en": "Right. Sitting inside the cell as a separate extra loop lets *E. coli* read the insulin gene and copy it for every daughter cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Transformation destroys all plasmid loops and melts their DNA into the main bacterial strand."
+      },
+      "feedback": {
+        "en": "Transformation moves the closed recombinant plasmid into *E. coli*; it stays a separate extra loop inside the cell."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Plasmids are small extra loops of DNA enclosed inside the *E. coli* cell, separate from the main chromosome. Only inside the cell can *E. coli* read the human insulin gene and copy the plasmid for every daughter cell."
+  },
+  "hints": [
+    {
+      "en": "Check both parts: is a plasmid inside or outside the cell, and is it part of the main chromosome or a separate loop?"
+    }
+  ],
+  "tags": ["plasmid", "transformation", "E. coli", "detour-check"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "L01-d-belt-frame",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-d01-belt-test.json"
+    },
+    {
+      "blockRef": "questions/L01/q-d01-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

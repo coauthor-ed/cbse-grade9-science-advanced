@@ -1,0 +1,54 @@
+{
+  "id": "blk-l01-s05",
+  "type": "content-block@1",
+  "_comment": "Hydrogen's five spectral series and the Rydberg wavenumber formula (R_E = 109,677 cm^-1). Integers and light only, zero orbits; never calls wavenumber 'the gap'; closing 3-option ask after beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s05.md",
+  "simulation": {
+    "src": "simulations/L01/HydrogenSeriesScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "In the Balmer series ($n_{\\text{low}} = 2$), what happens to the spacing between neighbouring lines as the larger integer grows from $3$ to $4$, $5$, and higher?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The lines stay evenly spaced all the way across the ruler."
+          },
+          "reply": {
+            "en": "Because the formula uses inverse squares, each new line adds a smaller step than the one before, so the lines cannot stay evenly spaced."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The lines crowd closer and closer together toward a fixed limit."
+          },
+          "reply": {
+            "en": "Right. As the larger integer grows, its inverse square shrinks toward zero, so the Balmer lines bunch toward a limit they never cross."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The lines spread farther and farther apart without any limit."
+          },
+          "reply": {
+            "en": "Check the ruler: successive Balmer lines step by smaller amounts as the larger integer grows, crowding together rather than spreading apart."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

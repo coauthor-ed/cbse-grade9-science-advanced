@@ -1,0 +1,70 @@
+{
+  "id": "q-l03-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A student wants a slide of stained onion cells that the school can still show next year. Which order of steps builds that permanent slide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stain, then fix, then seal the cells in a drop of water under a coverslip."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water evaporates within hours and cannot seal a permanent slide, and fixing must come before staining so cell structures hold steady."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Dehydrate with alcohol, then fix, then stain, then seal in Canada balsam under a coverslip."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dehydrating before fixing shrivels unfixed cells, and water-based stains must be applied before alcohol removes water for the resin seal."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Fix, then stain, then dehydrate, then seal in Canada balsam or DPX under a coverslip."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Fix first to hold structures steady and stop rotting, stain for contrast, dehydrate to remove water, then seal in Canada balsam or DPX under a coverslip."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fix, then dehydrate, then stain in water, then seal in resin under a coverslip."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Staining in water after dehydration puts water right back onto the slide; Canada balsam and DPX resin do not mix with water and turn cloudy with bubbles."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Fixing holds the cell structure steady first and stops microbes from rotting the tissue. Staining colours those fixed parts for contrast, dehydration removes water with alcohol because resin cannot mix with water, and sealing in Canada balsam or DPX under a coverslip keeps the slide clear for years."
+  },
+  "hints": [
+    {
+      "en": "Hold the cell structure steady before colouring it, and remove all water right before the resin seal goes on."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "permanent-slide",
+    "mounting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

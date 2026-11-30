@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-031",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "Doubling the load on a spring always doubles its extension, even after the elastic limit is exceeded."
+  },
+  "reason": {
+    "en": "Hooke's law holds only within the elastic limit of the spring."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Re-read the Assertion: once the elastic limit is exceeded, extension is no longer proportional to load."
+    },
+    "b": {
+      "en": "The Assertion is false because doubling the load stops doubling the extension past the elastic limit."
+    },
+    "c": {
+      "en": "Check both statements: the Assertion fails past the elastic limit, while the Reason correctly states when Hooke's law holds."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false because proportionality between force and extension breaks down once the elastic limit is exceeded. The Reason is true because Hooke's law applies only within the elastic limit."
+  },
+  "hints": [
+    {
+      "en": "Judge the Assertion and Reason separately first: does proportionality still hold past the elastic limit?"
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "elastic-limit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

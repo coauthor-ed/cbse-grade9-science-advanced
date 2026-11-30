@@ -1,0 +1,96 @@
+{
+  "id": "q-d08-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "You grip a car's steering wheel at the rim and push hard, straight along one of its spokes toward the middle. What does the wheel do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It turns easily — a hard push on the rim always spins the wheel."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A hard push aimed along the spoke runs straight through the middle hub, so there is no part of it across the wheel to spin it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It turns, but only half as much as a sideways pull would turn it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A push straight along the spoke is not half turning — all of it runs through the middle hub, so the turning effect is zero, not half."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It does not turn at all — every bit of the push runs through the middle hub."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — a force aimed straight through the pivot has no part across the wheel, so it cannot turn it. Now try the earlier question again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It stays still only if the push is gentle; a hard enough push still turns it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No amount of force aimed straight through the middle turns the wheel — the direction, not the strength, is what removes the turning effect."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A hard enough push at the rim will turn the wheel no matter which way it aims."
+      },
+      "feedback": {
+        "en": "Strength cannot fix direction — a push aimed through the middle hub has no part across the wheel at any strength."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The rim is as far from the middle as you can get, so that distance alone does the turning."
+      },
+      "feedback": {
+        "en": "Distance alone turns nothing — the push must also act across the spoke, and this one does not."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The push runs straight along the spoke through the hub, so none of it acts across the wheel to spin it."
+      },
+      "feedback": {
+        "en": "Right — a force through the pivot has no sideways part, so its turning effect is zero."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A force turns the wheel only through the part of it that acts across the spoke, at a distance from the middle. Pushed straight along the spoke toward the hub, the force passes through the pivot itself, so none of it acts across the wheel and the turning effect is zero — however hard the push."
+  },
+  "hints": [],
+  "tags": [
+    "torque",
+    "moment-of-force",
+    "line-through-pivot",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "blk-l01-s07",
+  "type": "mini-game@1",
+  "_comment": "Challenge slot game: build H2, HF, and F2 from separate atoms by choosing bonding pairs and lone pairs so every counter lands on its exact target (2 for H, 8 for F); over-sharing is refused.",
+  "src": "simulations/L01/CompleteShellChallengeScene.js",
+  "objective": {
+    "en": "Build H₂, HF, and F₂ so every hydrogen counts 2 and every fluorine counts 8."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

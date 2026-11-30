@@ -1,0 +1,159 @@
+{
+  "id": "q02-teach-quill-pseudo",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "simulation": {
+    "src": "simulations/L04/FrameSwitchScene.js",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Quill is puzzled by the tilted bob hanging inside an accelerating bus. Put the four steps in order from the road view to the bus view, and set aside the two wrong cards."
+  },
+  "rateBefore": {
+    "en": "How clearly can you explain why a bob hangs tilted inside an accelerating bus?"
+  },
+  "rateAfter": {
+    "en": "Now how clearly can you explain why a bob hangs tilted inside an accelerating bus?"
+  },
+  "items": [
+    {
+      "id": "l1",
+      "text": {
+        "en": "From the road, only two real forces act on the bob: Earth's downward weight and the tilted string pull."
+      }
+    },
+    {
+      "id": "l2",
+      "text": {
+        "en": "The forward part of the tilted string pull gives the net force that accelerates the bob with the bus."
+      }
+    },
+    {
+      "id": "l3",
+      "text": {
+        "en": "Inside the accelerating bus, the bob stays still, so those two real forces do not balance to zero."
+      }
+    },
+    {
+      "id": "l4",
+      "text": {
+        "en": "Inside the bus, the observer adds a backward pseudo force (-m × a) with no source object or reaction partner."
+      }
+    }
+  ],
+  "correctOrder": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "The bus engine pushes the bob backward through the air inside the cabin."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "The pseudo force has an equal forward reaction force pushing back on the bus."
+      }
+    }
+  ],
+  "cardBeat": {
+    "l1": 0,
+    "l2": 0,
+    "l3": 1,
+    "l4": 2
+  },
+  "teach": {
+    "ask": {
+      "en": "Build a clean four-step explanation for Quill so Quill can answer three questions about the tilted bob."
+    },
+    "prompt": {
+      "en": "Order the four true steps from road view to bus view, and leave out the two decoy cards."
+    },
+    "quiz": [
+      {
+        "id": "qz1",
+        "question": {
+          "en": "From the pavement, is there a backward force pulling the bob toward the rear of the bus?"
+        },
+        "needs": [
+          "l1",
+          "l2"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "No — from the road, only weight and the tilted string act, and the string's forward part speeds the bob up with the bus."
+        },
+        "wrong": {
+          "en": "Yes, something pushes the bob backward to keep the string leaning back."
+        },
+        "missingNote": {
+          "en": "Quill missed the road view's two real forces or how the string's forward part accelerates the bob."
+        },
+        "orderNote": {
+          "en": "Quill needs to list the two real forces before explaining what the string's forward part does."
+        }
+      },
+      {
+        "id": "qz2",
+        "question": {
+          "en": "If the road observer needs only two forces, why does the bus observer add a third arrow?"
+        },
+        "needs": [
+          "l3",
+          "l4"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Inside the bus the bob is at rest, so the two real forces do not cancel; the bus observer adds a backward pseudo force to balance them."
+        },
+        "wrong": {
+          "en": "A third real force switches on inside the bus because the windows are closed."
+        },
+        "missingNote": {
+          "en": "Quill missed why the bob's forces fail to balance inside the bus or how the bus observer fixes it."
+        },
+        "orderNote": {
+          "en": "Show why the two real forces fail to balance inside the bus before adding the pseudo force."
+        }
+      },
+      {
+        "id": "qz3",
+        "question": {
+          "en": "Which physical object creates the pseudo force, and what is its reaction partner?"
+        },
+        "needs": [
+          "l4"
+        ],
+        "right": {
+          "en": "No object creates it and it has no reaction partner — it is an invented force used only inside an accelerating frame."
+        },
+        "wrong": {
+          "en": "The bus roof creates it, and the bob pushes back on the bus roof as its partner."
+        },
+        "missingNote": {
+          "en": "Quill has not learned that a pseudo force has no physical source and no reaction partner."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "Start from the road, where only weight and the tilted string pull act and the string's forward part accelerates the bob with the bus. Inside the accelerating bus the bob stays still, so those two real forces leave an unbalanced forward pull that the bus observer cancels with an invented backward pseudo force having no source object or reaction partner."
+  },
+  "hints": [],
+  "tags": [
+    "pseudo-force",
+    "teach-quill",
+    "road-vs-bus"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

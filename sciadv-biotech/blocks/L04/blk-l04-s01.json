@@ -1,0 +1,11 @@
+{
+  "id": "blk-l04-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: cotton field at boll stage (3 beats, zero Bt spoiler). Learner opens the marked boll to uncover the hidden bollworm and hollowed fibre, then adjusts spray rounds to see cost climb and helpful insects fall while closed bolls stay unprotected.",
+  "markdownRef": "blocks/L04/blk-l04-s01.md",
+  "simulation": {
+    "src": "simulations/L04/CottonFieldScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

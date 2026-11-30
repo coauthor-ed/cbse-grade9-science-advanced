@@ -1,0 +1,13 @@
+{
+  "id": "blk-l03-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L03/SlideSurvivesChallengeScene.js",
+  "objective": {
+    "en": "Clear all three slide jobs in the right step order: pond protists still swimming at the 1-hour check, a sealed slide still clear after 6 months, and a sample observed alive first before building a fresh permanent slide."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

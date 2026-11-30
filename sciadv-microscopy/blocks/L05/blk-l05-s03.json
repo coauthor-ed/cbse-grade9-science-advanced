@@ -1,0 +1,22 @@
+{
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L05/WhereMicroscopesWorkScene.js",
+    "position": "right",
+    "world": "light-jobs",
+    "worlds": [
+      "light-jobs",
+      "sem-jobs",
+      "tem-jobs"
+    ]
+  },
+  "_comment": "POE explain: recalls s02 prediction, delivers whole-package verdict, and covers all five p.66 section 9.7 workplaces (hospitals, forensics, science labs, industry, environment) in 3 compact beats with world lever (light-jobs/sem-jobs/tem-jobs).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

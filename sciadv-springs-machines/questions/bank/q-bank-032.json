@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-032",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A spring ($k = 196\\text{ N/m}$) stretches $5\\text{ cm}$ holding a brass block within its elastic limit. Using $g = 9.8\\text{ m/s}^2$, find its mass in kg."
+  },
+  "expectedValue": 1,
+  "tolerance": 0.05,
+  "unit": "kg",
+  "wrongValues": [
+    {
+      "value": 100,
+      "tol": 1,
+      "feedback": {
+        "en": "Convert $5\\text{ cm}$ to $0.05\\text{ m}$ before using $F = kx$."
+      }
+    },
+    {
+      "value": 9.8,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$9.8\\text{ N}$ is the block's weight $F = kx$. Divide by $g = 9.8\\text{ m/s}^2$ to find the mass in kg."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First convert the extension to metres: $x = 5\\text{ cm} = 0.05\\text{ m}$. The spring pull balances the block's weight: $mg = kx = 196 \\times 0.05 = 9.8\\text{ N}$, so $m = \\frac{9.8}{9.8} = 1\\text{ kg}$."
+  },
+  "hints": [
+    {
+      "en": "Convert the extension from centimetres to metres before multiplying by $k$."
+    },
+    {
+      "en": "At rest, the spring force $kx$ equals the block's weight $mg$."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "weight",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

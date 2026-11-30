@@ -1,0 +1,203 @@
+{
+  "id": "q-l02-m01",
+  "type": "math-workspace@1",
+  "_comment": "Worked inverse-M problem as a 2-step algebra chain using vars=['x'] (never 'd') with confidence, findError, moves[0..1], and kit mistakeIds.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A microscope uses a $10\\times$ eyepiece and a $25\\times$ objective. A cheek cell's image on a photograph is $5\\text{ mm}$ wide. Let $x$ be the cell's real width in mm. Starting from $10 \\times 25 \\times x = 5$, solve step by step for $x$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "assume": {
+    "x": ">0"
+  },
+  "confidence": true,
+  "findError": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find the real width $x$ (in mm)"
+      },
+      "start": "10 \\times 25 \\times x = 5",
+      "goal": {
+        "form": "solved-for",
+        "var": "x",
+        "solutions": [
+          "0.02"
+        ]
+      },
+      "milestones": [
+        {
+          "latex": "250x = 5",
+          "label": {
+            "en": "Total magnification computed"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "250x = 5",
+        "x = 0.02"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply the two lens powers (10 × 25)"
+            },
+            "result": "250x = 5",
+            "correct": true,
+            "why": {
+              "en": "Total magnification is the product of eyepiece and objective powers: 10 × 25 = 250."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the two lens powers (10 + 25)"
+            },
+            "result": "35x = 5",
+            "correct": false,
+            "why": {
+              "en": "Two lenses in series multiply their powers rather than adding them, because the eyepiece magnifies the objective's already-magnified image."
+            },
+            "leadsTo": {
+              "lines": [
+                "x = \\frac{5}{35}"
+              ],
+              "contradiction": {
+                "en": "That gives about 0.14 mm (140 µm), over seven times too wide for a 250× photograph."
+              }
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply the right side by 10"
+            },
+            "result": "25x = 50",
+            "correct": false,
+            "why": {
+              "en": "10 multiplies x on the left; moving it across the equals sign divides 5 by 10 instead of multiplying."
+            },
+            "leadsTo": {
+              "lines": [
+                "x = 2"
+              ],
+              "contradiction": {
+                "en": "A real cell width of 2 mm is nearly half its own 250× photograph, which cannot be right."
+              }
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Divide both sides by 250"
+            },
+            "result": "x = 0.02",
+            "correct": true,
+            "why": {
+              "en": "Dividing 5 mm by 250 undoes the magnification and gives x = 0.02 mm (20 µm)."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide 250 by 5 instead"
+            },
+            "result": "x = 50",
+            "correct": false,
+            "why": {
+              "en": "To isolate x from 250x = 5, divide both sides by 250 (not 5): real size is smaller than image size."
+            },
+            "leadsTo": {
+              "lines": [
+                "250 \\times 50 = 12500"
+              ],
+              "contradiction": {
+                "en": "Plugging x = 50 back into 250x gives 12,500 mm instead of 5 mm."
+              }
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply 5 by 250"
+            },
+            "result": "x = 1250",
+            "correct": false,
+            "why": {
+              "en": "250 is multiplying x on the left, so undoing it requires dividing 5 by 250, not multiplying."
+            },
+            "leadsTo": {
+              "lines": [
+                "250 \\times 1250 = 312500"
+              ],
+              "contradiction": {
+                "en": "A 1,250 mm cell would be over a metre wide — far bigger than its 5 mm image."
+              }
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "35x = 5",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "Total magnification multiplies the two lens powers (10 × 25 = 250) instead of adding them (10 + 25 = 35)."
+          }
+        },
+        {
+          "latex": "x = 1250",
+          "mistakeId": "cross-multiply-slip",
+          "why": {
+            "en": "You multiplied 5 by 250 instead of dividing. From 250x = 5, divide both sides by 250 to get x = 0.02 mm."
+          }
+        },
+        {
+          "latex": "x = 50",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "You divided 250 by 5 instead of 5 by 250. Real size = image size / total magnification = 5 / 250 = 0.02 mm."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "First multiply the eyepiece power (10) by the objective power (25) to get the total magnification."
+          },
+          "template": "\\placeholder{}x = 5"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Now divide both sides by 250 to isolate x in mm."
+          },
+          "template": "x = \\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "First compute total magnification: $10 \\times 25 = 250$, so $250x = 5$. Next divide both sides by $250$: $x = \\frac{5}{250} = 0.02\\text{ mm}$, which equals $20\\text{ µm}$."
+  },
+  "tags": [
+    "microscopy",
+    "magnification",
+    "real-size",
+    "algebra"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

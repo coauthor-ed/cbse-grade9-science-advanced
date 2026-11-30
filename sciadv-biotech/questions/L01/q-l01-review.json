@@ -1,0 +1,55 @@
+{
+  "id": "q-l01-review",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each product into Traditional biotechnology or Modern biotechnology. The rule is one question: did scientists deliberately move a chosen gene into the organism, or did natural microbes and breeding do the work?"
+  },
+  "categories": [
+    { "id": "traditional", "label": { "en": "Traditional biotechnology" } },
+    { "id": "modern", "label": { "en": "Modern biotechnology" } }
+  ],
+  "chips": [
+    {
+      "id": "chip-curd",
+      "text": { "en": "Curd set overnight from a spoon of old curd" },
+      "correctCategoryId": "traditional"
+    },
+    {
+      "id": "chip-kanji",
+      "text": { "en": "Kanji bubbling in a jar kept in the sun" },
+      "correctCategoryId": "traditional"
+    },
+    {
+      "id": "chip-rice-cross",
+      "text": { "en": "A rice variety improved by crossing plants season after season" },
+      "correctCategoryId": "traditional"
+    },
+    {
+      "id": "chip-insulin",
+      "text": { "en": "Insulin collected from bacteria carrying a human gene" },
+      "correctCategoryId": "modern"
+    },
+    {
+      "id": "chip-bt-cotton",
+      "text": { "en": "A cotton seed carrying a bollworm-resistance gene" },
+      "correctCategoryId": "modern"
+    },
+    {
+      "id": "chip-vaccine-yeast",
+      "text": { "en": "A vaccine made by yeast carrying a moved-in gene" },
+      "correctCategoryId": "modern"
+    }
+  ],
+  "explanation": {
+    "en": "Traditional biotechnology steers natural organisms without gene transfer - curd, kanji, dough, and selective breeding by crossing plants. Modern biotechnology begins when a chosen gene is deliberately cut from one organism and moved into another: insulin bacteria, the cotton seed, and the vaccine yeast."
+  },
+  "hints": [
+    {
+      "en": "For each item ask: did scientists deliberately move a chosen gene into the organism? If no gene was moved, it is traditional biotechnology."
+    }
+  ],
+  "tags": ["traditional-vs-modern", "gene-transfer", "review"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

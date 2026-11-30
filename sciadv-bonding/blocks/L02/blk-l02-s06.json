@@ -1,0 +1,14 @@
+{
+  "id": "blk-l02-s06",
+  "type": "mini-game@1",
+  "_comment": "Challenge slot game (placed before q-l02-s05): build BF3 (24), SF6 (48), and NO (11) from each molecule's live electron budget by choosing bonding pairs, lone pairs, and an unpaired dot until every atom count matches and each budget reads 0.",
+  "src": "simulations/L02/ElectronBudgetChallengeScene.js",
+  "objective": {
+    "en": "Build BF3 (24), SF6 (48), and NO (11) from each molecule's live electron budget by placing bonding pairs, lone pairs, and an unpaired dot until every atom count matches and each budget reads 0."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "blk-l02-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L02/PackTheLabScene.js",
+  "objective": {
+    "en": "Fill the three slots with one system's instruments, then send back the crate's odd one."
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

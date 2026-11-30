@@ -1,0 +1,57 @@
+{
+  "id": "sciadv-springs-machines",
+  "moduleId": "sciadv-springs-machines",
+  "type": "module",
+  "authorId": "sciadv-springs-machines",
+  "title": {
+    "en": "Simple Machines, Springs and Work"
+  },
+  "curriculumAlignment": "core",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "simple-machines",
+      "mechanical-advantage",
+      "wheel-and-axle",
+      "tension",
+      "conservative-forces",
+      "efficiency",
+      "hookes-law",
+      "elastic-energy"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "How two hands steer a truck"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "The force inside the thread"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "What comes back, and what is spent"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "How much does it give? Hooke's law"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "The work hidden in a stretched spring"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)", "reviewedAt": "2026-11-12"
+  }
+}

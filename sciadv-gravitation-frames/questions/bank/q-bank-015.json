@@ -1,0 +1,130 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "On a kilometre city grid, a delivery van drives from depot D(2, 1) to shop S(2, 7). It then goes to warehouse W(10, 7) and stops at kiosk K(10, 1). Find how many km longer the total distance driven is than the resultant displacement magnitude."
+  },
+  "graph": {
+    "xLabel": "East (km)",
+    "yLabel": "North (km)",
+    "xDomain": [
+      0,
+      12
+    ],
+    "yDomain": [
+      0,
+      9
+    ],
+    "xStep": 2,
+    "yStep": 1,
+    "functions": [
+      {
+        "points": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "label": "Driven route",
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 1,
+        "label": "D(2, 1)"
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "label": "S(2, 7)"
+      },
+      {
+        "x": 10,
+        "y": 7,
+        "label": "W(10, 7)"
+      },
+      {
+        "x": 10,
+        "y": 1,
+        "label": "K(10, 1)"
+      }
+    ],
+    "a11yCaption": "A city grid showing the van's route from depot D at (2, 1) north to shop S at (2, 7), east to warehouse W at (10, 7), and south to kiosk K at (10, 1)."
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "km",
+  "wrongValues": [
+    {
+      "value": 20,
+      "tol": 0,
+      "feedback": {
+        "en": "20 km is the total distance driven. Now subtract the 8 km resultant displacement from it."
+      }
+    },
+    {
+      "value": 8,
+      "tol": 0,
+      "feedback": {
+        "en": "8 km is the resultant displacement from depot to kiosk. Find how much longer the 20 km drive is."
+      }
+    },
+    {
+      "value": 28,
+      "tol": 0,
+      "feedback": {
+        "en": "You added distance and displacement instead of subtracting displacement from distance."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The van drives $6 + 8 + 6 = 20\\text{ km}$ in total. The straight shift from D(2, 1) to K(10, 1) is $8\\text{ km}$ east. Distance exceeds displacement by $20 - 8 = 12\\text{ km}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Add the three straight road legs for distance, then find the direct gap from D(2, 1) to K(10, 1)."
+    }
+  ],
+  "tags": [
+    "distance",
+    "displacement",
+    "coordinate-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

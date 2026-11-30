@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "An electric cable uses copper wire inside a rubber cover. Mark each statement about copper and rubber true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Copper conducts electricity well because its delocalised electrons drift in one direction when an electric field is applied."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "When copper is stretched into wire, ion layers slide past each other while the electron sea holds them."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Rubber covers the wire because rubber contains a denser sea of free electrons that blocks electric current."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Rubber is used as the outer cover because it has no sea of freely moving electrons, so electric current cannot flow through it."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Stretching copper into a thin wire breaks its metallic bonds permanently until the metal is melted and cooled again."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Metallic bonding is non-directional, so the mobile electron sea maintains attraction between positive ions as layers slide into a wire without breaking."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Copper conducts electricity because its delocalised electrons drift in a particular direction under an electric field, and it stretches into wire because sliding ion layers stay held together by the non-directional electron sea. Rubber lacks free electrons, so it does not conduct current, and stretching copper preserves metallic attraction without melting."
+  },
+  "hints": [
+    {
+      "en": "Ask what makes a material carry electric current in the electron sea model, and whether non-directional metallic bonding breaks when ion layers shift."
+    }
+  ],
+  "tags": [
+    "electrical-conductivity",
+    "ductility",
+    "non-directional",
+    "copper"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

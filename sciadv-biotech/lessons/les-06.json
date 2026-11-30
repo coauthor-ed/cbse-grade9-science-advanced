@@ -1,0 +1,35 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "type": "lesson",
+  "title": { "en": "Growing by the tonne: fermenters" },
+  "blocks": [
+    { "blockRef": "blocks/L06/blk-l06-s01.json" },
+    { "blockRef": "blocks/L06/blk-l06-s02.json" },
+    { "blockRef": "blocks/L06/blk-l06-s03.json" },
+    { "blockRef": "questions/L06/q-l06-s03.json" },
+    { "blockRef": "blocks/L06/blk-l06-a01.json" },
+    { "blockRef": "blocks/L06/blk-l06-s04.json" },
+    { "blockRef": "blocks/L06/blk-l06-s05.json" },
+    {
+      "blockRef": "questions/L06/q-l06-s05.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "stationary-means-no-division": "detours/L06-d-growth-balance.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    { "blockRef": "blocks/L06/blk-l06-s06.json" },
+    { "blockRef": "questions/L06/q-l06-s06.json" },
+    { "blockRef": "blocks/L06/blk-l06-s07.json" },
+    { "blockRef": "blocks/L06/blk-l06-game.json" },
+    { "blockRef": "questions/L06/q-l06-review.json" },
+    { "blockRef": "blocks/L06/blk-l06-s08.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

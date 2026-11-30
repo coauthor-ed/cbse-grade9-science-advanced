@@ -1,0 +1,77 @@
+{
+  "id": "blk-l07-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE wager for L07: neutral setup with three surviving bollworm larvae on Bt cotton leaves and blank next-season card (zero spoiler). Balanced plain-string options (a:81, b:80 [key], c:81, d:79), misconception tags on a and c, true feedback, deferVerdict: true, confidence: true, balanced reasons (r1:93, r2:91 [key], r3:88).",
+  "promptRef": "blocks/L07/blk-l07-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The Bt toxin trains the surviving larvae to dodge it, so their young feed safely.",
+      "misconception": "evolution-is-needs-driven",
+      "feedback": {
+        "en": "A chemical toxin cannot teach or train an insect to avoid it; behaviour learned in life is not passed through eggs."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Survivors pass on the saving trait, so most of their young resist the toxin too.",
+      "feedback": {
+        "en": "Right. Survivors already carried an inherited genetic trait that resisted the toxin and pass that trait to their eggs."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Eating GM cotton leaves copies the plant toxin gene straight into the pests' DNA.",
+      "misconception": "acquired-traits-inherited",
+      "feedback": {
+        "en": "Digested plant leaves break down as food and do not copy a crop's genes into the DNA of a feeding insect."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Surviving weakens the parents, so the Bt toxin kills all their young next year.",
+      "feedback": {
+        "en": "Because the surviving trait is inherited rather than lost, next season's young resist the Bt toxin instead of dying."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An inherited genetic trait that saved the parent larvae passes through eggs to their young."
+      },
+      "feedback": {
+        "en": "Right. Inherited traits already present in the surviving parents pass on to the next generation."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Exposure to Bt toxin trains living caterpillars to adapt their bodies and pass that habit on."
+      },
+      "feedback": {
+        "en": "Insects cannot train their bodies against a toxin and pass learned habits into their eggs."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Eating leaves from an engineered crop copies the plant's toxin gene into the pest's DNA."
+      },
+      "feedback": {
+        "en": "Food is digested for nutrients; eating GM leaves does not insert plant genes into a caterpillar's DNA."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L07/ResistanceSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

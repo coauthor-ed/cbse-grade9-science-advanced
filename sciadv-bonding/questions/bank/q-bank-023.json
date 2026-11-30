@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-023",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each metal property example or mechanism into the matching category."
+  },
+  "categories": [
+    {
+      "id": "electrical",
+      "label": {
+        "en": "Electrical conductivity"
+      }
+    },
+    {
+      "id": "thermal",
+      "label": {
+        "en": "Thermal conductivity"
+      }
+    },
+    {
+      "id": "shaping",
+      "label": {
+        "en": "Malleability or ductility"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Current flowing when a switch closes"
+      },
+      "correctCategoryId": "electrical"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Delocalised electrons drifting in an electric field"
+      },
+      "correctCategoryId": "electrical"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "An iron pan heating quickly along its base"
+      },
+      "correctCategoryId": "thermal"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Aluminium beaten into a thin foil sheet"
+      },
+      "correctCategoryId": "shaping"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Copper drawn into a thin cable wire"
+      },
+      "correctCategoryId": "shaping"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Cation layers sliding past each other without breaking"
+      },
+      "correctCategoryId": "shaping"
+    }
+  ],
+  "explanation": {
+    "en": "Current flowing when a switch closes and delocalised electrons drifting under an electric field belong to electrical conductivity. An iron pan heating along its base shows thermal conductivity. Beating aluminium into sheets (malleability), drawing copper into wires (ductility), and cation layers sliding without breaking all belong to malleability or ductility."
+  },
+  "hints": [
+    {
+      "en": "Link electric current and electron drift to electrical conductivity, heat spreading in a pan to thermal conductivity, and changing shape without breaking to malleability or ductility."
+    }
+  ],
+  "tags": [
+    "electrical-conductivity",
+    "thermal-conductivity",
+    "malleability",
+    "ductility"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

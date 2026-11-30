@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Electron waves ($\\sim 0.005\\text{ nm}$) are $110000$ times shorter than visible light ($\\sim 550\\text{ nm}$). Yet a real TEM resolves near $0.1\\text{-}0.2\\text{ nm}$ and fails on a $5\\ \\mu\\text{m}$ tissue slice. Which explanation accounts for both facts?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Raising magnification past 50 million times breaks the $0.1\\text{ nm}$ barrier and drives electrons straight through $5\\ \\mu\\text{m}$ slices."
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Higher magnification only enlarges an existing image; it cannot overcome magnetic-lens limits or push electrons through thick sections."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Imperfect magnetic lenses cap TEM resolution near $0.1\\text{-}0.2\\text{ nm}$, and electrons cannot transmit cleanly through $5\\ \\mu\\text{m}$."
+      },
+      "feedback": {
+        "en": "Correct. Imperfect electromagnetic lenses hold real TEM resolution near $0.1\\text{-}0.2\\text{ nm}$ instead of $0.005\\text{ nm}$, and a $5\\ \\mu\\text{m}$ ($5000\\text{ nm}$) slice is far too thick for electron transmission."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Glass lenses inside the TEM blur the beam to $0.2\\text{ nm}$, while air molecules inside the column scatter electrons in $5\\ \\mu\\text{m}$ slices."
+      },
+      "feedback": {
+        "en": "A TEM uses electromagnetic coils in a vacuum, not glass lenses or air inside the column."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Heavy-metal stains lengthen electron waves to $0.2\\text{ nm}$, and $5\\ \\mu\\text{m}$ slices burn under the glass lamp."
+      },
+      "feedback": {
+        "en": "Uranyl acetate and lead citrate add electron-density contrast rather than changing wavelength, and a TEM uses a tungsten filament in vacuum rather than a glass lamp."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Glass lenses and air pockets inside the electron column widen the beam and stop it crossing a thick section."
+      },
+      "feedback": {
+        "en": "TEM columns contain a vacuum and electromagnetic coils, never glass lenses or air."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Increasing total magnification shrinks the effective wavelength and lets the beam pierce thicker tissue slices."
+      },
+      "feedback": {
+        "en": "Magnification never alters beam wavelength or helps electrons penetrate a $5000\\text{ nm}$ thick slice."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Magnetic-lens limits cap resolution near $0.1\\text{-}0.2\\text{ nm}$, and $5000\\text{ nm}$ blocks transmission."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Although fast electrons have a wavelength of about $0.005\\text{ nm}$, imperfect electromagnetic lenses cap real electron-microscope resolution near $0.1\\text{-}0.2\\text{ nm}$ ($1000\\text{-}2000$ times finer than light). Furthermore, TEM electrons must pass through the specimen, so a $5\\ \\mu\\text{m}$ ($5000\\text{ nm}$) slice is far too thick compared with the required $50\\text{-}90\\text{ nm}$ ultramicrotome section."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Separate the two causes: what limits real TEM resolution above $0.005\\text{ nm}$, and how thick a TEM slice can be in nanometres?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "tem",
+    "wavelength",
+    "resolution",
+    "ultramicrotome"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

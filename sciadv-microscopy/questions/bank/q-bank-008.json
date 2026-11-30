@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-008",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Place four early microscopy breakthroughs in chronological order from earliest to latest, and leave out both false cards."
+  },
+  "items": [
+    {
+      "id": "spectacles",
+      "text": {
+        "en": "Spectacle makers use simple magnifying glasses to enlarge small details."
+      }
+    },
+    {
+      "id": "janssens",
+      "text": {
+        "en": "Hans and Zacharias Janssen combine two lenses inside one tube."
+      }
+    },
+    {
+      "id": "hooke",
+      "text": {
+        "en": "Robert Hooke draws honeycomb-like oak cork boxes and names them cells."
+      }
+    },
+    {
+      "id": "leeuwenhoek",
+      "text": {
+        "en": "Antony van Leeuwenhoek uses a $300\\times$ single lens to observe living animalcules."
+      }
+    }
+  ],
+  "correctOrder": [
+    "spectacles",
+    "janssens",
+    "hooke",
+    "leeuwenhoek"
+  ],
+  "decoys": [
+    {
+      "id": "d-hooke-1590",
+      "text": {
+        "en": "Robert Hooke views swimming pond bacteria through a single lens in 1590."
+      }
+    },
+    {
+      "id": "d-janssen-cork",
+      "text": {
+        "en": "Hans and Zacharias Janssen name cork spaces 'cells' in Micrographia."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Simple spectacle lenses came first (13th to 15th century), followed by the Janssens' two-lens tube (1590), Robert Hooke's cork cells in Micrographia (1665), and Antony van Leeuwenhoek's $300\\times$ single-lens animalcules (1670s)."
+  },
+  "hints": [
+    {
+      "en": "Start with early spectacle lenses, then move through 1590, 1665, and the 1670s while setting aside cards that mix up scientists."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "timeline"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

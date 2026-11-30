@@ -1,0 +1,260 @@
+{
+  "id": "q02-depth-why-linear",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain why g gets smaller as you go deeper inside a uniform-density Earth, and why g = 0 m/s² at the centre."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "mechanism",
+      "label": {
+        "en": "By Newton's shell theorem, the outer spherical shell of Earth above depth d produces zero net force, so only the smaller inner sphere of radius R - d acts on the object"
+      },
+      "level1": {
+        "en": "Think about which part of Earth still creates a net gravitational pull at depth d, and what happens to the shell of Earth above you."
+      },
+      "clue": {
+        "en": "By Newton's shell theorem, the outer spherical shell cancels out, so only the smaller inner sphere of radius R - d pulls on the object."
+      },
+      "level2Template": {
+        "en": "By Newton's shell theorem, the outer shell cancels out to zero, so only the smaller ___ sphere of radius R - d pulls on the object."
+      },
+      "accepted": [
+        "inner",
+        "smaller inner",
+        "interior",
+        "inside"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "closer-stronger",
+          "anchors": [
+            "Getting closer to Earth's centre makes gravity stronger underground.",
+            "Gravity increases as you go deeper because distance to the centre gets smaller.",
+            "Going deeper makes g larger than 9.8 m/s² because you are nearer the core."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "You are closer to the centre, yes — but what happens to the amount of Earth still pulling from below you?"
+            }
+          }
+        },
+        {
+          "id": "rock-above",
+          "anchors": [
+            "The rock above pulls upward harder than the rock below pulls downward.",
+            "Overhead rock pulls you up so much that it cancels out the Earth below.",
+            "The crust above pulls upward more strongly than the core beneath."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does the outer shell pull upward overall, or do pulls from all directions of that closed shell cancel out to zero?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Which part of Earth still produces a net gravitational force at depth d, and what happens to the outer shell?"
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "equation",
+      "label": {
+        "en": "With uniform density, the inner sphere's mass shrinks as (R - d)³, faster than the 1/(R - d)² distance factor grows, leaving g at depth d equal to g(1 - d/R), a linear drop with depth"
+      },
+      "level1": {
+        "en": "Compare how quickly the inner sphere's mass shrinks with how quickly 1/(R - d)² grows as you go deeper."
+      },
+      "clue": {
+        "en": "For a uniform-density Earth, inner mass shrinks as (R - d)³ while 1/(R - d)² grows, leaving g at depth d equal to g(1 - d/R), which falls linearly with depth."
+      },
+      "level2Template": {
+        "en": "Because inner mass shrinks as (R - d)³ while 1/(R - d)² grows, g at depth d drops in a straight line as g(1 - ___)."
+      },
+      "accepted": [
+        "d/R",
+        "d / R",
+        "d÷R"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "whatIf",
+          "text": {
+            "en": "If the inner radius drops to half (R/2), the inner mass drops to one eighth while 1/r² grows four times. What fraction of g is left?"
+          },
+          "expected": [
+            "Half of g",
+            "g/2 or 4.9 m/s²",
+            "One eighth times four equals one half"
+          ],
+          "right": {
+            "en": "Yes — (1/8) × 4 = 1/2, which is why g falls linearly as g(1 - d/R)."
+          },
+          "wrong": {
+            "en": "Multiply the two effects: (1/8) of the mass × 4 from being half as far = 1/2 of surface g."
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "effect",
+      "label": {
+        "en": "At Earth's centre (d = R), no inner sphere remains and the surrounding layers cancel equally in every direction, so g = 0 m/s²"
+      },
+      "level1": {
+        "en": "What happens to the inner sphere when you reach Earth's centre (d = R)?"
+      },
+      "clue": {
+        "en": "At Earth's centre (d = R), no inner sphere remains and Earth's surrounding layers cancel equally in all directions, so g = 0 m/s²."
+      },
+      "level2Template": {
+        "en": "At Earth's centre (d = R), no inner sphere remains and all surrounding layers cancel out, so g reaches ___."
+      },
+      "accepted": [
+        "0",
+        "zero",
+        "0 m/s²",
+        "zero m/s²"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "At d = R, how much inner sphere is left below you, and what value does g reach?"
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Inside a uniform-density Earth, both the distance to the centre and the mass still below you change as you go deeper."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The outer shell cancels"
+      },
+      "text": {
+        "en": "By Newton's shell theorem, the outer shell cancels out to zero, so only the smaller ___ sphere of radius R - d pulls on the object."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Why the drop is linear"
+      },
+      "text": {
+        "en": "Because inner mass shrinks as (R - d)³ while 1/(R - d)² grows, g at depth d drops in a straight line as g(1 - ___)."
+      },
+      "rubricId": "p2"
+    },
+    {
+      "eyebrow": {
+        "en": "At Earth's centre"
+      },
+      "text": {
+        "en": "At Earth's centre (d = R), no inner sphere remains and all surrounding layers cancel out, so g reaches ___."
+      },
+      "rubricId": "p3"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-stronger-underground",
+      "label": {
+        "en": "Does not claim that gravity gets stronger underground"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "(gravity|g)\\s+(increases|gets stronger|grows|becomes larger)\\s+(deeper|underground|below)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that gravity gets stronger underground. Think about what happens to the outer shell and how much mass remains below you."
+        }
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "by": "kabir",
+      "name": {
+        "en": "Kabir"
+      },
+      "text": {
+        "en": "By the shell theorem, the outer shell cancels out so only the inner sphere acts on the object, and at the centre nothing is left below so g = 0 m/s²."
+      },
+      "marks": {
+        "p1": "covered",
+        "p2": "missed",
+        "p3": "covered"
+      },
+      "note": {
+        "en": "Kabir explains shell cancellation and why g reaches 0 m/s² at the centre, but skips why the decrease is linear via (R - d)³ / (R - d)² and g at depth d = g(1 - d/R)."
+      }
+    },
+    {
+      "id": "s2",
+      "by": "meera",
+      "name": {
+        "en": "Meera"
+      },
+      "text": {
+        "en": "As you go deeper you get closer to the centre so g gets stronger at first, and then suddenly drops to zero at the centre."
+      },
+      "marks": {
+        "p1": "missed",
+        "p2": "missed",
+        "p3": "partial"
+      },
+      "note": {
+        "en": "Meera knows g is zero at the centre, but misses shell cancellation and wrongly thinks getting closer makes g stronger underground."
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "Inside a uniform-density Earth at depth d, Newton's shell theorem shows that the outer spherical shell produces zero net gravitational force, leaving only the smaller inner sphere of radius R - d. Because that inner sphere's mass shrinks as (R - d)³ while the distance factor 1/(R - d)² grows more slowly, the ratio leaves g at depth d = g(1 - d/R), so g decreases linearly with depth. At Earth's centre (d = R), no inner sphere remains and all surrounding layers cancel equally in every direction, making g = 0 m/s²."
+  },
+  "tags": [
+    "depth-gravity",
+    "shell-theorem",
+    "uniform-density",
+    "gravitation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-008",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A quarry hoist links two ideal wheel-and-axle units. The first axle's output force pulls the second wheel's rim. Unit 1 has wheel radius $45\\text{ cm}$ and axle radius $9\\text{ cm}$. Unit 2 has wheel radius $48\\text{ cm}$. A worker applies $40\\text{ N}$ effort at Unit 1's handle to lift a $3200\\text{ N}$ stone on Unit 2's axle. Find the largest second-axle radius $r_2$ in cm that lifts the stone."
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "$16$ is the required mechanical advantage of Unit 2, not its axle radius $r_2$ in cm."
+      }
+    },
+    {
+      "value": 0.6,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You omitted Unit 1's mechanical advantage of $5$ and used $40\\text{ N}$ directly as Unit 2's effort."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Unit 1 has $\\text{MA}_1 = 45 / 9 = 5$, so it supplies $40\\text{ N} \\times 5 = 200\\text{ N}$ effort to Unit 2's wheel. Unit 2 then needs $\\text{MA}_2 \\ge 3200 / 200 = 16$, giving $r_2 \\le 48 / 16 = 3\\text{ cm}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find the output pull from Unit 1's axle; that force acts as the effort on Unit 2's wheel."
+    },
+    {
+      "en": "From Unit 2's required mechanical advantage, find the largest $r_2$ that satisfies $R_2 / r_2 \\ge \\text{MA}_2$."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage",
+    "compound-machine"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

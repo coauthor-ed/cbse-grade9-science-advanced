@@ -1,0 +1,8 @@
+{
+  "id": "blk-l01-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L01/WheelAxleGameScene.js",
+  "objective": { "en": "Set the wheel and axle radii so every load turns within its effort budget, and pick the right drum for the winch." },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

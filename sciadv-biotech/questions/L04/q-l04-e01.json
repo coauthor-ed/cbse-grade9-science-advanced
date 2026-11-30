@@ -1,0 +1,124 @@
+{
+  "id": "q-l04-e01",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "confidence": true,
+  "claim": {
+    "en": "Bt cotton poisons every insect that touches it."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Bollworm caterpillars that chew Bt cotton leaves stop feeding and die within a few days."
+      },
+      "source": {
+        "en": "Field pest count"
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Lab tests show Bt protein crystals dissolve only in strongly alkaline insect midguts, staying inactive in acidic or neutral guts."
+      },
+      "source": {
+        "en": "Gut chemistry test"
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Dissolved Bt toxin opens gut pores only after binding a specific caterpillar gut-wall receptor that bees and ladybirds lack."
+      },
+      "source": {
+        "en": "Receptor binding test"
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "An insect must swallow Bt leaf tissue for the protein to reach its gut; walking across a leaf causes no harm."
+      },
+      "source": {
+        "en": "Leaf contact trial"
+      }
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Field surveys record honeybees and ladybirds surviving in Bt cotton plots when broad chemical spraying drops."
+      },
+      "source": {
+        "en": "Beneficial insect survey"
+      }
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Mature cotton bolls burst open in autumn to expose dry white cellulose fibres used for spinning cloth."
+      },
+      "source": {
+        "en": "Crop anatomy note"
+      }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "against",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The claim is false because Bt toxin must be eaten and acts only with an alkaline gut and matching receptor."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The claim is true because bollworms die on Bt leaves, proving every insect near a Bt cotton plant is poisoned."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The claim cannot be decided because white cotton fibres hide whether Bt toxin is present inside green leaves."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": [
+      "c2",
+      "c3"
+    ],
+    "feedback": {
+      "en": "Those two specificity findings overturn the all-insect poison claim — without the alkaline-gut and matching-receptor requirements, bollworm deaths alone could look like a universal poison."
+    }
+  },
+  "explain": {
+    "en": "Bollworms die after eating Bt leaves, which can make the crop look like a universal poison at first glance. Yet Bt crystals must be swallowed, dissolve only in strongly alkaline midguts, and bind a specific gut-wall receptor absent in non-target insects such as bees and ladybirds—overturning the claim."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Strong case — you separated the single pest observation from the gut-specificity and contact evidence that overturns the all-insect poison claim."
+    },
+    "incorrect": {
+      "en": "Check which card shows a pest dying (supports at first glance), which cards prove Bt toxin requires eating plus an alkaline gut and matching receptor (against), and which cotton detail tells nothing about insects."
+    }
+  },
+  "hints": [],
+  "tags": [
+    "Bt cotton",
+    "Bt toxin",
+    "receptor",
+    "evidence-board"
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

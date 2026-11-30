@@ -1,0 +1,21 @@
+{
+  "id": "q-l04-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A spring has a spring constant of 250 N/m. How far does a 5 N load stretch it? Give your answer in centimetres."
+  },
+  "expectedValue": 2,
+  "tolerance": 0.1,
+  "unit": "cm",
+  "explanation": {
+    "en": "Turn the law around: x = F/k = 5/250 = 0.02 m. The question asks for centimetres, and 0.02 m is 2 cm. The units check out as you divide: newtons over newtons per metre leaves metres."
+  },
+  "hints": [
+    { "en": "First find the extension in metres by dividing the force by the spring constant." },
+    { "en": "Convert your metres to centimetres at the end: 1 m is 100 cm." }
+  ],
+  "tags": ["Hooke's law", "spring constant", "unit conversion"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

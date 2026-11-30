@@ -1,0 +1,119 @@
+{
+  "id": "q01-heavier-falls-faster",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "confidence": true,
+  "claim": {
+    "en": "Heavier or more compact objects always fall faster than lighter or flatter objects."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "In classroom air, a crumpled paper ball hits the floor before a flat sheet of the same mass."
+      },
+      "source": {
+        "en": "Classroom air drop test"
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "With all the air pumped out of a tube, the flat sheet and crumpled ball hit the bottom at the exact same instant."
+      },
+      "source": {
+        "en": "Airless vacuum tube test"
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "On the airless Moon, a heavy metal hammer and a light bird feather dropped together land side by side."
+      },
+      "source": {
+        "en": "Apollo 15 drop test"
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "A spring scale measures the exact same downward pull on the flat sheet and the crumpled ball, showing shape does not change gravity's pull."
+      },
+      "source": {
+        "en": "Spring scale check"
+      }
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "The flat paper sheet has rectangular corners, while the crumpled paper ball is roughly round."
+      },
+      "source": {
+        "en": "Visual note"
+      }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "against",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The claim is true because Earth pulls compact shapes harder than wide flat shapes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The claim is false because air resistance slows wide shapes; without air, objects fall together."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The claim cannot be judged because crumpling a sheet of paper changes its mass before the drop test."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": [
+      "c2",
+      "c3"
+    ],
+    "feedback": {
+      "en": "Those air-free drop tests are what overturn the claim — without them, the classroom air drop alone would leave the claim standing."
+    }
+  },
+  "explain": {
+    "en": "In air, the crumpled ball lands first only because air resistance pushes back less on its small cross-sectional area. Removing air in an airless vacuum tube or on the Moon removes air resistance, so different shapes and masses fall together."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Strong case — you separated the air-filled observation from the air-free tests that overturn the claim."
+    },
+    "incorrect": {
+      "en": "Check which tests remove air (against the claim), which happens only in air (supports it at first glance), and which visual detail gives no force evidence."
+    }
+  },
+  "hints": [],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "vacuum",
+    "free-fall",
+    "evidence-board"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

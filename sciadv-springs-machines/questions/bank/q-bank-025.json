@@ -1,0 +1,118 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A pulley winch of $75\\%$ efficiency lifts a $900\\text{ N}$ grain sack vertically by $2\\text{ m}$ at steady speed. How much input work is lost to friction as heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$450\\text{ J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$450\\text{ J}$ is $25\\%$ of the useful output work ($1800\\text{ J}$). Friction loss is $25\\%$ of the total input work ($2400\\text{ J}$), not of the output work."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$600\\text{ J}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Useful output work is $1800\\text{ J}$, total input work is $1800 / 0.75 = 2400\\text{ J}$, so friction takes $2400 - 1800 = 600\\text{ J}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$1800\\text{ J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1800\\text{ J}$ is the useful output work ($900\\text{ N} \\times 2\\text{ m}$), not the work lost to friction."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$2400\\text{ J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$2400\\text{ J}$ is the total input work supplied to the winch. Subtract the $1800\\text{ J}$ useful output work to get the friction loss."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The useful output work ($1800\\text{ J}$) is $75\\%$ of the $2400\\text{ J}$ input work, leaving $600\\text{ J}$ lost to friction."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Because $25\\%$ is lost, multiply the $1800\\text{ J}$ useful work by $0.25$ to find the heat loss."
+      },
+      "feedback": {
+        "en": "Efficiency compares output work to total input work, so $25\\%$ of total input work ($2400\\text{ J}$) is lost, not $25\\%$ of output work."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Dividing $1800\\text{ J}$ by $0.75$ gives the work lost to friction directly."
+      },
+      "feedback": {
+        "en": "Dividing useful output work by $0.75$ gives the total input work ($2400\\text{ J}$), from which you still subtract $1800\\text{ J}$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Useful output work is $900\\text{ N} \\times 2\\text{ m} = 1800\\text{ J}$. At $75\\%$ efficiency, total input work is $1800 / 0.75 = 2400\\text{ J}$, so $2400 - 1800 = 600\\text{ J}$ is lost to friction as heat."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find the useful output work ($\\text{load} \\times \\text{height}$), then use efficiency to find total input work."
+    },
+    {
+      "en": "The work lost to friction is the difference between total input work and useful output work."
+    }
+  ],
+  "tags": [
+    "efficiency",
+    "work",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

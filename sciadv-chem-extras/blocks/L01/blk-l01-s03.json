@@ -1,0 +1,17 @@
+{
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain block catching blk-l01-s02's deferred verdict. Plates live: glow bends toward negative plate (plus magnetic field deflection noted); gas dial ranks bends by ion mass (H+ 1 u most, Ne+ 20 u middle, N2+ 28 u least); canal rays and proton named; neutron recalled in one line.",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L01/DeflectionScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

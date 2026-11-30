@@ -1,0 +1,104 @@
+{
+  "id": "q-l02-s06",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier purity-test check moved directly after blk-l02-s06; fixes 'at least two substances' wording and tags mixture-is-compound + probe on opt b.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A chemist runs a small sample from a bottled white powder on a chromatography column, and two separate bands form on the packing. What does this prove?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The bottle holds a mixture of at least two substances, rather than one pure compound."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Each band represents a component with its own grip on the solid, so two separate bands prove the sample contains at least two substances."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The sample is one pure compound, but tight column packing split the single substance in two."
+      },
+      "isCorrect": false,
+      "misconception": "mixture-is-compound",
+      "probe": {
+        "en": "Every molecule of one pure compound has the same grip on the solid. Can tight packing make identical molecules travel at two different speeds?"
+      },
+      "feedback": {
+        "en": "Tight packing slows the whole run evenly, but identical molecules of one pure compound experience the same grip and travel together in one band."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sample is pure, because only coloured dyes split into more than one band on silica."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Purity depends on how many substances are present, not on colour; two separate bands prove a mixture whether the sample is a dye or not."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing can be decided until the sample is heated to check its melting point."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two bands on a column already rule out a single pure compound, because one pure substance cannot form two distinct bands."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "One pure substance has one surface grip, so two distinct bands require multiple substances."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Packing silica tightly forces identical molecules of a pure compound to move at two different speeds."
+      },
+      "feedback": {
+        "en": "Identical molecules interact with the solid in the same way, so tight packing slows them equally without splitting them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A column tests purity only for coloured dyes and fails on white powders."
+      },
+      "feedback": {
+        "en": "Column chromatography tests purity for both coloured and colourless substances; two bands always signal a mixture."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "All molecules of a single pure compound experience the same surface grip on the adsorbent and travel together in one band. Seeing two separate bands proves the bottle holds a mixture of at least two substances. Tight packing slows the run without splitting a pure substance, and colour is not required for the test."
+  },
+  "hints": [
+    {
+      "en": "Each band is a component travelling at its own rate on the solid. Can one pure substance produce two separate bands?"
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "purity-test",
+    "analysis",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

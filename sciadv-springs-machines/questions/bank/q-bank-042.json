@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-042",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A $200\\text{ N/m}$ spring is compressed $6\\text{ cm}$. Within its elastic limit, $0.64\\text{ J}$ of work (no friction) compresses it further. Find the new compression in cm."
+  },
+  "expectedValue": 10,
+  "tolerance": 0.05,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 8,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$8\\text{ cm}$ ignores the $0.36\\text{ J}$ already stored at $6\\text{ cm}$. Add $0.36\\text{ J}$ and $0.64\\text{ J}$ first to get $1.00\\text{ J}$."
+      }
+    },
+    {
+      "value": 14,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$14\\text{ cm}$ finds an $8\\text{ cm}$ shift from $0.64\\text{ J}$ alone and adds $6\\text{ cm}$. Instead, add the stored energies: $U_2 = 0.36 + 0.64 = 1.00\\text{ J}$."
+      }
+    },
+    {
+      "value": 0.1,
+      "tol": 0.005,
+      "feedback": {
+        "en": "$0.10\\text{ m}$ is the new compression in metres. Multiply by $100$ to express the answer in centimetres."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At $x_1 = 0.06\\text{ m}$, stored energy is $U_1 = \\frac{1}{2} \\times 200 \\times 0.06^2 = 0.36\\text{ J}$. Adding $0.64\\text{ J}$ gives $U_2 = 1.00\\text{ J}$. Solving $\\frac{1}{2}(200)x_2^2 = 1.00$ gives $x_2 = 0.10\\text{ m} = 10\\text{ cm}$."
+  },
+  "hints": [
+    {
+      "en": "Convert $6\\text{ cm}$ to metres and find the elastic potential energy already stored."
+    },
+    {
+      "en": "Add the $0.64\\text{ J}$ of extra work to get the new total energy, then solve $\\frac{1}{2}kx_2^2 = U_2$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "work",
+    "difference-of-squares"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "q02-seesaw-pivot-explain",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain why the pivot's large upward force does not tip a balanced seesaw, and what happens if one side's rope pulls at 30° instead of 90°."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "equation",
+      "label": {
+        "en": "Torque around the pivot follows τ = F × d × sin θ, combining force, distance from the pivot, and the angle between the force and the plank"
+      },
+      "level1": {
+        "en": "Start with the rule that connects force, distance from the pivot, and angle to the turning effect on the seesaw."
+      },
+      "clue": {
+        "en": "Torque around the pivot follows τ = F × d × sin θ, combining the force, its distance from the pivot, and the angle between the force and the plank."
+      },
+      "level2Template": {
+        "en": "Torque around the pivot combines force, distance from the pivot, and angle through the rule τ = F × d × ___."
+      },
+      "accepted": [
+        "sin θ",
+        "sin(θ)",
+        "sin theta",
+        "sin(theta)"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Which three quantities multiply together to give the torque around the pivot?"
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "The pivot's upward force acts right at the pivot (d = 0 m), so its torque is F × 0 × sin θ = 0 N m and it cannot tip the seesaw"
+      },
+      "level1": {
+        "en": "Check how far from the pivot the pivot's upward force actually acts."
+      },
+      "clue": {
+        "en": "The pivot's upward force acts right at the pivot (d = 0 m), so its torque is F × 0 × sin θ = 0 N m and it cannot tip the seesaw."
+      },
+      "level2Template": {
+        "en": "The pivot's upward force acts right at the pivot where d = ___, so its torque is 0 N m and it cannot tip the seesaw."
+      },
+      "accepted": [
+        "0",
+        "0 m",
+        "zero",
+        "zero metres",
+        "zero meters"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "big-force-tips",
+          "anchors": [
+            "The huge upward pivot force tips the lighter side up.",
+            "Because 750 N is the biggest force, the pivot pushes the lighter end upward and tips the seesaw.",
+            "A 750 N force from the pivot creates a big turning effect on the lighter child."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "The pivot pushes up with 750 N, yes — but how far from the pivot does that force act?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "What is the distance d from the pivot to the point where the pivot's upward force acts?"
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "effect",
+      "label": {
+        "en": "Tilting one rope to 30° multiplies its torque by sin 30° = 0.5, halving that side's turning effect so the other side's larger torque tips the seesaw toward the unchanged side"
+      },
+      "level1": {
+        "en": "Compare the torque of the 30° rope with the unchanged side's torque using sin 30° = 0.5."
+      },
+      "clue": {
+        "en": "Tilting one rope to 30° multiplies its torque by sin 30° = 0.5, halving that side's turning effect so the unchanged side's larger torque tips the seesaw."
+      },
+      "level2Template": {
+        "en": "Tilting one rope to 30° multiplies its torque by sin 30° = ___, cutting that side's turning effect in half so the unchanged side tips the seesaw."
+      },
+      "accepted": [
+        "0.5",
+        "1/2",
+        "half",
+        "0.50"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "angle-ignored",
+          "anchors": [
+            "With the same force and distance, the rope gives the same torque at 30° and stays level.",
+            "Tilting the rope to 30° does not change the turning effect because the force is still 450 N at 1.0 m.",
+            "The seesaw stays balanced at 30° since the pull strength and distance did not change."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "When the rope tilts to 30°, does all of the 450 N pull across the plank, or only the sin 30° = 0.5 share?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "contrast",
+          "text": {
+            "en": "Which explanation correctly predicts what happens when one side's rope tilts to 30°?"
+          },
+          "samples": [
+            {
+              "text": {
+                "en": "At 30°, sin 30° = 0.5 halves that side's torque, so the unchanged side's larger torque tips the plank down."
+              },
+              "earns": true
+            },
+            {
+              "text": {
+                "en": "Because the pull is still 450 N at 1.0 m, the torque stays equal and the plank remains level."
+              },
+              "earns": false
+            }
+          ],
+          "why": {
+            "en": "Only the perpendicular component (F sin θ) turns the plank, so tilting to 30° halves that side's torque and tips the beam."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "On a balanced seesaw, opposing torques cancel out while the central pivot pushes upward to support the plank and loads."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The torque rule"
+      },
+      "text": {
+        "en": "Torque around the pivot combines force, distance from the pivot, and angle through the rule τ = F × d × ___."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Why the pivot cannot tip it"
+      },
+      "text": {
+        "en": "The pivot's upward force acts right at the pivot where d = ___, so its torque is 0 N m and it cannot tip the seesaw."
+      },
+      "rubricId": "p2"
+    },
+    {
+      "eyebrow": {
+        "en": "Tilting one rope to 30°"
+      },
+      "text": {
+        "en": "Tilting one rope to 30° multiplies its torque by sin 30° = ___, cutting that side's turning effect in half so the unchanged side tips the seesaw."
+      },
+      "rubricId": "p3"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-pivot-tips",
+      "label": {
+        "en": "Does not claim that the pivot tips or turns the plank"
+      },
+      "mustNot": true,
+      "point": "p2",
+      "pattern": "pivot(?:(?!\\b(?:not|never|cannot|can't|doesn't|does not|won't|will not|no|zero)\\b).){0,28}\\b(tips|turns)\\s+the",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that the pivot tips or turns the plank. Check its distance d from the pivot — what is F × 0?"
+        }
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "by": "ravi",
+      "name": {
+        "en": "Ravi"
+      },
+      "text": {
+        "en": "The pivot pushes upward at distance zero from itself, so it adds zero torque and never tips the plank. At 30°, only half the rope pull turns the plank, so it tips toward the other side."
+      },
+      "marks": {
+        "p1": "partial",
+        "p2": "covered",
+        "p3": "covered"
+      },
+      "note": {
+        "en": "Ravi clearly explains zero distance at the pivot and why tilting to 30° halves that side's turning effect and tips the plank, but does not state the general formula τ = F × d × sin θ."
+      }
+    },
+    {
+      "id": "s2",
+      "by": "anu",
+      "name": {
+        "en": "Anu"
+      },
+      "text": {
+        "en": "Since torque is F × d × sin θ, the pivot's upward push balances both weights, and pulling with the same 450 N at 1.0 m at 30° still keeps the seesaw level."
+      },
+      "marks": {
+        "p1": "covered",
+        "p2": "missed",
+        "p3": "missed"
+      },
+      "note": {
+        "en": "Anu states the torque equation correctly, but misses that d = 0 m makes the pivot's torque zero and wrongly assumes tilting to 30° leaves the torque unchanged."
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "Torque around the pivot is given by τ = F × d × sin θ. The pivot's large upward force supports the seesaw, but because it acts right at the pivot (d = 0 m), its torque is F × 0 × sin θ = 0 N m and it cannot tip the plank. If one side's rope tilts from 90° to 30°, sin 30° = 0.5 cuts that side's turning effect in half, so the unchanged side's larger torque tips the seesaw down."
+  },
+  "tags": [
+    "torque",
+    "seesaw",
+    "pivot",
+    "angle-sine",
+    "equilibrium"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

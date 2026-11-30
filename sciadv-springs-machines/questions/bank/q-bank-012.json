@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about tension in a stretched thread as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The SI unit of tension in a stretched thread is the newton."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "When you hang a heavier bob on a thread, the tension inside the thread decreases."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A heavier bob pulls down with more weight, so the tension in the thread increases."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A stretched thread can push an object forward along its length, like a rigid rod."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Tension is always a pulling force; a thread cannot push an object."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Tension acts along the thread and pulls away from the object tied to it."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Tension is a pulling force measured in newtons that acts along a string away from the attached object. Adding a heavier hanging weight increases the tension, and a thread can only pull, never push."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to a thread's stretch when you tie a heavier bob, and whether a string can push."
+    }
+  ],
+  "tags": [
+    "tension",
+    "weight"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

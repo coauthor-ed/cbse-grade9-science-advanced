@@ -1,0 +1,17 @@
+{
+  "id": "L08-d-along-door",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L08/blk-l08-d01-along-door.json"
+    },
+    {
+      "blockRef": "questions/L08/q-d08-check.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

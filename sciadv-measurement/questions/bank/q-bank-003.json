@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "A Pune carpenter's plank measures $8$ large tiles. Four small tiles match $1$ large tile. Find its length in small-tile units."
+  },
+  "expectedValue": 32,
+  "tolerance": 0,
+  "unit": "units",
+  "wrongValues": [
+    {
+      "value": 2,
+      "tol": 0,
+      "feedback": {
+        "en": "You divided $8$ by $4$ instead of multiplying. A smaller tile fits more times along the same plank, so the reading grows."
+      }
+    },
+    {
+      "value": 12,
+      "tol": 0,
+      "feedback": {
+        "en": "Unit size and reading trade by multiplication, not addition: multiply $8$ by $4$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Because $4$ small tiles match $1$ large tile, each large-tile length holds $4$ small tiles."
+    }
+  ],
+  "explanation": {
+    "en": "The plank keeps the same length, so $n_1 u_1 = n_2 u_2$. Since $1$ large tile equals $4$ small tiles, the reading multiplies by $4$: $8 \\times 4 = 32$."
+  },
+  "estimatedTimeSec": 75,
+  "tags": [
+    "measurement",
+    "unit",
+    "inversely-proportional",
+    "magnitude"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

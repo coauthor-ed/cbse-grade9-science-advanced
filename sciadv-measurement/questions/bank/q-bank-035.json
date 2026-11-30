@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A storage drum in Surat holds $400\\text{ L}$ of oil with density $0.8\\text{ g/cm}^3$. Use $1\\text{ m}^3 = 1000\\text{ L}$, $1\\text{ m} = 100\\text{ cm}$, $1\\text{ kg} = 1000\\text{ g}$ and $1\\text{ kg} = 2.2\\text{ lb}$. Find the mass of the oil in pounds."
+  },
+  "expectedValue": 704,
+  "tolerance": 0,
+  "unit": "lb",
+  "wrongValues": [
+    {
+      "value": 320,
+      "tol": 0,
+      "feedback": {
+        "en": "$320$ is the mass in kilograms. Multiply by $2.2$ to convert kilograms into pounds."
+      }
+    },
+    {
+      "value": 704000,
+      "tol": 0,
+      "feedback": {
+        "en": "You forgot to divide by $1000$ when converting grams to kilograms before converting to pounds."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First convert $400\\text{ L}$ into $\\text{cm}^3$ (or $\\text{m}^3$), then multiply by density to find the mass in kilograms."
+    },
+    {
+      "en": "Once you have the mass in kilograms, multiply by $2.2$ to get pounds."
+    }
+  ],
+  "explanation": {
+    "en": "First, $400\\text{ L} = 0.4\\text{ m}^3 = 400{,}000\\text{ cm}^3$. Multiplying by $0.8\\text{ g/cm}^3$ gives $320{,}000\\text{ g} = 320\\text{ kg}$, and $320 \\times 2.2 = 704\\text{ lb}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "conversion",
+    "power",
+    "FPS",
+    "kilogram",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

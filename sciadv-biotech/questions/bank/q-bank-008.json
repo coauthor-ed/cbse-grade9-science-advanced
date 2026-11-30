@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Which microorganism breaks down sugar in bread dough and makes the dough rise?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yeast, a helpful fungus"
+      },
+      "feedback": {
+        "en": "Correct. Yeast is a single-celled fungus that breaks down sugar during fermentation and releases gas that makes bread dough rise."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No microbe; germs only spoil"
+      },
+      "feedback": {
+        "en": "Not all microbes cause spoilage or disease. Helpful microbes like yeast and curd bacteria are widely used to make foods."
+      },
+      "misconception": "all-microbes-are-harmful"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bacteria used for curd"
+      },
+      "feedback": {
+        "en": "Curd bacteria turn warm milk into curd, whereas yeast is the fungus commonly used to raise bread dough."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Green algae in dough"
+      },
+      "feedback": {
+        "en": "Algae do not raise bread dough; bakers use yeast to break down sugar and release gas bubbles."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Yeast is a single-celled fungus widely used in baking. As yeast breaks down sugar during fermentation, it releases carbon dioxide gas that forms bubbles and makes bread dough rise."
+  },
+  "hints": [
+    {
+      "en": "Recall the single-celled fungus mixed into warm sugar water or flour dough to produce bubbles."
+    }
+  ],
+  "tags": [
+    "yeast",
+    "fungus",
+    "fermentation",
+    "bread"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

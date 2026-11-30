@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "evaluate",
+  "confidence": true,
+  "stem": {
+    "en": "The eye's angular limit equals $100\\ \\mu\\text{m}$ at $25\\text{ cm}$. Compare four viewing setups:\n\n- Setup I: Unaided eye at $50\\text{ cm}$, dots $150\\ \\mu\\text{m}$ apart.\n- Setup II: Unaided eye at $25\\text{ cm}$, dots $80\\ \\mu\\text{m}$ apart.\n- Setup III: $40\\times$ lens at $25\\text{ cm}$, feature $4\\ \\mu\\text{m}$ wide.\n- Setup IV: $200\\times$ lens at $50\\text{ cm}$, feature $0.8\\ \\mu\\text{m}$ wide.\n\nWhich exact subset reaches or exceeds the eye's resolution limit?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Setups I, III, and IV"
+      },
+      "misconception": "eye-limit-fixed-length",
+      "feedback": {
+        "en": "You compared every setup against a fixed $100\\ \\mu\\text{m}$ bar. At $50\\text{ cm}$, the limit doubles to $200\\ \\mu\\text{m}$, so both Setup I ($150\\ \\mu\\text{m}$) and Setup IV ($160\\ \\mu\\text{m}$) fall short."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Setups III and IV"
+      },
+      "feedback": {
+        "en": "Setup III clears $100\\ \\mu\\text{m}$ at $25\\text{ cm}$ ($160\\ \\mu\\text{m}$), but Setup IV is viewed at $50\\text{ cm}$ where the limit is $200\\ \\mu\\text{m}$, and $0.8\\ \\mu\\text{m} \\times 200 = 160\\ \\mu\\text{m}$ falls below $200\\ \\mu\\text{m}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Setup III only"
+      },
+      "feedback": {
+        "en": "Correct. At $25\\text{ cm}$ the limit is $100\\ \\mu\\text{m}$ and at $50\\text{ cm}$ it is $200\\ \\mu\\text{m}$; only Setup III ($4\\ \\mu\\text{m} \\times 40 = 160\\ \\mu\\text{m} \\ge 100\\ \\mu\\text{m}$) clears its distance limit."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Setup IV only"
+      },
+      "feedback": {
+        "en": "Although $200\\times$ is the largest magnification, $0.8\\ \\mu\\text{m} \\times 200 = 160\\ \\mu\\text{m}$, which is smaller than the $200\\ \\mu\\text{m}$ limit at $50\\text{ cm}$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At any viewing distance, any gap or magnified width of at least $100\\ \\mu\\text{m}$ separates clearly for the eye."
+      },
+      "feedback": {
+        "en": "The limit scales with viewing distance: doubling distance from $25\\text{ cm}$ to $50\\text{ cm}$ doubles the threshold from $100\\ \\mu\\text{m}$ to $200\\ \\mu\\text{m}$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Doubling distance to $50\\text{ cm}$ doubles the limit to $200\\ \\mu\\text{m}$, leaving only Setup III above limit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A $200\\times$ lens magnifies five times more than a $40\\times$ lens, so Setup IV must beat Setup III."
+      },
+      "feedback": {
+        "en": "Magnification alone does not decide: Setup IV starts with a five-times smaller feature and views it from twice as far away."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The eye's resolution threshold is $100\\ \\mu\\text{m}$ at $25\\text{ cm}$ and doubles to $200\\ \\mu\\text{m}$ at $50\\text{ cm}$. Setups I ($150\\ \\mu\\text{m} < 200\\ \\mu\\text{m}$), II ($80\\ \\mu\\text{m} < 100\\ \\mu\\text{m}$), and IV ($0.8 \\times 200 = 160\\ \\mu\\text{m} < 200\\ \\mu\\text{m}$) all fall short, so only Setup III ($4 \\times 40 = 160\\ \\mu\\text{m} \\ge 100\\ \\mu\\text{m}$) clears the limit."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-010-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-010-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-010-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the eye's threshold at $25\\text{ cm}$ and $50\\text{ cm}$ first, then compare each setup's apparent width against its own threshold."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "eye-limit",
+    "visual-angle",
+    "magnification",
+    "olympiad",
+    "misconception"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

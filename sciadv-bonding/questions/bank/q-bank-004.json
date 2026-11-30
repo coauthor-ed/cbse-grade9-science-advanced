@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-004",
+  "type": "numeric-value@1",
+  "_comment": "L01 bank: computes non-bonding electrons on nitrogen in NH3 (5 outer - 3 shared = 2).",
+  "difficulty": "easy",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Nitrogen (configuration 2, 5) forms three single bonds with hydrogen atoms (1 outer electron each) in $\\text{NH}_3$. Find the number of non-bonding electrons on nitrogen."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "unit": "electrons",
+  "wrongValues": [
+    {
+      "value": 1,
+      "tol": 0,
+      "feedback": {
+        "en": "1 is the number of lone pairs on nitrogen, not individual electrons. One lone pair contains 2 non-bonding electrons."
+      }
+    },
+    {
+      "value": 4,
+      "tol": 0,
+      "feedback": {
+        "en": "4 includes nitrogen's 2 inner-shell electrons. Count only the outer shell (5), minus 3 electrons shared in bonds, leaving 2."
+      }
+    },
+    {
+      "value": 5,
+      "tol": 0,
+      "feedback": {
+        "en": "5 is nitrogen's total outer electrons before bonding. Subtract the 3 electrons placed into the three N–H bonds to get 2."
+      }
+    },
+    {
+      "value": 6,
+      "tol": 0,
+      "feedback": {
+        "en": "6 is the total bonding electrons in the three N–H bonds. Non-bonding electrons are the 5 - 3 = 2 unshared outer electrons on nitrogen."
+      }
+    },
+    {
+      "value": 8,
+      "tol": 0,
+      "feedback": {
+        "en": "8 is the full octet around nitrogen (6 shared plus 2 non-bonding). Only 2 of those electrons are non-bonding."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Nitrogen (2, 5) brings 5 outer electrons. Forming three single covalent bonds with hydrogen uses 3 of nitrogen's outer electrons, leaving $5 - 3 = 2$ non-bonding electrons (one lone pair) on nitrogen."
+  },
+  "hints": [
+    {
+      "en": "Start with nitrogen's 5 outer electrons and subtract 1 electron for each of the three N–H single bonds."
+    }
+  ],
+  "tags": [
+    "lone-pairs",
+    "lewis-formula"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

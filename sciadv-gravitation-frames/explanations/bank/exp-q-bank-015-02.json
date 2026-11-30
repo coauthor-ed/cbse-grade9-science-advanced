@@ -1,0 +1,75 @@
+{
+  "id": "exp-q-bank-015-02",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-015-02.md",
+  "graph": {
+    "xLabel": "East (km)",
+    "yLabel": "North (km)",
+    "xDomain": [
+      0,
+      12
+    ],
+    "yDomain": [
+      0,
+      9
+    ],
+    "xStep": 2,
+    "yStep": 1,
+    "functions": [
+      {
+        "points": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "label": "Driven route",
+        "color": "muted"
+      },
+      {
+        "points": [
+          [
+            2,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "label": "Displacement = 8 km",
+        "color": "success"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 1,
+        "label": "D(2, 1)"
+      },
+      {
+        "x": 10,
+        "y": 1,
+        "label": "K(10, 1)"
+      }
+    ],
+    "a11yCaption": "A muted outline of the driven route compared with the green straight displacement line from D(2, 1) to K(10, 1), measuring 8 km east."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

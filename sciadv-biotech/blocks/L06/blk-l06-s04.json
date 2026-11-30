@@ -1,0 +1,11 @@
+{
+  "id": "blk-l06-s04",
+  "type": "content-block@1",
+  "_comment": "Seven fermenter designs from 1 L lab glass to 100,000 L industrial steel; six shared biological jobs stay constant even when vessels mix with bubbles instead of a stirrer.",
+  "markdownRef": "blocks/L06/blk-l06-s04.md",
+  "simulation": {
+    "src": "simulations/L06/FermenterScaleScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

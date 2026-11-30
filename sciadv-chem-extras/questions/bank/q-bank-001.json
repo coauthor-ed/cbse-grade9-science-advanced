@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-001",
+  "type": "fill-blank@2",
+  "_comment": "L01 bank easy daily: 4-blank cloze on Goldstein's 1886 perforated-cathode setup, positive gas ions, opposite field bend, and hydrogen's proton.",
+  "difficulty": "easy",
+  "topicId": "canal-rays-and-spectra",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 75,
+  "template": {
+    "en": "In 1886, Goldstein used a {a} cathode to observe canal rays. These rays are {b} of the gas in the tube. In an electric field, they bend in the {c} direction to electrons. Hydrogen yields the lightest one, the {d}, established by Rutherford in 1919."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": ["perforated"],
+      "options": [
+        { "value": "perforated", "label": { "en": "perforated" } },
+        { "value": "solid", "label": { "en": "solid" } },
+        { "value": "wooden", "label": { "en": "wooden" } },
+        { "value": "heated", "label": { "en": "heated" } }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": ["positive ions"],
+      "options": [
+        { "value": "free electrons", "label": { "en": "free electrons" } },
+        { "value": "positive ions", "label": { "en": "positive ions" } },
+        { "value": "neutral atoms", "label": { "en": "neutral atoms" } },
+        { "value": "light waves", "label": { "en": "light waves" } }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": ["opposite"],
+      "options": [
+        { "value": "same", "label": { "en": "same" } },
+        { "value": "vertical", "label": { "en": "vertical" } },
+        { "value": "opposite", "label": { "en": "opposite" } },
+        { "value": "circular", "label": { "en": "circular" } }
+      ]
+    },
+    {
+      "id": "d",
+      "expected": ["proton"],
+      "options": [
+        { "value": "neutron", "label": { "en": "neutron" } },
+        { "value": "electron", "label": { "en": "electron" } },
+        { "value": "photon", "label": { "en": "photon" } },
+        { "value": "proton", "label": { "en": "proton" } }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Goldstein's perforated cathode let canal rays pass through its holes. Because they consist of positive gas ions, they deflect opposite to negative electrons in an electric field, and hydrogen produces the lightest positive ion—the proton."
+  },
+  "hints": [
+    {
+      "en": "Think of the holes (canals) in Goldstein's cathode and the sign of charge on gas ions that lose electrons."
+    }
+  ],
+  "tags": ["canal-rays", "goldstein", "proton"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

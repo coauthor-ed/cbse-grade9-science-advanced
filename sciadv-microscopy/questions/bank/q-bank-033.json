@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-033",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Ernst Abbe linked resolution to wavelength, and Ernst Ruska built an electron microscope in the 1930s. Why do electrons resolve finer detail than light?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Electrons have shorter waves"
+      },
+      "feedback": {
+        "en": "Correct. Electron beams have a wavelength near $0.005\\text{ nm}$ versus $550\\text{ nm}$ for visible light, giving much finer resolution."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Glass lenses zoom electrons more"
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Glass lenses cannot focus electrons, and higher magnification alone never creates finer resolution."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Visible light moves in a vacuum"
+      },
+      "feedback": {
+        "en": "Electron beams need a vacuum to avoid air scattering, but the resolution leap comes from their much shorter wavelength."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Electrons need no focusing"
+      },
+      "feedback": {
+        "en": "Electron microscopes still focus the beam tightly using electromagnetic coils instead of glass lenses."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Adding stronger glass convex lenses inside an electron column magnifies detail past the visible-light limit."
+      },
+      "feedback": {
+        "en": "Electrons are focused by electromagnets, not glass, and resolution is set by wavelength rather than zoom alone."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pumping air out of the tube makes visible light waves shrink to the size of an atom."
+      },
+      "feedback": {
+        "en": "A vacuum stops air from scattering electrons; it does not shrink the wavelength of visible light."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Shorter electron wavelengths separate much closer points than $550\\text{ nm}$ light."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Ernst Abbe showed that resolution depends on wavelength: shorter waves separate closer points. Because electrons behave like waves of about $0.005\\text{ nm}$ compared with about $550\\text{ nm}$ for visible light, Ernst Ruska's electron microscope achieved vastly higher resolving power."
+  },
+  "hints": [
+    {
+      "en": "Compare the wavelength of visible light ($\\sim 550\\text{ nm}$) with the wavelength of fast electrons ($\\sim 0.005\\text{ nm}$)."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "wavelength",
+    "resolution",
+    "electron-microscope"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "q-l07-sd01",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "A farmer grows Bt cotton every year without a border refuge, and after five seasons bollworms survive on the leaves. (a) Explain how resistance spreads in the pest population. (b) Name one affected group and how they are impacted."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p-variation",
+      "kind": "cause",
+      "label": {
+        "en": "A few bollworms already carried a pre-existing inherited genetic trait that let them survive Bt toxin — the toxin did not teach them or edit their DNA"
+      },
+      "level1": {
+        "en": "Start with where the first surviving bollworms got their resistance — was it already present as a genetic trait, or taught by the toxin?"
+      },
+      "clue": {
+        "en": "A few bollworms in the population already carried an inherited genetic variation that tolerated the Bt protein; the toxin did not train them or copy crop genes into their DNA."
+      },
+      "level2Template": {
+        "en": "Resistance starts because a few bollworms already carried an inherited ___ trait that let them survive the Bt toxin."
+      },
+      "accepted": [
+        "genetic",
+        "resistance",
+        "survival",
+        "pre-existing genetic",
+        "inherited resistance"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-teaches",
+          "tag": "evolution-is-needs-driven",
+          "anchors": [
+            "The Bt toxin teaches bollworms to resist it over five seasons.",
+            "Caterpillars learn to tolerate the Bt protein because they need to survive.",
+            "Repeated exposure to Bt cotton trains pests to become immune."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Suppose zero bollworms in the field carried a survival trait. Could Bt leaves teach them to become resistant, or would every caterpillar die?"
+            }
+          }
+        },
+        {
+          "id": "wi-dna-transfer",
+          "tag": "acquired-traits-inherited",
+          "anchors": [
+            "Eating Bt cotton leaves copies the plant toxin gene into the bollworm's DNA.",
+            "Caterpillars absorb resistance genes from the GM cotton leaves they chew.",
+            "Chewing Bt leaves rewrites the larvae's DNA so their eggs carry the plant gene."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "When a caterpillar digests cotton leaves as food, does that copy plant genes into the insect's own DNA, or did the survivor already carry its own gene?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Where did the first survivors' resistance come from before they met Bt cotton — pre-existing genetic variation, or exposure to the leaves?"
+          }
+        }
+      }
+    },
+    {
+      "id": "p-inherit",
+      "kind": "mechanism",
+      "label": {
+        "en": "Without a refuge strip of ordinary cotton to keep sensitive pests mixing in, resistant survivors mate and pass the trait to their eggs, so super-bugs dominate across seasons"
+      },
+      "level1": {
+        "en": "Explain what happens over five seasons when surviving resistant bollworms reproduce with no ordinary cotton refuge nearby."
+      },
+      "clue": {
+        "en": "Surviving bollworms pass the inherited trait to their eggs; without a refuge strip of ordinary cotton to keep sensitive pests mixing in, resistant offspring make up most of the population within a few seasons."
+      },
+      "level2Template": {
+        "en": "Without a ___ strip of ordinary cotton to keep sensitive pests mixing in, resistant survivors pass the trait to their eggs and dominate within five seasons."
+      },
+      "accepted": [
+        "refuge",
+        "border refuge",
+        "non-Bt cotton",
+        "ordinary cotton"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "whatIf",
+          "text": {
+            "en": "What if the farmer planted a refuge strip of ordinary non-Bt cotton along the field border — how would that change what happens across five seasons?"
+          },
+          "expected": [
+            "Sensitive bollworms from the refuge strip mate with resistant survivors, slowing down how fast resistance spreads.",
+            "Ordinary cotton keeps non-resistant pests in the population so resistant traits do not take over as quickly.",
+            "A refuge strip keeps susceptible bollworms mixing in, diluting the resistance trait each season."
+          ],
+          "right": {
+            "en": "Exactly — keeping sensitive pests mixing in from a refuge strip slows the buildup of resistant super-bugs."
+          },
+          "wrong": {
+            "en": "Think about who the resistant survivors mate with: ordinary cotton keeps sensitive bollworms in the mix, slowing resistance."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-stakeholder",
+      "kind": "perspective",
+      "label": {
+        "en": "Names an affected group (such as farmers, neighbouring farms, or consumers) and explains a concrete impact like lost crop yield, higher spraying costs, or spreading resistant pests"
+      },
+      "level1": {
+        "en": "Do not forget part (b): pick one affected group — such as the farmer, neighbouring farms, or buyers — and describe how they are affected."
+      },
+      "clue": {
+        "en": "Farmers lose the pest-control benefit they paid extra seed costs for, face damaged harvests, and must spend more on chemical sprays; neighbouring farms can also face the spreading resistant pests."
+      },
+      "level2Template": {
+        "en": "When resistant pests take over, ___ lose the crop protection they paid for and face higher spray costs or smaller harvests."
+      },
+      "accepted": [
+        "farmers",
+        "smallholder farmers",
+        "cotton farmers",
+        "neighbouring farmers",
+        "growers"
+      ],
+      "probes": {
+        "missing": {
+          "kind": "ask",
+          "text": {
+            "en": "Name one real group of people affected when Bt resistance spreads — such as the farmer, neighbouring farms, or buyers — and explain how their work or costs change."
+          }
+        },
+        "partial": {
+          "kind": "contrast",
+          "text": {
+            "en": "Which sentence better answers part (b) about an affected group?"
+          },
+          "samples": [
+            {
+              "text": {
+                "en": "Farmers are hit hard because the costly Bt seed stops protecting their crop, cutting yields and forcing extra spending on chemical sprays."
+              },
+              "earns": true
+            },
+            {
+              "text": {
+                "en": "Everyone in the area is negatively affected when pests survive."
+              },
+              "earns": false
+            }
+          ],
+          "why": {
+            "en": "The first answer names a specific group (farmers) and gives a concrete impact on yield and spraying costs instead of a vague claim."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Growing Bt cotton for five seasons with no refuge strip changes which bollworms survive to reproduce."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Where survival starts"
+      },
+      "text": {
+        "en": "Resistance starts because a few bollworms already carried an inherited ___ trait that let them survive the Bt toxin."
+      },
+      "rubricId": "p-variation"
+    },
+    {
+      "eyebrow": {
+        "en": "How it spreads across seasons"
+      },
+      "text": {
+        "en": "Without a ___ strip of ordinary cotton to keep sensitive pests mixing in, resistant survivors pass the trait to their eggs and dominate within five seasons."
+      },
+      "rubricId": "p-inherit"
+    },
+    {
+      "eyebrow": {
+        "en": "Who bears the cost"
+      },
+      "text": {
+        "en": "When resistant pests take over, ___ lose the crop protection they paid for and face higher spray costs or smaller harvests."
+      },
+      "rubricId": "p-stakeholder"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-lamarck-training",
+      "label": {
+        "en": "Does not claim that Bt toxin teaches, trains, or makes pests learn resistance"
+      },
+      "mustNot": true,
+      "point": "p-variation",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|false|wrong|untrue|myth|don't|doesn't|didn't|cannot|can't|won't|aren't|isn't|wasn't|weren't)(?:\\s+[a-z'-]+){0,4}\\s+)\\b(?:teach(?:es|ing)?|taught|learn(?:s|ed|ing)?|train(?:s|ed|ing)?)\\b",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You used wording like teach, learn, or train. Does a chemical toxin train caterpillars, or do a few already carry an inherited survival gene?"
+        }
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "by": "kabir",
+      "name": {
+        "en": "Kabir"
+      },
+      "text": {
+        "en": "Every year the Bt leaves train the bollworms to survive the toxin, so after five seasons farmers lose cotton yield and spend more on chemical sprays."
+      },
+      "marks": {
+        "p-variation": "missed",
+        "p-inherit": "missed",
+        "p-stakeholder": "covered"
+      },
+      "note": {
+        "en": "Kabir gives a clear impact on farmers, but relies on the wrong idea that Bt leaves train pests instead of explaining pre-existing inherited variation and reproduction without a refuge."
+      }
+    },
+    {
+      "id": "s2",
+      "by": "ananya",
+      "name": {
+        "en": "Ananya"
+      },
+      "text": {
+        "en": "Natural selection acts on pre-existing allelic variation in the pest cohort: resistant larvae survive Bt endotoxins and transmit heritable alleles across five unbuffered monoculture seasons."
+      },
+      "marks": {
+        "p-variation": "covered",
+        "p-inherit": "covered",
+        "p-stakeholder": "missed"
+      },
+      "note": {
+        "en": "Ananya uses heavy jargon and gets variation and inheritance right, but skips part (b) completely — never naming an affected group or how they are impacted."
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "Bt toxin does not teach bollworms or rewrite their DNA. A few caterpillars already carried an inherited genetic trait that let them survive the toxin. Without a refuge strip of ordinary cotton to keep sensitive bollworms mixing in, those resistant survivors mate and pass the trait to their eggs, so super-bugs take over within five seasons. Farmers are hit directly: they pay for Bt seed yet lose pest protection, facing damaged harvests and extra chemical spraying costs (and neighbouring farms face the spreading resistant pests too)."
+  },
+  "tags": ["resistance", "super-bugs", "refuge strip", "biosafety", "stakeholders"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

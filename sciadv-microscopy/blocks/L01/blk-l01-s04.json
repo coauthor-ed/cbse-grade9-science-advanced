@@ -1,0 +1,53 @@
+{
+  "id": "blk-l01-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s04.md",
+  "simulation": {
+    "src": "simulations/L01/ResolutionTimelineScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What did Hans and Zacharias Janssen's 1590 tube change compared with an earlier spectacle lens?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It placed two lenses inside one tube, building the first compound microscope."
+          },
+          "reply": {
+            "en": "Right. Combining two lenses inside a single tube created the first compound microscope, magnifying a printed page far more than one spectacle lens."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It ground a single glass bead to about 300× to reveal living pond bacteria."
+          },
+          "reply": {
+            "en": "That was Antony van Leeuwenhoek's single-lens microscope in the 1670s, not Janssen's two-lens tube in 1590."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It set a water flask beside an oil lamp to brighten a slice of oak-bark cork."
+          },
+          "reply": {
+            "en": "That water-flask lighting belonged to Robert Hooke's 1665 compound microscope, seventy-five years after Janssen's tube."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "True year timeline (1250 -> 1590 -> 1665 -> 1670s) in 3 beats; introduces and defines compound microscope on beat 1, corrects Fig 9.1 B water-flask condenser and Leeuwenhoek's bead.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

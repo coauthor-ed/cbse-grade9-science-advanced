@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Which fermenter part bubbles sterile compressed air into the broth to supply oxygen for aerobic respiration?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Air sparger"
+      },
+      "feedback": {
+        "en": "Correct. The air sparger releases sterile compressed air as fine bubbles into the broth to support aerobic microbial respiration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cooling water jacket"
+      },
+      "feedback": {
+        "en": "The cooling water jacket surrounds the vessel to carry away excess heat, not to supply air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Automatic pH sensor"
+      },
+      "feedback": {
+        "en": "The pH sensor monitors broth acidity so a base can be added when needed; it does not bubble air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bottom harvest valve"
+      },
+      "feedback": {
+        "en": "The bottom product outlet drains finished culture for harvest rather than aerating the tank."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The air sparger sits near the bottom of the fermenter and bubbles sterile compressed air through the broth so aerobic microbes receive oxygen for respiration."
+  },
+  "hints": [
+    {
+      "en": "Match the part to aeration: which perforated ring at the bottom of the tank releases air bubbles?"
+    }
+  ],
+  "tags": [
+    "sparger",
+    "fermenter",
+    "aerobic-respiration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

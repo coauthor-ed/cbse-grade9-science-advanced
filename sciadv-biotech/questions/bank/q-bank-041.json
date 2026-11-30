@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-041",
+  "type": "sequence-order@1",
+  "difficulty": "hard",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange all six stages of the industrial fermentation process in their exact order from start to finish."
+  },
+  "items": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Prepare the nutrient culture medium for the chosen microbe."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Sterilise both the culture medium and the fermenter equipment."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Prepare a pure starter microbial culture (inoculum)."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Grow the microbes inside the fermenter under controlled conditions."
+      }
+    },
+    {
+      "id": "s5",
+      "text": {
+        "en": "Extract and purify the desired product from the culture."
+      }
+    },
+    {
+      "id": "s6",
+      "text": {
+        "en": "Treat and safely dispose of leftover waste materials."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "explanation": {
+    "en": "Industrial fermentation follows six strict stages: prepare the culture medium, sterilise the medium and equipment, prepare the pure inoculum, grow the microbes in the fermenter under controlled conditions, extract and purify the product, and finally treat and dispose of waste materials."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Split the six stages into three pairs: getting clean broth ready, growing the starter culture inside the tank, and finishing with product purification and waste treatment."
+    }
+  ],
+  "tags": [
+    "fermentation-process",
+    "sterile",
+    "inoculum",
+    "fermenter"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

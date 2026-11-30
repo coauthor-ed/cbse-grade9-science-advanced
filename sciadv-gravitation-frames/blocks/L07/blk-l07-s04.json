@@ -1,0 +1,40 @@
+{
+  "id": "blk-l07-s04",
+  "type": "content-block@1",
+  "core": true,
+  "_comment": "Full g vs r profile on GravityProfileScene (worlds: inside_half, surface_peak, outside_twin; breakIt goal: outside twin at 4.9 m/s²). Defines r explicitly; straight climb inside, 1/r² fall outside, surface peak at 9.8 m/s², every smaller value reached twice.",
+  "markdownRef": "blocks/L07/blk-l07-s04.md",
+  "simulation": {
+    "src": "simulations/L07/GravityProfileScene.js",
+    "position": "right",
+    "world": "surface_peak",
+    "worlds": [
+      "inside_half",
+      "surface_peak",
+      "outside_twin"
+    ],
+    "breakIt": [
+      {
+        "id": "outside-twin-49",
+        "goal": {
+          "en": "Place the probe outside Earth where g = 4.9 m/s²."
+        },
+        "world": "surface_peak",
+        "when": {
+          "rKm": {
+            "min": 8900,
+            "max": 9200
+          }
+        },
+        "done": {
+          "en": "At r ≈ 9051 km (2651 km above the surface), g drops to 4.9 m/s² — matching halfway inside at r = 3200 km."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-032",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Scientists cut both the human insulin gene and the bacterial plasmid with the same restriction enzyme."
+  },
+  "reason": {
+    "en": "Using the same restriction enzyme leaves matching sticky ends that pair by base pairing before DNA ligase joins them."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Look at the link between the two sentences: creating matching sticky ends for base pairing is the direct reason both DNA pieces are cut with the same enzyme."
+    },
+    "c": {
+      "en": "Re-read the Reason carefully: matching sticky ends really do pair up by base pairing so DNA ligase can seal the plasmid closed."
+    },
+    "d": {
+      "en": "The Assertion is true: scientists must use the same restriction enzyme on both human DNA and the bacterial plasmid so their cut ends fit together."
+    }
+  },
+  "explanation": {
+    "en": "Both Assertion A and Reason R are true, and Reason R explains Assertion A. Cutting both the human insulin gene and the plasmid with the same restriction enzyme produces matching sticky ends that align by base pairing, allowing DNA ligase to seal them into a recombinant plasmid."
+  },
+  "hints": [
+    {
+      "en": "Check whether both statements are true, then ask if matching sticky ends for base pairing is why the same enzyme is used."
+    }
+  ],
+  "tags": [
+    "restriction-enzyme",
+    "sticky-ends",
+    "dna-ligase",
+    "recombinant-dna"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

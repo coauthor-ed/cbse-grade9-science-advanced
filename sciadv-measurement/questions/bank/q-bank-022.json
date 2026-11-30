@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-022",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "practice": "daily",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "The newton ($\\text{N}$) is not listed among the seven SI base units."
+  },
+  "reason": {
+    "en": "One newton is built only from the base units kilogram and metre, with no unit of time."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false: one newton equals $1\\text{ kg}\\cdot\\text{m/s}^2$, so it also uses the second for time."
+    },
+    "b": {
+      "en": "The Reason is false, not true: the newton includes second squared in the denominator ($1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$)."
+    },
+    "d": {
+      "en": "The Assertion is true because the newton is a derived unit, while the Reason is false because it leaves out the second."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check each statement separately. Write out $1\\text{ N}$ in SI base units before judging the Reason."
+    }
+  ],
+  "explanation": {
+    "en": "The Assertion is true: the newton is a derived unit, not one of the seven SI base units. The Reason is false because $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$, which uses kilogram, metre and second."
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "derived-unit",
+    "newton"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "q-l01-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship L01 predict-grid across hydrogen, helium, and neon worlds of LampSpectrumScene: line pattern, brightest visible region, and uniqueness vs sodium (light and wavelengths only).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Three gas-discharge lamps glow in front of the same prism: hydrogen glows reddish-pink, helium glows pale yellow-peach, and neon glows bright red-orange. For each lamp, predict whether the screen shows thin separate lines, where its brightest visible lines sit, and whether its lines sit at the same positions as sodium's two yellow lines."
+  },
+  "columns": [
+    {
+      "id": "hydrogen",
+      "label": {
+        "en": "Hydrogen lamp"
+      },
+      "world": "hydrogen"
+    },
+    {
+      "id": "helium",
+      "label": {
+        "en": "Helium lamp"
+      },
+      "world": "helium"
+    },
+    {
+      "id": "neon",
+      "label": {
+        "en": "Neon lamp"
+      },
+      "world": "neon"
+    }
+  ],
+  "rows": [
+    {
+      "id": "pattern",
+      "text": {
+        "en": "Shows thin separate lines (not a rainbow fan)?"
+      },
+      "outcomes": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "region",
+      "text": {
+        "en": "Brightest visible lines"
+      },
+      "outcomes": [
+        "red-blue-violet",
+        "yellow-mixed",
+        "red-orange"
+      ]
+    },
+    {
+      "id": "match",
+      "text": {
+        "en": "Same positions as sodium's two yellow lines?"
+      },
+      "outcomes": [
+        "yes",
+        "no"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "yes",
+      "text": {
+        "en": "Yes"
+      }
+    },
+    {
+      "id": "no",
+      "text": {
+        "en": "No"
+      }
+    },
+    {
+      "id": "red-blue-violet",
+      "text": {
+        "en": "Red, blue, and violet lines"
+      }
+    },
+    {
+      "id": "yellow-mixed",
+      "text": {
+        "en": "Bright yellow plus other colours"
+      }
+    },
+    {
+      "id": "red-orange",
+      "text": {
+        "en": "Dense red-orange cluster"
+      }
+    }
+  ],
+  "answers": {
+    "hydrogen": {
+      "pattern": "yes",
+      "region": "red-blue-violet",
+      "match": "no"
+    },
+    "helium": {
+      "pattern": "yes",
+      "region": "yellow-mixed",
+      "match": "no"
+    },
+    "neon": {
+      "pattern": "yes",
+      "region": "red-orange",
+      "match": "no"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "hydrogen": {
+      "en": "Glowing hydrogen gas gives thin separate lines — visible red, cyan-blue, blue-violet, and violet lines crowding toward violet — at hydrogen's own fixed wavelengths, not sodium's."
+    },
+    "helium": {
+      "en": "Glowing helium gas gives thin separate lines led by a bright yellow line alongside red, green, and blue-violet lines, at helium's own wavelengths distinct from sodium's close yellow pair."
+    },
+    "neon": {
+      "en": "Glowing neon gas gives thin separate lines packed densely in the red and orange region with dark space in blue and violet, matching no other element."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L01/LampSpectrumScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "Every glowing gas produces thin separate lines rather than a continuous fan, and each element has its own unique positions on the screen: hydrogen gives red, blue, and violet lines, helium gives bright yellow along with other colours, and neon packs bright lines in the red-orange region."
+  },
+  "tags": [
+    "line-spectrum",
+    "hydrogen",
+    "helium",
+    "neon",
+    "predict-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

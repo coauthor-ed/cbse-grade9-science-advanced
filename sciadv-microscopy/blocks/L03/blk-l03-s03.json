@@ -1,0 +1,23 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/ContrastModesScene.js",
+    "position": "below",
+    "world": "phase",
+    "worlds": [
+      "brightfield",
+      "phase",
+      "fluorescence",
+      "stain"
+    ]
+  },
+  "_comment": "POE explain: recalls prediction, defines contrast, and compares brightfield, phase contrast (Zernike 1953), fluorescence, and stained brightfield with world lever.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

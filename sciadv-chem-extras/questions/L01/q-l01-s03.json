@@ -1,0 +1,75 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "_comment": "Single-tier canal-ray charge check after s03 deflection reveal; ESL tightened and full per-option feedback added.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a canal-ray tube, the glowing beam that passes through the holes in the cathode bends toward the negative plate when the electric field is switched on. What does that bend tell you about the particles in the beam?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They are electrons, because electrons are knocked out of the gas in every discharge tube."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Electrons carry negative charge, so they bend toward the positive plate, not the negative plate."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They are light waves, because only rays of light can pass cleanly through small holes in metal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Light carries no electric charge and is not pulled by charged metal plates, so a beam of light would travel straight."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They carry positive charge, because opposite charges attract one another."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The negative plate attracts positively charged particles, pulling the canal-ray beam toward the negative side."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They carry no charge, because an electric plate can only push on solid metal pieces."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An uncharged particle experiences no pull toward a charged plate and would travel straight through the electric field."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A negative plate attracts a positive particle, so bending toward the negative plate is direct evidence of positive charge. Negatively charged electrons bend the opposite way toward the positive plate, while uncharged particles and light waves travel straight through an electric field."
+  },
+  "hints": [
+    {
+      "en": "Think about what a negative plate does to a positive charge versus a negative charge."
+    },
+    {
+      "en": "Cathode rays bent toward the positive plate. Canal rays bend the opposite way — what does that tell you about their charge?"
+    }
+  ],
+  "tags": [
+    "canal-rays",
+    "charge",
+    "deflection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

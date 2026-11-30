@@ -1,0 +1,86 @@
+{
+  "id": "q01-strobe-chain",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "simulation": {
+    "src": "simulations/L03/NthSecondScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "A strobe strip shows two neighbouring 1-second gaps: 3 m in the 1st second and 5 m in the 2nd second. Put the four correct steps in order to find a and u, and set aside the two decoy cards."
+  },
+  "rateBefore": {
+    "en": "Before you start, how well can you explain how to find a and u from two strobe gaps?"
+  },
+  "rateAfter": {
+    "en": "Now that you ordered the steps, how well can you explain how to read a strobe strip?"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": {
+        "en": "Read the two neighbouring 1-second gaps from the strip: 3 m in the 1st second and 5 m in the 2nd second."
+      }
+    },
+    {
+      "id": "i2",
+      "text": {
+        "en": "Subtract the neighbouring 1-second gaps (5 − 3 = 2) to get the acceleration, a = 2 m/s²."
+      }
+    },
+    {
+      "id": "i3",
+      "text": {
+        "en": "Substitute s₁ = 3 m and a = 2 m/s² into s₁ = u + a/2 to find the starting speed, u = 2 m/s."
+      }
+    },
+    {
+      "id": "i4",
+      "text": {
+        "en": "Check the total distance after 2 s (3 m + 5 m = 8 m), keeping it separate from the 2nd-second gap (5 m)."
+      }
+    }
+  ],
+  "correctOrder": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Divide the 2nd gap by 2 seconds (5 ÷ 2 = 2.5 m/s²) to get the acceleration."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "Use 5 m as the total distance covered in 2 seconds."
+      }
+    }
+  ],
+  "cardBeat": {
+    "i1": 0,
+    "i2": 1,
+    "i3": 1,
+    "i4": 2
+  },
+  "explanation": {
+    "en": "Start by reading the two neighbouring 1-second gaps (3 m and 5 m). Because each interval lasts 1 s, subtracting them (5 − 3 = 2) gives the acceleration a = 2 m/s². Next, substitute s₁ = 3 m and a = 2 m/s² into s₁ = u + a/2 to find the starting speed u = 2 m/s. Finally, add both gaps (3 m + 5 m = 8 m) for the 2-second total distance, keeping it separate from the 2nd-second gap (5 m). Dividing one 1-second gap by total time 2 s (5 ÷ 2) does not give acceleration, and 5 m is only the 2nd second, not the 2-second total."
+  },
+  "hints": [],
+  "tags": [
+    "strobe-strip",
+    "nth-second",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

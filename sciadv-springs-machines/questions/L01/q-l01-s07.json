@@ -1,0 +1,57 @@
+{
+  "id": "q-l01-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A winch has two drums fixed on one shaft: drum P of radius 24 cm and drum Q of radius 6 cm. The rope holding the load winds on drum Q. Where should the operator push so the effort stays smallest, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "On drum P, because MA = 24 / 6 = 4 there."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "On drum Q, because the push should be right next to the rope, so the load turns directly."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "On either drum, because drums fixed on one shaft turn together and so give the same force."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "On drum P, because the larger drum turns more slowly, and slow turning adds force."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The effort must sit on the larger drum: MA = 24 cm / 6 cm = 4, so the effort is the load divided by 4. Pushed on drum Q, MA = 6 cm / 6 cm = 1, so the effort equals the full load."
+  },
+  "hints": [
+    {
+      "en": "MA = radius where you push / radius where the load hangs."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

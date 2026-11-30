@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-041",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A heavy brass bolt and a dry neem leaf drop together inside an airless vacuum tube. Which reaches the bottom first?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Brass bolt; heavier falls faster"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "Heavy objects outpace leaves only in air; once air is removed, mass and shape no longer change fall time."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both land together; no air"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — with no air inside the vacuum tube, air resistance is zero, so both objects fall and land together."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neem leaf lands first"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing pulls the lighter leaf faster than the brass bolt; in a vacuum, both fall at the exact same rate."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither falls; zero gravity"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pumping out air removes air resistance, not Earth's gravity, so both objects still fall downward."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Inside a vacuum tube there is no air, so air resistance vanishes completely. Under Earth's gravitational pull alone, the heavy brass bolt and the dry neem leaf fall at the same rate and hit the bottom together."
+  },
+  "hints": [
+    {
+      "en": "Remember that a vacuum removes air drag while leaving Earth's gravitational pull unchanged."
+    }
+  ],
+  "tags": [
+    "free-fall",
+    "vacuum",
+    "air-resistance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

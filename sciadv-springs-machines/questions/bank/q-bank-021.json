@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-021",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "shuffle": false,
+  "stem": {
+    "en": "Mark each statement about conservative and non-conservative forces true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A conservative force's work depends on the route taken between two points."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A conservative force's work depends only on the start and end points, not on the path taken."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "On any closed loop, a conservative force does zero net work."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Friction slows a sliding book by turning energy of motion into heat."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The restoring force of a stretched spring is a non-conservative force."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The force of a stretched or compressed spring is a conservative force."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "A conservative force has path-independent work, nets zero on a closed loop, and includes both gravity and spring force. Friction is non-conservative because it turns energy of motion into lost heat rather than destroying energy."
+  },
+  "hints": [
+    {
+      "en": "Check each statement against the definitions of conservative force, friction, and spring force."
+    }
+  ],
+  "tags": [
+    "conservative-force",
+    "non-conservative-force",
+    "friction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

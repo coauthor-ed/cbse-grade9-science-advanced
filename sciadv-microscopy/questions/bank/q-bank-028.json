@@ -1,0 +1,154 @@
+{
+  "id": "q-bank-028",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 180,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A student stains fresh cheek cells and seals them straight into Canada balsam, skipping both fixation and dehydration. Explain the role of fixation, the role of dehydration before resin sealing, and two defects that ruin the slide during storage."
+  },
+  "rubric": [
+    {
+      "id": "fixation-role",
+      "label": {
+        "en": "Fixation kills the cells quickly and preserves their internal structure against rotting"
+      },
+      "level1": {
+        "en": "Why is fixation always the very first chemical step when preparing a permanent slide?"
+      },
+      "clue": {
+        "en": "Fixation kills the specimen quickly so its structure is preserved instead of shrinking or rotting."
+      },
+      "level2Template": {
+        "en": "Fixation is required first because it ___."
+      },
+      "accepted": [
+        "kills the cells quickly and preserves their structure",
+        "kills and preserves cell structure so it does not rot",
+        "preserves cell structure and stops rotting",
+        "kills the specimen and preserves its shape"
+      ]
+    },
+    {
+      "id": "dehydration-role",
+      "label": {
+        "en": "Dehydration removes water before sealing because Canada balsam does not mix with water"
+      },
+      "level1": {
+        "en": "Why must water be removed from the specimen before adding Canada balsam?"
+      },
+      "clue": {
+        "en": "Mounting resins such as Canada balsam do not mix with water, so alcohol replaces water first."
+      },
+      "level2Template": {
+        "en": "Dehydration is required before sealing because it ___."
+      },
+      "accepted": [
+        "removes water because Canada balsam does not mix with water",
+        "removes all water before sealing in Canada balsam",
+        "replaces water with alcohol so the resin seals clearly",
+        "removes water so the mounting resin stays clear"
+      ]
+    },
+    {
+      "id": "storage-defects",
+      "label": {
+        "en": "Skipping both steps causes cloudiness, distorted or rotting cells, microbial attack, or trapped bubbles"
+      },
+      "level1": {
+        "en": "What happens to wet, unfixed cheek cells sealed in resin over time?"
+      },
+      "clue": {
+        "en": "Name two visible failures: cloudy resin, distorted or shrinking cells, rotting, microbial attack, or air bubbles."
+      },
+      "level2Template": {
+        "en": "Without fixation and dehydration, the stored slide soon suffers from ___."
+      },
+      "accepted": [
+        "cloudiness, distorted cell shapes, and rotting",
+        "cloudy resin and attack by microorganisms",
+        "distorted cells, rotting, and air bubbles",
+        "shrinking cells, cloudiness, and rotting"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A lasting permanent slide depends on preparing the cells properly before sealing them under a coverslip."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Role of fixation"
+      },
+      "text": {
+        "en": "First, fixation is required because it ___."
+      },
+      "rubricId": "fixation-role"
+    },
+    {
+      "eyebrow": {
+        "en": "Role of dehydration"
+      },
+      "text": {
+        "en": "Next, dehydration is required before adding resin because it ___."
+      },
+      "rubricId": "dehydration-role"
+    },
+    {
+      "eyebrow": {
+        "en": "Storage defects"
+      },
+      "text": {
+        "en": "Because both steps were skipped, the stored slide soon suffers from ___."
+      },
+      "rubricId": "storage-defects"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Fixation kills and preserves cell structure, and dehydration removes water so Canada balsam seals clearly; skipping both leaves wet, unfixed cells that turn cloudy, distort, rot, or suffer attack by microorganisms."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Answer all three parts: what fixation does, what dehydration removes before resin, and two storage defects."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "permanent-slide",
+    "fixation",
+    "dehydration",
+    "canada-balsam"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

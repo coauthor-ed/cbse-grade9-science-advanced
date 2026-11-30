@@ -1,0 +1,50 @@
+{
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l05-s02 (3 beats): recalls prediction, defines restriction enzyme, plasmid (Q-63b locked: small extra loop of DNA inside a bacterium, separate from the main chromosome), sticky ends, DNA ligase, recombinant DNA, transformation into E. coli, and collected & purified insulin; closing ask after Beat 2.",
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L05/RecombinantFlowScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why can every daughter *E. coli* cell in the colony build human insulin without scientists adding new plasmids?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The first bacterium sends ready-made insulin outward to instruct new cells."
+          },
+          "reply": {
+            "en": "Insulin is the finished protein product, not genetic instructions; each daughter cell needs its own copy of the gene."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Each dividing cell copies the recombinant plasmid and passes it to daughters."
+          },
+          "reply": {
+            "en": "Right. Because the plasmid copies itself before cell division, every daughter bacterium inherits the human insulin gene."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "New bacterial cells absorb leftover human genes floating loose in the liquid broth."
+          },
+          "reply": {
+            "en": "Plasmids do not work from outside in the broth; daughter cells inherit copied plasmids passed along inside each cell."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

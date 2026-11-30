@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A lift accelerates upward at $4.5\\text{ m/s}^2$. Find the pseudo force magnitude on a $60\\text{ kg}$ passenger inside it, in N."
+  },
+  "expectedValue": 270,
+  "tolerance": 0,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 64.5,
+      "feedback": {
+        "en": "Multiply mass and acceleration ($m a_{\\text{frame}}$) rather than adding them."
+      }
+    },
+    {
+      "value": 135,
+      "feedback": {
+        "en": "Check your multiplication: $60 \\times 4.5 = 270\\text{ N}$, without dividing by $2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The magnitude of a pseudo force is $F_{\\text{pseudo}} = m a_{\\text{frame}}$. Multiplying $60\\text{ kg} \\times 4.5\\text{ m/s}^2$ gives $270\\text{ N}$, acting downward opposite to the lift's upward acceleration."
+  },
+  "hints": [
+    {
+      "en": "Use $F_{\\text{pseudo}} = m a_{\\text{frame}}$ with mass $60\\text{ kg}$ and frame acceleration $4.5\\text{ m/s}^2$."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "accelerating-lift"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

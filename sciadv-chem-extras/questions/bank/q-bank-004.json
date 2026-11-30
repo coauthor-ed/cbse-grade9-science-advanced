@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-004",
+  "type": "match-categorize@1",
+  "_comment": "L01 bank easy daily: classify 6 light-source and spectrum descriptions into Continuous spectrum vs Line spectrum.",
+  "difficulty": "easy",
+  "topicId": "canal-rays-and-spectra",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each light source or feature into continuous spectrum or line spectrum."
+  },
+  "categories": [
+    {
+      "id": "continuous",
+      "label": {
+        "en": "Continuous spectrum"
+      }
+    },
+    {
+      "id": "line",
+      "label": {
+        "en": "Line spectrum"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-white-prism",
+      "text": {
+        "en": "White light passed through a glass prism"
+      },
+      "correctCategoryId": "continuous"
+    },
+    {
+      "id": "chip-vibgyor",
+      "text": {
+        "en": "Unbroken spread from violet to red"
+      },
+      "correctCategoryId": "continuous"
+    },
+    {
+      "id": "chip-sodium",
+      "text": {
+        "en": "Sodium vapour lamp viewed through a prism"
+      },
+      "correctCategoryId": "line"
+    },
+    {
+      "id": "chip-mercury",
+      "text": {
+        "en": "Mercury vapour lamp viewed through a prism"
+      },
+      "correctCategoryId": "line"
+    },
+    {
+      "id": "chip-hydrogen",
+      "text": {
+        "en": "Hydrogen discharge tube viewed through a prism"
+      },
+      "correctCategoryId": "line"
+    },
+    {
+      "id": "chip-starlight",
+      "text": {
+        "en": "Element-specific signature found in starlight"
+      },
+      "correctCategoryId": "line"
+    }
+  ],
+  "explanation": {
+    "en": "White light through a prism gives an unbroken violet-to-red continuous spectrum with no gaps. Glowing gases—sodium vapour, mercury vapour, hydrogen, and elements in stars—emit only specific radiations, forming distinct line spectra."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the source spreads smoothly across all colours or emits only specific colours for one element."
+    }
+  ],
+  "tags": ["continuous-spectrum", "line-spectrum", "sodium-lamp"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

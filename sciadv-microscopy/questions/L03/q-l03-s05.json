@@ -1,0 +1,104 @@
+{
+  "id": "q-l03-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "You want to watch amoebas crawl across a slide for one hour today. Your bench partner wants a stained slide of amoebas that the school can still show next year. How should the two of you build your slides?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both of you build temporary water mounts, because plain water mounts stay readable and unspoiled for years."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A temporary water mount dries out within hours, leaving air bubbles, shrunken cells, and microbial rot — it cannot last until next year."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both of you fix, stain, dehydrate and seal, because a stained permanent slide keeps cells alive and clear."
+      },
+      "isCorrect": false,
+      "misconception": "stains-show-true-colour",
+      "whatIf": {
+        "text": {
+          "en": "Suppose you fixed, stained, and sealed your slide in resin. The amoebas would die during fixing and staining, so you would never see a single one crawl across the view."
+        }
+      },
+      "feedback": {
+        "en": "Fixing, staining, dehydrating, and sealing kill the amoebas on day one, so a permanent slide stays clear for years but never shows living movement."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "You stain your water mount without sealing; your partner seals an unstained wet mount for next year."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding stain kills your living amoebas before you watch them crawl, and sealing a wet unstained mount traps water that ruins the resin and leaves the cells faint."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "You build a temporary water mount; your partner fixes, stains, dehydrates and seals a separate slide."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Your temporary water mount keeps amoebas alive and crawling for an hour today, while your partner's fixed, stained, dehydrated, and sealed slide stays clear for years."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Staining and sealing in Canada balsam preserve living amoebas so they keep moving for a full year."
+      },
+      "feedback": {
+        "en": "Permanent mounting preserves cell shape, never life — fixing and staining kill the amoebas at once."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Water mounts keep amoebas alive briefly; permanent slides kill cells to stay clear for years."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water under a coverslip never evaporates, so one temporary mount works for both jobs."
+      },
+      "feedback": {
+        "en": "Water under an unsealed coverslip evaporates in hours, leaving bubbles and dried cells."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A slide mount can keep cells alive briefly or keep a stained specimen readable for years, never both. A temporary water mount leaves amoebas alive and crawling for an hour today; a separate permanent slide (fixed, stained, dehydrated, and sealed in resin under a coverslip) preserves their structure until next year."
+  },
+  "hints": [
+    {
+      "en": "Match each job's deadline: one needs living cells for an hour, and the other needs a stained slide that lasts a year."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "temporary-mount",
+    "permanent-slide",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

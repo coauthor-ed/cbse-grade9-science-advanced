@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A carpenter drives a tight screw easily with a wide-handled screwdriver, not by twisting its thin metal shaft. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Rubber grip stops hand slipping"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Grip helps hold the handle, but the force multiplication comes from the wider wheel radius."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Wide handle gives larger torque"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — pushing farther from the shaft gives a larger torque and higher mechanical advantage."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Thin shaft halves the screw load"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wood still resists with the same load; the wide handle lowers the effort needed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Wide handle creates extra force"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A wheel and axle does not create force; it multiplies torque by the ratio of its two radii."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pushing at a larger wheel radius gives greater torque at the fixed axle."
+      },
+      "feedback": {
+        "en": "Yes — the handle acts as the wheel and the shaft as the axle, so a wider radius multiplies torque."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A wider handle reduces the resistance load acting on the screw."
+      },
+      "feedback": {
+        "en": "The screw's load from the wood stays the same; the larger wheel radius lowers the effort needed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A wider handle turns the shaft faster while keeping torque constant."
+      },
+      "feedback": {
+        "en": "Handle and shaft rotate together, and pushing farther from the shaft increases torque."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The wide handle acts as the wheel and the thin metal shaft as the axle fixed to it. Effort applied at a larger wheel radius produces larger torque at the axle and gives mechanical advantage greater than $1$."
+  },
+  "hints": [
+    {
+      "en": "Treat the wide handle as the wheel and the thin shaft as the axle rotating with it."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "torque",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "blk-l02-s05",
+  "type": "mini-game@1",
+  "src": "simulations/L02/RealSizeChallengeScene.js",
+  "objective": {
+    "en": "Report the specimen's real size in µm within 5 per cent across all three rounds: dividing an image size, counting cells across two field widths, and reading a scale bar."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

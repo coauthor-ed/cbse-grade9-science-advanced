@@ -1,0 +1,42 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "_comment": "Predict distance covered in the 3rd second alone on a fresh steeper ramp (+4 m/s each second, u = 0 m/s). Key c (10 m) is mid-length; deferVerdict hands verdict to blk-l03-s03; locked setup scene shows 0..2 s only with zero spoiler.",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "18 m — the total distance travelled from 0 s to 3 s"
+    },
+    {
+      "id": "b",
+      "text": "12 m — matching the 12 m/s speed reached at 3 s"
+    },
+    {
+      "id": "c",
+      "text": "10 m — halfway between the 8 m and 12 m values"
+    },
+    {
+      "id": "d",
+      "text": "8 m — matching the 8 m/s speed reached at 2 s"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "core": true,
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L03/ToyCarStrobeScene.js",
+    "position": "right",
+    "role": "setup",
+    "config": {
+      "role": "setup",
+      "setupMode": "steep_predict"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

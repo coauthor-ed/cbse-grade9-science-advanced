@@ -1,0 +1,113 @@
+{
+  "id": "q-l02-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier objective/eyepiece swap check with confidence, eyepiece-magnifies-specimen fork trigger on opt a, and more-mag-more-detail probe (world pair-25x40) on opt b.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "A student keeps the same 40× objective lens in place and swaps the eyepiece from 10× to 25×, raising total magnification from 400× to 1,000×. What changes in the view?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The stronger eyepiece magnifies the specimen on the stage a second time, bringing out finer parts."
+      },
+      "isCorrect": false,
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "The eyepiece never views the stage specimen directly; it only magnifies the real image the 40× objective has already formed inside the tube."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Raising total magnification from 400× to 1,000× always reveals finer cell detail across the slide."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "probe": {
+        "en": "Try switching to the 25× eyepiece on the 40× objective in the panel. Does any new detail appear, or does the same outline only stretch inside a narrower field?",
+        "world": "pair-25x40"
+      },
+      "feedback": {
+        "en": "Stretching the same 40× objective image to 1,000× enlarges the picture inside a narrower field without adding fine detail — that is empty magnification."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The field narrows from 0.4 mm to 0.16 mm and the image stretches wider, with no new fine detail."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. A 2.5× stronger eyepiece (400× to 1,000×) narrows the 0.4 mm field by 2.5× (0.4 mm ÷ 2.5 = 0.16 mm), while only enlarging the same 40× objective image."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The field widens from 0.4 mm to 1.0 mm while the cell image stays the same size in the tube."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Higher magnification always narrows the field of view and stretches the image larger; it never widens the field."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A stronger eyepiece bends light straight off the stage specimen, so it always splits finer features."
+      },
+      "feedback": {
+        "en": "Only the objective collects light directly from the specimen; the eyepiece enlarges the objective's intermediate real image."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Multiplying 25× by 40× gives 1,000×, and higher total magnification always adds finer detail."
+      },
+      "feedback": {
+        "en": "Total magnification does equal 1,000×, yet detail is set by the objective's image; stretching it further with the eyepiece adds no new edges."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The eyepiece only enlarges the objective's existing real image inside a narrower 0.16 mm field."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "simulation": {
+    "src": "simulations/L02/MagnificationPanelScene.js",
+    "position": "right",
+    "role": "setup",
+    "world": "pair-10x40"
+  },
+  "explanation": {
+    "en": "Swapping the eyepiece from 10× to 25× on a 40× objective makes total magnification 2.5× higher (400× to 1,000×), narrowing the 0.4 mm field by 2.5× to 0.16 mm (0.4 mm ÷ 2.5 = 0.16 mm). Because the eyepiece only enlarges the real image already formed by the 40× objective, the picture looks bigger with no new fine detail."
+  },
+  "hints": [
+    {
+      "en": "Ask two questions: what happens to field width when M goes from 400× to 1,000×, and which lens actually collects light from the specimen?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "empty-magnification",
+    "field-of-view",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "blk-l04-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s04.md",
+  "simulation": {
+    "src": "simulations/L04/ElectronNamesDecodeScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 1,
+      "ask": {
+        "en": "From the word roots alone, which machine sends electrons through a slice and which sweeps across a surface?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "TEM sends electrons across through a slice; SEM sweeps electrons over a surface."
+          },
+          "reply": {
+            "en": "Right. Trans + mission means sending through (TEM), while scan means sweeping across a surface (SEM)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "SEM sends electrons through a thin slice; TEM sweeps across the outside."
+          },
+          "reply": {
+            "en": "Swap those two: transmission (trans + mission) is sending through (TEM), and scanning is sweeping across a surface (SEM)."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Ultramicrotome sweeps the beam across, while TEM and SEM only cut the specimen."
+          },
+          "reply": {
+            "en": "The ultramicrotome (ultra + micro + tome) is the fine slicer; TEM sends electrons through the slice and SEM sweeps a surface."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "NameDecoderScene decode of transmission, scanning, and ultramicrotome roots in 2 compact beats; closing ask after beat 1.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

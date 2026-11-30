@@ -1,0 +1,103 @@
+{
+  "id": "q-l03-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Under one microscope setting, the background turns jet-black and bright glowing spots (nuclei) shine out inside each cell. Under a second setting, the cells show sharp dark edges on a bright field, and no chemical has been added. Which pairing names the two settings correctly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Black field with glowing spots is fluorescence; sharp dark edges without dye are phase contrast."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Fluorescence lights one dyed structure (such as nuclei) bright against a jet-black field, while phase contrast uses optics alone to turn tiny light delays into sharp dark edges."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Black field with glowing spots is phase contrast; sharp dark edges come from brightfield with a high lamp."
+      },
+      "isCorrect": false,
+      "misconception": "more-light-reveals-ghost-cell",
+      "probe": {
+        "en": "Recall the brightfield view of an unstained cell even with the lamp turned up: did plain brightfield ever produce sharp dark haloes, or did the cell stay pale?"
+      },
+      "feedback": {
+        "en": "Plain brightfield leaves an unstained transparent cell pale and washed out even at high lamp power; it is phase contrast that builds sharp dark edges without dye, and fluorescence that makes dyed nuclei glow on black."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both views are fluorescence, because only a glowing dye can make any clear cell stand out clearly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fluorescence needs a glowing dye and gives a black field; phase contrast makes clear cells stand out with dark edges on a bright field using optics alone, with zero chemical dye."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both views are phase contrast, because neither setting adds a chemical dye to the slide."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only phase contrast works without dye; the jet-black view with glowing nuclei requires a fluorescent dye bound to the nuclei."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Turning the brightfield lamp higher creates dark haloes around transparent living cells without any dye."
+      },
+      "feedback": {
+        "en": "Brightening the brightfield lamp washes out clear cell rims rather than building dark haloes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Phase contrast turns the whole background jet-black so unstained nuclei glow on their own."
+      },
+      "feedback": {
+        "en": "Unstained nuclei do not glow on a black field in phase contrast; that glowing-spots-on-black look comes from a fluorescent dye."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fluorescence makes one dyed part glow on black; phase contrast uses optics to build dark edges."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In fluorescence microscopy, a glowing dye binds one chosen structure (such as the nuclei) so bright spots shine out against a jet-black field. Phase contrast adds no chemical at all: its optics turn tiny light-speed delays in clear cell parts into sharp dark edges and haloes, keeping living cells alive."
+  },
+  "hints": [
+    {
+      "en": "One setting uses a glowing dye on a black field and the other uses optics alone so the cell stays alive."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "phase-contrast",
+    "fluorescence",
+    "contrast",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

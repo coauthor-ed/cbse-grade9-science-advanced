@@ -1,0 +1,80 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "_comment": "Predict how many of fluorine's seven outer electrons enter the shared pair of HF. Keyed 'c' (balanced 67-70 char plain-string options, key neither longest nor shortest), confidence + reasons (key r2), misconception on d. ValenceShellScene mounts in predict-setup mode with role setup; verdict deferred to blk-l01-s03.",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "All seven — fluorine places every single outer electron into the bond.",
+      "feedback": {
+        "en": "Fluorine is only one electron short of 8, so six of its outer electrons stay unshared on fluorine instead of entering the pair."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Two — a shared pair has two electrons, and both come from fluorine.",
+      "feedback": {
+        "en": "A shared pair holds two electrons, yet in HF one electron comes from hydrogen and only one comes from fluorine."
+      }
+    },
+    {
+      "id": "c",
+      "text": "One — fluorine puts in one electron, and hydrogen puts in the other.",
+      "feedback": {
+        "en": "Right. One electron from fluorine pairs with hydrogen's single electron so both shells count full at the same time."
+      }
+    },
+    {
+      "id": "d",
+      "text": "None — fluorine keeps all seven while hydrogen's electron moves over.",
+      "misconception": "shared-pair-belongs-to-one",
+      "feedback": {
+        "en": "If fluorine kept all seven and took hydrogen's electron alone, hydrogen would drop to 0 instead of counting 2."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Fluorine brings seven outer electrons, so every outer dot must sit inside the bond."
+      },
+      "feedback": {
+        "en": "Only one electron from each atom enters this single shared pair; fluorine keeps its other six outer electrons outside the bond."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each atom puts one electron into the pair, bringing hydrogen to 2 and fluorine to 8."
+      },
+      "feedback": {
+        "en": "Right. Sharing one electron each creates one pair counted by both atoms, giving hydrogen 2 and fluorine 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Hydrogen gives away its only electron completely, leaving fluorine with all eight alone."
+      },
+      "feedback": {
+        "en": "Transferring hydrogen's only electron would leave hydrogen at 0; sharing lets both atoms count the pair."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/ValenceShellScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

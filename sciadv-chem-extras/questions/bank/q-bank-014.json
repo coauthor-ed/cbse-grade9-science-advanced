@@ -1,0 +1,161 @@
+{
+  "id": "q-bank-014",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Above the stopcock, {a} supports the stationary phase, {b}. Gravity pulls the mobile phase, called the {c}, downward; each collected portion is a {d}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "glass wool"
+      ],
+      "options": [
+        {
+          "value": "condenser",
+          "label": {
+            "en": "condenser"
+          }
+        },
+        {
+          "value": "prism",
+          "label": {
+            "en": "prism"
+          }
+        },
+        {
+          "value": "glass wool",
+          "label": {
+            "en": "glass wool"
+          }
+        },
+        {
+          "value": "stopcock",
+          "label": {
+            "en": "stopcock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "silica gel or alumina"
+      ],
+      "options": [
+        {
+          "value": "silica gel or alumina",
+          "label": {
+            "en": "silica gel or alumina"
+          }
+        },
+        {
+          "value": "pure water",
+          "label": {
+            "en": "pure water"
+          }
+        },
+        {
+          "value": "glass beads",
+          "label": {
+            "en": "glass beads"
+          }
+        },
+        {
+          "value": "chlorophyll",
+          "label": {
+            "en": "chlorophyll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "eluent"
+      ],
+      "options": [
+        {
+          "value": "adsorbent",
+          "label": {
+            "en": "adsorbent"
+          }
+        },
+        {
+          "value": "eluent",
+          "label": {
+            "en": "eluent"
+          }
+        },
+        {
+          "value": "vapour",
+          "label": {
+            "en": "vapour"
+          }
+        },
+        {
+          "value": "residue",
+          "label": {
+            "en": "residue"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "expected": [
+        "fraction"
+      ],
+      "options": [
+        {
+          "value": "band",
+          "label": {
+            "en": "band"
+          }
+        },
+        {
+          "value": "spectrum",
+          "label": {
+            "en": "spectrum"
+          }
+        },
+        {
+          "value": "fraction",
+          "label": {
+            "en": "fraction"
+          }
+        },
+        {
+          "value": "stopcock",
+          "label": {
+            "en": "stopcock"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A bottom plug of glass wool holds the stationary phase (silica gel or alumina) above the stopcock; gravity moves the liquid eluent downward, and each separated portion collected from the column is a fraction."
+  },
+  "hints": [
+    {
+      "en": "Match each column part from bottom to top: support plug, packed adsorbent solid, moving solvent, and collected liquid portion."
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "apparatus",
+    "eluent",
+    "fraction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

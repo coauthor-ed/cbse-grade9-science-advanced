@@ -1,0 +1,19 @@
+{
+  "id": "L01-d-bohr-helium",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-d01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-d01.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

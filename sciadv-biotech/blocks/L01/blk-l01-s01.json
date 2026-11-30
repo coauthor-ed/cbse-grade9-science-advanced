@@ -1,0 +1,59 @@
+{
+  "id": "blk-l01-s01",
+  "type": "content-block@1",
+  "_comment": "Problem-first hook: three fermenting vessels under a time slider with live-starter vs boiled-starter worlds, plus a closing ask after Beat 2.",
+  "markdownRef": "blocks/L01/blk-l01-s01.md",
+  "simulation": {
+    "src": "simulations/L01/KitchenFermentScene.js",
+    "position": "right",
+    "worlds": ["live-starter", "boiled-starter"]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Warm milk with one spoon of curd sets overnight with no fire and no machine. Who did the work?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Warm room air cooked the milk slowly through the night."
+          },
+          "reply": {
+            "en": "Warmth only helps the change move faster; without live starter cells, warm milk stays runny."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Living bacteria from the spoon of old curd set the milk."
+          },
+          "reply": {
+            "en": "Right. Living bacteria from the old curd multiply in the warm milk and turn it into thick, sour curd."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "A plain chemical reaction between milk and air thickened it."
+          },
+          "reply": {
+            "en": "Air alone cannot set milk into curd. When the starter spoon is boiled, warm milk stays liquid even in open air."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "The milk spoiled on its own because it sat out all night."
+          },
+          "reply": {
+            "en": "Uncontrolled spoiling ruins milk with random germs; the starter spoon adds helpful bacteria that set it cleanly."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

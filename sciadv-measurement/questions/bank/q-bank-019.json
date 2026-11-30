@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "practice": "daily",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A science lab chart lists four SI units. Which one is NOT one of the seven SI base units?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "kelvin"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kelvin is one of the seven SI base units; it measures temperature."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "ampere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ampere is one of the seven SI base units; it measures electric current."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "mole"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mole is one of the seven SI base units; it measures amount of substance."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "newton"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The newton is a derived unit built from kilogram, metre and second."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The newton measures temperature, which is not a base quantity in SI."
+      },
+      "feedback": {
+        "en": "Temperature is a base quantity measured in kelvin; the newton is the derived SI unit of force."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only units named after scientists are excluded from the seven SI base units."
+      },
+      "feedback": {
+        "en": "Kelvin and ampere are named after scientists and are both base units; newton is excluded because it is built from kg, m and s."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "hints": [
+    {
+      "en": "Check which unit can be built by combining kilogram, metre and second."
+    }
+  ],
+  "explanation": {
+    "en": "Kelvin, ampere and mole are among the seven SI base units. The newton is a derived unit because $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$, built from kilogram, metre and second."
+  },
+  "tags": [
+    "SI",
+    "base-unit",
+    "derived-unit",
+    "newton"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

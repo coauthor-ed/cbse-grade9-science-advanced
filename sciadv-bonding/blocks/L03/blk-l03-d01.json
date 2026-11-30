@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-d01",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block for metal-bond-is-covalent-pairs: contrasts snapping pinned covalent pairs with the non-directional flowing electron sea. Strictly 1 beat and no asks.",
+  "markdownRef": "blocks/L03/blk-l03-d01.md",
+  "simulation": {
+    "src": "simulations/L03/LayerSlideScene.js",
+    "position": "right",
+    "world": "pair-model",
+    "worlds": [
+      "sea-model",
+      "pair-model"
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

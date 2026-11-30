@@ -1,0 +1,38 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "_comment": "The lesson's predict: 3 m east then 4 m north. Keyed to the straight-line answer b (5 m, mid-length); 1 m (subtract 3 from 4) and 12 m are arithmetic slips. deferVerdict hands reveal to blk-l02-s02. setupMode: predict keeps WalkLegsScene number-free.",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "7 m - the total ground covered along both legs."
+    },
+    {
+      "id": "b",
+      "text": "5 m - the straight line from gate to finish."
+    },
+    {
+      "id": "c",
+      "text": "1 m - what is left when you subtract 3 from 4."
+    },
+    {
+      "id": "d",
+      "text": "12 m - multiplying the two leg lengths."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L02/WalkLegsScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "predict"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

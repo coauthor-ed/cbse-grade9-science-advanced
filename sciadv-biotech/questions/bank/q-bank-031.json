@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why do factories now make human insulin in engineered *E. coli* instead of taking it from animal pancreases?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Animal pancreases lack insulin"
+      },
+      "feedback": {
+        "en": "Animals do make insulin in their pancreases, but relying on animals limits supply and does not give true human insulin."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Large supply of human insulin"
+      },
+      "feedback": {
+        "en": "Correct. Engineered *E. coli* multiplies rapidly and follows the human gene, giving a steady, large supply of human insulin without relying on animals."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bacteria grow without nutrients"
+      },
+      "feedback": {
+        "en": "Bacteria still require basic nutrients such as sugar and nitrogen to grow and divide."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No purification step is needed"
+      },
+      "feedback": {
+        "en": "Bacterial insulin must still be collected from the culture and purified before diabetic patients can use it safely."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Engineered *E. coli* cells carry the human insulin gene and multiply rapidly, providing a steady, large-scale supply of human insulin without depending on animal pancreases. The insulin is then collected from the culture and purified for diabetic patients."
+  },
+  "hints": [
+    {
+      "en": "Think about what diabetic patients gain when fast-growing bacteria follow the human insulin gene instead of relying on animals."
+    }
+  ],
+  "tags": [
+    "insulin",
+    "e-coli",
+    "recombinant-dna"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

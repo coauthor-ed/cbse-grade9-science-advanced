@@ -1,0 +1,30 @@
+{
+  "id": "q-l04-s03b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A liquid has 1000 kg in every litre (1000 kg/L). Write this in kg/m³. Use 1 m³ = 1000 L."
+  },
+  "expectedValue": 1000000,
+  "tolerance": 0,
+  "unit": "kg/m³",
+  "explanation": {
+    "en": "One m³ holds 1000 litres, and each litre holds 1000 kg. So one m³ holds 1000 × 1000 kg = 1,000,000 kg: 1000 kg/L = 1,000,000 kg/m³ (10⁶ kg/m³)."
+  },
+  "hints": [
+    {
+      "en": "How many litres fit in one m³? Each litre holds 1000 kg."
+    }
+  ],
+  "tags": [
+    "conversion",
+    "density",
+    "quick-check-4"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

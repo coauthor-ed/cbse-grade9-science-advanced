@@ -1,0 +1,66 @@
+{
+  "id": "qc-l07-s05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Assuming Earth has uniform density and radius R = 6400 km, at what depth d below the surface does g drop to one quarter of its surface value (g/4 = 2.45 m/s²)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "4800 km below the surface (three quarters of R)."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — setting 1 - d/R = 1/4 gives d/R = 3/4, so d = (3/4) × 6400 km = 4800 km."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1600 km below the surface (one quarter of R)."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "1600 km is the inner radius (R - d) still below you; the depth down from the surface is 6400 - 1600 = 4800 km."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3200 km below the surface (half of Earth's radius)."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At d = 3200 km (half of R), g drops to half (4.9 m/s²), not one quarter."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "6400 km below the surface (at the very centre of Earth)."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At d = 6400 km you reach Earth's centre where g = 0 m/s², not g/4."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "For a uniform-density Earth, g at depth d equals g(1 - d/R). Setting g at depth d equal to g/4 gives 1 - d/R = 1/4, so d/R = 3/4. With R = 6400 km, the depth is d = (3/4) × 6400 km = 4800 km below the surface."
+  },
+  "hints": [],
+  "tags": [
+    "depth-gravity",
+    "uniform-density",
+    "compression-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

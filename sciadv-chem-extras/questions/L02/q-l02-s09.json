@@ -1,0 +1,74 @@
+{
+  "id": "q-l02-s09",
+  "type": "mcq-single@2",
+  "_comment": "Single-tier synthesis check across prism, chromatography column, and charged plates with balanced option lengths and full feedback.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A prism spreads white light, a chromatography column separates a pigment drop, and charged plates bend a beam of ions. What do all three have in common?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "All three work only when the starting sample is brightly coloured so the bands can be seen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Colour is not required: charged plates separate invisible ions, and columns separate colourless substances too."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All three chemically break the starting sample down into new, simpler substances during flow."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "None of the three causes a chemical breakdown; each separates parts already present, and light is not a substance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "All three pass the whole through a medium that acts differently on each part."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Glass bends each colour differently, packing grips each component differently, and the electric field bends each ion differently by charge and mass."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All three work only on liquid mixtures poured through a glass apparatus."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A prism acts on light and charged plates act on gas ions, so these methods are not limited to liquid mixtures."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each separator follows one shared idea: send the whole through a medium that treats its parts differently — glass bends each colour of light by its own angle, the solid grips each pigment differently, and the electric field bends each ion according to its charge and mass — and then read the separated pattern. Colour is not required, no chemical breakdown happens, and neither light nor gas ions are liquids."
+  },
+  "hints": [
+    {
+      "en": "Ask what acts on the parts in each apparatus, and why the parts leave in an order rather than staying together."
+    }
+  ],
+  "tags": [
+    "synthesis",
+    "separation",
+    "spectrum",
+    "chromatography",
+    "deflection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

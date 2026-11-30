@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-005",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "assertion": {
+    "en": "Measuring the same silk ribbon in centimetres gives a larger numerical value than measuring it in metres."
+  },
+  "reason": {
+    "en": "The magnitude $Q = n u$ of a physical quantity remains unchanged when the unit changes, so a smaller unit requires a larger number $n$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and $Q = n u$ staying constant directly explains why the smaller unit gives a larger number."
+    },
+    "c": {
+      "en": "The Reason is true: switching the unit leaves the ribbon's physical magnitude $Q = n u$ unchanged."
+    },
+    "d": {
+      "en": "The Assertion is true: since a centimetre is smaller than a metre, it fits more times along the same ribbon."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then test if constant magnitude $Q = n u$ explains the larger count in centimetres."
+    }
+  ],
+  "explanation": {
+    "en": "Because the ribbon's magnitude $Q = n u$ stays constant, a smaller unit (centimetre) must be paired with a larger numerical value $n$ than a larger unit (metre)."
+  },
+  "estimatedTimeSec": 75,
+  "tags": [
+    "measurement",
+    "magnitude",
+    "inversely-proportional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

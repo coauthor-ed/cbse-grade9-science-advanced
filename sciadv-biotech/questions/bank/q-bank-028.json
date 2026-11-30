@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A scientist tests three engineered rice lines. Line 1 has only the maize gene, Line 2 has both maize and soil-bacterium genes, and Line 3 has the Bt gene. Which line helps fight Vitamin A Deficiency, and why can one gene not build beta-carotene directly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Line 1, because the maize gene alone codes directly for beta-carotene as a golden protein inside the rice grain."
+      },
+      "feedback": {
+        "en": "Beta-carotene is a yellow-orange pigment, not a protein, and Golden Rice needs genes from both maize and a soil bacterium to run the enzyme pathway."
+      },
+      "misconception": "beta-carotene-is-protein"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Line 2, because beta-carotene is a pigment, so the two genes build enzymes that make it in the grain."
+      },
+      "feedback": {
+        "en": "Correct. Genes code for proteins, so Line 2 uses both added genes to build enzyme proteins that run the pathway assembling beta-carotene pigment inside the rice grain."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Line 3, because the Bt toxin protein inside green rice leaves converts directly into vitamin A after harvest."
+      },
+      "feedback": {
+        "en": "The Bt gene builds an insect-killing protein in leaves to stop caterpillars, not beta-carotene or vitamin A in rice grains."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Line 2, because both genes directly copy finished vitamin A protein from soil bacteria into the outer rice husk."
+      },
+      "feedback": {
+        "en": "Vitamin A is not a protein copied from bacteria, and Golden Rice builds beta-carotene pigment inside the edible grain rather than storing finished vitamin A in the husk."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Genes code for proteins; both added genes build enzyme proteins that assemble the non-protein pigment beta-carotene."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Beta-carotene is a single plant protein, so transferring one maize gene makes golden grains right away."
+      },
+      "feedback": {
+        "en": "Beta-carotene is a pigment, not a protein; Golden Rice requires genes from both maize and a soil bacterium to build the enzymes that assemble it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any bacterial gene placed into rice leaves turns into vitamin A once the grain is cooked and eaten."
+      },
+      "feedback": {
+        "en": "The Bt gene builds a caterpillar-killing protein in leaves, whereas fighting Vitamin A Deficiency requires the beta-carotene pathway in the grain."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Only Line 2 carries the full pair of genes (from maize and a soil bacterium) needed for Golden Rice. Because a gene codes directly for a protein and beta-carotene is a non-protein yellow-orange pigment, those added genes build enzyme proteins that manufacture beta-carotene inside the rice grain for our bodies to convert into vitamin A."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-028-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask two checks: which two donor sources build Golden Rice's pathway, and what do genes directly code for?"
+    }
+  ],
+  "tags": [
+    "golden-rice",
+    "beta-carotene",
+    "biofortification",
+    "enzymes"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

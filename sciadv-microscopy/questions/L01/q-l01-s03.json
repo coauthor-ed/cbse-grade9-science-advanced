@@ -1,0 +1,106 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A white blood cell is about 10 µm across. At the eye's 25 cm near point (where the limit of resolution is 100 µm), roughly what least magnification lifts the cell to one distinct dot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About 1× — hold the slide very close so your unaided eye splits the cell cleanly."
+      },
+      "isCorrect": false,
+      "misconception": "eye-limit-fixed-length",
+      "feedback": {
+        "en": "At 25 cm a 10 µm cell is ten times smaller than the eye's 100 µm limit, and moving it inside the 25 cm near point blurs the view instead of sharpening it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "About 100× — the lens must stretch 10 µm to a full 1 mm mark."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At 25 cm the eye's limit is 0.1 mm (100 µm), not 1 mm (1,000 µm), so you only need to lift 10 µm up to 100 µm."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "About 1,000× — spotting a white blood cell clearly requires top lens magnification."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "whatIf": {
+        "text": {
+          "en": "At 1,000×, a 10 µm cell stretches to 10 mm — 100 times wider than the eye's 0.1 mm limit. That is far more than the least magnification needed to spot it as one dot."
+        }
+      },
+      "feedback": {
+        "en": "1,000× stretches 10 µm to 10 mm, which is 100 times wider than the 100 µm threshold. You need only 10× to lift the cell to one distinct dot."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "About 10× — the lens lifts 10 µm up to the eye's 100 µm limit at 25 cm."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Needed power = eye limit ÷ feature size = 100 µm ÷ 10 µm = 10×, lifting the cell to one distinct dot at the 25 cm limit."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At 25 cm the eye's limit is 100 µm, so dividing 100 µm by 10 µm gives a least power of 10×."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pulling the slide closer than 25 cm widens the visual angle cleanly, so no glass lens is required."
+      },
+      "feedback": {
+        "en": "Inside the 25 cm near point the unaided eye cannot focus sharply, so pulling the slide closer blurs the cell rather than resolving it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Small white blood cells stay hidden until a microscope reaches 1,000× magnification."
+      },
+      "feedback": {
+        "en": "Needed magnification depends on the object's size: dividing 100 µm by 10 µm gives 10× for one dot, far below 1,000×."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At the 25 cm near point, the eye's limit of resolution is 0.1 mm = 100 µm. Dividing 100 µm by the cell's 10 µm width gives 100 µm ÷ 10 µm = 10× as the least magnification needed to spot the cell as one distinct dot (seeing details inside it requires higher power)."
+  },
+  "hints": [
+    {
+      "en": "Divide the eye's limit at 25 cm (100 µm) by the white blood cell's width (10 µm)."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "resolution",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

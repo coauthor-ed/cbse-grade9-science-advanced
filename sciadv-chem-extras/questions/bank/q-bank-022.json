@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-022",
+  "type": "statement-judgment@1",
+  "_comment": "L02 olympiad test: 4-pigment (W, X, Y, Z) partial-run column chromatography inference with key pattern FTTT; paired with exp-bank-022.",
+  "difficulty": "olympiad",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Four plant pigments ($W, X, Y, Z$) are loaded onto a silica-gel column and washed down with eluent. Midway through the run, $W$ stays near the top while $Z$ is already dripping into flask $1$. Between them, $X$ and $Y$ still overlap as one wide middle band. Mark each statement as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Pigment $Z$ is adsorbed more strongly on silica gel than pigment $W$, because $Z$ reaches flask $1$ first."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Pigment $Z$ is adsorbed the least strongly, so the moving eluent washes it down fastest, while strongly adsorbed $W$ clings to silica gel near the top."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Draining the overlapping middle band into a single flask right now would collect an impure mixture of $X$ and $Y$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Using a taller packed silica-gel bed gives $X$ and $Y$ more distance to separate into distinct bands before leaving."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Seeing one wide band partway down a column does not by itself prove that the band contains a single pure pigment."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Weaker adsorption gives faster travel, so $W$ is held most strongly and $Z$ least strongly. Draining overlapping $X$ and $Y$ now yields an impure fraction. A taller bed helps separate them, and one wide band midway never proves purity."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-022.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check which pigment lags near the top (strongest adsorption) and remember that two close pigments can travel as one combined band before pulling apart."
+    }
+  ],
+  "tags": [
+    "test",
+    "olympiad",
+    "column-chromatography",
+    "adsorption",
+    "purity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

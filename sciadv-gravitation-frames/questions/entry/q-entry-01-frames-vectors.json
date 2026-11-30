@@ -1,0 +1,98 @@
+{
+  "id": "q-entry-01-frames-vectors",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A ferry glides across a calm lake at steady speed, moving 6 m east relative to the shore while Asha walks 8 m north across the cabin from one wall to the other. What is the size of Asha's displacement relative to the shore during this walk?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "14 m, because relative to the shore you add the 6 m east shift and the 8 m north walk."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "14 m is the sum of two perpendicular lengths, not the straight-line shift between her start and finish points."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "10 m, along the straight diagonal from her starting point to her final spot."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — relative to the shore, 6 m east and 8 m north combine at right angles to a 10 m diagonal displacement."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "8 m, because the ferry's steady eastward motion is ignored inside the cabin."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "8 m is Asha's displacement relative to the cabin, not relative to the stationary shore."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2 m, found by taking the difference between the 8 m walk and the 6 m drift."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You subtract lengths only when two shifts point in opposite directions along the same line, not at right angles."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In the shore frame, walking inside a moving cabin never combines with the ferry's own motion."
+      },
+      "feedback": {
+        "en": "Relative to the shore, Asha moves both with the ferry and across the cabin, so both shifts combine."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Perpendicular shifts in the shore frame combine head to tail along a right triangle."
+      },
+      "feedback": {
+        "en": "Yes — placing 6 m east and 8 m north head to tail gives a right triangle whose diagonal is 10 m."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Displacement in any reference frame is always the plain sum of every step."
+      },
+      "feedback": {
+        "en": "Adding lengths without direction gives distance, not displacement, whenever the shifts do not point the same way."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Relative to the shore, Asha shifts 6 m east with the ferry and 8 m north across the cabin at the same time. Placing those perpendicular displacement vectors head to tail forms a right triangle whose straight diagonal is the square root of 6² + 8² = 100, which equals 10 m."
+  },
+  "hints": [],
+  "tags": [
+    "entry-check",
+    "frames-of-reference",
+    "vectors",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

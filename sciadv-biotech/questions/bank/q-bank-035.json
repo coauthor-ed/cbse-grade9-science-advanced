@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-035",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A technician cuts human DNA and an *E. coli* plasmid with the same restriction enzyme, mixes them, and forgets to add DNA ligase before transformation. What fails, and why does the culture yield no human insulin?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The restriction enzyme destroys the insulin gene completely, so no matching sticky ends form before mixing."
+      },
+      "feedback": {
+        "en": "Using the right restriction enzyme isolates the insulin gene cleanly with matching sticky ends; the missing step here is sealing the pieces together."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The plasmid floats outside the cells in the liquid broth because *E. coli* cannot take in any circular DNA."
+      },
+      "feedback": {
+        "en": "Plasmids sit inside *E. coli* once transformed, and bacteria can take in closed circular plasmids; the failure here is that the DNA ring was never sealed."
+      },
+      "misconception": "plasmid-is-outside-cell"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The *E. coli* cells still seal the gene into their main chromosome, but they stop dividing in a large tank."
+      },
+      "feedback": {
+        "en": "Unsealed fragments do not splice into *E. coli*'s main chromosome, and the insulin gene normally rides on a separate closed plasmid loop inside the cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No closed recombinant plasmid is sealed, so *E. coli* lacks a stable loop to copy and make human insulin."
+      },
+      "feedback": {
+        "en": "Correct. Matching sticky ends only pair loosely; without DNA ligase to seal the backbone into a closed circular plasmid, *E. coli* cannot stably copy the insulin gene."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Matching sticky ends weld the DNA backbone permanently on their own without needing any joining enzyme."
+      },
+      "feedback": {
+        "en": "Sticky ends only align by temporary base pairing; DNA ligase is required to seal the backbone into one closed loop."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bacterial plasmids stay extracellularly outside *E. coli* in the broth, so sealing the loop does not matter."
+      },
+      "feedback": {
+        "en": "Plasmids sit inside the bacterial cell separate from the main chromosome, and the recombinant ring must be sealed before transformation."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Sticky ends only pair loosely; DNA ligase must seal the backbone into a closed loop for stable copying."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Cutting both pieces with the same restriction enzyme creates matching sticky ends, but sticky ends only align weakly by base pairing. Without DNA ligase to seal the DNA backbone into a closed circular recombinant plasmid, transformation does not supply *E. coli* with a stable plasmid loop to copy during division, so no human insulin is produced."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask what each enzyme finishes: the restriction enzyme already made matching sticky ends, so what job was left undone when DNA ligase was skipped?"
+    }
+  ],
+  "tags": [
+    "dna-ligase",
+    "restriction-enzyme",
+    "sticky-ends",
+    "plasmid",
+    "transformation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

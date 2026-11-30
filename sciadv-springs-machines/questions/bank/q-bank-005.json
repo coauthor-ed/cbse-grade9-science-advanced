@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-005",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Order these ideal wheel-and-axle tools from smallest to largest effort needed to turn a $600\\text{ N}$ load."
+  },
+  "items": [
+    {
+      "id": "tool-c",
+      "text": {
+        "en": "Valve wheel: wheel radius $25\\text{ cm}$, axle radius $5\\text{ cm}$"
+      }
+    },
+    {
+      "id": "tool-d",
+      "text": {
+        "en": "Capstan bar: wheel radius $60\\text{ cm}$, axle radius $5\\text{ cm}$"
+      }
+    },
+    {
+      "id": "tool-a",
+      "text": {
+        "en": "Spindle knob: wheel radius $15\\text{ cm}$, axle radius $5\\text{ cm}$"
+      }
+    },
+    {
+      "id": "tool-b",
+      "text": {
+        "en": "Hand crank: wheel radius $32\\text{ cm}$, axle radius $4\\text{ cm}$"
+      }
+    }
+  ],
+  "correctOrder": [
+    "tool-d",
+    "tool-b",
+    "tool-c",
+    "tool-a"
+  ],
+  "explanation": {
+    "en": "Mechanical advantage is $R / r$, and $\\text{effort} = \\text{load} / \\text{MA}$. Capstan bar ($\\text{MA} = 12$, effort $50\\text{ N}$) is smallest, followed by hand crank ($\\text{MA} = 8$, $75\\text{ N}$), valve wheel ($\\text{MA} = 5$, $120\\text{ N}$), and spindle knob ($\\text{MA} = 3$, $200\\text{ N}$)."
+  },
+  "hints": [
+    {
+      "en": "Compute $R / r$ for each tool first: higher mechanical advantage requires smaller effort."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage",
+    "effort"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "q-l03-s06",
+  "type": "mcq-single@2",
+  "_comment": "Checks non-directional bonding for hammered silver malleability and catches the giant-covalent-pairs misconception (forked on les-03.json).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A goldsmith hammers a silver sheet, and it spreads into a thinner sheet without cracking. According to the electron sea model, why does the metal not break when its layers slide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Metallic bonding is covalent shared pairs between many atoms that stretch when hammered."
+      },
+      "feedback": {
+        "en": "Covalent pairs link specific neighbours in fixed directions; shifting a layer breaks those directional pairs instead of letting them stretch."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "probe": {
+        "en": "A covalent pair links two specific neighbours. If metallic bonding were covalent pairs with more atoms, what happens to those pairs when one layer slides past the next?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The positive ions stay in fixed places while only the free electrons flatten."
+      },
+      "feedback": {
+        "en": "The sheet itself becomes wider and thinner because whole layers of positive ions slide past one another while the sea holds them."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the silver ions never moved when struck. The silver block would keep its original shape and thickness instead of spreading into a thinner sheet."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The non-directional electron sea flows with sliding ion layers so attraction holds."
+      },
+      "feedback": {
+        "en": "Correct. Because the electron sea attracts positive ions in every direction, shifted layers remain held together without snapping."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Each hammer blow briefly melts a thin layer of silver that refreezes flatter."
+      },
+      "feedback": {
+        "en": "Hammering shapes silver while it stays solid; the layers slide without the metal melting into a liquid."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Free electrons attract positive ions from every direction even after layers shift."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Covalent shared pairs between neighbouring silver atoms stretch safely without snapping."
+      },
+      "feedback": {
+        "en": "Fixed covalent pairs link specific neighbours and snap when layers slide past each other."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Hammer blows melt the silver for an instant before it cools in a flatter shape."
+      },
+      "feedback": {
+        "en": "Silver stays solid during hammering; its ion layers slide while held by the electron sea."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The ion layers really do slide past one another, but the electrons are not fixed in directional pairs between particular neighbours. The non-directional electron sea flows with the shifted layers and attracts every positive ion from all sides — explaining both malleability (sheets) and ductility (wires)."
+  },
+  "hints": [
+    {
+      "en": "Ask what happens to fixed covalent pairs between specific neighbours when one layer slides sideways, and compare that with a shared sea that attracts ions in every direction."
+    }
+  ],
+  "tags": [
+    "malleability",
+    "ductility",
+    "non-directional"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

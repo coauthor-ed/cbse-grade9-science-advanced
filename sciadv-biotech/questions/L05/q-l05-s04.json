@@ -1,0 +1,51 @@
+{
+  "id": "q-l05-s04",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Three tools did the insulin build: the restriction enzyme, DNA ligase and the plasmid. Sort each job under the tool that does it."
+  },
+  "categories": [
+    { "id": "ren", "label": { "en": "Restriction enzyme" } },
+    { "id": "lig", "label": { "en": "DNA ligase" } },
+    { "id": "plas", "label": { "en": "Plasmid" } }
+  ],
+  "chips": [
+    {
+      "id": "chip-cut-gene",
+      "text": { "en": "Cuts the insulin gene free from human DNA" },
+      "correctCategoryId": "ren"
+    },
+    {
+      "id": "chip-cut-plasmid",
+      "text": { "en": "Opens the plasmid at the matching sequence" },
+      "correctCategoryId": "ren"
+    },
+    {
+      "id": "chip-seal",
+      "text": { "en": "Seals gene and plasmid into one closed loop" },
+      "correctCategoryId": "lig"
+    },
+    {
+      "id": "chip-carry",
+      "text": { "en": "Carries the gene into *E. coli* and copies it" },
+      "correctCategoryId": "plas"
+    },
+    {
+      "id": "chip-loop",
+      "text": { "en": "Small extra DNA loop separate from the main chromosome" },
+      "correctCategoryId": "plas"
+    }
+  ],
+  "explanation": {
+    "en": "The restriction enzyme is the only tool that cuts, and it cuts both pieces—the insulin gene out of human DNA and the plasmid open—so two chips belong to it. DNA ligase never cuts; it seals matched sticky ends into one closed loop. The plasmid is a small extra loop of DNA inside a bacterium, separate from the main chromosome, that carries the new gene into *E. coli* and copies itself before every division."
+  },
+  "hints": [
+    {
+      "en": "Ask two questions per chip: does the job cut, seal, or carry? Only one tool does each."
+    }
+  ],
+  "tags": ["restriction enzyme", "DNA ligase", "plasmid", "recombinant DNA"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

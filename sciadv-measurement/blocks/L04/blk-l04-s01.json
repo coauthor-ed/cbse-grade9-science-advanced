@@ -1,0 +1,36 @@
+{
+  "id": "blk-l04-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s01.md",
+  "_comment": "Predict: 1 m^2 in cm^2. Setup shows the marked square with 100 cm edges, empty cm^2 box; verdict on blk-l04-s02.",
+  "options": [
+    {
+      "id": "a",
+      "text": "100 cm²: 1 m is 100 cm."
+    },
+    {
+      "id": "b",
+      "text": "10,000 cm²: 100 cm × 100 cm."
+    },
+    {
+      "id": "c",
+      "text": "1,000 cm²: metres to centimetres is × 1000."
+    },
+    {
+      "id": "d",
+      "text": "200 cm²: 100 cm + 100 cm."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/TileFloorScene-setup.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

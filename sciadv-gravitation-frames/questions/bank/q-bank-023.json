@@ -1,0 +1,160 @@
+{
+  "id": "q-bank-023",
+  "type": "comprehension-set@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 225,
+  "passageTitle": {
+    "en": "Illustrative Strobe-Timer Log for a Battery Cart"
+  },
+  "passage": {
+    "en": "This illustrative table records a battery cart moving along a straight track with constant acceleration from an unknown starting speed. Two missing readings are marked `a` and `b`.\n\n| Second number ($n$) | Elapsed time ($t$, s) | Cumulative distance ($s$, m) | Distance in $n$th second ($s_n$, m) |\n| --- | --- | --- | --- |\n| 1 | 1 | 7 | 7 |\n| 2 | 2 | 20 | 13 |\n| 3 | 3 | 39 | 19 |\n| 4 | 4 | 64 | a |\n| 5 | 5 | b | 31 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-023-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the missing 4th-second distance `a`, in m."
+        },
+        "expectedValue": 25,
+        "tolerance": 0,
+        "unit": "m",
+        "wrongValues": [
+          {
+            "value": 64,
+            "feedback": {
+              "en": "That is the cumulative distance after $4\\text{ s}$; subtract the $39\\text{ m}$ covered after $3\\text{ s}$."
+            }
+          },
+          {
+            "value": 26,
+            "feedback": {
+              "en": "Check the difference between consecutive gaps: $13 - 7 = 6\\text{ m}$ and $19 - 13 = 6\\text{ m}$, so add $6\\text{ m}$ to $19\\text{ m}$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Each 1-second gap grows by $6\\text{ m}$ ($13 - 7 = 6$ and $19 - 13 = 6$). Adding $6\\text{ m}$ to $19\\text{ m}$ gives $25\\text{ m}$, which also matches $64\\text{ m} - 39\\text{ m} = 25\\text{ m}$."
+        },
+        "hints": [
+          {
+            "en": "Subtract the cumulative distance at $3\\text{ s}$ from the cumulative distance at $4\\text{ s}$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-023-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the missing cumulative distance `b` at $t = 5\\text{ s}$, in m."
+        },
+        "expectedValue": 95,
+        "tolerance": 0,
+        "unit": "m",
+        "wrongValues": [
+          {
+            "value": 89,
+            "feedback": {
+              "en": "Add the 5th-second gap ($31\\text{ m}$) to the cumulative distance at $4\\text{ s}$ ($64\\text{ m}$)."
+            }
+          },
+          {
+            "value": 31,
+            "feedback": {
+              "en": "That is only the distance covered during the 5th second, not the cumulative total from $0\\text{ s}$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Cumulative distance at $5\\text{ s}$ equals the cumulative distance at $4\\text{ s}$ plus the 5th-second distance. Adding $64\\text{ m} + 31\\text{ m}$ gives $95\\text{ m}$."
+        },
+        "hints": [
+          {
+            "en": "Add the 5th-second distance to the cumulative distance reached at $4\\text{ s}$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-023-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which pair gives the battery cart's constant acceleration and starting speed?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Acceleration $6\\text{ m/s}^2$, starting speed $7\\text{ m/s}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The 1st-second distance is $7\\text{ m}$, which equals starting speed plus half the acceleration, not starting speed alone."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Acceleration $6\\text{ m/s}^2$, starting speed $4\\text{ m/s}$"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes — consecutive 1-second gaps grow by $6\\text{ m}$ each second (giving acceleration $6\\text{ m/s}^2$), and $7 = u + 3$ gives starting speed $4\\text{ m/s}$."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Acceleration $13\\text{ m/s}^2$, starting speed $0\\text{ m/s}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "That uses the 2nd-second distance as acceleration instead of the difference between consecutive gaps."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Acceleration $3\\text{ m/s}^2$, starting speed $5.5\\text{ m/s}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Consecutive 1-second gaps differ by the full acceleration ($6\\text{ m/s}^2$), not half of it."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "Because neighbouring 1-second gaps rise by $6\\text{ m}$ each second, the acceleration is $6\\text{ m/s}^2$. Putting $s_1 = 7\\text{ m}$ and acceleration $6\\text{ m/s}^2$ into $s_1 = u + \\frac{1}{2}(6)(1)$ gives $u = 7 - 3 = 4\\text{ m/s}$."
+        },
+        "hints": [
+          {
+            "en": "Subtract consecutive $s_n$ values for acceleration, then use $s_1 = u + \\frac{1}{2}(\\text{acceleration})$ to find $u$."
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "strobe-table",
+    "nth-second"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

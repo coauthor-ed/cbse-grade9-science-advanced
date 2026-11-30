@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A compound microscope has a $15\\times$ eyepiece. What objective magnification produces a total magnification of $600\\times$?"
+  },
+  "expectedValue": 40,
+  "tolerance": 0,
+  "unit": "times",
+  "wrongValues": [
+    {
+      "value": 9000,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied $600$ by $15$. Since $M = m_o \\times m_e$, divide total magnification ($600$) by eyepiece magnification ($15$)."
+      }
+    },
+    {
+      "value": 585,
+      "tol": 0,
+      "feedback": {
+        "en": "You subtracted $15$ from $600$. Lens magnifications multiply, not add, so divide $600$ by $15$."
+      }
+    },
+    {
+      "value": 60,
+      "tol": 0,
+      "feedback": {
+        "en": "You divided by $10$ instead of $15$. Check the eyepiece magnification given in the question ($15\\times$)."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Total magnification is $M = m_o \\times m_e$. Rearranging gives $m_o = M \\div m_e = 600 \\div 15 = 40$, so a $40\\times$ objective is needed."
+  },
+  "hints": [
+    {
+      "en": "Use $M = m_o \\times m_e$ and divide the total magnification by the eyepiece magnification."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "magnification",
+    "compound-microscope"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

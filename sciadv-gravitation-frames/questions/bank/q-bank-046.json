@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Assuming a uniform-density Earth, where does acceleration due to gravity $g$ reach its largest value?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Right on Earth's surface"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — acceleration due to gravity peaks at Earth's surface and weakens both above and below it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$500\\text{ km}$ above surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Climbing above the surface increases distance from Earth's centre, which makes $g$ weaker."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$500\\text{ km}$ below surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Going below the surface of a uniform-density Earth leaves a smaller inner sphere pulling inward, reducing $g$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Right at the centre of Earth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At Earth's centre, surrounding layers cancel equally in every direction, so $g$ is zero."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "For a uniform-density Earth, acceleration due to gravity is largest on the surface ($9.8\\text{ m/s}^2$). Going upward weakens $g$ because centre distance grows, and going downward weakens $g$ because only a smaller inner sphere pulls inward."
+  },
+  "hints": [
+    {
+      "en": "Compare what happens to $g$ when you move upward from the surface and when you move downward inside Earth."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "surface-maximum",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

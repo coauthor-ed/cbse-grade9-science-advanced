@@ -1,0 +1,15 @@
+{
+  "id": "blk-l07-s07",
+  "type": "mini-game@1",
+  "_comment": "The lesson's challenge game: three rounds with target g values 7.35, 5.88, 4.90 m/s². A round is won only when BOTH probes - one on the tower (height branch), one in the shaft (depth branch) - match the target g within ±0.05 m/s². Tie level L2: the two branch formulas ARE the win condition.",
+  "src": "simulations/L07/GravityProbeGameScene.js",
+  "objective": {
+    "en": "Match both the tower and shaft gauges to each round's target g across 3 rounds."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-019",
+  "type": "statement-judgment@1",
+  "topicId": "equations-of-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Decide whether each statement about the fourth equation of motion, $s_n = u + \\frac{a}{2}(2n - 1)$, is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The formula gives the displacement during one specific 1-second interval, not the total distance from the start."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The symbol $n$ can be any positive decimal time, such as $2.5\\text{ s}$, when using this formula."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The symbol $n$ must be a positive whole number naming the $n$th second, such as $1$, $2$, or $3$."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The formula applies only when the object moves along a straight line with constant acceleration."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "The fourth equation of motion is derived for constant acceleration along a straight line. It calculates the displacement in the single 1-second interval from $(n - 1)\\text{ s}$ to $n\\text{ s}$, so $n$ must be a positive integer."
+  },
+  "hints": [
+    {
+      "en": "Remember that the fourth equation subtracts total distance after $(n - 1)$ seconds from total distance after $n$ seconds."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "nth-second"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

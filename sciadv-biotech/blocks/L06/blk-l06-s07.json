@@ -1,0 +1,7 @@
+{
+  "id": "blk-l06-s07",
+  "type": "content-block@1",
+  "_comment": "Briefing before the 24-hour continuous log-band challenge game: adjustable feed-in and harvest-out sliders, Stationary plateau above the Log band, Washout below, no timer, free retries.",
+  "markdownRef": "blocks/L06/blk-l06-s07.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

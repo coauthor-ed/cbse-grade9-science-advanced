@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-014",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A molecule of $\\text{ClO}_2$ ($19$ total valence electrons) must contain at least one unpaired electron."
+  },
+  "reason": {
+    "en": "Every atom in $\\text{ClO}_2$ still completes a full octet of eight valence electrons."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason again. With an odd total of $19$ valence electrons, every atom cannot complete an octet."
+    },
+    "b": {
+      "en": "The Reason is false, not true. An odd-electron molecule always leaves at least one atom with an incomplete octet."
+    },
+    "d": {
+      "en": "The Assertion is true and the Reason is false. Nineteen is odd, so one electron stays unpaired and at least one atom stops short of eight."
+    }
+  },
+  "explanation": {
+    "en": "In $\\text{ClO}_2$, chlorine ($7$) and two oxygens ($2 \\times 6 = 12$) give $19$ valence electrons, which is odd. Because an odd number cannot split completely into pairs, at least one electron stays unpaired (Assertion is true) and at least one atom must have an incomplete octet (Reason is false), so option C is correct."
+  },
+  "hints": [
+    {
+      "en": "Check both rules for odd-electron molecules: can $19$ electrons all form pairs, and can every atom reach $8$?"
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "odd-electron-molecule",
+    "unpaired-electron"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

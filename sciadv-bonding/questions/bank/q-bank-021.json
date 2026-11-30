@@ -1,0 +1,38 @@
+{
+  "id": "q-bank-021",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "The property of metals that allows them to be drawn into thin wires without breaking is called {a}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "ductility"
+      ],
+      "ignoreCase": true
+    }
+  ],
+  "explanation": {
+    "en": "Ductility is the ability of metals to be drawn into thin wires without breaking. When stretched, layers of positive metal ions slide past each other while the non-directional electron sea continues to hold them together."
+  },
+  "hints": [
+    {
+      "en": "Malleability describes beating a metal into thin sheets; name the matching one-word property for stretching a metal into thin wires."
+    }
+  ],
+  "tags": [
+    "ductility",
+    "metallic-bonding",
+    "properties-of-metals"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

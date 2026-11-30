@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-s04",
+  "type": "content-block@1",
+  "_comment": "Column build order (bottom-up), defines adsorbent, adsorption, fraction; world empty-tray with breakIt goal g-unsafe-order (mixture placed below packing and Run tapped).",
+  "markdownRef": "blocks/L02/blk-l02-s04.md",
+  "simulation": {
+    "src": "simulations/L02/ColumnBuildScene.js",
+    "position": "right",
+    "world": "empty-tray",
+    "breakIt": [
+      {
+        "id": "g-unsafe-order",
+        "goal": {
+          "en": "Test the safety check: place the mixture below the white packing and tap Run to see why the column refuses to separate it."
+        },
+        "when": {
+          "unsafeRefused": 1,
+          "failureKind": "mixture-below-packing"
+        },
+        "done": {
+          "en": "Good catch. A mixture placed below the packing washes straight into the flask without crossing the solid, so nothing separates."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

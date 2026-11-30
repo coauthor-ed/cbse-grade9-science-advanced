@@ -1,0 +1,56 @@
+{
+  "id": "q-d01-partner-check",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A moving bus brakes hard and a standing passenger lurches forward. In which frame is there no horizontal forward force acting on the passenger?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The road's frame, because the road is not accelerating."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — in the steady road frame, inertia alone explains the lurch and no forward force is needed. Now try the bus question again."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The braking bus's frame, because the bus slows down."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Inside the braking bus frame, an observer adds a forward pseudo force because the bus is accelerating backward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both frames, because inertia always adds a forward force."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Inertia is not a force, and only the road frame stays free of pseudo forces."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A pseudo force is added only inside an accelerating frame. Because the road is not accelerating, no horizontal forward force acts on the passenger in the road frame — inertia keeps her moving ahead as the bus slows down."
+  },
+  "hints": [],
+  "tags": [
+    "pseudo-force",
+    "inertial-frame",
+    "detour-check"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

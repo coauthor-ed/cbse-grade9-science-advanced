@@ -1,0 +1,50 @@
+{
+  "id": "blk-l05-s04",
+  "type": "content-block@1",
+  "_comment": "Base pairing at sticky ends (3 beats): same restriction enzyme leaves matching overhangs apart (B0), A-T/G-C base pairing docks them and DNA ligase seals one continuous circle (B1), second enzyme leaves mismatched overhang that bounces apart while ligase stays idle (B2). Attaches same-enzyme/diff-enzyme worlds and closing spine what-if ask after Beat 2.",
+  "markdownRef": "blocks/L05/blk-l05-s04.md",
+  "simulation": {
+    "src": "simulations/L05/StickyEndsScene.js",
+    "position": "right",
+    "worlds": ["same-enzyme", "diff-enzyme"]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What if you cut the insulin gene with Enzyme A and the plasmid with Enzyme B, then added extra DNA ligase?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Extra DNA ligase forces the mismatched overhangs to pair and seals the circle."
+          },
+          "reply": {
+            "en": "DNA ligase can only join backbones whose overhanging letters already match; adding extra ligase cannot fix mismatched ends."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The mismatched overhangs fail to base-pair, so ligase cannot seal the loop."
+          },
+          "reply": {
+            "en": "Right. Different restriction enzymes leave mismatched overhangs that cannot pair by A–T and G–C, leaving DNA ligase unable to seal them."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Enzyme B trims the gene's overhangs until they match the open plasmid."
+          },
+          "reply": {
+            "en": "Restriction enzymes cut only at their own specific letter sequence; Enzyme B cannot remodel mismatched overhangs to fit."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

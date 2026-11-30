@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "Meera guesses a school bag's mass. Her estimate is too low, with an inaccuracy of $0.35\\text{ kg}$. A scale measures $4.80\\text{ kg}$. Find Meera's estimate, in kilograms."
+  },
+  "expectedValue": 4.45,
+  "tolerance": 0.01,
+  "unit": "kg",
+  "wrongValues": [
+    {
+      "value": 5.15,
+      "tol": 0.01,
+      "feedback": {
+        "en": "You added $0.35\\text{ kg}$ instead of subtracting. Her estimate was too low, so it is less than $4.80\\text{ kg}$."
+      }
+    },
+    {
+      "value": 4.55,
+      "tol": 0.01,
+      "feedback": {
+        "en": "Check the subtraction carefully: $4.80 - 0.35 = 4.45$, not $4.55$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Her estimate is below the measured mass by the inaccuracy, so subtract $0.35\\text{ kg}$ from $4.80\\text{ kg}$."
+    }
+  ],
+  "explanation": {
+    "en": "Inaccuracy is the gap between the estimated and measured values. Since Meera's estimate is $0.35\\text{ kg}$ below the measured mass, it is $4.80\\text{ kg} - 0.35\\text{ kg} = 4.45\\text{ kg}$."
+  },
+  "estimatedTimeSec": 60,
+  "tags": [
+    "measurement",
+    "inaccuracy"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "q-l02-d01",
+  "type": "mcq-single@2",
+  "_comment": "Detour check after blk-l02-d01: verifies why swapping to a stronger eyepiece cannot sharpen a blurry objective image; tags eyepiece-magnifies-specimen on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "An objective lens forms a slightly blurry real image inside the microscope tube. Why can swapping in a stronger eyepiece never sharpen that blurry image?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A stronger eyepiece actually can sharpen it, because the eyepiece magnifies the specimen on the stage directly."
+      },
+      "isCorrect": false,
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "The frosted-screen test shows the eyepiece never views the stage specimen directly — it only receives rays from the objective's intermediate real image."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A stronger eyepiece blocks half the rays coming from the lamp, leaving the tube too dim to focus clearly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Higher magnification spreads the same light over a wider view, making it dimmer, but that is not why blur from the objective cannot be fixed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Swapping the eyepiece flips the image upside down a second time, which blurs every edge inside the tube."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The eyepiece magnifies the real image without inverting it again, and flipping an image does not create blur."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The eyepiece only magnifies the objective's real image in the tube, so it enlarges any blur already there."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because the eyepiece only enlarges the objective's intermediate image, it can never add sharp detail that the objective failed to capture."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Rays reach the eyepiece only from the objective's intermediate image, never straight from the slide."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Putting a stronger eyepiece above the tube sends light straight back down to re-scan the specimen itself."
+      },
+      "feedback": {
+        "en": "Light travels upward from the lamp through the specimen to the objective and then the eyepiece — the eyepiece never sends light back to re-scan the slide."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Eyepiece lenses never change magnification; only the objective lens makes the view bigger."
+      },
+      "feedback": {
+        "en": "The eyepiece does magnify the objective's real image (total magnification equals objective power times eyepiece power), yet magnifying a blurry image only makes the blur larger."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Light from the specimen passes through the objective first to form a real image inside the tube. Because the eyepiece only magnifies that intermediate image and never sees the specimen directly, switching to a stronger eyepiece simply enlarges whatever blur the objective already produced."
+  },
+  "hints": [
+    {
+      "en": "Recall the frosted screen between the two lenses: what is the only picture the eyepiece ever receives?"
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "real-image",
+    "eyepiece",
+    "empty-magnification",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

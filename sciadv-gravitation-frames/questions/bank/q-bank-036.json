@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-036",
+  "type": "statement-judgment@1",
+  "topicId": "orbital-motion",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Decide whether each statement about a satellite orbiting Earth is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Earth's inward gravitational pull provides the centripetal force that bends the satellite's straight-line motion into an orbit."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "If the satellite speeds up slightly above circular speed, it moves onto a wider closed elliptical orbit."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "If the satellite slows slightly below circular speed, gravity makes it spiral continuously inward until it crashes."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A satellite slowed slightly below circular speed dips closer to Earth on a smaller closed elliptical orbit instead of spiralling inward."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The satellite escapes Earth's orbit completely only when its speed passes about $1.41$ times circular speed."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Earth's inward gravitational pull supplies the centripetal force for a satellite. Speeding slightly above circular speed gives a wider closed ellipse, and escaping Earth requires exceeding about $1.41$ times circular speed. Slowing slightly below circular speed produces a dipping closed ellipse, never a continuous inward spiral."
+  },
+  "hints": [
+    {
+      "en": "Check whether a small speed drop causes a continuous inward spiral or a dipping closed ellipse."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "elliptical-orbit",
+    "escape-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

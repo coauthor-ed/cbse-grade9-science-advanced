@@ -1,0 +1,31 @@
+{
+  "id": "blk-l05-s05-brief",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s05-brief.md",
+  "simulation": {
+    "src": "simulations/L04/PriceOfResolutionScene.js",
+    "position": "right",
+    "world": "budget-10l",
+    "breakIt": [
+      {
+        "id": "g-budget-refusal",
+        "world": "budget-10l",
+        "goal": {
+          "en": "Pair a living protozoan with a TEM, or pick an over-budget electron column under ₹10 lakh, until the bench refuses it."
+        },
+        "when": {
+          "refused": 1
+        },
+        "done": {
+          "en": "Refused — the bench blocks both over-budget electron columns and any living specimen sent into a vacuum."
+        }
+      }
+    ]
+  },
+  "_comment": "Briefing for LabBudgetChallengeScene (₹73 lakh budget); mounts PriceOfResolutionScene at budget-10l with breakIt g-budget-refusal (when: { refused: 1 }) so learners test refusal guardrails before the challenge. Uses only focus.budget-slider and focus.price-cards.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

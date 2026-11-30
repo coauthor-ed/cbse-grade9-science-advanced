@@ -1,0 +1,81 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "_comment": "Predict: test localised covalent shared pairs on a 4x4 metal lattice under a hammer. Keyed 'b' (pulled pairs break, metal cracks), balanced plain-string options (61-63 chars, key not longest), confidence + 3 balanced reasons (key r2). PairModelScene mounts in setup mode; verdict deferred to blk-l03-s03.",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The shared pairs stretch smoothly so the metal sheet flattens.",
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "A shared covalent pair links two specific atoms at a short distance; pulling the top layer sideways snaps those pairs instead of stretching them into a sheet."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Pulled neighbour pairs break apart, so the metal sheet cracks.",
+      "feedback": {
+        "en": "Right. Fixed shared pairs tie each atom to one neighbour, so pushing the top layer sideways pulls those pairs apart and cracks the lattice (regular grid of ions)."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Shared pairs slide with the shifted layers and hold them tight.",
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "A covalent shared pair belongs only to two specific neighbours, so it cannot slide across to hold new atoms as layers shift."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Nothing changes because shared pairs ignore where atoms move.",
+      "feedback": {
+        "en": "A shared pair sits right between two specific neighbours; pushing one atom away breaks the bond rather than leaving it unchanged."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Shared pairs stretch like elastic bands whenever metal layers move sideways."
+      },
+      "feedback": {
+        "en": "Covalent pairs hold two atoms at a fixed bond length; pushing layers apart breaks them rather than stretching them."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each fixed pair ties two specific neighbours, so shifting a layer snaps them."
+      },
+      "feedback": {
+        "en": "Right. Fixed directional pairs cannot follow a moving layer to a new neighbour, so the lattice (regular grid) cracks."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Shared pairs reach every atom in the lattice (regular grid) from any distance."
+      },
+      "feedback": {
+        "en": "A covalent pair is shared only between two neighbouring atoms, not across the whole solid."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/PairModelScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

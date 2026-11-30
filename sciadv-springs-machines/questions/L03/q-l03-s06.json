@@ -1,0 +1,21 @@
+{
+  "id": "q-l03-s06",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A wheel and axle lifts a 1200 N load through 1 m, and the effort pays 1500 J of work to do it. Find the machine's efficiency as a percentage."
+  },
+  "expectedValue": 80,
+  "tolerance": 0.5,
+  "unit": "%",
+  "explanation": {
+    "en": "Useful output work = 1200 N x 1 m = 1200 J. Efficiency = useful output work / total input work x 100% = 1200 / 1500 x 100% = 80%. The missing 300 J went to friction."
+  },
+  "hints": [
+    { "en": "First find the useful output work: load times the height it rises." },
+    { "en": "Then divide it by the 1500 J paid in, and multiply by 100%." }
+  ],
+  "tags": ["efficiency", "work", "wheel and axle"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

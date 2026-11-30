@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A vertical spring has total length $25\\text{ cm}$ with a $2\\text{ kg}$ mass hanging at rest. With a $5\\text{ kg}$ mass at rest, its total length is $31\\text{ cm}$, still within its elastic limit. Inside a lift accelerating upward at $4.9\\text{ m/s}^2$, a $2.5\\text{ kg}$ mass hangs from this spring. Taking $g = 9.8\\text{ m/s}^2$ and ignoring spring mass, find its total length in cm."
+  },
+  "expectedValue": 28.5,
+  "tolerance": 0.05,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 26,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$26\\text{ cm}$ is the length for a stationary $2.5\\text{ kg}$ mass. In an upward-accelerating lift, the spring must exert $m(g + a)$, not $mg$."
+      }
+    },
+    {
+      "value": 7.5,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$7.5\\text{ cm}$ is only the extension $x$; add the natural length $21\\text{ cm}$ to find the total length."
+      }
+    },
+    {
+      "value": 23.5,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You used $m(g - a)$ instead of $m(g + a)$; accelerating upward requires a larger upward spring force than weight."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Adding $3\\text{ kg}$ ($29.4\\text{ N}$) stretches the spring by $6\\text{ cm}$ ($0.06\\text{ m}$), so $k = 29.4 / 0.06 = 490\\text{ N/m}$ and the natural length is $25 - 4 = 21\\text{ cm}$. In the accelerating lift, the spring pull is $F = m(g + a) = 2.5(9.8 + 4.9) = 36.75\\text{ N}$, giving extension $7.5\\text{ cm}$ and total length $28.5\\text{ cm}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Use the change in load and change in total length between the $2\\text{ kg}$ and $5\\text{ kg}$ cases to find $k$ and the natural length."
+    },
+    {
+      "en": "For a mass accelerating upward inside a lift, apply $F - mg = ma$ to find the upward spring pull."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "tension",
+    "acceleration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

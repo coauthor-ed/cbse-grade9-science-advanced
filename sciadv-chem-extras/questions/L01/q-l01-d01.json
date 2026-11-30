@@ -1,0 +1,101 @@
+{
+  "id": "q-l01-d01",
+  "type": "mcq-single@2",
+  "_comment": "Helium detour check after blk-l01-d01: contrasts one-electron He+ with two-electron neutral He and tags bohr-explains-all-atoms on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A helium ion that lost one electron ($\\text{He}^+$) has $Z = 2$ and $1$ electron, and its lines follow Bohr's formula. Why does neutral helium ($Z = 2$, $2$ electrons) break that same formula?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It does not break — Bohr's formula predicts neutral helium's spectrum exactly once you set $Z = 2$."
+      },
+      "isCorrect": false,
+      "misconception": "bohr-explains-all-atoms",
+      "feedback": {
+        "en": "Neutral helium's real lines do not match the simple $Z = 2$ formula; that formula works only when a single electron moves around the nucleus."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Neutral helium has no positive nucleus, so its electrons cannot occupy any energy level."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Neutral helium has the exact same $+2$ nucleus as $\\text{He}^+$; the difference is having two electrons instead of one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its two electrons repel each other, shifting the energies away from Bohr's one-electron rule."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Bohr's formula models one electron pulled by a nucleus, so electron-electron repulsion in neutral helium shifts the lines away from its predictions."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neutral helium emits a continuous rainbow instead of thin lines, so no formula can describe it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Neutral helium still emits thin separate spectral lines; it simply needs a model that accounts for two interacting electrons."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bohr's rule covers only nucleus-electron pull, fitting one-electron $\\text{He}^+$ but missing electron repulsion."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Raising the nuclear charge from $Z = 1$ to $Z = 2$ turns every helium atom's separate lines into a smooth continuous rainbow."
+      },
+      "feedback": {
+        "en": "Both $\\text{He}^+$ and neutral He give thin separate lines, and $\\text{He}^+$ follows Bohr's formula because it has only one electron."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bohr's formula fails for neutral helium because its two negatively charged electrons attract each other toward the nucleus."
+      },
+      "feedback": {
+        "en": "Like charges repel — helium's two negatively charged electrons push apart from each other."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both $\\text{He}^+$ and neutral He have nuclear charge $Z = 2$, but $\\text{He}^+$ has only one electron while neutral He has two. Bohr's formula assumes a single electron attracted solely by the nucleus; once a second electron is present, electron-electron repulsion shifts the energy levels and breaks the simple formula."
+  },
+  "hints": [
+    {
+      "en": "Compare what is identical between $\\text{He}^+$ and neutral He (the nucleus) with what changes (the number of electrons)."
+    }
+  ],
+  "tags": [
+    "bohr",
+    "helium",
+    "model-limits",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

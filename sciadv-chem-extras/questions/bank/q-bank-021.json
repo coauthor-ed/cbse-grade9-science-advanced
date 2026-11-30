@@ -1,0 +1,148 @@
+{
+  "id": "q-bank-021",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "hard",
+  "topicId": "column-chromatography-and-distillation",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "prompt": {
+    "en": "A student loads weakly adsorbed dye P and strongly adsorbed dye Q onto silica gel, omitting the top glass wool. After the eluent flows through the column, two separate coloured bands appear. Answer all three points:\n\n1. Why should the mixture sit on top of the silica gel beneath a thin layer of glass wool?\n2. Which dye is collected in the first fraction, and why?\n3. What do the two separated bands prove about the sample's purity?"
+  },
+  "rubric": [
+    {
+      "id": "top-loading-and-wool",
+      "label": {
+        "en": "Placing the mixture on top under glass wool lets the eluent wash it through the full column without disturbing the layer"
+      },
+      "level1": {
+        "en": "Think about how the solvent travels down the column and what happens when liquid hits the top of the packing."
+      },
+      "clue": {
+        "en": "The mixture must travel through the entire solid bed from the top, and glass wool protects the layer when eluent is poured."
+      },
+      "level2Template": {
+        "en": "Placing the mixture at the top under a thin glass wool plug ensures that ___."
+      },
+      "accepted": [
+        "the eluent washes every component through the full silica gel bed while glass wool keeps the top layer undisturbed",
+        "gravity pulls the eluent through the entire stationary phase and glass wool keeps pouring from disturbing the mixture layer",
+        "all components pass through the full adsorbent bed while glass wool protects the flat top surface during pouring",
+        "the mixture travels down the whole silica gel packing while thin glass wool shields the top layer from poured eluent"
+      ]
+    },
+    {
+      "id": "first-fraction-adsorption",
+      "label": {
+        "en": "Dye P collects in the first fraction because weaker adsorption lets the eluent carry it downward faster"
+      },
+      "level1": {
+        "en": "Compare how strongly dye P and dye Q cling to the silica gel surface as the eluent flows downward."
+      },
+      "clue": {
+        "en": "The component adsorbed less strongly on the stationary solid is held back less and reaches the collecting flask first."
+      },
+      "level2Template": {
+        "en": "In this column run, ___."
+      },
+      "accepted": [
+        "dye P collects in the first fraction because weaker adsorption on silica gel lets the eluent carry it downward faster",
+        "dye P is collected first because its weaker adsorption on the stationary phase lets the mobile phase move it faster than dye Q",
+        "the first fraction contains dye P because weaker surface adsorption lets the solvent wash dye P out before dye Q",
+        "dye P reaches the collecting flask first because strongly adsorbed dye Q lags behind while weakly adsorbed dye P moves faster"
+      ]
+    },
+    {
+      "id": "two-bands-prove-mixture",
+      "label": {
+        "en": "Two separated bands prove that the sample is an impure mixture of at least two components"
+      },
+      "level1": {
+        "en": "What does the number of separate bands on a column show about whether a sample is one pure compound?"
+      },
+      "clue": {
+        "en": "A pure compound moves at one rate as a single band, so two distinct bands show more than one substance is present."
+      },
+      "level2Template": {
+        "en": "Observing two separate bands on the column proves that ___."
+      },
+      "accepted": [
+        "the sample is not a single pure compound, because it is a mixture of at least two components",
+        "the sample is impure and consists of a mixture of at least two substances with different adsorption strengths",
+        "the tested sample is a mixture rather than a pure compound, since a pure substance moves as one band",
+        "the sample contains more than one substance and is therefore an impure mixture rather than one pure compound"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Overview"
+      },
+      "text": {
+        "en": "Column chromatography separates components according to their different degrees of adsorption on the stationary solid."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Top loading and glass wool"
+      },
+      "text": {
+        "en": "Placing the mixture at the top under a thin glass wool plug ensures that ___."
+      },
+      "rubricId": "top-loading-and-wool"
+    },
+    {
+      "eyebrow": {
+        "en": "First collected fraction"
+      },
+      "text": {
+        "en": "In this column run, ___."
+      },
+      "rubricId": "first-fraction-adsorption"
+    },
+    {
+      "eyebrow": {
+        "en": "Purity conclusion"
+      },
+      "text": {
+        "en": "Observing two separate bands on the column proves that ___."
+      },
+      "rubricId": "two-bands-prove-mixture"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Loading on top under thin glass wool sends every component undisturbed through the full silica gel bed. Weakly adsorbed dye P collects in fraction 1, and two bands prove the sample is an impure mixture."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-021.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Cover all three points: top loading with glass wool, why weaker adsorption elutes first, and what two bands prove about purity."
+    }
+  ],
+  "tags": [
+    "column-chromatography",
+    "adsorption",
+    "glass-wool",
+    "purity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

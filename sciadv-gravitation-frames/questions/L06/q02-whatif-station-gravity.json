@@ -1,0 +1,108 @@
+{
+  "id": "q02-whatif-station-gravity",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A space station circles Earth at a height of 400 km, and astronauts float inside it. What if Earth's gravity truly dropped to zero at that height? What would happen to the station?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nothing would change because zero gravity is why astronauts float inside the station."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "If Earth's pull dropped to zero, what real force would still bend the station's path into a circle around Earth?"
+      },
+      "feedback": {
+        "en": "Astronauts float because station and crew fall together — if gravity truly became zero, nothing could keep the station curving around Earth."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The station would leave orbit and move in a straight line along its tangent."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — Earth's pull is what keeps bending the station into an orbit. Without that pull, inertia sends it straight along its tangent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The station would drop straight down toward Earth and burn up in the atmosphere."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose gravity really became zero. With zero pull toward Earth, what could possibly pull the station downward toward the ground?"
+        }
+      },
+      "feedback": {
+        "en": "Gravity is the pull toward Earth. If gravity vanished completely, nothing would pull the station downward — it would keep moving along its tangent."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The station would slow down at once and stop still 400 km above Earth."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In airless space, no friction or air resistance brakes the station — without gravity, it keeps moving at steady speed along its tangent."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In real orbit Earth's pull still acts at 400 km and astronauts float because they fall around Earth with the station. Remove that pull and nothing bends the station's path, so it carries on in a straight line along its tangent."
+      },
+      "feedback": {
+        "en": "Yes — an orbit is a continuous fall around Earth. If that pull truly vanished, nothing would bend the path any more and the station would coast straight off along its tangent."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Astronauts float because gravity is absent up there, so zero gravity would change nothing at all."
+      },
+      "feedback": {
+        "en": "The floating comes from falling together with the station, not from missing gravity — Earth's pull is still there at 400 km, and that pull is what holds the orbit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Take gravity away and the station instantly begins dropping straight down toward the ground."
+      },
+      "feedback": {
+        "en": "Dropping down needs a downward pull — with gravity gone, nothing pulls the station toward Earth, and its sideways motion carries it along the tangent."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Earth's pull is the inward force that bends the space station's path into a closed orbit. Astronauts float because the station and crew fall around Earth together with nothing pushing back. If gravity truly dropped to zero at 400 km, no inward pull would remain, so inertia would carry the station in a straight line along its tangent."
+  },
+  "hints": [],
+  "tags": [
+    "free-fall",
+    "weightlessness",
+    "orbit",
+    "tangent",
+    "inertia"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

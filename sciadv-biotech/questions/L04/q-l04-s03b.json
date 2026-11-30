@@ -1,0 +1,88 @@
+{
+  "id": "q-l04-s03b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A Bt cotton plant carries only one small piece of the bacterium: the toxin gene itself. No bacterial cells live inside the plant. Why is that one gene enough to protect the whole plant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A gene is a DNA recipe for one protein, so cotton cells read it and build Bt toxin in their leaves."
+      },
+      "feedback": {
+        "en": "Correct. Because a gene carries instructions for making one protein, the cotton plant's own cells read the bacterial recipe and build Bt toxin throughout its leaves and stems."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The inserted gene holds a ready-made store of Bt toxin that the cotton plant slowly leaks through leaves."
+      },
+      "feedback": {
+        "en": "A gene is DNA instructions, not a container of ready-made toxin. Cotton cells must read the recipe to build new Bt toxin molecules."
+      },
+      "probe": {
+        "en": "If one tiny piece of DNA only stored a fixed sample of toxin instead of instructions, what would happen as the cotton plant grew hundreds of new leaves?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The inserted gene attracts live soil bacteria to the roots, and those visitors make toxin for the leaves."
+      },
+      "feedback": {
+        "en": "No soil bacteria need to colonize the plant. The cotton plant's own cells carry the copied gene in their DNA and build the toxin themselves."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The inserted gene gives cotton leaves a bitter smell so hungry caterpillars stay away without ever biting."
+      },
+      "feedback": {
+        "en": "Bt cotton does not work by smell alone. Bollworms still bite the leaves, swallow the Bt protein built inside leaf cells, and stop feeding once it activates in their gut."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A gene acts like a tiny capsule holding finished toxin that spreads out slowly as the plant grows."
+      },
+      "feedback": {
+        "en": "DNA does not store finished protein molecules; it stores the coded instructions cells use to build proteins."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each cotton cell copies and reads the DNA recipe, turning every leaf cell into a toxin builder."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Plant cells cannot read bacterial DNA themselves, so live soil bacteria must supply the toxin."
+      },
+      "feedback": {
+        "en": "Cells across plants and bacteria share the same DNA code, so cotton cells read the inserted bacterial gene directly."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A gene does not carry a sample of toxin—it carries the DNA recipe for one protein. Because every cell in the cotton plant copies and reads that recipe, the plant's own leaf and stem cells manufacture Bt toxin without any living bacteria present."
+  },
+  "hints": [
+    {
+      "en": "A gene is not a bottle of finished chemical—what does a gene actually carry, and which cells read it?"
+    }
+  ],
+  "tags": ["gene", "protein", "Bt cotton"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

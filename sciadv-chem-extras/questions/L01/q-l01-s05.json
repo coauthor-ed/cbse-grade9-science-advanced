@@ -1,0 +1,59 @@
+{
+  "id": "q-l01-s05",
+  "type": "numeric-value@1",
+  "_comment": "First Lyman line wavenumber calculation using Rydberg constant 109,677 cm^-1; proper LaTeX, wavenumber wording (never gap), and diagnostic wrongValues.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For hydrogen, the wavenumber $\\bar{\\nu}$ of a spectral line is given by $\\bar{\\nu} = R_E \\left(\\frac{1}{n_{\\text{low}}^2} - \\frac{1}{n_{\\text{high}}^2}\\right)$, where $R_E = 109,677\\text{ cm}^{-1}$. Calculate the wavenumber $\\bar{\\nu}$ (in $\\text{cm}^{-1}$) for the first Lyman line, where $n_{\\text{low}} = 1$ and $n_{\\text{high}} = 2$."
+  },
+  "expectedValue": 82257.75,
+  "tolerance": 100,
+  "unit": "cm⁻¹",
+  "wrongValues": [
+    {
+      "value": -82257.75,
+      "tol": 100,
+      "feedback": {
+        "en": "You subtracted in the reverse order ($\\frac{1}{2^2} - \\frac{1}{1^2} = -\\frac{3}{4}$). Subtract the smaller fraction from the larger: $\\frac{1}{1^2} - \\frac{1}{2^2} = \\frac{3}{4}$."
+      }
+    },
+    {
+      "value": 54838.5,
+      "tol": 100,
+      "feedback": {
+        "en": "You used $\\frac{1}{1} - \\frac{1}{2} = \\frac{1}{2}$ without squaring the integers. Square both integers first: $\\frac{1}{1^2} - \\frac{1}{2^2} = 1 - \\frac{1}{4} = \\frac{3}{4}$."
+      }
+    },
+    {
+      "value": 15232.9,
+      "tol": 100,
+      "feedback": {
+        "en": "That is the wavenumber for the first Balmer line ($n_{\\text{low}} = 2$, $n_{\\text{high}} = 3$). For the first Lyman line, use $n_{\\text{low}} = 1$ and $n_{\\text{high}} = 2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Compute the two inverse squares: $\\frac{1}{1^2} = 1$ and $\\frac{1}{2^2} = \\frac{1}{4}$. Subtract the smaller from the larger: $1 - \\frac{1}{4} = \\frac{3}{4}$. Multiply by the Rydberg constant: $\\bar{\\nu} = \\frac{3}{4} \\times 109,677 = 82,257.75\\text{ cm}^{-1}$, which is the wavenumber of the first line in the Lyman series."
+  },
+  "hints": [
+    {
+      "en": "First write $\\frac{1}{1^2}$ and $\\frac{1}{2^2}$ as plain fractions."
+    },
+    {
+      "en": "Subtract $\\frac{1}{4}$ from $1$, then multiply the result by $109,677\\text{ cm}^{-1}$."
+    }
+  ],
+  "tags": [
+    "rydberg",
+    "lyman",
+    "wavenumber",
+    "arithmetic"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "les-02",
+  "lessonId": "les-02",
+  "chapterId": "gravitation-frames",
+  "type": "lesson",
+  "title": {
+    "en": "Path walked, straight line from home"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L02/blk-l02-s01.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L02/q01-disp-vs-dist.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L02-d-straight-shortcut.json",
+          "b": "detours/L02-d-straight-shortcut.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s04.json",
+      "compressible": true,
+      "challenge": "questions/L02/qc-l02-s04.json"
+    },
+    {
+      "blockRef": "questions/L02/q02-whatif-roundtrip.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s05.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-a01.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s06.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s07.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

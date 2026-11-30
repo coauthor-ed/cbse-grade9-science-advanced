@@ -1,0 +1,74 @@
+{
+  "bundleId": "sciadv-bonding",
+  "title": {
+    "en": "Chemical Bonding"
+  },
+  "subject": "science",
+  "simSetting": "lab",
+  "grade": 9,
+  "modules": [
+    "modules/sciadv-bonding.json"
+  ],
+  "lessons": [
+    "lessons/les-01.json",
+    "lessons/les-02.json",
+    "lessons/les-03.json"
+  ],
+  "tests": [],
+  "banks": [
+    "banks/bank-sciadv-bonding.json"
+  ],
+  "glossary": "glossary.json",
+  "generatedAt": "2026-11-25T11:55:00.000Z",
+  "schemaVersion": 1,
+  "audience": "school",
+  "board": "CBSE",
+  "subjects": [
+    "science"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": {
+    "url": "https://github.com/coauthor-ed/cbse-grade9-science-advanced",
+    "issues": "https://github.com/coauthor-ed/cbse-grade9-science-advanced/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "features": {
+    "story": false,
+    "games": true,
+    "practice": true
+  },
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "sciadv-bonding",
+        "title": "Chemical Bonding",
+        "lessons": [
+          {
+            "ref": "lessons/les-01.json",
+            "title": "One electron short: the octet rule and the dot diagram"
+          },
+          {
+            "ref": "lessons/les-02.json",
+            "title": "When eight is out of reach: three exceptions"
+          },
+          {
+            "ref": "lessons/les-03.json",
+            "title": "A sea of electrons: metallic bonding"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 3,
+    "narrated": false,
+    "chapterIds": [
+      null
+    ]
+  },
+  "sizeMB": 0.7,
+  "estHours": 1.5
+}

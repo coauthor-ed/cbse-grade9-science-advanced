@@ -1,0 +1,21 @@
+{
+  "id": "q-l01-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A workshop winch has a handle on a wheel of radius 40 cm, and the rope winds on an axle of radius 5 cm. The hanging load is 800 N. Ignoring friction, find the effort the operator applies at the handle."
+  },
+  "expectedValue": 100,
+  "tolerance": 1,
+  "unit": "N",
+  "explanation": {
+    "en": "MA = R / r = 40 cm / 5 cm = 8, and effort = load / MA = 800 N / 8 = 100 N."
+  },
+  "hints": [
+    { "en": "First find the mechanical advantage from the two radii." },
+    { "en": "Then divide the load by that ratio." }
+  ],
+  "tags": ["wheel-and-axle", "mechanical-advantage"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "les-02",
+  "lessonId": "les-02",
+  "type": "lesson",
+  "title": { "en": "The perfect factory: why microbes" },
+  "blocks": [
+    { "blockRef": "blocks/L02/blk-l02-s01.json" },
+    { "blockRef": "blocks/L02/blk-l02-s02.json" },
+    { "blockRef": "questions/L02/q-l02-g01.json" },
+    { "blockRef": "questions/L02/q-l02-s02.json" },
+    {
+      "blockRef": "questions/L02/q-l02-w01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "doubling-grows-linearly": "detours/L02-d-doubling-trap.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    { "blockRef": "questions/L02/q-l02-s02b.json" },
+    { "blockRef": "blocks/L02/blk-l02-s03.json" },
+    { "blockRef": "blocks/L02/blk-l02-s04.json" },
+    {
+      "blockRef": "blocks/L02/blk-l02-s05.json",
+      "compressible": true,
+      "challenge": "questions/L02/q-l02-c01.json"
+    },
+    { "blockRef": "blocks/L02/blk-l02-s06.json" },
+    { "blockRef": "blocks/L02/blk-l02-game.json" },
+    { "blockRef": "questions/L02/q-l02-review.json" },
+    { "blockRef": "blocks/L02/blk-l02-s07.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

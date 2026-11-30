@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A lab plans three Rhoeo leaf-peel tasks. Task 1 watches living cells in salt water for 30 minutes. Task 2 makes one cell part glow on a black field. Task 3 stores a clear slide for five years. Why does one slide fail, and which plan works?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One temporary mount does all three tasks if you raise lamp brightness and seal the wet glass edges with water."
+      },
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "Extra lamp brightness does not create fluorescence or stop a wet temporary mount from drying out within hours."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One fixed, stained permanent slide does all three tasks because chemical stains show natural colours and keep cells alive."
+      },
+      "misconception": "stains-show-true-colour",
+      "feedback": {
+        "en": "Fixation and staining add artificial dye and kill the cells, so a permanent slide cannot show living cells reacting to salt water."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Separate slides are needed: fluorescence for live salt water, permanent resin for glowing parts, and water for five years."
+      },
+      "feedback": {
+        "en": "The pairings are swapped: a water mount dries in hours, and plain permanent resin does not produce fluorescence on a dark field."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Three slides are needed: temporary mount for live cells, fluorescence for glowing parts, and permanent resin mount."
+      },
+      "feedback": {
+        "en": "Correct. Living tracking needs an unfixed temporary mount, glowing targets need fluorescence dye, and five-year storage needs a fixed, dehydrated permanent mount."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Fixing a slide in Canada balsam keeps plant cells alive for five years while still reacting to salt water."
+      },
+      "feedback": {
+        "en": "Fixation and dehydration kill cells immediately, so a permanent slide cannot show live responses to salt water."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Live response, fluorescent glow, and five-year sealing require conflicting preparations."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Turning up brightfield lamp brightness replaces both fluorescent dyes and permanent resin sealing."
+      },
+      "feedback": {
+        "en": "Lamp brightness never excites fluorescent glow without specialised dye and never prevents a water mount from drying out."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "One slide cannot satisfy conflicting needs: watching living cells react to salt water requires a fresh temporary mount (optionally with phase contrast), glowing structures on a dark field require fluorescence microscopy, and five-year storage requires a fixed, stained, dehydrated permanent slide sealed in Canada balsam or DPX."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-step01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-step02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-step03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check whether each of the three tasks needs living cells, a specialised glowing dye, or long-term chemical preservation."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "temporary-mount",
+    "permanent-slide",
+    "fluorescence",
+    "phase-contrast"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

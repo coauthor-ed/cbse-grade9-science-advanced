@@ -1,0 +1,8 @@
+{
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L02/AtwoodSetGameScene.js",
+  "objective": { "en": "Place all three bobs so no thread breaks through three rounds, and land one thread exactly at its rating." },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

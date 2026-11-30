@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "_comment": "L01 olympiad test: maximum number of distinct emission lines from an ensemble of hydrogen atoms excited to n=5 falling to n=1; paired with exp-bank-011.",
+  "difficulty": "olympiad",
+  "topicId": "rydberg-and-bohr-model",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A large sample of hydrogen atoms is excited to Bohr's $n = 5$ allowed orbit. Electrons can return to $n = 1$ in single jumps or multi-step cascades through lower allowed orbits. Find the maximum number of distinct spectral lines emitted across all series."
+  },
+  "expectedValue": 10,
+  "tolerance": 0,
+  "unit": "lines",
+  "wrongValues": [
+    {
+      "value": 4,
+      "tol": 0,
+      "feedback": {
+        "en": "Four counts only the jumps starting directly from $n = 5$ (or only one-step drops). Include cascades between intermediate orbits such as $4 \\to 2$ and $3 \\to 1$."
+      }
+    },
+    {
+      "value": 5,
+      "tol": 0,
+      "feedback": {
+        "en": "Five is the starting orbit number $n$, not the number of transitions. Count every distinct downward pair $(n_{\\text{high}} \\to n_{\\text{low}})$ among orbits $1$ to $5$."
+      }
+    },
+    {
+      "value": 6,
+      "tol": 0,
+      "feedback": {
+        "en": "Six is the maximum line count from $n = 4$ ($3 + 2 + 1$). Starting from $n = 5$ adds four new jumps starting at $n = 5$."
+      }
+    },
+    {
+      "value": 20,
+      "tol": 0,
+      "feedback": {
+        "en": "Twenty ($5 \\times 4$) counts both upward and downward pairs. Emission lines come only from downward jumps ($n_{\\text{high}} > n_{\\text{low}}$), which is half as many."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Every downward pair with $1 \\le n_{\\text{low}} < n_{\\text{high}} \\le 5$ gives a distinct line. Counting by series gives $4$ Lyman, $3$ Balmer, $2$ Paschen, and $1$ Brackett line, totalling $10$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-011.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "List every downward jump ending at $n = 1$, then at $n = 2$, then at $n = 3$, and finally at $n = 4$, and add the counts."
+    }
+  ],
+  "tags": [
+    "test",
+    "olympiad",
+    "bohr-model",
+    "spectral-series",
+    "hydrogen-transitions"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

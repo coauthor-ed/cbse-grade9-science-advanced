@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-039",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Stretching a spring from $5\\text{ cm}$ to $10\\text{ cm}$ takes more work than stretching it from $0\\text{ cm}$ to $5\\text{ cm}$."
+  },
+  "reason": {
+    "en": "Within the elastic limit, the spring constant $k$ stays the same throughout the stretch."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but a constant $k$ alone does not explain why the second $5\\text{ cm}$ takes more work — the rising force $F = kx$ makes the average force larger from $5\\text{ cm}$ to $10\\text{ cm}$."
+    },
+    "c": {
+      "en": "The Reason is also true: within the elastic limit, the spring constant $k$ depends only on the spring and stays unchanged."
+    },
+    "d": {
+      "en": "The Assertion is true too: the work from $5\\text{ cm}$ to $10\\text{ cm}$ is three times the work from $0\\text{ cm}$ to $5\\text{ cm}$."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true. Extending from $5\\text{ cm}$ to $10\\text{ cm}$ takes three times as much work as $0$ to $5\\text{ cm}$ because the stretching force $F = kx$ is larger over the second interval, not merely because $k$ stays constant."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true first, then ask whether constant $k$ by itself explains why the second $5\\text{ cm}$ costs more work."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "work",
+    "spring-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

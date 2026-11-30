@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-006",
+  "type": "assertion-reason@1",
+  "_comment": "L01 bank: AR key 'a' linking hydrogen stopping at two outer electrons to helium's stable two-electron configuration.",
+  "difficulty": "medium",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "In simple covalent molecules, a bonded hydrogen atom is surrounded by two outer electrons rather than eight."
+  },
+  "reason": {
+    "en": "Hydrogen's outer shell reaches the stable two-electron configuration of helium by sharing one electron pair."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and reaching helium's two-electron configuration directly explains why hydrogen stops at two electrons."
+    },
+    "c": {
+      "en": "The Reason is true: sharing one pair gives hydrogen the stable two-electron configuration of helium."
+    },
+    "d": {
+      "en": "The Assertion is true: bonded hydrogen forms a duplet of two outer electrons, not an octet of eight."
+    }
+  },
+  "explanation": {
+    "en": "Both Assertion and Reason are true, and the Reason explains the Assertion. Unlike most other atoms that form octets of eight, hydrogen attains helium's stable two-electron outer configuration (a duplet) after sharing one pair."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own, then ask if helium's two-electron shell explains why hydrogen stops at two."
+    }
+  ],
+  "tags": [
+    "duplet",
+    "octet-rule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "chapterId": "gravitation-frames",
+  "type": "lesson",
+  "title": {
+    "en": "Why the Moon doesn't fall"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L05/q01-cut-four-points.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s04.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L05/q02-moon-gravity-off.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L05-d-no-outward-push.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L05/q03-orbit-explain.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s07.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s08.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s09.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

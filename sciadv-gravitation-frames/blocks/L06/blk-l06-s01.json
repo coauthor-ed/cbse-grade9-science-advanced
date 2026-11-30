@@ -1,0 +1,16 @@
+{
+  "id": "blk-l06-s01",
+  "type": "content-block@1",
+  "_comment": "Air-only drop hook on DropRaceScene (world: air_both, no worlds lever, zero vacuum view or spoiler per D03). Equal-mass flat paper sheet and crumpled paper ball drop in air-filled tubes; ball lands first, sheet flutters down second.",
+  "markdownRef": "blocks/L06/blk-l06-s01.md",
+  "simulation": {
+    "src": "simulations/L06/DropRaceScene.js",
+    "position": "right",
+    "world": "air_both"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

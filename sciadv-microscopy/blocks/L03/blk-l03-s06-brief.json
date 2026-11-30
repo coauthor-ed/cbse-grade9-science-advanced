@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-s06-brief",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s06-brief.md",
+  "_comment": "Briefing for the SlideSurvivesChallengeScene mini-game mounted on the next block; 2 short beats, no scene.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

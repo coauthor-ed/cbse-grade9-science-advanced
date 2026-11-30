@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-031",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Converting $1\\text{ m}^3$ into $\\text{cm}^3$ gives $300\\text{ cm}^3$."
+  },
+  "reason": {
+    "en": "For a cubed unit like $\\text{m}^3$, the length factor $100$ is multiplied three times ($100 \\times 100 \\times 100$) while the physical volume stays unchanged."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Assertion again: multiplying $100$ three times gives $1{,}000{,}000\\text{ cm}^3$, not $300\\text{ cm}^3$."
+    },
+    "b": {
+      "en": "The Assertion is false because $1\\text{ m}^3 = 100 \\times 100 \\times 100\\text{ cm}^3 = 1{,}000{,}000\\text{ cm}^3$, not $300\\text{ cm}^3$."
+    },
+    "c": {
+      "en": "The Assertion is false and the Reason is true. Cubing applies the factor $100$ three times by multiplication, not addition."
+    }
+  },
+  "hints": [
+    {
+      "en": "Write $1\\text{ m}^3$ as $1\\text{ m} \\times 1\\text{ m} \\times 1\\text{ m}$ and replace each metre with $100\\text{ cm}$."
+    }
+  ],
+  "explanation": {
+    "en": "The Assertion is false because $1\\text{ m}^3 = 100\\text{ cm} \\times 100\\text{ cm} \\times 100\\text{ cm} = 1{,}000{,}000\\text{ cm}^3$, not $300\\text{ cm}^3$. The Reason is true."
+  },
+  "tags": [
+    "conversion",
+    "power",
+    "centimetre"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

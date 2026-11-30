@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-049",
+  "type": "assertion-reason@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Inside a uniform-density Earth, acceleration due to gravity increases with depth because you get closer to Earth's centre."
+  },
+  "reason": {
+    "en": "At depth $d$ inside a uniform-density Earth, only the inner sphere of radius $R - d$ pulls inward, giving $g_d = g(1 - d/R)$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false: inside a uniform-density Earth, $g_d$ decreases steadily with depth instead of increasing."
+    },
+    "b": {
+      "en": "The Assertion is false because moving deeper leaves less inner mass pulling inward, so $g_d$ drops."
+    },
+    "c": {
+      "en": "The Assertion is false and the Reason is true: $g_d = g(1 - d/R)$ falls linearly to zero at the centre."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is false because $g_d$ decreases steadily as you go deeper inside a uniform-density Earth. Reason R is true because Newton's shell theorem leaves only the inner sphere of radius $R - d$ pulling inward, so $g_d = g(1 - d/R)$ drops linearly to zero at the centre."
+  },
+  "hints": [
+    {
+      "en": "Check whether $g_d = g(1 - d/R)$ becomes larger or smaller as depth $d$ increases."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "depth-gravity",
+    "uniform-density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

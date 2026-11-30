@@ -1,0 +1,95 @@
+{
+  "id": "q-l06-review",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "Hours into a batch run, a fermenter's broth is cloudy, the population has stopped rising, food is running short and waste is piling up. Which phase is the culture in, and which continuous-culture action holds it in the log phase instead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stationary phase: feed fresh nutrient medium continuously and remove an equal volume of spent broth."
+      },
+      "feedback": {
+        "en": "Correct. Scarce food, rising waste and a level count mark stationary phase; matched fresh feed and spent-broth removal hold the log phase."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Lag phase: raise the impeller speed sharply and open the air sparger to maximum flow right away."
+      },
+      "feedback": {
+        "en": "Lag phase happens at the start with fresh medium and few cells; faster stirring cannot replace missing nutrients or flush out built-up waste."
+      },
+      "probe": {
+        "en": "In lag phase, the population is still small and food is fresh. Here the broth is already cloudy and food is running short — which later phase has a flat top?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Log phase: seal the top exhaust outlet tightly and shut off the nutrient feed pipe completely."
+      },
+      "feedback": {
+        "en": "Log phase is rapid growth, not a flat top; sealing exhaust and cutting nutrients traps waste gas and starves the cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stationary phase where cells have stopped dividing: keep the tank sealed so no cells can be lost outside."
+      },
+      "feedback": {
+        "en": "Cells have not frozen in stationary phase — division equals death as waste builds. Sealing the tank traps waste and pushes the culture into decline."
+      },
+      "misconception": "stationary-means-no-division",
+      "whatIf": {
+        "text": {
+          "en": "Suppose cells really had stopped dividing in stationary phase and you sealed the tank tight. As waste keeps building, would the count stay flat or drop into decline?"
+        }
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Faster impeller stirring creates fresh nutrients out of old waste without adding new liquid medium."
+      },
+      "feedback": {
+        "en": "Stirring mixes food and oxygen that are already in the tank; it cannot manufacture fresh nutrients."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Keeping the steel tank sealed stops cells from dying even while toxic waste piles up in the broth."
+      },
+      "feedback": {
+        "en": "Trapped waste harms the culture and drives it from stationary phase into decline."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fresh feed and equal spent-broth removal keep food high and waste low so fast growth continues."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A flat population with scarce food and rising waste is the stationary phase, where cell division and cell death balance. Continuous culture prevents that stall with two matched flows: feeding fresh medium in and removing an equal volume of spent broth, which holds the culture in the log phase."
+  },
+  "hints": [
+    {
+      "en": "Name the phase from its signs first: a flat population with food short and waste rising. Then pick the pair of flows continuous culture uses."
+    }
+  ],
+  "tags": ["stationary phase", "continuous culture", "batch culture"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Two springs ($k = 80\\text{ N/m}$ and $k = 240\\text{ N/m}$) carry equal weights within their elastic limits. Compare their stiffness and stretch."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$240\\text{ N/m}$: stiffer, more stretch"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A stiffer spring resists stretching, so for the same weight it stretches less, not more."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$240\\text{ N/m}$: stiffer, less stretch"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — a larger $k$ means a stiffer spring, and since $x = F/k$, it stretches less under the same load."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$80\\text{ N/m}$: stiffer, less stretch"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A smaller spring constant $k$ means a softer spring that yields more under the same load."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$80\\text{ N/m}$: stiffer, more stretch"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$80\\text{ N/m}$ is the softer spring because it needs less force per metre of stretch."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A larger $k$ means the spring yields more easily, so it stretches more."
+      },
+      "feedback": {
+        "en": "$k$ is the force per unit extension, so a larger $k$ means more force is needed for each metre of stretch."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Since $x = F/k$, a larger $k$ means a stiffer spring with a smaller extension."
+      },
+      "feedback": {
+        "en": "Yes — at equal force $F$, extension $x$ is inversely proportional to $k$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both springs stretch equally because they carry the same hanging weight."
+      },
+      "feedback": {
+        "en": "Different springs give different extensions for the same weight because their spring constants differ."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A large spring constant $k$ belongs to a stiff spring, while a small $k$ belongs to a soft one. Under the same force $F$, $x = F/k$, so the $240\\text{ N/m}$ spring is stiffer and shows the smaller extension."
+  },
+  "hints": [
+    {
+      "en": "Use $x = F/k$ to see how extension changes when $k$ increases at a fixed force $F$."
+    }
+  ],
+  "tags": [
+    "spring-constant",
+    "stiffness"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

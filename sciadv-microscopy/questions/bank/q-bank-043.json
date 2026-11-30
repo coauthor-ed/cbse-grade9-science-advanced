@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-043",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each microscopy task into the workplace sector that performs it."
+  },
+  "categories": [
+    {
+      "id": "medical",
+      "label": {
+        "en": "Hospitals & Pathology"
+      }
+    },
+    {
+      "id": "lab-industry",
+      "label": {
+        "en": "Science Labs & Industry"
+      }
+    },
+    {
+      "id": "forensics-env",
+      "label": {
+        "en": "Forensics & Environment"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Checking blood smears and tissue biopsies"
+      },
+      "correctCategoryId": "medical"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Testing sputum samples for disease"
+      },
+      "correctCategoryId": "medical"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Inspecting quality of metals and electronic chips"
+      },
+      "correctCategoryId": "lab-industry"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Studying leaf stomata and plant diseases"
+      },
+      "correctCategoryId": "lab-industry"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Examining crime-scene hair and glass fragments"
+      },
+      "correctCategoryId": "forensics-env"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Checking water samples for algae indicators"
+      },
+      "correctCategoryId": "forensics-env"
+    }
+  ],
+  "explanation": {
+    "en": "Hospitals and pathology labs check blood, sputum, and biopsies; science labs and industry study plant tissues and inspect metals or electronic chips; forensics and environmental teams examine crime-scene traces and water samples."
+  },
+  "hints": [
+    {
+      "en": "Group medical diagnostic samples together, lab and factory checks together, and crime-scene or water checks together."
+    }
+  ],
+  "tags": [
+    "applications",
+    "workplaces"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

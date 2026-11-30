@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-054",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "In an illustrative continuous-culture run, a $2\\,400\\text{ L}$ fermenter holds microbes actively dividing in the log phase. Each $2$-hour cycle starts at $30$ million cells per litre, and the population doubles twice during the cycle. The stirrer keeps the broth evenly mixed. At the end of every $2$-hour cycle, a valve drains spent broth and adds an equal volume of sterile fresh medium. This brings the count back to $30$ million cells per litre. Find the total volume of spent broth harvested in litres over a $12$-hour run."
+  },
+  "expectedValue": 10800,
+  "tolerance": 0,
+  "unit": "L",
+  "wrongValues": [
+    {
+      "value": 1800,
+      "tol": 0,
+      "feedback": {
+        "en": "$1800\\text{ L}$ is the volume harvested in a single $2$-hour cycle. Multiply by all $6$ cycles in a $12$-hour run to get $10\\,800\\text{ L}$."
+      }
+    },
+    {
+      "value": 3600,
+      "tol": 0,
+      "feedback": {
+        "en": "$600\\text{ L}$ per cycle ($3600\\text{ L}$ over $6$ cycles) is the broth kept inside the fermenter, not the volume drained. Subtract $600\\text{ L}$ from $2400\\text{ L}$ to get $1800\\text{ L}$ drained per cycle."
+      }
+    },
+    {
+      "value": 7200,
+      "tol": 0,
+      "feedback": {
+        "en": "$1200\\text{ L}$ per cycle ($7200\\text{ L}$ total) assumes only one doubling ($2$-fold growth). Doubling twice gives $4$-fold growth, so three-quarters of the tank ($1800\\text{ L}$) must be replaced each cycle."
+      }
+    },
+    {
+      "value": 9000,
+      "tol": 0,
+      "feedback": {
+        "en": "A $12$-hour run contains $12 \\div 2 = 6$ complete $2$-hour cycles, not $5$. Multiplying $1800\\text{ L}$ by $6$ gives $10\\,800\\text{ L}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Doubling twice multiplies the count by $2^2 = 4$, raising it from $30$ to $120$ million cells per litre at the end of each $2$-hour cycle. Because sterile fresh medium carries $0$ cells, bringing the count from $120$ back to $30$ million cells per litre means keeping $\\frac{30}{120} = \\frac{1}{4}$ of the broth ($600\\text{ L}$) and draining the remaining $\\frac{3}{4}$ ($2400 - 600 = 1800\\text{ L}$). Over $12\\text{ hours}$ there are $6$ cycles, giving $6 \\times 1800 = 10\\,800\\text{ L}$ harvested."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the cell count per litre after two doublings, work out what fraction of the evenly mixed 2,400 L broth stays in the tank to reset the count to 30 million per litre, and multiply the drained volume by 6 cycles."
+    }
+  ],
+  "tags": [
+    "continuous-culture",
+    "fermenter",
+    "log-phase",
+    "steady-state",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

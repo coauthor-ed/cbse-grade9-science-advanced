@@ -1,0 +1,67 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "_comment": "Two-tier predict on the tilted, settled bob inside the accelerating bus. Key b (gravity downward and string pull only) with confidence and reasons (key r2). deferVerdict hands reveal to blk-l04-s03.",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Gravity, the string pull, and a backward push."
+    },
+    {
+      "id": "b",
+      "text": "Only gravity downward and the string pull."
+    },
+    {
+      "id": "c",
+      "text": "Only gravity downward; the string does not pull."
+    },
+    {
+      "id": "d",
+      "text": "Only the string pull along the roof line."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Something must push backward to keep the bob tilted away from the vertical."
+      },
+      "feedback": {
+        "en": "That backward feeling is what we are about to test from the road."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The tilted string's forward part gives the net force speeding the bob up."
+      },
+      "feedback": {
+        "en": "Yes — speeding up forward requires an unbalanced forward pull, not a backward push."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Gravity alone tilts the bob because the bus floor is moving forward."
+      },
+      "feedback": {
+        "en": "Gravity always pulls straight down, never sideways."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L04/BusLurchScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

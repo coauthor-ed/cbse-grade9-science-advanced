@@ -1,0 +1,34 @@
+{
+  "id": "les-03",
+  "lessonId": "les-03",
+  "type": "lesson",
+  "title": { "en": "Curd, detergent and oil spills" },
+  "blocks": [
+    { "blockRef": "blocks/L03/blk-l03-s01.json" },
+    { "blockRef": "blocks/L03/blk-l03-s02.json" },
+    {
+      "blockRef": "questions/L03/q-l03-s02.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "enzymes-are-living-germs": "detours/L03-d-enzyme-not-alive.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    { "blockRef": "blocks/L03/blk-l03-s03.json" },
+    { "blockRef": "questions/L03/q-l03-s02b.json" },
+    { "blockRef": "blocks/L03/blk-l03-s04.json" },
+    { "blockRef": "blocks/L03/blk-l03-s05.json" },
+    { "blockRef": "questions/L03/q-l03-e01.json" },
+    { "blockRef": "blocks/L03/blk-l03-s06.json" },
+    { "blockRef": "blocks/L03/blk-l03-s07.json" },
+    { "blockRef": "blocks/L03/blk-l03-game.json" },
+    { "blockRef": "questions/L03/q-l03-review.json" },
+    { "blockRef": "blocks/L03/blk-l03-s08.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

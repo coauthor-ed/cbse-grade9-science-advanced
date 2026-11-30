@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-005",
+  "type": "match-categorize@1",
+  "_comment": "L01 bank: sorts 6 electron descriptions in HCl into bonding electrons vs non-bonding electrons.",
+  "difficulty": "easy",
+  "topicId": "octet-rule-lewis-approach",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "In HCl, chlorine (2, 8, 7) shares one pair with hydrogen (1 outer electron). Sort each electron description into the matching group."
+  },
+  "categories": [
+    {
+      "id": "bonding",
+      "label": {
+        "en": "Bonding electrons"
+      }
+    },
+    {
+      "id": "non-bonding",
+      "label": {
+        "en": "Non-bonding electrons"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "The pair drawn as the H–Cl dash"
+      },
+      "correctCategoryId": "bonding"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The two dots placed between H and Cl"
+      },
+      "correctCategoryId": "bonding"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The shared pair counted by both H and Cl"
+      },
+      "correctCategoryId": "bonding"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The six outer dots left on Cl alone"
+      },
+      "correctCategoryId": "non-bonding"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "The three lone pairs on chlorine"
+      },
+      "correctCategoryId": "non-bonding"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Outer electrons on Cl that form no bond"
+      },
+      "correctCategoryId": "non-bonding"
+    }
+  ],
+  "explanation": {
+    "en": "In HCl, the two electrons between H and Cl form the bonding pair (also written as the H–Cl dash) counted by both atoms. The remaining six outer electrons stay on chlorine alone as three lone pairs and do not take part in bonding."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the electrons sit between H and Cl in the shared bond, or stay unshared on chlorine alone."
+    }
+  ],
+  "tags": [
+    "bonding-pair",
+    "lone-pairs",
+    "lewis-formula"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

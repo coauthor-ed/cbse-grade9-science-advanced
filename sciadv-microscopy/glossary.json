@@ -1,0 +1,749 @@
+{
+  "terms": [
+    {
+      "id": "resolution",
+      "term": "resolution",
+      "match": [
+        "limit of resolution"
+      ],
+      "means": {
+        "en": "The smallest gap between two points that the eye (or an instrument) can still show as two separate things. At the near point of 25 cm the human eye's limit is about 0.1 mm."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "near-point",
+      "term": "near point",
+      "means": {
+        "en": "The closest distance at which your eye can still focus clearly, about 25 cm."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "arc-minute",
+      "term": "arc-minute",
+      "match": [
+        "arc-minutes"
+      ],
+      "means": {
+        "en": "A unit for measuring angles; one arc-minute is one sixtieth of a degree. The eye's limit of resolution is an angle of about 1.4 arc-minutes (0.1 mm at 25 cm)."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "magnification",
+      "term": "magnification",
+      "match": [
+        "magnify",
+        "magnifies",
+        "magnified"
+      ],
+      "means": {
+        "en": "How many times bigger an instrument makes something look. A magnification of 4× makes a 25 µm feature appear 100 µm across."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "microscope",
+      "term": "microscope",
+      "match": [
+        "microscopes"
+      ],
+      "roots": [
+        {
+          "part": "micro",
+          "means": {
+            "en": "small"
+          }
+        },
+        {
+          "part": "scope",
+          "means": {
+            "en": "viewing (from skopion)"
+          }
+        }
+      ],
+      "means": {
+        "en": "An instrument that uses lenses to make tiny objects look bigger, so features too close together for the naked eye can be told apart."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "animalcule",
+      "term": "animalcule",
+      "match": [
+        "animalcules"
+      ],
+      "roots": [
+        {
+          "part": "animal",
+          "means": {
+            "en": "animal"
+          }
+        },
+        {
+          "part": "cule",
+          "means": {
+            "en": "little"
+          }
+        }
+      ],
+      "means": {
+        "en": "Leeuwenhoek's word for the tiny living things he saw moving in pond water — what we now call bacteria and protists. It means 'little animal'."
+      },
+      "group": "organism",
+      "lesson": 1
+    },
+    {
+      "id": "protist",
+      "term": "protist",
+      "match": [
+        "protists"
+      ],
+      "means": {
+        "en": "A mostly single-celled living organism, such as Paramecium or an amoeba, that has a nucleus and often swims freely in pond water."
+      },
+      "group": "organism",
+      "lesson": 1
+    },
+    {
+      "id": "compound-microscope",
+      "term": "compound microscope",
+      "match": [
+        "compound microscopes",
+        "compound"
+      ],
+      "roots": [
+        {
+          "part": "com",
+          "means": {
+            "en": "together"
+          }
+        },
+        {
+          "part": "pound",
+          "means": {
+            "en": "put (Latin ponere)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A microscope that magnifies in two stages, with a lens set at each stage: an objective that makes a real image, and an eyepiece that magnifies it. A single magnifying lens, like Leeuwenhoek's, is a simple microscope."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "field-of-view",
+      "term": "field of view",
+      "match": [
+        "field",
+        "field width"
+      ],
+      "means": {
+        "en": "The round bright area you see through the eyepiece. Its width falls by the same factor the total magnification rises: at four times the power, the field is four times narrower."
+      },
+      "group": "concept",
+      "lesson": 1
+    },
+    {
+      "id": "objective-lens",
+      "term": "objective lens",
+      "match": [
+        "objective lenses",
+        "objective",
+        "objectives"
+      ],
+      "means": {
+        "en": "The lens (or lens set) closest to the slide. It does the first, big magnification: it builds the real image that the eyepiece then magnifies for your eye."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "eyepiece",
+      "term": "eyepiece",
+      "match": [
+        "ocular lens",
+        "ocular lenses",
+        "ocular",
+        "oculars",
+        "eyepieces"
+      ],
+      "roots": [
+        {
+          "part": "eye",
+          "means": {
+            "en": "the eye"
+          }
+        },
+        {
+          "part": "piece",
+          "means": {
+            "en": "a part"
+          }
+        }
+      ],
+      "means": {
+        "en": "The lens at the top of the body tube that you look through, also called the ocular lens. It acts as a magnifying glass over the objective's real image — it never sees the specimen itself."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "real-image",
+      "term": "real image",
+      "match": [
+        "real images"
+      ],
+      "means": {
+        "en": "A picture the light truly forms at one place, where rays from each point of the object actually meet. A screen held there catches it, and it exists whether or not anyone looks."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "nosepiece",
+      "term": "nosepiece",
+      "match": [
+        "revolving nosepiece"
+      ],
+      "means": {
+        "en": "The round plate under the body tube that carries the objective lenses, usually three of them (4×, 10×, 40×). Turning it swings a different objective over the slide and changes the total magnification."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "stage",
+      "term": "stage",
+      "match": [
+        "stage clips"
+      ],
+      "means": {
+        "en": "The flat platform of a microscope that holds the slide in the light path, usually with clips that press the slide flat so it cannot drift while you focus."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "condenser",
+      "term": "condenser",
+      "roots": [
+        {
+          "part": "condens",
+          "means": {
+            "en": "gathers, presses together"
+          }
+        },
+        {
+          "part": "er",
+          "means": {
+            "en": "the thing that does it"
+          }
+        }
+      ],
+      "means": {
+        "en": "The lens assembly just under the stage. It gathers the lamp's spread-out rays into a bright cone aimed at the slide, so the objective's small opening gets all the light."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "diaphragm",
+      "term": "diaphragm",
+      "roots": [
+        {
+          "part": "dia",
+          "means": {
+            "en": "across"
+          }
+        },
+        {
+          "part": "phragm",
+          "means": {
+            "en": "fence (Greek phragma)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A ring of thin blades in the light path that sets how much light reaches the slide. Partly closing it dims the field, but the dimmer, quieter background makes the cell's edges stand out more sharply."
+      },
+      "group": "part",
+      "lesson": 2
+    },
+    {
+      "id": "refraction",
+      "term": "refraction",
+      "match": [
+        "refract",
+        "refracts",
+        "refracted"
+      ],
+      "roots": [
+        {
+          "part": "re",
+          "means": {
+            "en": "back"
+          }
+        },
+        {
+          "part": "fract",
+          "means": {
+            "en": "broken (as in fracture)"
+          }
+        }
+      ],
+      "means": {
+        "en": "Light bends when it passes from one clear material into another and changes speed — from air into glass, or glass back into air. Every lens bends light by refraction."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "virtual-image",
+      "term": "virtual image",
+      "match": [
+        "virtual images"
+      ],
+      "means": {
+        "en": "A picture your eye builds by tracing the rays straight back to where they seem to come from. The rays never really meet there, so no screen can catch it — a magnifying glass shows you one."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "empty-magnification",
+      "term": "empty magnification",
+      "match": [
+        "empty magnifications"
+      ],
+      "means": {
+        "en": "Magnification above what the objective can actually pick out. The image keeps growing, but no new detail appears, because the objective — not the eyepiece — decides what detail the image holds."
+      },
+      "group": "concept",
+      "lesson": 2
+    },
+    {
+      "id": "contrast",
+      "term": "contrast",
+      "match": [
+        "contrasts"
+      ],
+      "means": {
+        "en": "How strongly something stands out from its background. A transparent cell differs only slightly from the water around it, so its contrast is low and its edges stay hard to see however much you magnify."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "phase-contrast",
+      "term": "phase contrast",
+      "match": [
+        "phase-contrast"
+      ],
+      "means": {
+        "en": "A microscope setting that turns the tiny differences in how parts of a transparent cell slow light into visible brightness differences, so living cells show sharp dark edges without any stain. Frits Zernike invented it and received the 1953 Nobel Prize in Physics for it."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "fluorescence",
+      "term": "fluorescence",
+      "match": [
+        "fluorescent"
+      ],
+      "roots": [
+        {
+          "part": "fluor",
+          "means": {
+            "en": "fluorspar, the mineral that glows like this"
+          }
+        },
+        {
+          "part": "escence",
+          "means": {
+            "en": "the process of giving out"
+          }
+        }
+      ],
+      "means": {
+        "en": "The glow some substances give out when a strong light shines on them. In microscopy a fluorescent dye is made to stick to one chosen cell structure, and that structure then glows brightly against a black background."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "brightfield",
+      "term": "brightfield",
+      "match": [
+        "stained brightfield"
+      ],
+      "means": {
+        "en": "Ordinary light microscopy where light shines straight up through the specimen against a bright background. Transparent cells look faint in plain brightfield unless stained."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "temporary-mount",
+      "term": "temporary mount",
+      "match": [
+        "temporary mounts",
+        "temporary peel",
+        "temporary peels"
+      ],
+      "means": {
+        "en": "A fresh wet slide where the specimen sits in a drop of water under a coverslip. Cells stay alive for immediate viewing, but the slide dries out within hours."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "coverslip",
+      "term": "coverslip",
+      "match": [
+        "coverslips"
+      ],
+      "means": {
+        "en": "A paper-thin square of clear glass lowered gently at an angle over a mounted specimen to flatten it, hold it in place, and keep air bubbles out."
+      },
+      "group": "part",
+      "lesson": 3
+    },
+    {
+      "id": "permanent-mount",
+      "term": "permanent slide",
+      "match": [
+        "permanent slides",
+        "permanent mount",
+        "permanent mounts",
+        "permanent peel",
+        "permanent peels"
+      ],
+      "means": {
+        "en": "A slide prepared to last for years by fixing, staining, dehydrating in alcohol, and sealing the specimen in resin under a coverslip. The cells are dead, but their structure stays clear."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "fixation",
+      "term": "fixation",
+      "match": [
+        "fix",
+        "fixing",
+        "fixative"
+      ],
+      "roots": [
+        {
+          "part": "fix",
+          "means": {
+            "en": "to fasten in place (Latin figere)"
+          }
+        },
+        {
+          "part": "ation",
+          "means": {
+            "en": "the process of"
+          }
+        }
+      ],
+      "means": {
+        "en": "The first step of making a permanent slide: a chemical kills the specimen quickly and holds its structure steady so nothing rots or changes through the later steps."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "dehydration",
+      "term": "dehydration",
+      "match": [
+        "dehydrate",
+        "dehydrated"
+      ],
+      "roots": [
+        {
+          "part": "de",
+          "means": {
+            "en": "away, removed"
+          }
+        },
+        {
+          "part": "hydr",
+          "means": {
+            "en": "water"
+          }
+        },
+        {
+          "part": "ation",
+          "means": {
+            "en": "the process of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Replacing all the water in a specimen with alcohol before sealing it, because the sealing resin will not mix with water and a wet slide turns cloudy."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "canada-balsam",
+      "term": "Canada balsam",
+      "means": {
+        "en": "A clear resin from a Canadian fir tree, used to seal permanent slides. It dries glass-hard and glass-clear, holding the specimen safe under the coverslip for years."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "dpx",
+      "term": "DPX",
+      "cs": true,
+      "means": {
+        "en": "A clear synthetic mounting resin used like Canada balsam to seal dehydrated permanent slides under a coverslip."
+      },
+      "group": "concept",
+      "lesson": 3
+    },
+    {
+      "id": "stoma",
+      "term": "stoma",
+      "match": [
+        "stomata"
+      ],
+      "means": {
+        "en": "A tiny pore on a leaf surface that lets gases enter and leave the leaf, flanked by a pair of guard cells. Plural: stomata."
+      },
+      "group": "part",
+      "lesson": 3
+    },
+    {
+      "id": "guard-cells",
+      "term": "guard cells",
+      "match": [
+        "guard cell",
+        "guard-cell"
+      ],
+      "means": {
+        "en": "The pair of specialised cells bordering each stoma on a leaf peel — dumbbell-shaped in monocots and bean-shaped in dicots."
+      },
+      "group": "part",
+      "lesson": 3
+    },
+    {
+      "id": "resolving-power",
+      "term": "resolving power",
+      "roots": [
+        {
+          "part": "resolv",
+          "means": {
+            "en": "separate, untangle"
+          }
+        },
+        {
+          "part": "power",
+          "means": {
+            "en": "ability"
+          }
+        }
+      ],
+      "means": {
+        "en": "An instrument's ability to show two very close points as two separate things. Stated as a power: the smaller the resolution length, the higher the resolving power."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "wavelength",
+      "term": "wavelength",
+      "match": [
+        "wavelengths"
+      ],
+      "means": {
+        "en": "The distance from one wave crest to the next. Visible light has a wavelength near 550 nm, whereas fast electrons behave as ~0.005 nm waves — a shorter wavelength separates closer points."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "transmission",
+      "term": "transmission",
+      "roots": [
+        {
+          "part": "trans",
+          "means": {
+            "en": "across"
+          }
+        },
+        {
+          "part": "mission",
+          "means": {
+            "en": "a sending"
+          }
+        }
+      ],
+      "means": {
+        "en": "A sending across — in microscopy, electrons travelling through the specimen. The T in TEM, and the reason a TEM's specimen must be an ultra-thin slice."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "scanning",
+      "term": "scanning",
+      "roots": [
+        {
+          "part": "scan",
+          "means": {
+            "en": "sweep across"
+          }
+        }
+      ],
+      "means": {
+        "en": "Sweeping across a surface, line by line — what the SEM's focused beam does over a coated specimen. The S in SEM."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "ultramicrotome",
+      "term": "ultramicrotome",
+      "roots": [
+        {
+          "part": "ultra",
+          "means": {
+            "en": "beyond, extreme"
+          }
+        },
+        {
+          "part": "micro",
+          "means": {
+            "en": "small"
+          }
+        },
+        {
+          "part": "tome",
+          "means": {
+            "en": "a cut"
+          }
+        }
+      ],
+      "means": {
+        "en": "A machine with a glass knife that cuts specimen slices beyond small — about 50–90 nm thick — so a TEM's beam can pass through them."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "tem",
+      "term": "TEM",
+      "match": [
+        "transmission electron microscope"
+      ],
+      "cs": true,
+      "means": {
+        "en": "Transmission Electron Microscope: an electron microscope whose beam passes through an ultra-thin slice of a dead specimen, giving a flat two-dimensional picture of the interior at up to 50 million times magnification."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "sem",
+      "term": "SEM",
+      "match": [
+        "scanning electron microscope"
+      ],
+      "cs": true,
+      "means": {
+        "en": "Scanning Electron Microscope: an electron microscope whose focused beam sweeps a coated surface, counting electrons that bounce back, and builds a three-dimensional-looking picture of the outside at about 2 million times magnification."
+      },
+      "group": "concept",
+      "lesson": 4
+    },
+    {
+      "id": "paramecium",
+      "term": "Paramecium",
+      "means": {
+        "en": "A slipper-shaped single-celled pond protist covered in beating cilia. Under a microscope, light shows its moving food vacuoles, TEM maps its inner nucleus, and SEM reveals its surface cilia."
+      },
+      "group": "organism",
+      "lesson": 4
+    },
+    {
+      "id": "cilia",
+      "term": "cilia",
+      "match": [
+        "cilium"
+      ],
+      "means": {
+        "en": "Tiny hair-like projections covering the outside of organisms such as Paramecium. Their coordinated beating moves the cell through water."
+      },
+      "group": "part",
+      "lesson": 4
+    },
+    {
+      "id": "forensics",
+      "term": "forensics",
+      "match": [
+        "forensic"
+      ],
+      "means": {
+        "en": "The police work of examining evidence from a crime scene — fibres, hair, glass fragments — often under a microscope."
+      },
+      "group": "concept",
+      "lesson": 5
+    },
+    {
+      "id": "digital-microscope",
+      "term": "digital microscope",
+      "match": [
+        "digital microscopes"
+      ],
+      "means": {
+        "en": "A microscope with a camera that shows the live image on a screen, so the same image can be shared with many viewers at once."
+      },
+      "group": "concept",
+      "lesson": 5
+    },
+    {
+      "id": "diffraction",
+      "term": "diffraction",
+      "means": {
+        "en": "The spreading of light when it passes a tiny edge or opening. Diffraction is why light merges two very close points into one blur, and it sets the 0.2 µm limit of the light microscope."
+      },
+      "group": "concept",
+      "lesson": 5
+    },
+    {
+      "id": "super-resolution",
+      "term": "super-resolution",
+      "roots": [
+        {
+          "part": "super",
+          "means": {
+            "en": "beyond"
+          }
+        },
+        {
+          "part": "resolution",
+          "means": {
+            "en": "separating close points"
+          }
+        }
+      ],
+      "means": {
+        "en": "Light microscopy that separates details closer than ordinary light's 0.2 µm limit — down to about 20 nm in living cells — by making fluorescent dyes flash in turns."
+      },
+      "group": "concept",
+      "lesson": 5
+    }
+  ]
+}

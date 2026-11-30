@@ -1,0 +1,35 @@
+{
+  "id": "blk-l02-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The same length as Lab 1's rod."
+    },
+    {
+      "id": "b",
+      "text": "Shorter: about a third of Lab 1's rod."
+    },
+    {
+      "id": "c",
+      "text": "Longer: about three times Lab 1's rod."
+    },
+    {
+      "id": "d",
+      "text": "Exactly half of Lab 1's rod."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/MisreadLabScene-setup.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

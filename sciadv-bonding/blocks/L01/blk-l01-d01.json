@@ -1,0 +1,16 @@
+{
+  "id": "blk-l01-d01",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block for shared-pair-belongs-to-one: tests what happens if the HF bonding pair belonged only to fluorine (H drops to 0). Strictly 1 beat and no asks.",
+  "markdownRef": "blocks/L01/blk-l01-d01.md",
+  "simulation": {
+    "src": "simulations/L01/LewisDotScene.js",
+    "position": "right",
+    "world": "hf"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

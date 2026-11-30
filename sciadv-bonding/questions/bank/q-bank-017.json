@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-017",
+  "type": "assertion-reason@1",
+  "difficulty": "hard",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "assertion": {
+    "en": "Phosphorus holds $10$ valence electrons in $\\text{PF}_5$, whereas nitrogen stops at $8$ valence electrons in $\\text{NF}_3$."
+  },
+  "reason": {
+    "en": "Both phosphorus and nitrogen have $5$ outer electrons, which is more than four valence electrons."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but bringing $5$ outer electrons applies to both atoms equally. It cannot explain why phosphorus expands to $10$ while nitrogen stops at $8$."
+    },
+    "c": {
+      "en": "The Reason is true, not false. Both phosphorus and nitrogen bring $5$ outer electrons, which is more than four."
+    },
+    "d": {
+      "en": "The Assertion is true, not false. Row-3 phosphorus holds $10$ electrons in $\\text{PF}_5$, while row-2 nitrogen stops at $8$ in $\\text{NF}_3$."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true: row-3 phosphorus holds $10$ electrons in $\\text{PF}_5$ while row-2 nitrogen stops at $8$ in $\\text{NF}_3$, and both bring $5$ outer electrons ($> 4$). Because both share that same outer count, the Reason cannot explain the difference — only atoms from row 3 onward can expand past eight — so option B is correct."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-bank-017-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-017-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-bank-017-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check each statement on its own first, then ask whether a fact shared equally by both atoms can explain why they behave differently."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "expanded-octet",
+    "periodic-table"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

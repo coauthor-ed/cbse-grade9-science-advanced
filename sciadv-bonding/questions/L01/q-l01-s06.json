@@ -1,0 +1,102 @@
+{
+  "id": "q-l01-s06",
+  "type": "mcq-single@2",
+  "_comment": "L01 spine what-if on H2: adding a second shared pair pushes each hydrogen to 4, past its duplet of 2.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "A molecule of H₂ already has one shared pair, so each hydrogen counts 2. What if a second shared pair were added between the two hydrogen atoms?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Accepted — each hydrogen counts 4, and more sharing makes the bond stronger."
+      },
+      "feedback": {
+        "en": "Hydrogen's outer shell fills at 2 (a duplet). It has no seats for 4 electrons, so a second shared pair cannot form."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose hydrogen could hold 4 electrons in its outer shell. Its first shell has only 2 seats, so there is nowhere for the extra pair to sit."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Refused — a hydrogen atom can never share electrons with another hydrogen."
+      },
+      "feedback": {
+        "en": "Two hydrogen atoms already share one pair in H₂. Only the second pair is refused because each duplet is already full at 2."
+      },
+      "probe": {
+        "en": "H₂ already contains one shared pair between two hydrogens. Why is the second pair refused when the first pair works?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Accepted — one electron jumps back, leaving each hydrogen at 2."
+      },
+      "feedback": {
+        "en": "Adding a second shared pair puts 4 electrons between the two atoms; hydrogen does not accept a second pair only to send electrons back."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Refused — a second pair would push each hydrogen past its duplet of 2."
+      },
+      "feedback": {
+        "en": "Correct. Hydrogen fills its outer shell at 2 electrons, so a second shared pair would raise each hydrogen to 4, past its duplet."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Hydrogen atoms never share pairs with each other because each starts with only one electron."
+      },
+      "feedback": {
+        "en": "Two hydrogen atoms do share one pair in H₂, giving each atom its full duplet of 2."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Hydrogen's shell holds at most 2 electrons, so two shared pairs (4) exceed its duplet."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Adding more shared pairs always strengthens a bond, no matter how many electrons fit."
+      },
+      "feedback": {
+        "en": "Atoms cannot share pairs beyond what their outer shell can hold; hydrogen's outer shell stops at 2."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Hydrogen's outer shell fills at 2 electrons (a duplet). One shared pair already puts 2 electrons around each hydrogen in H₂, so a second shared pair would push each hydrogen to 4 and is refused."
+  },
+  "hints": [
+    {
+      "en": "Count how many electrons each hydrogen would have around it with two shared pairs, and compare that with hydrogen's duplet of 2."
+    }
+  ],
+  "tags": [
+    "duplet",
+    "octet-rule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

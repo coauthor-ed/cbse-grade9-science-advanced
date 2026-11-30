@@ -1,0 +1,94 @@
+{
+  "id": "q-l01-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two bowls of warm milk sit side by side overnight. Bowl 1 gets a spoon of live curd and sets thick; Bowl 2 gets a spoon of boiled curd and stays completely liquid. What does this result show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Kitchen curd is not biotechnology because real biotechnology requires a laboratory."
+      },
+      "feedback": {
+        "en": "A kitchen uses the same living microbial work as any lab. Using living organisms to make a useful substance is biotechnology, whatever the room."
+      },
+      "misconception": "biotech-means-lab-only",
+      "probe": {
+        "en": "If living bacteria in Bowl 1 made a useful food while Bowl 2 with dead bacteria stayed liquid, why would the room stop that from counting as biotechnology?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Living microbes in the kitchen set the milk, so curd is traditional biotechnology."
+      },
+      "feedback": {
+        "en": "Correct. Boiling killed the microbes in Bowl 2 so the milk stayed liquid, proving that living microbes do the work in traditional kitchen biotechnology."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Boiling removed the warmth from Bowl 2, so milk can only thicken through room heat."
+      },
+      "feedback": {
+        "en": "Both bowls started as warm milk in the same room. Bowl 2 failed to set because boiling killed the living bacteria inside the starter spoon."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose room warmth alone thickened milk without microbes. Then both bowls of warm milk sitting side by side overnight would set equally thick, even with a boiled starter."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Boiling changed the genes of curd microbes, turning kitchen curd into modern biotech."
+      },
+      "feedback": {
+        "en": "Boiling kills microbes instead of moving a chosen gene into them. Neither bowl involved modern gene transfer."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Biotechnology counts only when living microbes are handled inside a modern science lab."
+      },
+      "feedback": {
+        "en": "Biotechnology depends on living organisms doing useful work, not on whether they sit in a kitchen or a lab."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only live starter set the milk, showing living microbes drive traditional biotech."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Warm milk thickens by itself overnight whenever it sits untouched in a warm kitchen."
+      },
+      "feedback": {
+        "en": "Bowl 2 also held warm milk in the same kitchen, yet it stayed liquid because its starter microbes were killed by boiling."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because both bowls started with warm milk and differed only in whether the starter microbes were alive or killed by boiling, the result shows that living bacteria set the milk. Using natural living microbes to make a useful food in a kitchen is traditional biotechnology."
+  },
+  "hints": [
+    {
+      "en": "Compare what was still alive in Bowl 1's starter spoon versus what boiling destroyed in Bowl 2's starter spoon."
+    }
+  ],
+  "tags": ["curd", "microbes", "traditional-vs-modern", "detour-check"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

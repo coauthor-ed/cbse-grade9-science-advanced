@@ -1,0 +1,38 @@
+{
+  "id": "q-l02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Three bobs hang on one string, one below the other: 2 kg on top, then 1 kg, then 3 kg at the bottom. Which thread carries the largest tension, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The bottom thread, because it is tied directly to the heaviest bob." },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": { "en": "The middle thread, because it is stretched between the other two threads." },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": { "en": "All three threads carry the same tension, because it is one continuous string." },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": { "en": "The top thread, because it holds all three bobs below it, together 6 kg." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Each thread carries whatever hangs below it: the bottom thread holds 3 kg (29.4 N), the middle holds the 1 kg and 3 kg bobs (39.2 N), and the top holds all 6 kg (58.8 N), so the top tension is the largest."
+  },
+  "hints": [],
+  "tags": ["tension", "weight"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

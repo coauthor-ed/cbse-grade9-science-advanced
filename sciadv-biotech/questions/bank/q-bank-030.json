@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-030",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Cutting DNA with a restriction enzyme leaves matching staggered overhangs called {a}. Placing the sealed recombinant plasmid into *E. coli* is called {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "sticky ends"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "plasmids",
+          "label": {
+            "en": "plasmids"
+          }
+        },
+        {
+          "value": "sticky ends",
+          "label": {
+            "en": "sticky ends"
+          }
+        },
+        {
+          "value": "receptors",
+          "label": {
+            "en": "receptors"
+          }
+        },
+        {
+          "value": "chromosomes",
+          "label": {
+            "en": "chromosomes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "transformation"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "fermentation",
+          "label": {
+            "en": "fermentation"
+          }
+        },
+        {
+          "value": "bioremediation",
+          "label": {
+            "en": "bioremediation"
+          }
+        },
+        {
+          "value": "biofortification",
+          "label": {
+            "en": "biofortification"
+          }
+        },
+        {
+          "value": "transformation",
+          "label": {
+            "en": "transformation"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A restriction enzyme leaves matching overhangs called sticky ends so the human gene fits into the cut plasmid. Introducing that sealed recombinant plasmid into *E. coli* is called transformation."
+  },
+  "hints": [
+    {
+      "en": "Recall the matching overhangs left by molecular scissors, and the step that turns *E. coli* into a transformed bacterium."
+    }
+  ],
+  "tags": [
+    "sticky-ends",
+    "transformation",
+    "restriction-enzyme",
+    "e-coli"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

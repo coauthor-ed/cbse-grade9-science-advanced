@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-018",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Bio-enzyme laundry detergents clean food stains effectively at low water temperatures, which helps save energy."
+  },
+  "reason": {
+    "en": "Bio-enzymes in detergents are non-living natural proteins taken from microbes, not living cells."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but being non-living proteins from microbes tells us what bio-enzymes are made of, not why they clean well in cool water."
+    },
+    "c": {
+      "en": "The Reason is true: bio-enzymes are non-living protein molecules made earlier by bacteria or fungi, not living cells."
+    },
+    "d": {
+      "en": "The Assertion is true: bio-enzyme detergents lift food stains at low temperatures, saving heating energy and cutting harsh chemical use."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, but R does not explain A. Bio-enzyme detergents save energy at low temperatures because enzymes speed up stain breakdown gently without needing hot water; being non-living proteins instead of living cells is a separate true fact about what enzymes are."
+  },
+  "hints": [
+    {
+      "en": "Check each statement on its own first. Then ask whether simply being non-living explains why a cleaner works in cool water."
+    }
+  ],
+  "tags": [
+    "bio-enzymes",
+    "enzymes",
+    "household-cleaning"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

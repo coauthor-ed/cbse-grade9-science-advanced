@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-065",
+  "type": "numeric-value@1",
+  "topicId": "torque-and-moments",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A light rigid bar of length $2.0\\text{ m}$ is pivoted $0.6\\text{ m}$ from its left end (ignore the bar's own weight). A $30\\text{ N}$ downward load hangs at the left end. A $10\\text{ N}$ downward load hangs $0.4\\text{ m}$ right of the pivot. A rope tied at the right end ($1.4\\text{ m}$ right of the pivot) pulls downward at $30^\\circ$ to the bar. Use $\\sin 30^\\circ = 0.5$. Find the tension force $T$, in N, needed in the rope to balance the bar without turning."
+  },
+  "expectedValue": 20,
+  "tolerance": 0,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 10,
+      "feedback": {
+        "en": "You omitted $\\sin 30^\\circ = 0.5$ from the rope's torque. An angled pull needs twice the force of a perpendicular pull to give the same turning effect."
+      }
+    },
+    {
+      "value": 14,
+      "feedback": {
+        "en": "That is the extra clockwise torque needed ($14\\text{ N m}$), not the force in newtons. Divide $14\\text{ N m}$ by $1.4\\text{ m} \\times \\sin 30^\\circ = 0.7\\text{ m}$."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "You balanced vertical forces ($T\\sin 30^\\circ + 10 = 30$) instead of torques about the pivot. Multiply each force by its distance from the pivot."
+      }
+    },
+    {
+      "value": 25.7,
+      "feedback": {
+        "en": "You left out the $4\\text{ N m}$ clockwise torque from the $10\\text{ N}$ load on the right side."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "About the pivot, the left load creates an anticlockwise torque of $30 \\times 0.6 = 18\\text{ N m}$. On the right, the $10\\text{ N}$ load creates $4\\text{ N m}$ clockwise. The angled rope adds $T \\times 1.4 \\times \\sin 30^\\circ = 0.7T$ clockwise. Balancing $4 + 0.7T = 18$ gives $T = 20\\text{ N}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-065-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-065-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-065-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the anticlockwise torque on the left of the pivot and the clockwise torque of the $10\\text{ N}$ load on the right."
+    },
+    {
+      "en": "Use $\\tau = F d \\sin\\theta$ for the rope at $d = 1.4\\text{ m}$ and $\\theta = 30^\\circ$, then set total clockwise torque equal to anticlockwise torque."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "rotational-balance",
+    "angled-force",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

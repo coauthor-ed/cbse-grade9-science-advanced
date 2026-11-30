@@ -1,0 +1,21 @@
+{
+  "id": "q-l03-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 0.5 kg ball rises 2 m above your hand, stops for an instant, and falls back to your hand. Ignoring air drag, how much work does gravity do on the ball during the fall back down? Give your answer in joules, with its sign."
+  },
+  "expectedValue": 9.8,
+  "tolerance": 0.2,
+  "unit": "J",
+  "explanation": {
+    "en": "On the way down the pull acts along the motion, so the work is positive: W = m x g x h = 0.5 x 9.8 x 2 = 9.8 J. On the way up, the same trip carried -9.8 J, so the round trip adds to 0 J."
+  },
+  "hints": [
+    { "en": "On the way down the pull and the motion point the same way, so the work is positive." },
+    { "en": "Then compute W = m x g x h with g = 9.8 m/s^2 and h = 2 m." }
+  ],
+  "tags": ["work", "conservative force", "potential energy"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-016",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "practice": "test",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "prompt": {
+    "en": "Explain two problems — one in international trade and one in scientific research — that occur if different countries define one metre differently."
+  },
+  "rubric": [
+    {
+      "id": "trade-confusion",
+      "label": {
+        "en": "Buyers and sellers face confusion and mismatched orders in international trade"
+      },
+      "level1": {
+        "en": "Think about what happens when one country buys cloth or parts measured with a different metre."
+      },
+      "clue": {
+        "en": "If one metre means different lengths in two countries, goods shipped across borders will not match the ordered size or amount."
+      },
+      "level2Template": {
+        "en": "In international trade, differing definitions cause ___."
+      },
+      "accepted": [
+        "confusion and mismatched quantities in trade",
+        "confusion in international trade and wrong sizes or amounts",
+        "trade disputes because ordered and delivered sizes do not match",
+        "goods delivered in the wrong size or amount"
+      ]
+    },
+    {
+      "id": "science-data-errors",
+      "label": {
+        "en": "Scientists get calculation errors and cannot easily share or compare data across countries"
+      },
+      "level1": {
+        "en": "Think about what happens when scientists in two countries try to compare readings or combine measurements."
+      },
+      "clue": {
+        "en": "When the same unit name stands for different lengths, sharing data becomes difficult and mixing readings causes calculation errors."
+      },
+      "level2Template": {
+        "en": "In scientific research, differing definitions lead to ___."
+      },
+      "accepted": [
+        "errors in scientific calculations and difficulty sharing data",
+        "calculation errors and difficulty comparing scientific data",
+        "difficulty sharing scientific data and mistakes in calculations",
+        "mistakes in calculations when combining readings from different countries"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Why a shared standard matters"
+      },
+      "text": {
+        "en": "A unit works only when everyone agrees on the exact same size for it."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First problem (trade)"
+      },
+      "text": {
+        "en": "In international trade, differing definitions cause ___."
+      },
+      "rubricId": "trade-confusion"
+    },
+    {
+      "eyebrow": {
+        "en": "Second problem (science)"
+      },
+      "text": {
+        "en": "In scientific research, differing definitions lead to ___."
+      },
+      "rubricId": "science-data-errors"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Think of two areas from the chapter where people share measurements across countries: buying and selling goods, and scientific work."
+    }
+  ],
+  "explanation": {
+    "en": "If countries define the metre differently, international trade faces confusion and mismatched orders, while scientific research suffers calculation errors and difficulty sharing data."
+  },
+  "tags": [
+    "standard-unit",
+    "SI",
+    "trade",
+    "scientific-research"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

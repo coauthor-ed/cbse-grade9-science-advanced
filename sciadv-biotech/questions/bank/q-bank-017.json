@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-017",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each everyday biotechnology product or process into the matching daily-life area."
+  },
+  "categories": [
+    {
+      "id": "food",
+      "label": {
+        "en": "Food processing"
+      }
+    },
+    {
+      "id": "cleaners",
+      "label": {
+        "en": "Household bio-enzymes"
+      }
+    },
+    {
+      "id": "environment",
+      "label": {
+        "en": "Environmental protection"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Idli and dhokla batter"
+      },
+      "correctCategoryId": "food"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Probiotic buttermilk"
+      },
+      "correctCategoryId": "food"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Drain opener clearing organic clogs"
+      },
+      "correctCategoryId": "cleaners"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Dishwashing liquid cutting kitchen grease"
+      },
+      "correctCategoryId": "cleaners"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Fungi breaking down soil pesticides"
+      },
+      "correctCategoryId": "environment"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Algae capturing $\\text{CO}_2$ for fuel"
+      },
+      "correctCategoryId": "environment"
+    }
+  ],
+  "explanation": {
+    "en": "Idli, dhokla, and probiotic buttermilk are fermented food products. Drain openers and dishwashing liquids use bio-enzymes to clean organic clogs and kitchen grease. Fungi degrading soil pesticides and algae capturing $\\text{CO}_2$ belong to environmental protection."
+  },
+  "hints": [
+    {
+      "en": "Group each item by whether it makes food, cleans a home surface or pipe, or protects soil, water, and air."
+    }
+  ],
+  "tags": [
+    "food-processing",
+    "bio-enzymes",
+    "bioremediation",
+    "biofuels"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-032",
+  "type": "fill-blank@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "The inward pull that bends a planet into orbit is the {a}. At each instant, orbital velocity points along the {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "centripetal force"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "centrifugal force",
+          "label": {
+            "en": "centrifugal force"
+          }
+        },
+        {
+          "value": "centripetal force",
+          "label": {
+            "en": "centripetal force"
+          }
+        },
+        {
+          "value": "air resistance",
+          "label": {
+            "en": "air resistance"
+          }
+        },
+        {
+          "value": "normal reaction",
+          "label": {
+            "en": "normal reaction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "tangent"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "radius",
+          "label": {
+            "en": "radius"
+          }
+        },
+        {
+          "value": "diameter",
+          "label": {
+            "en": "diameter"
+          }
+        },
+        {
+          "value": "tangent",
+          "label": {
+            "en": "tangent"
+          }
+        },
+        {
+          "value": "centre",
+          "label": {
+            "en": "centre"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The real centre-seeking pull that bends a planet's motion into a closed curve is the centripetal force. At every point along that path, the planet's velocity points straight along the tangent touching the curve."
+  },
+  "hints": [
+    {
+      "en": "Recall the chapter name for a centre-seeking real force and for the straight line that touches a circle at one point."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "centripetal-force",
+    "tangent"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-064",
+  "type": "numeric-value@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "olympiad",
+  "practice": "test",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Assume Earth is a uniform-density sphere of radius $R = 6400\\text{ km}$. A probe travels at a height $h = 1600\\text{ km}$ above Earth's surface, where acceleration due to gravity is $g_h$. Find the exact depth $d$, in km, below Earth's surface where the acceleration due to gravity $g_d$ equals $g_h$."
+  },
+  "expectedValue": 2304,
+  "tolerance": 0,
+  "unit": "km",
+  "wrongValues": [
+    {
+      "value": 1600,
+      "feedback": {
+        "en": "Gravity drops faster with height than with depth here. Equate $g\\left(\\frac{R}{R+h}\\right)^2$ to $g\\left(1 - \\frac{d}{R}\\right)$ rather than setting $d = h$."
+      }
+    },
+    {
+      "value": 3200,
+      "feedback": {
+        "en": "Doubling the height ($d = 2h$) works only when $h$ is tiny compared to $R$. At $h = 1600\\text{ km}$, use the exact altitude formula."
+      }
+    },
+    {
+      "value": 4096,
+      "feedback": {
+        "en": "That is the distance from Earth's centre ($R - d = 4096\\text{ km}$). Subtract it from $R = 6400\\text{ km}$ to get the depth below the surface."
+      }
+    },
+    {
+      "value": 1280,
+      "feedback": {
+        "en": "You forgot to square the fraction $\\frac{R}{R+h} = \\frac{4}{5}$ in the altitude formula. Squaring gives $\\frac{16}{25}$, not $\\frac{4}{5}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At height $h = 1600\\text{ km}$, the distance from Earth's centre is $8000\\text{ km}$, so $g_h = g(6400 / 8000)^2 = \\frac{16}{25}g$. In a uniform-density Earth, $g_d = g(1 - d / R)$. Setting $1 - d / R = 16 / 25$ gives $d = \\frac{9}{25} \\times 6400\\text{ km} = 2304\\text{ km}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-064-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-064-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-064-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find the ratio $g_h / g = \\left(\\frac{R}{R + h}\\right)^2$ using $R = 6400\\text{ km}$ and $h = 1600\\text{ km}$."
+    },
+    {
+      "en": "Set the uniform-density depth ratio $1 - \\frac{d}{R}$ equal to $\\frac{16}{25}$ and solve for $d$."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "uniform-density-earth",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

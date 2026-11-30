@@ -1,0 +1,114 @@
+{
+  "id": "blk-l02-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s04.md",
+  "simulation": {
+    "src": "simulations/L02/MagnificationPanelScene.js",
+    "position": "right",
+    "world": "pair-10x40",
+    "worlds": [
+      "pair-10x10",
+      "pair-10x40",
+      "pair-25x40",
+      "pair-10x100"
+    ],
+    "whatIf": {
+      "id": "mag-panel-whatif",
+      "ask": {
+        "en": "Starting from the 10× eyepiece and 40× objective (400×), pick a lens swap and predict how total magnification, field width, and fine detail change."
+      },
+      "pick": "learner",
+      "params": {
+        "eyepiece": 10,
+        "objective": 40
+      },
+      "levers": [
+        {
+          "id": "swap-eyepiece",
+          "label": {
+            "en": "Swap eyepiece 10× to 25×, keep 40× objective"
+          },
+          "world": "pair-25x40",
+          "set": {
+            "eyepiece": 25,
+            "objective": 40
+          },
+          "why": {
+            "en": "Total magnification rises to 1,000× and field width shrinks to 0.16 mm, but fine detail stays the same because the 40× objective forms the same real image."
+          },
+          "misconceptions": [
+            {
+              "output": "detailLevel",
+              "misconception": "more-mag-more-detail"
+            }
+          ]
+        },
+        {
+          "id": "swap-objective",
+          "label": {
+            "en": "Swap objective 40× to 10×, keep 10× eyepiece"
+          },
+          "world": "pair-10x10",
+          "set": {
+            "eyepiece": 10,
+            "objective": 10
+          },
+          "why": {
+            "en": "Total magnification drops to 100×, field width widens fourfold to 1.6 mm, and fine detail drops because the 10× objective captures less detail."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "totalM",
+          "label": {
+            "en": "Total magnification"
+          },
+          "kind": "number",
+          "unit": "×"
+        },
+        {
+          "id": "fieldMm",
+          "label": {
+            "en": "Field width"
+          },
+          "kind": "number",
+          "unit": "mm"
+        },
+        {
+          "id": "detailLevel",
+          "label": {
+            "en": "Fine detail captured"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "low",
+              "label": {
+                "en": "Low"
+              }
+            },
+            {
+              "id": "medium",
+              "label": {
+                "en": "Medium"
+              }
+            },
+            {
+              "id": "high",
+              "label": {
+                "en": "High"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_comment": "Inverse magnification, field-width rule (160/M mm), and empty magnification in 3 beats; carries world lever and spine simulation.whatIf grid (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

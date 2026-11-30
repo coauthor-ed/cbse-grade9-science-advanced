@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Taking Earth's radius $R = 6400\\text{ km}$ and surface gravity $g = 9.8\\text{ m/s}^2$, calculate $g_h$ in $\\text{m/s}^2$ at an altitude $h = 400\\text{ km}$ above Earth's surface. Round to 2 decimal places."
+  },
+  "expectedValue": 8.68,
+  "tolerance": 0.01,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 9.22,
+      "feedback": {
+        "en": "Remember to square the distance ratio: $g_h = g(R/(R + h))^2$, not $g(R/(R + h))$."
+      }
+    },
+    {
+      "value": 9.19,
+      "feedback": {
+        "en": "That uses the underground depth formula $g(1 - h/R)$ instead of the altitude formula $g(R/(R + h))^2$."
+      }
+    },
+    {
+      "value": 11.06,
+      "feedback": {
+        "en": "Gravity must be weaker above the surface than $9.8\\text{ m/s}^2$; put $R$ in the numerator and $R + h$ in the denominator."
+      }
+    },
+    {
+      "value": 8.58,
+      "feedback": {
+        "en": "Use the exact formula $g_h = g(R/(R + h))^2 = 9.8 \\times (6400/6800)^2$ rather than a rough linear estimate."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At altitude $h = 400\\text{ km}$, the distance from Earth's centre is $R + h = 6800\\text{ km}$. Applying $g_h = g(R/(R + h))^2$ gives $9.8 \\times (6400/6800)^2 = 9.8 \\times (16/17)^2 = 8.68\\text{ m/s}^2$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First add $R$ and $h$ to get distance from Earth's centre, then square the fraction $R/(R + h)$."
+    }
+  ],
+  "tags": [
+    "gravity-altitude-depth",
+    "altitude-gravity",
+    "inverse-square"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

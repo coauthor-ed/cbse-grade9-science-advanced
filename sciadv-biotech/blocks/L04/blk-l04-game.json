@@ -1,0 +1,11 @@
+{
+  "id": "blk-l04-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge: three waiting fields (cotton bollworm, corn bollworm, white rice lacking vitamin A) and a gene rack (Bt toxin gene, beta-carotene genes, no gene) with one gene pick per field. Win = all three crops solve their problem (Bt gene builds toxin protein for cotton and corn; beta-carotene genes build pigment-making enzymes for rice — zero 'this protein' bug). No timer; replanting free.",
+  "src": "simulations/L04/DesignThePlantChallengeScene.js",
+  "objective": {
+    "en": "Give each of the three waiting fields—cotton with bollworm, corn with bollworm, and white rice lacking vitamin A—the gene it lacks so pests stop chewing and the rice turns golden."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s01",
+  "type": "content-block@1",
+  "_comment": "Hook: Activity 2.5 adapted to a gentle inclined ramp (a = 2 m/s²) with a 1-second strobe; five chalk marks (t = 0..4 s) frame four growing gaps (1, 3, 5, 7 m) with steady +2 m steps. No formula or acceleration term named yet.",
+  "markdownRef": "blocks/L03/blk-l03-s01.md",
+  "simulation": {
+    "src": "simulations/L03/ToyCarStrobeScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

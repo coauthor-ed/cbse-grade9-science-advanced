@@ -1,0 +1,41 @@
+{
+  "id": "q-l04-s02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Within its elastic limit, a spring stretches 1.5 cm under a 50 g load. What does a 150 g load on the same spring do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stretches the spring 4.5 cm, because three times the load gives three times the extension." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stretches the spring less than 4.5 cm, because a spring gets harder to stretch as it stretches." },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": { "en": "It stretches the spring more than 4.5 cm, because a spring gets easier to stretch as it stretches." },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": { "en": "It leaves the spring at 1.5 cm, because the 50 g has already stretched it as far as it will go." },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Inside the elastic limit the extension is proportional to the load, so tripling 50 g to 150 g triples 1.5 cm to 4.5 cm. The limit only matters once the load pushes past it, and this load stays inside."
+  },
+  "hints": [
+    { "en": "Compare the two loads first: how many times bigger is 150 g than 50 g?" },
+    { "en": "Whatever factor the load grows by, the extension grows by the same factor, as long as the spring stays inside its elastic limit." }
+  ],
+  "tags": ["Hooke's law", "proportionality", "elastic limit"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

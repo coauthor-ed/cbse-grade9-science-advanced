@@ -1,0 +1,54 @@
+{
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L01/CorkBoxesScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why did Hooke see empty boxes in oak-bark cork while Leeuwenhoek saw moving animalcules in pond water?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Cork holds dead 25 µm cell walls, while pond water holds live microbes needing near 300×."
+          },
+          "reply": {
+            "en": "Right. Dead oak-bark cork leaves empty 25 µm boxes, whereas living pond bacteria and protists are far smaller and needed Leeuwenhoek's ~300× glass bead."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Hooke held the cork at 50 cm away, whereas Leeuwenhoek held his pond water right at his eye."
+          },
+          "reply": {
+            "en": "Both viewed through glass lenses rather than moving the specimen closer; the difference was dead 25 µm cork walls versus tiny living microbes under ~300×."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Oak-bark cork cells are living swimmers, only staying still because cork is dry under a lamp."
+          },
+          "reply": {
+            "en": "Cork from oak bark is dead plant tissue leaving empty walls, whereas Leeuwenhoek's pond drop held living bacteria and protists."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "POE explain: recalls prediction, derives needed power = eye limit / feature size, contrasts 13th-15th c. spectacles, Hooke's oak-bark cork, and Leeuwenhoek (Father of Microscopy, 1670s) without naming compound microscope yet.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s08",
+  "type": "content-block@1",
+  "_comment": "Reframed per D04: Deva (at the school gate, 0 m) and Meera (at the classroom door, 20 m) measure Anu's position from two different reference points; bridges into L02 without defining displacement yet.",
+  "markdownRef": "blocks/L01/blk-l01-s08.md",
+  "simulation": {
+    "src": "simulations/L01/TwoFramesDisplacementScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

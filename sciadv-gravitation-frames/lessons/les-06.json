@@ -1,0 +1,55 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "chapterId": "gravitation-frames",
+  "type": "lesson",
+  "title": {
+    "en": "A sheet, a ball, and no air"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-s01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L06/q01-heavier-falls-faster.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s04.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L06/q02-whatif-station-gravity.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L06-d-freefall-not-zero.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s05.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s06.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s07.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Block $m_1$ (left) and bucket $m_2$ (right) hang over a smooth pulley. On each object, how do weight and tension act?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both pull straight down"
+      },
+      "feedback": {
+        "en": "Weight pulls straight down, but tension in the vertical rope pulls away from each hanging object, which is upward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Weight down; tension up"
+      },
+      "feedback": {
+        "en": "Correct. Gravity pulls each mass downward, while the stretched rope pulls upward away from both $m_1$ and $m_2$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Weight up; tension down"
+      },
+      "feedback": {
+        "en": "The two directions are swapped: Earth's gravity pulls downward, and the rope above each object pulls it upward."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Up on left; down on right"
+      },
+      "feedback": {
+        "en": "Even across a pulley, tension always pulls away from the attached mass along the rope, so it pulls upward on both sides."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Weight always pulls downward toward Earth. Tension travels along the stretched rope and pulls away from each hanging object, so it acts upward on both $m_1$ and $m_2$."
+  },
+  "hints": [
+    {
+      "en": "Remember that tension in a string always pulls away from the object tied to it."
+    }
+  ],
+  "tags": [
+    "tension",
+    "weight",
+    "pulley"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

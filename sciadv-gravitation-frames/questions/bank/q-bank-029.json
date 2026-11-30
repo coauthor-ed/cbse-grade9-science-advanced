@@ -1,0 +1,235 @@
+{
+  "id": "q-bank-029",
+  "type": "semantic-descriptive@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A car takes a sharp left turn on a flat road, and an unstrapped bag slides toward the right door. Compare how an observer on the road and a passenger inside the car explain this motion. Name the frame type, the role of inertia, and the pseudo force."
+  },
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "cause",
+      "label": {
+        "en": "The road observer is in an inertial frame where no outward force acts; inertia keeps the bag moving straight while the car turns left beneath it"
+      },
+      "level1": {
+        "en": "Name the road's frame type and explain why the bag reaches the right door without any outward force."
+      },
+      "clue": {
+        "en": "The road is an inertial frame with no outward force; the bag continues straight by inertia while the car turns left underneath it."
+      },
+      "level2Template": {
+        "en": "From the road's inertial frame, no outward force pushes the bag; instead, ___ while the car turns left beneath it."
+      },
+      "accepted": [
+        "inertia keeps the bag moving in a straight line",
+        "the bag continues straight ahead because of inertia",
+        "the bag tends to keep moving straight by inertia",
+        "inertia carries the bag straight forward"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "real-outward-force",
+          "anchors": [
+            "A real outward force pushes the bag toward the right door in the road frame.",
+            "The road observer sees an outward centrifugal force throwing the bag sideways.",
+            "The turning car pushes the bag outward toward the right door."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "From the steady road, is any physical object pushing the bag outward, or is the bag continuing straight while the car turns?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name the road's frame type and state clearly how inertia explains the bag's path with no outward force."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "The turning car is a non-inertial (accelerating) frame where the passenger sees the bag accelerate toward the right door without any real outward push"
+      },
+      "level1": {
+        "en": "Identify the type of frame the turning car is and describe what the passenger inside observes."
+      },
+      "clue": {
+        "en": "Because the turning car changes direction, it is a non-inertial accelerating frame where the bag slides outward with no real outward force."
+      },
+      "level2Template": {
+        "en": "Because the turning car changes velocity, it is a ___, so the passenger sees the bag slide outward without any real outward push."
+      },
+      "accepted": [
+        "non-inertial accelerating frame of reference",
+        "non-inertial frame of reference",
+        "accelerating non-inertial frame",
+        "turning non-inertial frame"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "turning-car-inertial",
+          "anchors": [
+            "The turning car is an inertial frame if its speed stays constant.",
+            "A car turning at steady speed does not accelerate, so it is an inertial frame.",
+            "Both the road and the turning car are inertial frames of reference."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Velocity includes both speed and direction. When the car turns left, is its velocity constant or accelerating?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "State whether the turning car is an inertial or non-inertial frame and explain what the passenger observes inside it."
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "definition",
+      "label": {
+        "en": "Inside the turning car, the passenger adds an outward pseudo force acting opposite to the car's inward acceleration to keep Newton's laws consistent"
+      },
+      "level1": {
+        "en": "What apparent force must the passenger add inside the car, and how does its direction compare with the car's acceleration?"
+      },
+      "clue": {
+        "en": "Inside the car, the passenger adds an outward pseudo force pointing opposite to the car's inward acceleration, with no physical source."
+      },
+      "level2Template": {
+        "en": "To apply Newton's laws inside the turning car, the passenger adds an apparent ___ pointing opposite to the car's inward acceleration."
+      },
+      "accepted": [
+        "outward pseudo force with no physical source",
+        "outward pseudo force",
+        "outward fictitious force",
+        "pseudo force directed toward the outer door"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name the apparent force added inside the car and state its direction relative to the car's acceleration."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "The road observer and the car passenger watch the same sliding bag from two different reference frames."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Road frame (inertial)"
+      },
+      "text": {
+        "en": "From the road's inertial frame, no outward force pushes the bag; instead, ___ while the car turns left beneath it."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Car frame (non-inertial)"
+      },
+      "text": {
+        "en": "Because the turning car changes velocity, it is a ___, so the passenger sees the bag slide outward without any real outward push."
+      },
+      "rubricId": "p2"
+    },
+    {
+      "eyebrow": {
+        "en": "Adding the pseudo force"
+      },
+      "text": {
+        "en": "To apply Newton's laws inside the turning car, the passenger adds an apparent ___ pointing opposite to the car's inward acceleration."
+      },
+      "rubricId": "p3"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-pseudo-in-road-frame",
+      "label": {
+        "en": "Does not claim a pseudo force acts in the road (inertial) frame"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "pseudo\\s+force\\s+(acts|exists|pushes)\\s+in\\s+(the\\s+)?(road|ground|inertial)\\s+frame",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Check which frame is accelerating. Does a pseudo force ever act in the inertial road frame?"
+        }
+      }
+    },
+    {
+      "id": "no-same-direction-pseudo",
+      "label": {
+        "en": "Does not state that the pseudo force points along the car's acceleration"
+      },
+      "mustNot": true,
+      "point": "p3",
+      "pattern": "pseudo\\s+force\\s+(points|acts|is)\\s+(in\\s+the\\s+)?same\\s+direction\\s+as\\s+(the\\s+)?(car'?s\\s+)?acceleration",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Check the direction rule for a pseudo force: does it point along the car's acceleration or opposite to it?"
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "The road is an inertial frame where no outward force acts on the bag; inertia keeps it moving straight while the car turns left beneath it. Because the turning car changes velocity, it is a non-inertial frame where the bag slides toward the right door with no real outward push. Inside the car, the passenger adds an outward pseudo force opposite to the car's inward acceleration so Newton's laws appear consistent."
+  },
+  "hints": [
+    {
+      "en": "Ask what each observer is attached to, and whether that frame is accelerating."
+    },
+    {
+      "en": "Think about what the bag tends to keep doing, and what the passenger invents to explain it."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "turning-car",
+    "inertial-vs-non-inertial"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

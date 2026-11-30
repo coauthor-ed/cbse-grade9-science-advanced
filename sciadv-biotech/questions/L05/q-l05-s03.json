@@ -1,0 +1,97 @@
+{
+  "id": "q-l05-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "To build a recombinant plasmid, a scientist cuts both the human insulin gene and the plasmid with the SAME restriction enzyme. Why must it be the same enzyme?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "An enzyme molecule is used up after one cut, so a different enzyme leaves it uncut."
+      },
+      "feedback": {
+        "en": "Restriction enzymes are reusable protein catalysts and are not used up after one cut. The real reason to use the same enzyme is to create matching cut ends."
+      },
+      "probe": {
+        "en": "Is an enzyme used up after a single cut, or can the same enzyme molecule act again and again on both DNA pieces?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Using one enzyme makes both DNA pieces shorter so they fit easily inside the bacterium."
+      },
+      "feedback": {
+        "en": "Piece length is not what lets DNA ligase seal two strands together. Even short pieces fail to join when their sticky ends do not match."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose you cut the gene and the plasmid into very short pieces using two different enzymes. Would DNA ligase be able to join their mismatched ends?"
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Using one enzyme makes both cuts finish at the exact same speed inside the test tube."
+      },
+      "feedback": {
+        "en": "Cutting speed does not help the pieces join. Two strands can finish cutting at the same moment and still never seal unless their sticky ends match."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One enzyme leaves matching sticky ends on both pieces so DNA ligase can seal them."
+      },
+      "feedback": {
+        "en": "Correct. Cutting both pieces with one restriction enzyme creates matching sticky ends that pair up so DNA ligase can seal one closed circle."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "DNA ligase can join any two cut DNA ends together as long as both pieces were cut to short lengths."
+      },
+      "feedback": {
+        "en": "DNA ligase cannot seal mismatched ends, no matter how short the pieces are; both pieces must share matching sticky ends that pair up first."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "One restriction enzyme cuts faster than two enzymes, keeping both DNA strands open at the same time."
+      },
+      "feedback": {
+        "en": "Cutting speed does not hold the gene inside the plasmid; matching sticky ends hold the two strands together so DNA ligase can seal them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "One restriction enzyme makes the same cut shape on both pieces, giving matching sticky ends to pair."
+      },
+      "feedback": {
+        "en": "Right. One enzyme makes the same matching cut shape on both pieces, so their sticky ends pair up neatly for DNA ligase to seal."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Cutting both the insulin gene and the plasmid with the same restriction enzyme makes the same matching cut shape on both pieces, leaving matching sticky ends. Those matching sticky ends pair up neatly inside the ring gap so DNA ligase can seal one closed circle. A second enzyme would leave mismatched ends that never join, no matter how much ligase is added."
+  },
+  "hints": [
+    {
+      "en": "Look at what each cut leaves behind: what must be true of the two cut ends before DNA ligase can seal them?"
+    }
+  ],
+  "tags": ["recombinant DNA", "restriction enzyme", "sticky ends"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

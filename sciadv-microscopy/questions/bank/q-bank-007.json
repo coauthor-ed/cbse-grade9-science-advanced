@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-007",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Mark each statement about early microscopy and eye resolution true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Robert Hooke observed oak cork using a single-lens magnifier rather than a compound microscope."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Robert Hooke examined cork with his compound microscope; Antony van Leeuwenhoek used a simple single-lens microscope."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Antony van Leeuwenhoek first observed living bacteria and protozoa and called them animalcules."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "In 1590, Hans and Zacharias Janssen combined two lenses inside a single tube."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Moving a printed page from $25\\text{ cm}$ to $75\\text{ cm}$ lets the eye split smaller gaps."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Moving a page farther away makes the smallest gap the eye can split larger ($0.3\\text{ mm}$ at $75\\text{ cm}$), not smaller."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Hooke used his own compound microscope (not a single lens), while Leeuwenhoek used a single lens to see living bacteria and protozoa. The Janssens paired two lenses in a tube in 1590, and moving a page three times farther widens the eye's smallest separable gap three times."
+  },
+  "hints": [
+    {
+      "en": "Check who used a single lens versus a compound tube, and remember how distance affects the smallest gap the eye separates."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "eye-limit",
+    "statement-judgment"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

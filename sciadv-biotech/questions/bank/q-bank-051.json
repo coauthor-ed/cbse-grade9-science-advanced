@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "Four cloth strips each carry three stains: egg white (protein), cooked rice (starch), and cooking oil (fat). Each strip is washed in one bio-enzyme mix. Mix 1 uses fresh protease and fresh amylase at $35\\text{ }^\\circ\\text{C}$. Mix 2 uses boiled-then-cooled protease and fresh lipase at $35\\text{ }^\\circ\\text{C}$. Mix 3 uses fresh amylase and fresh lipase at $95\\text{ }^\\circ\\text{C}$. Mix 4 uses fresh protease and fresh lipase at $35\\text{ }^\\circ\\text{C}$. Which strip has ONLY the oil stain gone while egg white and rice stay, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Mix 1, because amylase breaks down cooking oil fast while protease stays idle on egg white in warm water."
+      },
+      "feedback": {
+        "en": "Amylase breaks down starch, not cooking oil, and fresh protease breaks down egg-white protein at $35\\text{ }^\\circ\\text{C}$, so Mix 1 removes rice and egg white while leaving oil behind."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Mix 2, because boiling unfolded protease for good, no amylase is present, and warm lipase splits oil."
+      },
+      "feedback": {
+        "en": "Correct. Boiling permanently unfolds the protease protein so cooling does not restore it, no amylase is added for rice starch, and fresh lipase at $35\\text{ }^\\circ\\text{C}$ splits only the oil."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mix 3, because near-boiling water kills living amylase germs while lipase microbes keep eating the oil."
+      },
+      "feedback": {
+        "en": "Bio-enzymes are non-living proteins, not living microbes, and $95\\text{ }^\\circ\\text{C}$ water unfolds both amylase and lipase so neither enzyme clears any stain."
+      },
+      "misconception": "enzymes-are-living-germs"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Mix 4, because fresh lipase clears cooking oil first and blocks fresh protease from acting on egg white."
+      },
+      "feedback": {
+        "en": "Each enzyme acts on its own matching target without blocking the other, so Mix 4 clears both the egg-white protein and the cooking oil at $35\\text{ }^\\circ\\text{C}$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Boiling unfolds a protein enzyme for good, and each remaining fresh enzyme works only on its own stain at $35\\text{ }^\\circ\\text{C}$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Once boiled protease cools back to $35\\text{ }^\\circ\\text{C}$, it folds back into shape and clears egg white again."
+      },
+      "feedback": {
+        "en": "Boiling permanently changes the folded shape of a protein enzyme, so cooling the water does not make boiled protease work again."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bio-enzymes are living microbes whose heat tolerance lets lipase survive $95\\text{ }^\\circ\\text{C}$ while amylase dies."
+      },
+      "feedback": {
+        "en": "Bio-enzymes are non-living protein molecules made by microbes, and near-boiling water unfolds both amylase and lipase."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Only Mix 2 leaves egg white and cooked rice behind while clearing cooking oil. Boiling permanently unfolds the protease protein so cooling to $35\\text{ }^\\circ\\text{C}$ cannot restore it, no amylase is present to break down rice starch, and fresh lipase keeps its working shape at $35\\text{ }^\\circ\\text{C}$ to split fats and oils."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-051-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-051-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-051-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check two rules for every mix: which stain matches protease, amylase, or lipase, and whether any enzyme was ever exposed to near-boiling heat."
+    }
+  ],
+  "tags": [
+    "bio-enzymes",
+    "protease",
+    "amylase",
+    "lipase",
+    "heat-unfolding",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "blk-l02-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L02-d-doubling-trap: refutes linear scaling of doubling by running DoublingRaceScene in the unlimited world, showing each 20-minute step multiplies the whole population by 2.",
+  "markdownRef": "blocks/L02/blk-l02-d01.md",
+  "simulation": {
+    "src": "simulations/L02/DoublingRaceScene.js",
+    "position": "right",
+    "world": "no-limit",
+    "worlds": ["warm-bact", "no-limit"]
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-004",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each everyday situation into an inertial frame or a non-inertial frame."
+  },
+  "categories": [
+    {
+      "id": "inertial",
+      "label": {
+        "en": "Inertial frame"
+      }
+    },
+    {
+      "id": "non-inertial",
+      "label": {
+        "en": "Non-inertial frame"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-train",
+      "text": {
+        "en": "Steady train on straight track"
+      },
+      "correctCategoryId": "inertial"
+    },
+    {
+      "id": "chip-bus",
+      "text": {
+        "en": "Braking city bus"
+      },
+      "correctCategoryId": "non-inertial"
+    },
+    {
+      "id": "chip-car",
+      "text": {
+        "en": "Car parked by a kerb"
+      },
+      "correctCategoryId": "inertial"
+    },
+    {
+      "id": "chip-auto",
+      "text": {
+        "en": "Turning autorickshaw"
+      },
+      "correctCategoryId": "non-inertial"
+    },
+    {
+      "id": "chip-lift",
+      "text": {
+        "en": "Lift starting upward"
+      },
+      "correctCategoryId": "non-inertial"
+    },
+    {
+      "id": "chip-escalator",
+      "text": {
+        "en": "Steady escalator moving up"
+      },
+      "correctCategoryId": "inertial"
+    }
+  ],
+  "explanation": {
+    "en": "An inertial frame is at rest or moves at constant velocity in a straight line: the parked car, steady train, and steady escalator fit. A braking bus, turning autorickshaw, and starting lift are accelerating, so they are non-inertial frames."
+  },
+  "hints": [
+    {
+      "en": "Check whether the frame is speeding up, slowing down, or changing direction."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "inertial-frame",
+    "non-inertial-frame"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

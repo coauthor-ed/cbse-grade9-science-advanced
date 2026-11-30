@@ -1,0 +1,243 @@
+{
+  "id": "q-bank-049",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 180,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "GM crops can raise food harvests, yet they also raise ethical concerns. Evaluate GM crops in three points. Give one major advantage, one biosafety risk, and one equity concern."
+  },
+  "rubric": [
+    {
+      "id": "p-advantage",
+      "kind": "effect",
+      "label": {
+        "en": "States one concrete advantage of GM crops such as higher productivity, fewer broad chemical sprays (as in Bt cotton), or improved nutrition (such as beta-carotene in Golden Rice)"
+      },
+      "level1": {
+        "en": "Begin with one clear benefit GM crops bring to farmers or consumers, such as yield, lower chemical spraying, or added nutrition."
+      },
+      "clue": {
+        "en": "Examples include higher crop productivity, built-in pest protection that reduces broad chemical sprays (Bt cotton), or bio-fortified nutrition like beta-carotene in Golden Rice."
+      },
+      "level2Template": {
+        "en": "One major advantage of GM crops is that they ___."
+      },
+      "accepted": [
+        "increase crop yields, cut broad chemical sprays, or add nutrients like beta-carotene in Golden Rice",
+        "protect harvests with fewer chemical sprays and can improve nutrition through bio-fortified crops",
+        "boost food productivity while reducing chemical pesticide sprays or fighting Vitamin A Deficiency",
+        "help farmers produce higher harvests with fewer broad chemical sprays or richer nutrition"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-bt-sprayed",
+          "anchors": [
+            "Farmers spray Bt cotton crops with a broad chemical poison that kills every insect in the field.",
+            "Bt cotton has to be sprayed with Bt toxin every week to protect the leaves.",
+            "Bt cotton poisons honeybees and humans who come near the field."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does a farmer spray Bt toxin onto Bt cotton, or does the plant make the protein inside its own leaves to target specific caterpillar pests?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name one concrete GM crop advantage — for example, higher yield, fewer broad chemical sprays, or bio-fortified nutrition like Golden Rice."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-biosafety",
+      "kind": "cause",
+      "label": {
+        "en": "Explains one biosafety risk such as pollen gene flow creating super-weeds, evolutionary pressure producing resistant super-bugs, or pest-control toxins harming non-target pollinators"
+      },
+      "level1": {
+        "en": "Next, state one ecological or biosafety risk when engineered crops grow in open fields."
+      },
+      "clue": {
+        "en": "Key biosafety risks include cross-pollination gene flow creating super-weeds (needing border bands), resistant super-bugs evolving without refuges, or toxins harming non-target insects like bees and butterflies."
+      },
+      "level2Template": {
+        "en": "A key biosafety concern is that open-field GM crops can cause ___."
+      },
+      "accepted": [
+        "gene flow creating super-weeds, evolutionary pest resistance, or harm to non-target beneficial insects",
+        "pollen gene flow into wild super-weeds or resistant super-bugs evolving over several seasons",
+        "herbicide-resistant super-weeds through pollen drift, or resistant pests surviving the crop toxin",
+        "ecological imbalance through super-weeds, toxin-resistant super-bugs, or harm to non-target pollinators"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-acquired-resistance",
+          "tag": "acquired-traits-inherited",
+          "anchors": [
+            "Pests absorb the GM crop's DNA from chewed leaves and pass that acquired trait to their young.",
+            "Exposure to a crop toxin rewrites an insect's genes during its lifetime so its eggs resist it.",
+            "Weeds train themselves to resist weed-killer by remembering last year's spray."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Do pests acquire resistance by absorbing crop DNA or training during one life, or do rare individuals already carry an inherited trait that survives and spreads?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Specify one ecological risk clearly — such as pollen gene flow forming super-weeds, evolutionary pest resistance, or harm to non-target insects."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-equity",
+      "kind": "perspective",
+      "label": {
+        "en": "Identifies one fair equity concern such as seed patents restricting yearly seed saving for small farmers, biopiracy without fair payment, or costly products widening the rich-poor divide"
+      },
+      "level1": {
+        "en": "Finish with one equity concern about fairness, ownership, or who can afford the benefits of GM crops."
+      },
+      "clue": {
+        "en": "While patents help companies recover costly research, equity concerns include preventing small farmers from saving seed each season, biopiracy of native plants without fair payment, or high prices widening the rich-poor gap."
+      },
+      "level2Template": {
+        "en": "An important equity concern is that high development costs and patents can lead to ___."
+      },
+      "accepted": [
+        "seed-saving restrictions on small farmers, biopiracy without fair payment, or unequal access for poorer groups",
+        "farmers being unable to save seeds each year, or native plant resources being patented without fair sharing",
+        "patented seeds raising yearly farm costs and widening the gap between wealthy and poorer communities",
+        "patent limits on saving seeds, biopiracy of local plants, or costly products out of reach for most people"
+      ],
+      "probes": {
+        "missing": {
+          "kind": "ask",
+          "text": {
+            "en": "Do not forget the equity side: how can seed patents, biopiracy, or high costs affect small farmers or local communities?"
+          }
+        },
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name a specific fairness issue — such as seed patents limiting seed saving, biopiracy without compensation, or high prices leaving poorer farmers behind."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Balanced view"
+      },
+      "text": {
+        "en": "Evaluating GM crops requires weighing real farm and nutrition gains against ecological safety and fairness."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "One major advantage"
+      },
+      "text": {
+        "en": "One major advantage of GM crops is that they ___."
+      },
+      "rubricId": "p-advantage"
+    },
+    {
+      "eyebrow": {
+        "en": "One biosafety risk"
+      },
+      "text": {
+        "en": "A key biosafety concern is that open-field GM crops can cause ___."
+      },
+      "rubricId": "p-biosafety"
+    },
+    {
+      "eyebrow": {
+        "en": "One equity concern"
+      },
+      "text": {
+        "en": "An important equity concern is that high development costs and patents can lead to ___."
+      },
+      "rubricId": "p-equity"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-bt-sprayed",
+      "label": {
+        "en": "Does not falsely claim that Bt cotton is sprayed onto fields or poisons bees"
+      },
+      "mustNot": true,
+      "point": "p-advantage",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|false|wrong|untrue|myth|don't|doesn't|didn't|cannot|can't|won't|aren't|isn't)(?:\\s+[a-z'-]+){0,4}\\s+)(?:\\bspray(?:s|ed|ing)?\\s+(?:bt\\s+)?(?:cotton|toxin)\\b|\\bbt\\s+(?:cotton|toxin)\\s+(?:is\\s+)?sprayed\\b|\\bbt\\s+(?:cotton|toxin)\\s+(?:kills?|harms?|poisons?)\\s+(?:honey)?bees\\b)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Remember that Bt cotton produces the toxin protein inside its own leaves (never sprayed) and targets specific caterpillar midguts rather than honeybees."
+        }
+      }
+    },
+    {
+      "id": "no-lamarck-training",
+      "label": {
+        "en": "Does not claim that crop toxins teach or train pests to become resistant"
+      },
+      "mustNot": true,
+      "point": "p-biosafety",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|false|wrong|untrue|myth|don't|doesn't|didn't|cannot|can't|won't|aren't|isn't)(?:\\s+[a-z'-]+){0,4}\\s+)\\b(?:teach(?:es|ing)?|taught|learn(?:s|ed|ing)?|train(?:s|ed|ing)?)\\b",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "A crop toxin does not teach or train pests to survive; resistance grows when rare pests already carrying an inherited survival trait reproduce."
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "A balanced evaluation weighs both gains and concerns. GM crops can raise productivity, reduce broad chemical sprays (as Bt cotton makes its pest-targeting protein inside leaves), or boost nutrition (as Golden Rice provides beta-carotene). At the same time, open-field GM crops raise biosafety risks — pollen gene flow into super-weeds, evolutionary pest resistance, or harm to non-target pollinators from broad toxins — and equity concerns around seed-saving limits under patents, biopiracy without fair payment, and unequal access, even while patents help firms recover research costs."
+  },
+  "hints": [
+    {
+      "en": "Take one gain for farmers, one danger to nature or health, and one question about who can afford the seeds."
+    }
+  ],
+  "tags": [
+    "gm-crops",
+    "biosafety",
+    "equity",
+    "patents",
+    "gene-flow",
+    "resistance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

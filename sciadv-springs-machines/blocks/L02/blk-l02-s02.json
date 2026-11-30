@@ -1,0 +1,27 @@
+{
+  "id": "blk-l02-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Nothing - one gram is too small to matter."
+    },
+    {
+      "id": "b",
+      "text": "It stays still, but the left rope is a little tighter."
+    },
+    {
+      "id": "c",
+      "text": "It moves left, slowly at first and faster as it goes."
+    },
+    {
+      "id": "d",
+      "text": "It moves right, because the right side is being pulled up."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": { "src": "simulations/L02/PulleyBalanceScene.js", "role": "setup" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

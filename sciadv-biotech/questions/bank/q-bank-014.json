@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "Two identical flasks start with $10$ cells on sugar and nitrogen feed. Flask X holds fast bacteria that double every $20\\text{ min}$. Flask Y holds a slow strain that doubles every $40\\text{ min}$. After $2\\text{ hours}$, how many times larger is Flask X than Flask Y? Why do small space and self-replicating DNA also matter at scale?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2$ times larger; halving the doubling time only doubles the final cell count."
+      },
+      "feedback": {
+        "en": "Halving the doubling time doubles the number of doublings from $3$ to $6$, multiplying the population by $2^3 = 8$, not $2$."
+      },
+      "misconception": "doubling-grows-linearly"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$8$ times larger; small space packs cells, and self-copying DNA keeps traits."
+      },
+      "feedback": {
+        "en": "Correct. Flask X reaches $640$ cells and Flask Y reaches $80$ cells ($8$ times larger). Small space holds millions of cells, and self-replicating DNA copies added genes into every daughter cell."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$16$ times larger; small space keeps feed warm, and DNA copying slows growth."
+      },
+      "feedback": {
+        "en": "The difference is $6 - 3 = 3$ extra doublings ($2^3 = 8$, not $16$), and self-replicating DNA passes instructions on rather than slowing growth."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$4$ times larger; small space saves nutrients, and DNA copying stops cell waste."
+      },
+      "feedback": {
+        "en": "Three extra doublings multiply the count by $2^3 = 8$, not $4$, and self-replicating DNA passes genetic instructions to new cells rather than stopping waste."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Doubling every $20\\text{ min}$ instead of $40\\text{ min}$ makes the final count only $2$ times bigger."
+      },
+      "feedback": {
+        "en": "That treats doubling as linear growth. Three extra doublings multiply the count by $2 \\times 2 \\times 2 = 8$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Fast growth alone builds useful products even if daughter cells do not copy new DNA."
+      },
+      "feedback": {
+        "en": "If new cells do not receive copied DNA, they cannot follow the desired genetic instruction at large scale."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "$6$ doublings versus $3$ gives $2^3 = 8$ times more cells, all needing space and copied DNA."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In $2\\text{ hours}$ ($120\\text{ min}$), Flask X completes $6$ doublings ($10 \\times 2^6 = 640$ cells) while Flask Y completes $3$ doublings ($10 \\times 2^3 = 80$ cells), so Flask X is $8$ times larger. At scale, compact space lets millions of cells fit in one vessel and self-replicating DNA ensures every daughter cell carries the working gene."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Convert 2 hours to 120 minutes, count the doublings in each flask separately, and divide the two final populations."
+    }
+  ],
+  "tags": [
+    "doubling-time",
+    "exponential-growth",
+    "five-properties",
+    "dna-replication"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "q-l02-review",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The microbe's five properties help in two different ways: three of them grow many cells fast, and two of them let humans change what the cells make. Sort each property into its use."
+  },
+  "categories": [
+    {
+      "id": "grow",
+      "label": { "en": "Grow many cells fast" }
+    },
+    {
+      "id": "change",
+      "label": { "en": "Change what the cells make" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-doubling",
+      "text": { "en": "Its population doubles every 20 minutes" },
+      "correctCategoryId": "grow"
+    },
+    {
+      "id": "chip-nutrients",
+      "text": { "en": "It grows on plain sugar and a simple nitrogen source" },
+      "correctCategoryId": "grow"
+    },
+    {
+      "id": "chip-space",
+      "text": { "en": "Millions of its cells fit in a small space" },
+      "correctCategoryId": "grow"
+    },
+    {
+      "id": "chip-manipulate",
+      "text": { "en": "Its DNA can be cut and given a new instruction" },
+      "correctCategoryId": "change"
+    },
+    {
+      "id": "chip-replicate",
+      "text": { "en": "Its DNA copies itself, so new cells keep the new instruction" },
+      "correctCategoryId": "change"
+    }
+  ],
+  "explanation": {
+    "en": "The doubling time, the cheap feed and the tiny space all scale the population: they answer how to get enough cells. The two DNA properties answer how to set the cells to work on a human task: the DNA can be given a new instruction, and self-replication carries that instruction into every new cell."
+  },
+  "hints": [
+    {
+      "en": "Growth properties answer 'how many cells, at what cost'. DNA properties answer 'what are the cells told to make'."
+    }
+  ],
+  "tags": ["microbes", "five-properties", "review"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

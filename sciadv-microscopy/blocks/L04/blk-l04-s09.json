@@ -1,0 +1,16 @@
+{
+  "id": "blk-l04-s09",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s09.md",
+  "simulation": {
+    "src": "simulations/L04/PriceOfResolutionScene.js",
+    "position": "right",
+    "world": "budget-1cr"
+  },
+  "_comment": "Closing hook to L05: side-by-side price, prep time, vacuum, and living-cells tags starting in budget-1cr with sequential ₹30 lakh (TEM out) and ₹10 lakh (SEM out) budget notches.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

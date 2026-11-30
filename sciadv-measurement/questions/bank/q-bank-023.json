@@ -1,0 +1,110 @@
+{
+  "id": "q-bank-023",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "practice": "test",
+  "topicId": "si-base-and-derived-units",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "prompt": {
+    "en": "Explain why the three MKS units could not measure temperature and electric current. Also state any two advantages of the SI system over regional systems."
+  },
+  "rubric": [
+    {
+      "id": "mks-missing-quantities",
+      "label": {
+        "en": "Temperature and electric current cannot be built from metre, kilogram and second, so each needs its own base unit"
+      },
+      "level1": {
+        "en": "Think about whether hotness or electric current can be formed by combining length, mass and time."
+      },
+      "clue": {
+        "en": "Temperature and electric current are separate base quantities, so MKS's metre, kilogram and second cannot express them."
+      },
+      "level2Template": {
+        "en": "MKS's three units were not enough because ___."
+      },
+      "accepted": [
+        "temperature and electric current cannot be built from length, mass and time",
+        "temperature and electric current are separate base quantities with their own base units",
+        "metre, kilogram and second cannot combine to form kelvin or ampere"
+      ]
+    },
+    {
+      "id": "si-advantages",
+      "label": {
+        "en": "SI is universally accepted, easy to use and understand, and based on the decimal system"
+      },
+      "level1": {
+        "en": "Recall the advantages of SI over older regional systems listed in the chapter."
+      },
+      "clue": {
+        "en": "SI gives every country one shared decimal-based system that is simple to learn and use."
+      },
+      "level2Template": {
+        "en": "Two advantages of SI over regional systems are that ___."
+      },
+      "accepted": [
+        "it is internationally accepted and based on the decimal system",
+        "it is universally accepted and easy to use and understand",
+        "everyone worldwide agrees on it and it uses tens like a decimal system"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Why three units fell short"
+      },
+      "text": {
+        "en": "MKS only fixed base units for length, mass and time."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Need for new base units"
+      },
+      "text": {
+        "en": "MKS's three units were not enough because ___."
+      },
+      "rubricId": "mks-missing-quantities"
+    },
+    {
+      "eyebrow": {
+        "en": "Why SI works better"
+      },
+      "text": {
+        "en": "Two advantages of SI over regional systems are that ___."
+      },
+      "rubricId": "si-advantages"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "First check if length, mass and time can build temperature or electric current, then name two strengths of SI from the chapter."
+    }
+  ],
+  "explanation": {
+    "en": "Temperature (kelvin) and electric current (ampere) are separate base quantities that cannot be built from metre, kilogram and second. SI improves on regional systems by being universally accepted, easy to use, and based on the decimal system."
+  },
+  "tags": [
+    "SI",
+    "MKS",
+    "base-quantity",
+    "kelvin",
+    "ampere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

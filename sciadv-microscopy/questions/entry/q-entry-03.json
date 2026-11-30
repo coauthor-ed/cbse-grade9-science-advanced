@@ -1,0 +1,103 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L04-L05): why a district hospital uses a light microscope for a malaria blood smear instead of couriering to a TEM, and why electron beams cannot view living cells in water. Tags em-always-better-choice (a), em-sees-living-cells (b). No probe/whatIf (assess mode).",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A district hospital checks a blood smear for ~1.5 µm malaria parasites using its own light microscope instead of couriering the slide 300 km to a research centre's TEM. Why is the light microscope the right tool here, and what limits a TEM?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A TEM is the better hospital choice for a malaria smear because sharper electron images outweigh ₹50 lakh+ cost and multi-day delays."
+      },
+      "isCorrect": false,
+      "misconception": "em-always-better-choice",
+      "feedback": {
+        "en": "Higher resolution is not automatically better for the job: 1.5 µm malaria parasites sit well above light's 0.2 µm limit, so a local ₹10,000–50,000 light microscope gives a result in minutes while a TEM wastes days and lakhs of rupees."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A TEM handles living blood cells in water quickly, yet hospitals use light microscopes because a TEM needs a much larger table."
+      },
+      "isCorrect": false,
+      "misconception": "em-sees-living-cells",
+      "feedback": {
+        "en": "Electrons scatter in air and water, so a TEM operates in a vacuum and requires dry, ultra-thin (50–90 nm), dead sections; water boils off and living cells die at once inside the column."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A light microscope resolves 1.5 µm parasites fast and cheaply, while a TEM needs vacuum, costly prep, and dead dry slices."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because ~1.5 µm malaria parasites are well above light's 0.2 µm limit, a ₹10,000–50,000 light microscope answers the test in minutes, whereas a ₹50 lakh+ TEM demands a vacuum, dead ultra-thin slices, and long preparation."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A light microscope has higher resolution than a TEM, so a TEM cannot resolve 1.5 µm parasites."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A TEM actually has about a thousand times finer resolution (~0.1–0.2 nm) than a light microscope (0.2 µm); hospitals choose the light microscope because it already resolves 1.5 µm parasites quickly and affordably without a vacuum."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Electron beams travel cleanly through wet living cells, so a TEM replaces light microscopes once a clinic buys one."
+      },
+      "feedback": {
+        "en": "Air and water scatter electrons; a TEM column must be pumped to a vacuum, which boils water away and kills living cells immediately."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Stronger electron resolution gives a clearer medical check on a malaria smear, outweighing ₹50 lakh+ cost, vacuum setup, and long delays."
+      },
+      "feedback": {
+        "en": "Once a specimen sits well above light's 0.2 µm limit, paying ₹50 lakh+ and waiting days for a TEM delays patient care without adding diagnostic value."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Features above 0.2 µm suit a fast low-cost light microscope; air scatters electrons, so TEMs need vacuum and dead slices."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Malaria parasites (~1.5 µm inside ~7 µm red blood cells) are well above visible light's 0.2 µm resolution limit. A district hospital's light microscope (₹10,000–50,000) gives a reliable result in about 15 minutes and can also view living cells in water when needed. A TEM (₹50 lakh+) achieves ~0.1 nm resolution but requires a vacuum because air scatters electrons, plus hours or days of embedding and ultra-thin (50–90 nm) slicing, so it cannot view living cells in water and adds delay and cost with no diagnostic gain here."
+  },
+  "hints": [
+    {
+      "en": "Compare the parasite size (~1.5 µm) against visible light's 0.2 µm limit, and check what an electron beam's vacuum, preparation steps, and ₹50 lakh+ cost mean for both speed and living cells."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "choosing-instruments",
+    "tem",
+    "light-microscope",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

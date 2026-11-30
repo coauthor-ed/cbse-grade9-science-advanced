@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-060",
+  "type": "numeric-value@1",
+  "topicId": "torque-and-moments",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A gardener pushes a metal courtyard gate with $32\\text{ N}$ at $0.75\\text{ m}$ from the hinge. The push acts at $60^\\circ$ to the gate ($\\sin 60^\\circ = 0.866$). Calculate the torque in $\\text{N m}$, rounded to 2 decimal places."
+  },
+  "expectedValue": 20.78,
+  "tolerance": 0.02,
+  "unit": "N m",
+  "wrongValues": [
+    {
+      "value": 24,
+      "feedback": {
+        "en": "A value of $24\\text{ N m}$ is $F \\times d$ at $90^\\circ$; multiply by $\\sin 60^\\circ = 0.866$ for the $60^\\circ$ push."
+      }
+    },
+    {
+      "value": 12,
+      "feedback": {
+        "en": "That multiplies by $0.5$ ($\\sin 30^\\circ$) instead of $\\sin 60^\\circ = 0.866$."
+      }
+    },
+    {
+      "value": 27.71,
+      "feedback": {
+        "en": "Remember to include the $0.75\\text{ m}$ lever arm: multiply $32\\text{ N} \\times 0.75\\text{ m} \\times 0.866$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Use the torque formula $\\tau = F \\times d \\times \\sin\\theta$. Multiplying $32\\text{ N} \\times 0.75\\text{ m} = 24\\text{ N m}$, and then multiplying by $\\sin 60^\\circ = 0.866$ gives $20.784\\text{ N m}$, which rounds to $20.78\\text{ N m}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Multiply $F \\times d$ first, then multiply that result by $\\sin 60^\\circ = 0.866$."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "angle-sine",
+    "angled-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

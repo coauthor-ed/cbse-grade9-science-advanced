@@ -1,0 +1,58 @@
+{
+  "id": "blk-l02-s08",
+  "type": "content-block@1",
+  "_comment": "Scale limit of a lab column vs 1 litre of miscible liquids boiling without decomposition; 25 C gap rule (simple vs fractional distillation); world lever litre-wide (40 C) / litre-close (8 C); closing 3-option ask.",
+  "markdownRef": "blocks/L02/blk-l02-s08.md",
+  "simulation": {
+    "src": "simulations/L02/GapRuleScene.js",
+    "position": "right",
+    "worlds": [
+      "litre-wide",
+      "litre-close"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "You need to separate 1 litre of two miscible liquids whose boiling points differ by 8 °C. Why skip a lab column, and which method fits?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "A lab column holds only a few millilitres at a time, and an 8 °C gap is under 25 °C, so use fractional distillation."
+          },
+          "reply": {
+            "en": "Right. A full litre needs distillation rather than a few-millilitre column, and a gap under 25 °C requires fractional distillation."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "A lab column works only on solid mixtures, and an 8 °C gap is wide enough for simple distillation."
+          },
+          "reply": {
+            "en": "A column separates liquid mixtures too, but only in tiny amounts — and an 8 °C gap is far below the 25 °C threshold for simple distillation."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "A tall lab column handles one litre faster than any distillation when two boiling points are close."
+          },
+          "reply": {
+            "en": "Running a full litre through a few-millilitre lab column would take hundreds of refills; fractional distillation handles the batch at once."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

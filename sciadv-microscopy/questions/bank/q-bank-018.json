@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-018",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "compound-optics-and-magnification",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Field width is $3.0\\text{ mm}$ at $50\\times$. Switching to $250\\times$ narrows it; $5$ equal cells span it. Find one cell's width in $\\mu\\text{m}$."
+  },
+  "expectedValue": 120,
+  "tolerance": 0,
+  "unit": "µm",
+  "wrongValues": [
+    {
+      "value": 600,
+      "tol": 0,
+      "feedback": {
+        "en": "$600\\ \\mu\\text{m}$ is either the entire narrowed field width (forgetting to divide by $5$ cells) or $3000\\ \\mu\\text{m} \\div 5$ using the old $50\\times$ field."
+      }
+    },
+    {
+      "value": 0.12,
+      "tol": 0.01,
+      "feedback": {
+        "en": "$0.12\\text{ mm}$ is the right width in millimetres. Multiply by $1000$ to convert to micrometres ($\\mu\\text{m}$)."
+      }
+    },
+    {
+      "value": 3000,
+      "tol": 0,
+      "feedback": {
+        "en": "Raising magnification $5$ times makes the field $5$ times narrower, not wider. Divide $3.0\\text{ mm}$ by $5$, convert to $\\mu\\text{m}$, then divide by $5$ cells."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Switching from $50\\times$ to $250\\times$ multiplies magnification by $5$, so the field width narrows by $5$: $3.0\\text{ mm} \\div 5 = 0.6\\text{ mm} = 600\\ \\mu\\text{m}$. Dividing $600\\ \\mu\\text{m}$ by $5$ identical cells gives $120\\ \\mu\\text{m}$ per cell."
+  },
+  "hints": [
+    {
+      "en": "Find how many times magnification increases, narrow the $3.0\\text{ mm}$ field by that same factor, convert to $\\mu\\text{m}$, and divide by $5$."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "field-of-view",
+    "magnification",
+    "real-size"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

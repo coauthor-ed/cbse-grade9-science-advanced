@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-030",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "The density of aluminium is $2.7\\text{ g/cm}^3$. Using $1\\text{ kg} = 1000\\text{ g}$ and $1\\text{ m} = 100\\text{ cm}$, find this density in $\\text{kg/m}^3$."
+  },
+  "expectedValue": 2700,
+  "tolerance": 0,
+  "unit": "kg/m³",
+  "wrongValues": [
+    {
+      "value": 0.0027,
+      "tol": 0.0001,
+      "feedback": {
+        "en": "You divided by $1000$ to change grams to kilograms, but forgot to convert $\\text{cm}^3$ in the denominator to $\\text{m}^3$."
+      }
+    },
+    {
+      "value": 2.7,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You used $1\\text{ m}^3 = 1000\\text{ cm}^3$ instead of $100^3 = 1{,}000{,}000\\text{ cm}^3$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First find how many $\\text{cm}^3$ make $1\\text{ m}^3$ by cubing $100$."
+    },
+    {
+      "en": "Find the mass in grams of $1\\text{ m}^3$ of aluminium, then divide by $1000$ to get kilograms."
+    }
+  ],
+  "explanation": {
+    "en": "One $\\text{m}^3$ equals $100 \\times 100 \\times 100 = 10^6\\text{ cm}^3$, so $1\\text{ m}^3$ of aluminium has mass $2.7 \\times 10^6\\text{ g}$. Dividing by $1000$ gives $2700\\text{ kg/m}^3$."
+  },
+  "tags": [
+    "conversion",
+    "power",
+    "derived-unit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

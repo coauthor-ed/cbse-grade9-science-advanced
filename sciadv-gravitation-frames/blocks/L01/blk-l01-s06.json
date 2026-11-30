@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-s06",
+  "type": "content-block@1",
+  "_comment": "Briefing for the Frame Detective mini-game on the next slide (blk-l01-s07); prose-only per D09 with zero spoilers.",
+  "markdownRef": "blocks/L01/blk-l01-s06.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

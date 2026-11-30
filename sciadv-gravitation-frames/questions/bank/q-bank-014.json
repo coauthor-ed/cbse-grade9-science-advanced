@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-014",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Arrange these four steps in order to subtract vector B from vector A graphically."
+  },
+  "items": [
+    {
+      "id": "step-3",
+      "text": {
+        "en": "Place the tail of the reversed vector B at the head of vector A."
+      }
+    },
+    {
+      "id": "step-1",
+      "text": {
+        "en": "Draw vector A with its given length and direction."
+      }
+    },
+    {
+      "id": "step-4",
+      "text": {
+        "en": "Draw the resultant from the tail of A to the head of reversed B."
+      }
+    },
+    {
+      "id": "step-2",
+      "text": {
+        "en": "Reverse vector B into an equal arrow pointing the opposite way."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4"
+  ],
+  "explanation": {
+    "en": "Subtracting vector B from vector A means adding the opposite of B to A. Draw A first, reverse B, place reversed B head to tail on A, and join A's tail to the final head."
+  },
+  "hints": [
+    {
+      "en": "Vector subtraction turns into head-to-tail addition after you flip the vector being subtracted."
+    }
+  ],
+  "tags": [
+    "vectors",
+    "vector-subtraction",
+    "graphical-method"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

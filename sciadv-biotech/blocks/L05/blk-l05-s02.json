@@ -1,0 +1,75 @@
+{
+  "id": "blk-l05-s02",
+  "type": "poe-predict@1",
+  "_comment": "POE wager for L05: neutral 2x2 bench setup with plain names (human DNA, bacterial DNA loop, DNA cutter, DNA joiner) — zero spoilers and zero undefined jargon (plasmid/restriction enzyme/DNA ligase/sticky end are taught in s03). Balanced plain-string options (a:76, b:79, c:77 key, d:76), true feedback, confidence + balanced reasons (r1:104, r2:100 key, r3:97), deferVerdict: true, side-by-side right mount.",
+  "promptRef": "blocks/L05/blk-l05-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Use the DNA joiner on the closed loop and gene first, then cut both strands.",
+      "feedback": {
+        "en": "A DNA joiner cannot connect closed, uncut strands; both the insulin gene and the bacterial DNA loop must be cut open first."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Cut the insulin gene with one cutter and the loop with another, then seal them.",
+      "feedback": {
+        "en": "Two different DNA cutters leave mismatched cut ends that cannot pair up, so the DNA joiner cannot seal them into one loop."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Cut both the gene and the DNA loop with the same cutter, then use the joiner.",
+      "feedback": {
+        "en": "Right. Cutting both pieces with the same DNA cutter leaves matching ends so the joiner can seal the gene inside the bacterial DNA loop."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Skip cutting altogether and place the entire human DNA set into a bacterium.",
+      "feedback": {
+        "en": "The entire human DNA set is far too huge and carries thousands of extra instructions instead of only the insulin gene."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A DNA joiner can fuse the insulin gene directly onto a closed bacterial DNA loop before any cut happens."
+      },
+      "feedback": {
+        "en": "Closed DNA loops have no open ends to attach to; both the gene and the bacterial loop must be cut open first."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Cutting both pieces with one cutter leaves matching ends that the joiner can seal into one DNA loop."
+      },
+      "feedback": {
+        "en": "Right. Matching cut ends from the same DNA cutter pair up neatly so the joiner can seal one continuous DNA loop."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Using two different cutters makes fresh ends that snap together inside a bacterium by themselves."
+      },
+      "feedback": {
+        "en": "Different cutters cut at different DNA letter patterns, leaving mismatched ends that cannot pair up or seal together."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L05/GeneTransferSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

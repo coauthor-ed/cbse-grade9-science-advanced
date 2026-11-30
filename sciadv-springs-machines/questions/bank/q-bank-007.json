@@ -1,0 +1,109 @@
+{
+  "id": "q-bank-007",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "prompt": {
+    "en": "A bus driver uses a wide steering wheel fixed to a thin steering column to turn heavy front wheels on a muddy road. Ignoring friction, explain why this arrangement makes turning easier, using wheel radius, axle radius, torque, and mechanical advantage."
+  },
+  "rubric": [
+    {
+      "id": "radius-and-torque",
+      "label": {
+        "en": "The large wheel radius lets the driver push farther from the shaft than the thin axle radius, producing greater torque at the steering column."
+      },
+      "level1": {
+        "en": "Compare how far from the centre the driver pushes on the rim with the thin radius of the steering column."
+      },
+      "clue": {
+        "en": "Because the wheel radius is much larger than the axle radius, the effort acts farther from the shaft and creates greater torque at the column."
+      },
+      "level2Template": {
+        "en": "Because the steering wheel radius is much larger than the steering column's axle radius, the effort acts farther from the shaft and ___."
+      },
+      "accepted": [
+        "produces a much larger torque at the steering column",
+        "creates greater torque for the same push at the rim",
+        "increases the torque acting on the axle",
+        "multiplies the turning effect at the column"
+      ]
+    },
+    {
+      "id": "mechanical-advantage-effort",
+      "label": {
+        "en": "Because mechanical advantage equals wheel radius divided by axle radius, a larger ratio reduces the effort needed to overcome the mud's load."
+      },
+      "level1": {
+        "en": "Link the ratio of wheel radius to axle radius with mechanical advantage and the effort needed."
+      },
+      "clue": {
+        "en": "Mechanical advantage equals wheel radius divided by axle radius, so a large wheel-to-axle ratio lowers the effort needed to overcome the load."
+      },
+      "level2Template": {
+        "en": "Since mechanical advantage equals wheel radius divided by axle radius, a larger ratio ___."
+      },
+      "accepted": [
+        "reduces the effort needed to overcome the load",
+        "lets a smaller effort overcome the heavy load",
+        "gives a high mechanical advantage that lowers the required effort",
+        "multiplies the effort to turn the heavy front wheels"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A bus steering system works as an ideal wheel and axle, where the wide wheel and thin steering column rotate together."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Radius and torque"
+      },
+      "text": {
+        "en": "Because the steering wheel radius is much larger than the steering column's axle radius, the effort acts farther from the shaft and ___."
+      },
+      "rubricId": "radius-and-torque"
+    },
+    {
+      "eyebrow": {
+        "en": "Mechanical advantage"
+      },
+      "text": {
+        "en": "Since mechanical advantage equals wheel radius divided by axle radius, a larger ratio ___."
+      },
+      "rubricId": "mechanical-advantage-effort"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Connect the large wheel radius and small axle radius first to torque, then to mechanical advantage and effort."
+    }
+  ],
+  "explanation": {
+    "en": "Because the steering wheel has a much larger radius than the thin axle (steering column), effort at the rim acts farther from the shaft and gives greater torque. Mechanical advantage equals wheel radius divided by axle radius, so a larger ratio lowers the effort needed to overcome the mud's load."
+  },
+  "tags": [
+    "wheel-and-axle",
+    "torque",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A cyclist rides 12 km straight east and then 5 km straight north. Find the magnitude of the resultant displacement in km."
+  },
+  "expectedValue": 13,
+  "tolerance": 0,
+  "unit": "km",
+  "wrongValues": [
+    {
+      "value": 17,
+      "tol": 0,
+      "feedback": {
+        "en": "17 km is the total road distance. Because east and north meet at a right angle, find the straight diagonal."
+      }
+    },
+    {
+      "value": 7,
+      "tol": 0,
+      "feedback": {
+        "en": "Subtract lengths only when two legs point in opposite directions along one straight line."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Placing $12\\text{ km}$ east and $5\\text{ km}$ north head to tail forms a right triangle. By the triangle method, the straight resultant displacement is $\\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ km}$."
+  },
+  "hints": [
+    {
+      "en": "Sketch the two perpendicular legs head to tail and find the hypotenuse."
+    }
+  ],
+  "tags": [
+    "vectors",
+    "displacement",
+    "triangle-method"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

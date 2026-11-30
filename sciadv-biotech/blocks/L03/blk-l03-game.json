@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge: three washes in one machine (egg white, starchy collar, greasy patch) with one shared water temperature dial (20-100 C, boiling 100 C unfolds all three). Win = Egg->Protease, Collar->Amylase, Grease->Lipase + safe warm temperature (30-45 C) so all three stains lift with fabric undamaged (tie L2). No countdown; retries free.",
+  "src": "simulations/L03/WashChallengeScene.js",
+  "objective": {
+    "en": "Clean all three stains — egg white, starchy collar, and greasy patch — with fabric undamaged by choosing the matching enzyme for each wash and one safe shared water temperature (20–100 °C)."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "blk-l05-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s04.md",
+  "simulation": {
+    "src": "simulations/L05/FrontiersScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Even with super-resolution fluorescence available, what job still belongs to a TEM?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Imaging the finest 0.1 nm interior slices inside a cell."
+          },
+          "reply": {
+            "en": "Right. Super-resolution reaches ~20 nm in living cells with switched dyes, leaving atomic-scale 0.1 nm interior detail to TEM."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Streaming a live school microscope view onto classroom screens."
+          },
+          "reply": {
+            "en": "Sharing a live classroom view is done by a digital light microscope with a camera, not a TEM."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Watching living cells move without any vacuum chamber."
+          },
+          "reply": {
+            "en": "A TEM requires a vacuum that kills living cells; super-resolution and phase-contrast light microscopes handle living cells."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "Digital camera sharing vs super-resolution fluorescence (plain diffraction definition, switchable dyes in living cells to ~20 nm, no vacuum or metal stains) and remaining trade-offs (special dyes, high cost, 0.1 nm interiors left to TEM) taught before q-l05-s04; closing ask after beat 2.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

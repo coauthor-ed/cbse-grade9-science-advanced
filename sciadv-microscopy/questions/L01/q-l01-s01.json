@@ -1,0 +1,53 @@
+{
+  "id": "q-l01-s01",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A card carries two dots 0.1 mm apart, and they just appear as two separate dots when you hold the card 25 cm from your eye. You move the card to 50 cm away — twice the distance. What is the smallest gap, in mm, that now just separates into two dots at that distance?"
+  },
+  "expectedValue": 0.2,
+  "tolerance": 0.02,
+  "unit": "mm",
+  "wrongValues": [
+    {
+      "value": 0.1,
+      "tol": 0.01,
+      "feedback": {
+        "en": "0.1 mm is the eye's limit only at 25 cm. At 50 cm (twice the distance), the same smallest angle spans twice as wide a gap on the card."
+      }
+    },
+    {
+      "value": 0.05,
+      "tol": 0.005,
+      "feedback": {
+        "en": "0.05 mm is half of 0.1 mm — that is the limit at 12.5 cm, half the distance. Moving farther to 50 cm doubles the smallest separable gap."
+      }
+    },
+    {
+      "value": 2,
+      "tol": 0.1,
+      "feedback": {
+        "en": "Check the decimal point: 0.1 mm × (50 cm / 25 cm) = 0.1 mm × 2 = 0.2 mm, not 2 mm."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The eye splits one smallest angle, not one fixed length, so the resolvable gap scales directly with distance. Moving from 25 cm to 50 cm doubles the distance, giving 0.1 mm × (50 cm / 25 cm) = 0.2 mm (200 µm). At half the distance (12.5 cm), the same angle would split 0.05 mm (50 µm)."
+  },
+  "hints": [
+    {
+      "en": "Multiply the 25 cm gap by the distance ratio: 0.1 mm × (50 cm / 25 cm). The cm units cancel cleanly, leaving mm."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "visual-angle"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

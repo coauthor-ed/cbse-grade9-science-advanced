@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Ignoring air drag, a rubber ball tossed straight up returns to your palm at the same height. What is gravity's net work?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Negative, opposing upward motion"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity does negative work while the ball rises, but equal positive work as it falls back to your palm."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Positive, pulling downward"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity does positive work on the way down, which cancels the negative work done on the way up."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero, on a closed path"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Gravity is a conservative force, so its net work over any closed path back to the start is zero."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Needs the ball's mass and height"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The upward and downward work depend equally on mass and height, so they always cancel to zero."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Gravity is conservative, so its negative upward work cancels its equal positive downward work."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Gravity pulls downward the whole time, so its work keeps adding up on both legs."
+      },
+      "feedback": {
+        "en": "Force direction stays downward, but upward motion gives negative work while downward motion gives positive work."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without knowing the ball's mass and peak height, we cannot compare the two legs."
+      },
+      "feedback": {
+        "en": "Both legs have the same mass and height change, so $-mgh + mgh = 0$ for any mass or height."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Gravity is a conservative force, so the work it does on any closed path is zero. While rising, gravity does negative work ($-mgh$), and on falling back to the same height it does equal positive work ($+mgh$)."
+  },
+  "hints": [
+    {
+      "en": "Check where the ball starts and ends, then recall the closed-path rule for a conservative force."
+    }
+  ],
+  "tags": [
+    "conservative-force",
+    "work",
+    "gravity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

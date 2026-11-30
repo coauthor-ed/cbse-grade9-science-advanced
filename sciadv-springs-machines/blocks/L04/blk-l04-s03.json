@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "simulation": {
+    "src": "simulations/L04/HookeDataScene.js",
+    "position": "right",
+    "fullWidth": true
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

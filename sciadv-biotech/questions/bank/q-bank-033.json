@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-033",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "recombinant-dna-insulin",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Read each statement about making human insulin with engineered *E. coli*. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A plasmid is a small extra circular loop of DNA inside the bacterial cell, separate from the main chromosome."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Bacterial plasmids float as extracellular DNA outside the cell in the liquid culture around *E. coli*."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Plasmids sit inside the bacterial cell as small extra DNA loops, never floating outside in the surrounding liquid."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Transformed *E. coli* releases finished insulin straight into the liquid medium, so no collection or purification is required."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Engineered *E. coli* builds the insulin protein inside the culture, and the insulin must be collected from the culture and purified for safe medical use."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "As transformed *E. coli* cells divide, they copy the recombinant plasmid so daughter cells inherit the human insulin gene."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Plasmids sit inside the bacterium as small extra circular loops of DNA separate from the main chromosome, never outside in the liquid broth. Transformed *E. coli* copies the recombinant plasmid during cell division, and the resulting human insulin must be collected from the culture and purified before use."
+  },
+  "hints": [
+    {
+      "en": "Check two key facts: where plasmids actually sit relative to the bacterial cell, and what final steps turn cultured insulin into safe medicine."
+    }
+  ],
+  "tags": [
+    "plasmid",
+    "insulin",
+    "e-coli",
+    "transformation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

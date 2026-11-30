@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-014",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Workshops using FPS and MKS cut mismatched rods when they share bare numbers without units."
+  },
+  "reason": {
+    "en": "Both the FPS and MKS systems use the second as their unit of time."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but sharing the second for time does not cause rod lengths to mismatch. Rods mismatch because FPS uses feet while MKS uses metres."
+    },
+    "c": {
+      "en": "The Reason is true as well: both FPS and MKS use the second as the unit of time."
+    },
+    "d": {
+      "en": "The Assertion is true too: sending a bare length number between an FPS workshop and an MKS workshop produces different rod lengths."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own. Then ask if the unit of time explains why two lengths differ."
+    }
+  ],
+  "explanation": {
+    "en": "Both statements are true. Sharing a bare number between FPS and MKS causes mismatched rods because FPS uses feet while MKS uses metres, not because both systems share the second for time."
+  },
+  "tags": [
+    "unit-systems",
+    "FPS",
+    "MKS",
+    "measurement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

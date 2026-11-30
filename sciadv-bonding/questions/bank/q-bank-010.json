@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "In $\\text{BCl}_3$, boron ($3$ outer electrons) forms three single bonds with chlorine ($7$ each). Why does boron end short of eight?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every bonded atom reaches eight"
+      },
+      "feedback": {
+        "en": "The octet rule is a guide, not a strict law. Boron stops at $6$ electrons in $\\text{BCl}_3$ and stays stable."
+      },
+      "misconception": "octet-is-hard-ceiling"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It has only 3 outer electrons"
+      },
+      "feedback": {
+        "en": "Correct. With $3$ outer electrons and no lone pairs, boron forms three single bonds and stops at $6$ electrons."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Boron holds one unshared pair"
+      },
+      "feedback": {
+        "en": "Boron uses all $3$ of its outer electrons in the three bonds, leaving no lone pair on boron."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Chlorine stops a fourth bond"
+      },
+      "feedback": {
+        "en": "Boron itself limits the bond count because it brings fewer than four outer electrons to share."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "With $3$ outer electrons and no lone pairs, boron forms three single bonds and counts $6$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each single bond counts only $1$ electron around boron, so three bonds leave boron at $3$."
+      },
+      "feedback": {
+        "en": "A shared pair counts $2$ electrons toward both bonded atoms, so three single bonds give $6$ electrons around boron."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every central atom must reach $8$, so boron always adds a fourth bond with chlorine."
+      },
+      "feedback": {
+        "en": "Atoms with fewer than four outer electrons cannot form four bonds and end with an incomplete octet."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Boron has only $3$ outer electrons (fewer than four) and no lone pairs left over. Sharing all three in three single bonds with chlorine puts $3 \\times 2 = 6$ electrons around boron, giving a stable incomplete octet."
+  },
+  "hints": [
+    {
+      "en": "Count how many single bonds an atom with $3$ outer electrons can form, and remember each shared pair gives $2$ electrons."
+    }
+  ],
+  "tags": [
+    "octet-rule-exceptions",
+    "incomplete-octet",
+    "boron"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

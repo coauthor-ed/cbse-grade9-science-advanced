@@ -1,0 +1,118 @@
+{
+  "id": "q-l03-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier ghost-cell rescue check (s01 slot: uses brightness difference only), with confidence, probe world max-lamp on opt a (more-light-reveals-ghost-cell), and whatIf world max-mag on opt c (more-mag-more-detail).",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "You view an unstained, transparent cheek cell in a drop of water at 400×. Raising magnification to 1,000× and turning the lamp to 95% still leaves the cell pale and its nucleus hidden. Why did neither change make the cell stand out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The lamp is still too dim; pushing the lamp up to full 100% brightness will finally darken the hidden nucleus."
+      },
+      "isCorrect": false,
+      "misconception": "more-light-reveals-ghost-cell",
+      "probe": {
+        "en": "Try pushing the lamp to 100% in the scene. Does the cell edge turn darker, or does the background wash out with it?",
+        "world": "max-lamp"
+      },
+      "feedback": {
+        "en": "Pushing the lamp to 100% brightens the water background and the transparent cell equally, washing the faint rim out even further instead of darkening the nucleus."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Clear cell parts and water pass nearly equal light, so brightening or stretching changes both together."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because the transparent cell and the surrounding water let nearly the same amount of light pass through, brighter light or higher magnification shifts both together without creating a brightness difference."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A 1,000× lens is still too weak; stronger magnification always darkens transparent cell edges."
+      },
+      "isCorrect": false,
+      "misconception": "more-mag-more-detail",
+      "whatIf": {
+        "text": {
+          "en": "Watch 1,000× in the scene: the faint outline only grows wider without gaining a single sharper or darker edge."
+        },
+        "world": "max-mag"
+      },
+      "feedback": {
+        "en": "Higher magnification only stretches the faint outline wider across a narrower field; it never makes a transparent cell darker against bright water."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The glass coverslip blocks visible light from reaching the cheek cell when the lamp is bright."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A clean glass coverslip is transparent and lets light straight through; the cell looks pale because the cell itself passes nearly as much light as the water."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pushing the lamp brighter sends more light into the cell alone while keeping the water around it dark."
+      },
+      "feedback": {
+        "en": "The lamp illuminates the entire slide uniformly, so water and clear cytoplasm brighten together."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without a brightness difference between cell and water, zooming or brightening shifts both equally."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Transparent cells reflect every light ray away until a lens magnifies them past 1,000×."
+      },
+      "feedback": {
+        "en": "Transparent cells let almost all light pass right through rather than reflecting it away, and magnification cannot change how light passes through the cell."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L03/GhostCellScene-highmag.js",
+    "position": "right",
+    "role": "setup",
+    "world": "baseline-400x"
+  },
+  "explanation": {
+    "en": "An unstained cheek cell is mostly clear water, so it transmits nearly the same light as the drop around it. Raising magnification stretches that faint outline without darkening it, and turning up the lamp brightens the background and cell together — neither step builds a brightness difference between the cell and the water."
+  },
+  "hints": [
+    {
+      "en": "Compare what happens to the clear cell and the clear water around it when you turn up the lamp or stretch the view."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "brightfield",
+    "transparent-cell",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

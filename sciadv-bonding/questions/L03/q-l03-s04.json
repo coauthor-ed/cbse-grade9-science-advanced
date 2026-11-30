@@ -1,0 +1,102 @@
+{
+  "id": "q-l03-s04",
+  "type": "mcq-single@2",
+  "_comment": "Checks net directional electron drift against faster random motion and fixed positive ions.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A copper wire carries no electric current on its own, yet a current flows the moment a battery is connected. The free electrons were already moving beforehand — what did the battery actually change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It made free electrons move much faster in random directions inside copper."
+      },
+      "feedback": {
+        "en": "Faster random motion in all directions still cancels out to zero net flow."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose every free electron moved twice as fast, still in random directions. For every electron heading left, another still heads right, so the net flow stays zero."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It added a steady one-direction drift so random motion produces net flow."
+      },
+      "feedback": {
+        "en": "Correct. Connecting a battery adds a steady drift from the negative terminal toward the positive terminal, turning random motion into a net electric current."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It pulled positive ions out of fixed sites so moving ions carry the flow."
+      },
+      "feedback": {
+        "en": "In a solid metal, the positive ions stay fixed in the lattice; only the delocalised electrons drift to carry electric current."
+      },
+      "misconception": "ions-move-in-metal-current",
+      "probe": {
+        "en": "The copper wire stays solid and keeps its shape while carrying current. If positive ions moved along the wire, would the metal lattice stay fixed?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It created brand-new free electrons inside the wire that flow along."
+      },
+      "feedback": {
+        "en": "The copper already had free electrons in its sea before the battery was connected; the battery gives those existing electrons a net direction."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal random motions cancel to zero; adding one-direction drift creates net flow."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Higher random speed alone adds more charge moving through the wire in one direction."
+      },
+      "feedback": {
+        "en": "Random motion has no preferred direction even at higher speeds, so equal opposite motions still cancel out."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Positive copper ions break free from the lattice to move along the metal wire."
+      },
+      "feedback": {
+        "en": "Positive ions remain fixed in the solid lattice; drifting free electrons carry the current."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Random motion in every direction cancels out: for every electron heading one way, another heads the opposite way. Connecting a battery adds a steady one-direction drift from the negative terminal toward the positive terminal, and this net electron drift — not faster random motion, not moving positive ions, and not newly created electrons — is electric current."
+  },
+  "hints": [
+    {
+      "en": "Random motion in all directions cancels out. Think about what changes the direction of electron motion while the positive ions stay fixed."
+    }
+  ],
+  "tags": [
+    "electrical-conductivity",
+    "electron-drift"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "q-l04-s06",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a spring balance, a 2 N weight stretches the spring 4 cm. An unknown load stretches the same spring 7 cm. What does the unknown load weigh? Give the value in newtons."
+  },
+  "expectedValue": 3.5,
+  "tolerance": 0.1,
+  "unit": "N",
+  "explanation": {
+    "en": "The measured pair gives the balance's constant: k = F/x = 2/0.04 = 50 N/m. The unknown load is then F = kx = 50 x 0.07 = 3.5 N, which is what the pointer is telling you against your marks."
+  },
+  "hints": [
+    { "en": "First work out the spring constant from the known pair, 2 N and 4 cm, keeping the length in metres." },
+    { "en": "Then apply F = kx to the 7 cm stretch." }
+  ],
+  "tags": ["Hooke's law", "spring balance", "calibration"],
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

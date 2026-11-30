@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-027",
+  "type": "assertion-reason@1",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A pseudo force has no physical source object and no third-law reaction partner."
+  },
+  "reason": {
+    "en": "A pseudo force acts on every moving object in both inertial and non-inertial frames of reference."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false because a pseudo force never appears in an inertial frame."
+    },
+    "b": {
+      "en": "The Reason is false; a pseudo force exists only inside an accelerating (non-inertial) frame."
+    },
+    "d": {
+      "en": "The Assertion is true: a pseudo force has no physical source object and carries no reaction partner."
+    }
+  },
+  "explanation": {
+    "en": "Assertion A is true because a pseudo force is an apparent force introduced inside an accelerating frame, not a physical interaction between two bodies. Reason R is false because a pseudo force disappears completely in an inertial frame."
+  },
+  "hints": [
+    {
+      "en": "Check whether a pseudo force is needed inside a frame moving at constant velocity."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "inertial-frame",
+    "third-law"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

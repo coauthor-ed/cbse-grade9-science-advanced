@@ -1,0 +1,182 @@
+{
+  "id": "q-l02-c01",
+  "type": "sequence-order@1",
+  "_comment": "The module's one Teach Quill item: 6-step lamp-to-eye light path through a compound microscope with 2 decoys, before/after ratings, and 3 inOrder quiz checks.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Quill wants to trace light from the base of a compound microscope all the way to the viewer's eye. Put the six true steps in order to teach Quill the light path, and set aside the two decoy cards."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how clearly can you trace the light path through a compound microscope?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain and taught Quill, how clearly can you trace the light path?"
+  },
+  "items": [
+    {
+      "id": "lamp",
+      "text": {
+        "en": "The lamp at the base shines light upward toward the stage."
+      }
+    },
+    {
+      "id": "condenser",
+      "text": {
+        "en": "The condenser beneath the stage gathers the lamp light into a focused beam."
+      }
+    },
+    {
+      "id": "diaphragm",
+      "text": {
+        "en": "The diaphragm narrows the light cone to cut stray glare before it reaches the slide."
+      }
+    },
+    {
+      "id": "specimen",
+      "text": {
+        "en": "Light passes up through the thin specimen mounted on the glass slide."
+      }
+    },
+    {
+      "id": "objective",
+      "text": {
+        "en": "The objective lens bends the rays to form a real, inverted, magnified image inside the tube."
+      }
+    },
+    {
+      "id": "eyepiece",
+      "text": {
+        "en": "The eyepiece magnifies that real image inside the tube into a large virtual image for your eye."
+      }
+    }
+  ],
+  "correctOrder": [
+    "lamp",
+    "condenser",
+    "diaphragm",
+    "specimen",
+    "objective",
+    "eyepiece"
+  ],
+  "decoys": [
+    {
+      "id": "d-eye-first",
+      "text": {
+        "en": "The eyepiece magnifies the specimen directly before light passes through the objective."
+      }
+    },
+    {
+      "id": "d-reflect-down",
+      "text": {
+        "en": "Light bounces from the eyepiece back down through the tube into the lamp."
+      }
+    }
+  ],
+  "simulation": {
+    "src": "simulations/L02/MicroscopePartsScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "teach": {
+    "ask": {
+      "en": "Build a clear six-step light path for Quill. Quill will answer three questions using only the steps you keep, in the order you place them."
+    },
+    "prompt": {
+      "en": "Order the six true steps from the lamp at the base to the eyepiece at the top, and leave out both decoy cards."
+    },
+    "quiz": [
+      {
+        "id": "qz-gather",
+        "question": {
+          "en": "Where does light start in a compound microscope, and what gathers it onto the slide?"
+        },
+        "needs": [
+          "lamp",
+          "condenser",
+          "specimen"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Light shines upward from the lamp at the base, and the condenser gathers it into a beam that passes up through the specimen."
+        },
+        "wrong": {
+          "en": "Light travels down from the eyepiece at the top through the body tube onto the stage."
+        },
+        "missingNote": {
+          "en": "Quill needs the lamp, condenser, and specimen steps to trace how light reaches the slide."
+        },
+        "orderNote": {
+          "en": "Put the lamp first, then the condenser to gather the beam, and then the specimen on the stage."
+        }
+      },
+      {
+        "id": "qz-image",
+        "question": {
+          "en": "After light passes through the specimen, how do the two lenses build the final view?"
+        },
+        "needs": [
+          "specimen",
+          "objective",
+          "eyepiece"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Light leaves the specimen, the objective forms a real inverted image inside the tube, and the eyepiece magnifies that image into a virtual image."
+        },
+        "wrong": {
+          "en": "The eyepiece looks straight down at the specimen on the stage and magnifies the slide directly."
+        },
+        "missingNote": {
+          "en": "Quill needs the specimen, objective, and eyepiece steps to show how the two lenses work in series."
+        },
+        "orderNote": {
+          "en": "Light passes through the specimen first, then the objective forms the real image, and the eyepiece acts last."
+        }
+      },
+      {
+        "id": "qz-cone",
+        "question": {
+          "en": "Where does the diaphragm sit in the beam, and what job does it do?"
+        },
+        "needs": [
+          "diaphragm",
+          "specimen",
+          "objective"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "The diaphragm narrows the light cone before light enters the specimen and objective, cutting stray glare."
+        },
+        "wrong": {
+          "en": "The diaphragm sits inside the eyepiece above the objective and makes the cell look larger."
+        },
+        "missingNote": {
+          "en": "Quill needs the diaphragm, specimen, and objective steps to place the diaphragm in the light path."
+        },
+        "orderNote": {
+          "en": "Place the diaphragm before the specimen and objective so it shapes the light cone entering the slide."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "Light climbs from bottom to top: the lamp shines upward, the condenser gathers the beam, the diaphragm narrows the cone to cut glare, light passes through the specimen, the objective forms a real inverted image inside the tube, and the eyepiece magnifies that image into a large virtual image for your eye."
+  },
+  "hints": [
+    {
+      "en": "Follow a ray upward from the base of the microscope to your eye, leaving out any card that sends light downward or skips the objective."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "light-path",
+    "teach-quill",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

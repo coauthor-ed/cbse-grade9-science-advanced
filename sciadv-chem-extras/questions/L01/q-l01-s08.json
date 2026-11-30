@@ -1,0 +1,115 @@
+{
+  "id": "q-l01-s08",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier Bohr scorecard check (correctOptionId d) with confidence, bohr-explains-all-atoms fork trigger on opt a, electron-planet-orbit probe on opt b, and magnetic-splitting whatIf on opt c.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "Which statement gives an accurate summary of what Bohr's model explains and where it breaks down?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bohr's single-electron formula explains neutral helium and every other atom as soon as you plug in the atomic number Z."
+      },
+      "isCorrect": false,
+      "misconception": "bohr-explains-all-atoms",
+      "feedback": {
+        "en": "Plugging Z = 2 into Bohr's formula works for a one-electron He⁺ ion, but fails for neutral helium because its two electrons repel each other and shift the energy levels."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Bohr's model proves that every electron really circles its nucleus along a flat ring like a tiny planet around the Sun."
+      },
+      "isCorrect": false,
+      "misconception": "electron-planet-orbit",
+      "probe": {
+        "en": "Flat planet-like rings fail on two-electron helium and on lines split by a magnetic field. Does Bohr's model prove electrons follow flat tracks, or is it a simplified picture for hydrogen's main series?"
+      },
+      "feedback": {
+        "en": "Flat circular rings are a simplified model that matches hydrogen's main series, not proof that electrons really orbit on planet-like tracks."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bohr's model explains why a magnetic field splits one hydrogen spectral line into several closely spaced lines."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose Bohr's single orbit-number formula could explain magnetic splitting. Then one jump between two fixed orbits would have to produce several different photon energies at once, which the formula has no way to give."
+        }
+      },
+      "feedback": {
+        "en": "Bohr's model assigns one energy to each jump, so it cannot explain magnetic splitting (the Zeeman effect) or electric splitting (the Stark effect)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bohr's model explains hydrogen's stability and main series, but fails on helium and magnetic or electric splitting."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Bohr's model accounts for hydrogen's stability and five main spectral series, but breaks down on multi-electron atoms like helium, fine structure, and Zeeman or Stark splitting."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bohr's single-electron formula works for every element in the periodic table once you multiply by the square of its atomic number."
+      },
+      "feedback": {
+        "en": "Multiplying by Z² ignores electron-electron repulsion, so the formula breaks down as soon as an atom has two or more electrons."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bohr's one-electron rule matches hydrogen's main series, but ignores electron repulsion and field-splitting effects."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bohr's model fails on hydrogen itself and works only when a magnetic or electric field splits the lines."
+      },
+      "feedback": {
+        "en": "The opposite is true: Bohr's model matches hydrogen's main series with no field, and fails when magnetic or electric fields split the lines."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Bohr's model explains why hydrogen does not collapse and matches hydrogen's five main spectral series. However, it cannot explain close fine-structure pairs, multi-electron atoms such as neutral helium, or spectral line splitting in magnetic (Zeeman) and electric (Stark) fields."
+  },
+  "hints": [
+    {
+      "en": "Compare Bohr's successes on a one-electron hydrogen atom with what happens in neutral helium or inside a magnetic field."
+    },
+    {
+      "en": "Bohr's model gives one energy per jump in a single-electron atom, so multi-electron repulsion and field splitting lie outside it."
+    }
+  ],
+  "tags": [
+    "zeeman",
+    "stark",
+    "helium",
+    "model-limits",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

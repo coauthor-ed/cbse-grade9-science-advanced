@@ -1,0 +1,16 @@
+{
+  "id": "blk-l04-d01-suppose",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: tests 'suppose a real forward push acted' from the steady road frame during hard braking (road_brake world).",
+  "markdownRef": "blocks/L04/blk-l04-d01-suppose.md",
+  "simulation": {
+    "src": "simulations/L04/FrameSwitchScene.js",
+    "position": "right",
+    "world": "road_brake"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

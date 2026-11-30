@@ -1,0 +1,101 @@
+{
+  "id": "q-l04-d02",
+  "type": "mcq-single@2",
+  "_comment": "Detour 2 check after blk-l04-d02: verifies why neither TEM nor SEM can film a living protist swimming; tags em-sees-living-cells on opt a.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A biologist wants to film a living Paramecium swimming in pond water at very high detail. Why can neither a TEM nor an SEM record this living protist moving?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both machines can actually film the living protist if the pond drop is kept in the vacuum for only a few seconds."
+      },
+      "isCorrect": false,
+      "misconception": "em-sees-living-cells",
+      "feedback": {
+        "en": "Even a brief moment in the vacuum boils water off instantly and collapses the living cell; neither TEM nor SEM can image living organisms."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A Paramecium is far too large to fit anywhere inside an electron microscope's specimen chamber."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Size is not why it cannot be filmed alive — dead, prepared Paramecium slices and metal-coated mounts are routinely imaged by TEM and SEM."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both require a vacuum to stop air scattering electrons, which boils water away and kills the cell at once."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Electrons scatter in air, so both TEM and SEM operate in a vacuum where water boils off immediately and living cells die before imaging starts."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Electrons move too slowly to catch a swimming single-celled protist crossing the field of view."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fast electrons travel at huge speeds, not slowly; the obstacle is the vacuum needed to stop air from scattering the beam, which kills living water mounts."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pumping air out of the column lets pond water stay liquid long enough for a quick electron video of moving hair-like fringes."
+      },
+      "feedback": {
+        "en": "In a vacuum, liquid water boils off immediately rather than staying liquid, destroying the living cell before any image forms."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Air scatters electron beams, forcing a dry vacuum that boils cell water off and kills living protists."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Electron columns must stay filled with pond water so electromagnet coils can focus the beam."
+      },
+      "feedback": {
+        "en": "Both air and water scatter electrons; the entire column must be pumped to a vacuum so the beam travels cleanly."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Air molecules scatter electrons within millimetres, so both TEM and SEM columns must be pumped down to a vacuum. Inside a vacuum, water boils off instantly and living cells collapse and die before imaging begins — so neither machine can record a living Paramecium swimming."
+  },
+  "hints": [
+    {
+      "en": "Think about what fills an electron microscope column instead of air, and what happens to liquid water in that environment."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "electron-microscope",
+    "vacuum",
+    "living-cells",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

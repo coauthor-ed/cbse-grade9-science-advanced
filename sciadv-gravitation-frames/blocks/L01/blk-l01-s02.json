@@ -1,0 +1,69 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "_comment": "Two-tier predict on the neighbouring train carriage filling the window with no fixed background. Key c (cannot decide without a fixed point) with confidence and reasons (key r2). deferVerdict hands reveal to blk-l01-s03.",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The other train is moving forward."
+    },
+    {
+      "id": "b",
+      "text": "My own train is moving backward."
+    },
+    {
+      "id": "c",
+      "text": "Cannot decide without a fixed point."
+    },
+    {
+      "id": "d",
+      "text": "Both trains are moving in opposite ways."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "core": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "When the other carriage glides past my glass, it must be the one moving."
+      },
+      "feedback": {
+        "en": "If your own train moves while the other stands still, the exact same view slides past your window."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without a fixed object outside, both cases look the same through the glass."
+      },
+      "feedback": {
+        "en": "Right — you need an outside fixed mark to tell which train actually changed position."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "My train would shake when it starts, so only a smooth other train can glide."
+      },
+      "feedback": {
+        "en": "A smooth train can start silently; looking only at the next carriage still cannot decide."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L01/TwoTrainsScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "window_slide"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

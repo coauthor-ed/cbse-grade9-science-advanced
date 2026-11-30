@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s04",
+  "type": "content-block@1",
+  "_comment": "Odd-electron molecule named once with NO: 5 (N) + 6 (O) = 11 budget -> 4 in double bond (7 left) -> 4 as two lone pairs on O (O=8, 3 left) -> 2 as lone pair + 1 unpaired dot on N (N=7, 0 left).",
+  "markdownRef": "blocks/L02/blk-l02-s04.md",
+  "simulation": {
+    "src": "simulations/L02/NitricOxideScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

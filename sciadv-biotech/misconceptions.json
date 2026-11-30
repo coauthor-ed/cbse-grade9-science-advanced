@@ -1,0 +1,108 @@
+{
+  "version": "sciadv-biotech-2026-11-24",
+  "status": "provisional",
+  "note": "Misconceptions museum for sciadv-biotech: 3 kit cards copied verbatim from docs/misconceptions-science.json plus 7 biotech-specific cards.",
+  "ids": [
+    {
+      "id": "all-microbes-are-harmful",
+      "topic": "biology-animals",
+      "en": "All bacteria and germs are harmful",
+      "example": "Bacteria cause disease",
+      "card": {
+        "title": "All-germs-bad idea",
+        "killedBy": "Many bacteria help digest food, make curd and fix nitrogen."
+      }
+    },
+    {
+      "id": "evolution-is-needs-driven",
+      "topic": "biology-animals",
+      "en": "Animals change on purpose because they need to",
+      "example": "Giraffe stretched its neck",
+      "card": {
+        "title": "Need-driven change",
+        "killedBy": "Variation already exists; those suited to the place survive and pass traits on."
+      }
+    },
+    {
+      "id": "acquired-traits-inherited",
+      "topic": "biology-animals",
+      "en": "Traits gained in life, like big muscles, pass to children",
+      "example": "Trained arms passed on",
+      "card": {
+        "title": "Inherited-training idea",
+        "killedBy": "Cutting tails of mice for many generations never gave tailless mice.",
+        "who": "Jean-Baptiste Lamarck, 1809"
+      }
+    },
+    {
+      "id": "biotech-means-lab-only",
+      "topic": "biotechnology",
+      "en": "Biotechnology happens only in modern laboratories, never in kitchens or farms",
+      "example": "Making curd at home is not biotechnology",
+      "card": {
+        "title": "Lab-only biotech",
+        "killedBy": "Curd and kanji use living microbes in a kitchen; deliberate gene transfer, not the building, marks modern biotech."
+      }
+    },
+    {
+      "id": "doubling-grows-linearly",
+      "topic": "biotechnology",
+      "en": "A doubling population adds a fixed number each hour instead of multiplying",
+      "example": "Three times the time gives three times as many bacteria",
+      "card": {
+        "title": "Steady-step doubling",
+        "killedBy": "Doubling multiplies the whole count each cycle: 1 cell becomes 64 in 2 hours and over 16 million in 8 hours."
+      }
+    },
+    {
+      "id": "enzymes-are-living-germs",
+      "topic": "biotechnology",
+      "en": "Enzymes in washing powder are living microbes that eat stains",
+      "example": "Boiling water kills living detergent germs",
+      "card": {
+        "title": "Living-enzyme idea",
+        "killedBy": "An enzyme has no cell or DNA and cannot divide; it is a folded protein that unfolds in boiling water."
+      }
+    },
+    {
+      "id": "bt-sprayed-or-harms-all",
+      "topic": "biotechnology",
+      "en": "Bt cotton is sprayed with a broad poison that harms every insect or animal",
+      "example": "Bt cotton poisons bees, cows and people who touch it",
+      "card": {
+        "title": "Blanket-poison Bt",
+        "killedBy": "Bt cotton makes the protein inside its own leaves, and it acts only in insects with an alkaline gut and matching receptor."
+      }
+    },
+    {
+      "id": "beta-carotene-is-protein",
+      "topic": "biotechnology",
+      "en": "The genes added to Golden Rice code directly for beta-carotene as a protein",
+      "example": "Beta-carotene is a golden protein built by one gene",
+      "card": {
+        "title": "Protein-pigment mix-up",
+        "killedBy": "Genes code for proteins; Golden Rice's genes build enzymes that assemble the pigment beta-carotene."
+      }
+    },
+    {
+      "id": "plasmid-is-outside-cell",
+      "topic": "biotechnology",
+      "en": "Bacterial plasmids float outside the cell in the surrounding liquid",
+      "example": "Plasmids sit in the broth around the bacteria",
+      "card": {
+        "title": "Outside-the-cell plasmid",
+        "killedBy": "Plasmids are small extra DNA loops inside the bacterium, separate from the main chromosome, copied before division."
+      }
+    },
+    {
+      "id": "stationary-means-no-division",
+      "topic": "biotechnology",
+      "en": "A flat microbial population count means cells have stopped dividing completely",
+      "example": "No cells divide in stationary phase or in continuous culture",
+      "card": {
+        "title": "Frozen-culture idea",
+        "killedBy": "In stationary phase division equals death; in continuous culture cells divide fast while harvest balances the count."
+      }
+    }
+  ]
+}

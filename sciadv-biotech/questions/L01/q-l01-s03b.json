@@ -1,0 +1,90 @@
+{
+  "id": "q-l01-s03b",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "A bowl of warm milk with a spoon of curd stirred in sets into firm curd overnight in summer, but the same bowl takes much longer in winter. What does this difference point to?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The living microbes that turn milk into curd work faster in warm weather."
+      },
+      "feedback": {
+        "en": "Correct. Curd bacteria are living organisms whose activity speeds up in warmth, which is why kitchens keep setting curd in a warm spot."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Winter milk is too thick, so the starter microbes cannot spread through it."
+      },
+      "feedback": {
+        "en": "Both bowls started as warm milk, so thickness was not the barrier. What slowed the winter bowl was the cooler air cooling the milk faster."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Curd microbes need long hours of daylight, and winter afternoons end sooner."
+      },
+      "feedback": {
+        "en": "Curd sets inside a covered bowl overnight in the dark. Temperature, not sunlight, changes how quickly the bacteria multiply."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Milk simply spoils faster in summer, and curd is only spoiled milk we eat."
+      },
+      "feedback": {
+        "en": "Not all microbes spoil food or cause harm. The bacteria in a curd starter perform a controlled, helpful change that turns milk into safe curd."
+      },
+      "misconception": "all-microbes-are-harmful",
+      "probe": {
+        "en": "If curd were only harmful spoilage, why do families deliberately stir a live starter spoon into clean warm milk to produce a safe, nutritious food?"
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "All bacteria only spoil food, and warm summer air makes milk spoil more quickly."
+      },
+      "feedback": {
+        "en": "Many bacteria are helpful. Curd starter bacteria carry out a safe, useful change rather than random spoilage."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Curd microbes are living cells, so warmer conditions speed up their activity."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Setting curd depends on bright daylight hours rather than the temperature of milk."
+      },
+      "feedback": {
+        "en": "Curd sets overnight inside a covered vessel in the dark, so warmth — not daylight — controls the speed."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The microbes that turn milk into curd are living organisms, and warmth speeds up their work, which is why families keep the covered bowl in a warm place. Setting the temperature is one way a kitchen steers natural microbes from outside without changing their genes."
+  },
+  "hints": [
+    {
+      "en": "The microbes in the spoon of curd are living things. Ask what changed for them between summer and winter."
+    }
+  ],
+  "tags": ["curd", "microbes", "temperature", "traditional-vs-modern"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

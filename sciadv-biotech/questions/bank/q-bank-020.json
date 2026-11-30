@@ -1,0 +1,204 @@
+{
+  "id": "q-bank-020",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 180,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Waste oil and kitchen grease clog a local drain and pollute a nearby stream. Propose a biotechnology cleanup plan in three points. Name a suitable microbe or bio-enzyme, state what pollutants it breaks down, and give two benefits."
+  },
+  "rubric": [
+    {
+      "id": "p-worker",
+      "kind": "example",
+      "label": {
+        "en": "Names a suitable chapter microbe or non-living bio-enzyme such as *Pseudomonas* bacteria, fungi, or lipase/protease bio-enzymes"
+      },
+      "level1": {
+        "en": "Start by naming the specific microbe or bio-enzyme from biotechnology that fits oil waste or a grease clog."
+      },
+      "clue": {
+        "en": "You can choose oil-eating *Pseudomonas* bacteria (or fungi) for polluted water, or non-living bio-enzymes like lipase and protease for organic drain clogs."
+      },
+      "level2Template": {
+        "en": "To tackle the oily waste and drain clog, we can use ___ rather than harsh chemical cleaners."
+      },
+      "accepted": [
+        "Pseudomonas bacteria or lipase bio-enzymes",
+        "oil-eating Pseudomonas bacteria",
+        "lipase and protease bio-enzymes",
+        "non-living bio-enzymes from microbes",
+        "Pseudomonas bacteria and fungi"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-living-enzymes",
+          "tag": "enzymes-are-living-germs",
+          "anchors": [
+            "Bio-enzymes in drain openers are living germs that multiply and eat the grease.",
+            "Lipase enzymes are tiny living bacteria that stay alive inside drain cleaner bottles.",
+            "Living enzyme cells reproduce inside the pipe until all the fat clog is gone."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does a bio-enzyme like lipase have a cell or DNA so it can multiply, or is it a non-living protein made earlier by microbes?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name a specific biological worker for oil or grease — for example, *Pseudomonas* bacteria or a fat-splitting bio-enzyme like lipase."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-mechanism",
+      "kind": "mechanism",
+      "label": {
+        "en": "Explains how the worker acts: *Pseudomonas* breaks down oil hydrocarbons in water (bioremediation) or bio-enzymes split grease and organic clogs into simpler harmless substances"
+      },
+      "level1": {
+        "en": "Explain clearly what pollutants your chosen microbe or enzyme targets and how it breaks them down."
+      },
+      "clue": {
+        "en": "In bioremediation, *Pseudomonas* bacteria break down oil hydrocarbons (and fungi can degrade pesticides) into simpler harmless substances, while lipase splits fats and organic clogs so water washes them clear."
+      },
+      "level2Template": {
+        "en": "This works because these workers ___ so the pollution clears naturally."
+      },
+      "accepted": [
+        "break down oil hydrocarbons and grease clogs into simpler harmless substances",
+        "degrade hydrocarbons and organic clogs into harmless pieces",
+        "split fats, oils, and organic waste into simpler substances",
+        "break down oil spills and organic clogs without spreading them"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "State the exact pollutants being broken down (oil hydrocarbons, fats, or organic clogs) and what happens to those molecules."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-benefits",
+      "kind": "effect",
+      "label": {
+        "en": "States two clear environmental or household benefits such as avoiding harsh chemicals, protecting pipes and ecosystems, or working at low temperatures to save energy"
+      },
+      "level1": {
+        "en": "Finish with two clear benefits for the environment or local homes compared with harsh chemical cleaners."
+      },
+      "clue": {
+        "en": "Give two concrete gains: it restores the water ecosystem without harsh chemicals, clears clogs without damaging pipes, and works effectively at low temperatures to save energy."
+      },
+      "level2Template": {
+        "en": "Two key benefits are that this method ___."
+      },
+      "accepted": [
+        "avoids harsh chemicals while protecting pipes and ecosystems",
+        "restores water ecosystems safely and protects household pipes from damage",
+        "works at low temperatures to save energy and cuts harsh chemical use",
+        "keeps aquatic life safer and leaves household pipes undamaged"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Include two specific benefits — for example, avoiding harsh chemicals, protecting pipes, saving energy at low temperatures, or restoring the ecosystem."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Cleanup goal"
+      },
+      "text": {
+        "en": "Biotechnology offers a targeted, eco-friendly way to clear oily drains and polluted local streams."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Choose the worker"
+      },
+      "text": {
+        "en": "To tackle the oily waste and drain clog, we can use ___ rather than harsh chemical cleaners."
+      },
+      "rubricId": "p-worker"
+    },
+    {
+      "eyebrow": {
+        "en": "How it breaks down waste"
+      },
+      "text": {
+        "en": "This works because these workers ___ so the pollution clears naturally."
+      },
+      "rubricId": "p-mechanism"
+    },
+    {
+      "eyebrow": {
+        "en": "Two clear benefits"
+      },
+      "text": {
+        "en": "Two key benefits are that this method ___."
+      },
+      "rubricId": "p-benefits"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-living-enzymes",
+      "label": {
+        "en": "Does not describe bio-enzymes as living germs or living cells"
+      },
+      "mustNot": true,
+      "point": "p-worker",
+      "pattern": "(?<!\\b(?:not|never|no|nor|without|false|wrong|untrue|aren't|isn't|non-)\\s*(?:\\w+\\s+){0,3})\\b(?:living|alive)\\s+(?:bio-?enzymes?|enzymes?|lipases?|proteases?)\\b",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "Remember that bio-enzymes like lipase are non-living protein molecules taken from microbes — not living cells. Bacteria like *Pseudomonas* are living, while enzymes are non-living."
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "A strong plan names oil-eating *Pseudomonas* bacteria (for bioremediation in the stream) or non-living lipase and protease bio-enzymes (for organic drain clogs), explains that they break down oil hydrocarbons and grease into simpler harmless substances, and highlights two benefits such as avoiding harsh chemicals, protecting pipes and ecosystems, and working effectively at low temperatures."
+  },
+  "hints": [
+    {
+      "en": "Think of a microbe or an enzyme that digests fats and oils. What does it turn them into?"
+    }
+  ],
+  "tags": [
+    "bioremediation",
+    "bio-enzymes",
+    "pseudomonas",
+    "lipase"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

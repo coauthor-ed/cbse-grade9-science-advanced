@@ -1,0 +1,61 @@
+{
+  "id": "q-l04-s07",
+  "type": "numeric-value@1",
+  "_comment": "Resolution ratio comparing light (0.2 µm = 200 nm) with general electron microscope rung (0.2 nm): 200 / 0.2 = 1000, with targeted wrongValues including best-TEM 2000 slip.",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On the resolution ladder, the light microscope sits at 0.2 µm and the general electron microscope rung (0.2 nm) sits far lower. Given that 1 µm = 1,000 nm, how many times smaller a gap can the general electron microscope separate than the light microscope?"
+  },
+  "expectedValue": 1000,
+  "tolerance": 1,
+  "unit": "times",
+  "wrongValues": [
+    {
+      "value": 2000,
+      "tol": 1,
+      "feedback": {
+        "en": "2,000 comes from dividing 200 nm by the best TEM limit (0.1 nm). This question asks for the general electron microscope rung (0.2 nm): 200 nm / 0.2 nm = 1,000."
+      }
+    },
+    {
+      "value": 100,
+      "tol": 1,
+      "feedback": {
+        "en": "Check the unit conversion from µm to nm: 0.2 µm = 0.2 × 1,000 nm = 200 nm (not 20 nm), so 200 nm / 0.2 nm = 1,000."
+      }
+    },
+    {
+      "value": 10000,
+      "tol": 1,
+      "feedback": {
+        "en": "Check the decimal place when dividing by 0.2: 200 / 0.2 = 1,000, not 10,000."
+      }
+    },
+    {
+      "value": 0.001,
+      "tol": 0.0005,
+      "feedback": {
+        "en": "You divided the smaller limit by the larger one (0.2 nm / 200 nm = 0.001). Divide the light limit by the general electron microscope rung: 200 nm / 0.2 nm = 1,000."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Convert both limits to nanometres first: 0.2 µm = 0.2 × 1,000 nm = 200 nm. Then divide the light microscope's limit by the general electron microscope rung (0.2 nm): 200 nm / 0.2 nm = 1,000. (The best TEM reaches 0.1 nm, which is 2,000 times finer than light.)"
+  },
+  "hints": [
+    {
+      "en": "Convert 0.2 µm into nanometres using 1 µm = 1,000 nm, then divide that result by 0.2 nm."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "resolution",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

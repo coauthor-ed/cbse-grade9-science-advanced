@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-002",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "The 1973 branch that moves genes between organisms is {a}. A plant carrying a gene from another organism is called {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "recombinant DNA technology"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "selective breeding",
+          "label": {
+            "en": "selective breeding"
+          }
+        },
+        {
+          "value": "recombinant DNA technology",
+          "label": {
+            "en": "recombinant DNA technology"
+          }
+        },
+        {
+          "value": "traditional biotechnology",
+          "label": {
+            "en": "traditional biotechnology"
+          }
+        },
+        {
+          "value": "Blue Biotechnology",
+          "label": {
+            "en": "Blue Biotechnology"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "transgenic"
+      ],
+      "ignoreCase": true,
+      "options": [
+        {
+          "value": "traditional",
+          "label": {
+            "en": "traditional"
+          }
+        },
+        {
+          "value": "transgenic",
+          "label": {
+            "en": "transgenic"
+          }
+        },
+        {
+          "value": "natural",
+          "label": {
+            "en": "natural"
+          }
+        },
+        {
+          "value": "bacterial",
+          "label": {
+            "en": "bacterial"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Starting in 1973, scientists developed recombinant DNA technology (also called genetic engineering) to transfer genes across organisms. A plant engineered with a gene from another organism is called a transgenic plant."
+  },
+  "hints": [
+    {
+      "en": "The first term means joining DNA from two sources; the second starts with 'trans-', meaning across."
+    }
+  ],
+  "tags": [
+    "recombinant-dna",
+    "transgenic",
+    "1973-milestone"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

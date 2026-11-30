@@ -1,0 +1,13 @@
+{
+  "id": "blk-l04-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L04/ThroughOrSurfaceChallengeScene.js",
+  "objective": {
+    "en": "Match all four requests to the right electron microscope: TEM through an ultra-thin slice for flat 2D interiors, or SEM across a coated whole mount for 3D exteriors."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

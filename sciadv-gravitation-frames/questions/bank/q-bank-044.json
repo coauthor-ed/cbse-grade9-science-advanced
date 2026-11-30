@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-044",
+  "type": "statement-judgment@1",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Decide whether each statement about falling objects and orbiting astronauts is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Astronauts float inside an orbiting spacecraft because Earth's gravitational pull drops completely to zero at orbit height."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Earth's gravity still acts strongly at orbit height; astronauts float because spacecraft and crew fall around Earth together with nothing pushing back."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "In air, a flat napkin falls slower than an equal-mass folded napkin because it meets more air resistance."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Inside a completely airless chamber, objects of different shapes and masses fall at the same rate."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Earth's gravity does not vanish in orbit; astronauts float because both spacecraft and crew are in continuous free fall with zero normal reaction. In air, a wider cross-sectional area meets greater upward air resistance and slows the fall, whereas in a vacuum all shapes and masses fall together."
+  },
+  "hints": [
+    {
+      "en": "Check whether gravity really disappears in orbit or whether gravity is what keeps the spacecraft curving around Earth."
+    }
+  ],
+  "tags": [
+    "weightlessness",
+    "air-resistance",
+    "vacuum"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

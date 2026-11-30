@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-029",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A laboratory spring balance records a pull of $3.5 \\times 10^6\\text{ dyne}$. Given $1\\text{ N} = 10^5\\text{ dyne}$, find this force in newtons."
+  },
+  "expectedValue": 35,
+  "tolerance": 0,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 350,
+      "tol": 0,
+      "feedback": {
+        "en": "You divided by $10^4$ instead of $10^5$. Since $1\\text{ N} = 10^5\\text{ dyne}$, shift the decimal point five places left."
+      }
+    },
+    {
+      "value": 3.5,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided by $10^6$ instead of $10^5$. Remember $1\\text{ N} = 100{,}000\\text{ dyne}$, not $1{,}000{,}000\\text{ dyne}$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Divide $3.5 \\times 10^6$ by $10^5$ because newtons are $10^5$ times larger than dynes."
+    }
+  ],
+  "explanation": {
+    "en": "Since $1\\text{ N} = 10^5\\text{ dyne}$, divide $3.5 \\times 10^6$ by $10^5$: $\\frac{3.5 \\times 10^6}{10^5} = 3.5 \\times 10 = 35\\text{ N}$."
+  },
+  "tags": [
+    "conversion",
+    "newton",
+    "dyne"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

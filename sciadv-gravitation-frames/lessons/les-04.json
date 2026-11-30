@@ -1,0 +1,65 @@
+{
+  "id": "les-04",
+  "lessonId": "les-04",
+  "chapterId": "gravitation-frames",
+  "type": "lesson",
+  "title": {
+    "en": "The force that isn't there"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-s01.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s04.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L04/q01-bus-brake-check.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L04-d-pseudo-force.json",
+          "c": "detours/L04-d-pseudo-force.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s05.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-s05.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s06.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L04/q02-teach-quill-pseudo.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s07.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s08.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s09.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

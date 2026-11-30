@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-045",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "biosafety-equity-ethics",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort these six biotechnology concerns into Biosafety risks or Equity (biotech divide) issues."
+  },
+  "categories": [
+    {
+      "id": "biosafety",
+      "label": {
+        "en": "Biosafety risks"
+      }
+    },
+    {
+      "id": "equity",
+      "label": {
+        "en": "Equity (biotech divide)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-superweeds",
+      "text": {
+        "en": "Super-weeds formed by crop pollen"
+      },
+      "correctCategoryId": "biosafety"
+    },
+    {
+      "id": "chip-pollinators",
+      "text": {
+        "en": "Pest-control toxin harming bees and butterflies"
+      },
+      "correctCategoryId": "biosafety"
+    },
+    {
+      "id": "chip-superbugs",
+      "text": {
+        "en": "Resistant super-bugs surviving crop toxins"
+      },
+      "correctCategoryId": "biosafety"
+    },
+    {
+      "id": "chip-patents",
+      "text": {
+        "en": "Seed patents blocking yearly seed saving"
+      },
+      "correctCategoryId": "equity"
+    },
+    {
+      "id": "chip-biopiracy",
+      "text": {
+        "en": "Unpaid patenting of native medicinal plants"
+      },
+      "correctCategoryId": "equity"
+    },
+    {
+      "id": "chip-top1",
+      "text": {
+        "en": "Costly treatments reaching only the top 1%"
+      },
+      "correctCategoryId": "equity"
+    }
+  ],
+  "explanation": {
+    "en": "Biosafety risks involve unintended ecological effects: gene flow into super-weeds, pest-control toxins harming beneficial insects like bees and butterflies, and evolutionary pressure creating resistant super-bugs. Equity issues involve fairness and access: patent limits on saving seeds, biopiracy of native plants without fair payment, and costly treatments reaching only the wealthiest 1%."
+  },
+  "hints": [
+    {
+      "en": "Ask whether each issue harms ecosystems and living populations, or deals with ownership, payment, and fair access."
+    }
+  ],
+  "tags": [
+    "biosafety",
+    "equity",
+    "biotech-divide",
+    "biopiracy",
+    "gene-flow"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

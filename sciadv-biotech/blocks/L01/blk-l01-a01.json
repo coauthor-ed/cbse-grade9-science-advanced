@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-a01",
+  "type": "content-block@1",
+  "_comment": "Arcade practice slide (ArcadeSort, sky skin): nine chapter products sorted into blue, green, and red bins.",
+  "markdownRef": "blocks/L01/blk-l01-a01.md",
+  "simulation": {
+    "src": "simulations/L01/BiotechColourSortScene.js",
+    "position": "below"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

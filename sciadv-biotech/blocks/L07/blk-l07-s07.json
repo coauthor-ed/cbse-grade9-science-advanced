@@ -1,0 +1,11 @@
+{
+  "id": "blk-l07-s07",
+  "type": "content-block@1",
+  "_comment": "Closing synthesis (3 beats, stripped below/fullWidth): covers all 7 lessons accurately (curd & yeast, fast microbes, enzymes & oil clean-up, GM crops, bacterial insulin, fermenters, field & society), fixes herbicide clash, closes on open question.",
+  "markdownRef": "blocks/L07/blk-l07-s07.md",
+  "simulation": {
+    "src": "simulations/L07/ChapterTradeScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

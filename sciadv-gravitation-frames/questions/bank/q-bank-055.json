@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-055",
+  "type": "numeric-value@1",
+  "topicId": "torque-and-moments",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "plan": {
+    "tools": [
+      {
+        "id": "perpendicular-rule",
+        "label": {
+          "en": "Perpendicular push"
+        },
+        "asks": {
+          "en": "Does the force act at 90° to the gate, so torque is just force times distance?"
+        }
+      },
+      {
+        "id": "angled-push",
+        "label": {
+          "en": "Push at an angle"
+        },
+        "asks": {
+          "en": "Does the force lean away from 90°, so sin θ scales the torque down?"
+        }
+      },
+      {
+        "id": "far-edge-arm",
+        "label": {
+          "en": "Edge distance"
+        },
+        "asks": {
+          "en": "Is the distance measured from the gate's far edge, where the gate is pushed?"
+        }
+      }
+    ],
+    "need": "perpendicular-rule",
+    "ask": {
+      "en": "Which tool does this gate push need?"
+    }
+  },
+  "stem": {
+    "en": "A worker pushes an iron workshop gate with a $25\\text{ N}$ perpendicular force at $0.6\\text{ m}$ from the hinge. Calculate the torque in $\\text{N m}$."
+  },
+  "expectedValue": 15,
+  "tolerance": 0,
+  "unit": "N m",
+  "wrongValues": [
+    {
+      "value": 150,
+      "feedback": {
+        "en": "Check the decimal point in $0.6\\text{ m}$: $25 \\times 0.6 = 15\\text{ N m}$, not $150\\text{ N m}$."
+      }
+    },
+    {
+      "value": 25,
+      "feedback": {
+        "en": "Multiply the $25\\text{ N}$ force by the $0.6\\text{ m}$ distance from the hinge."
+      }
+    },
+    {
+      "value": 42,
+      "feedback": {
+        "en": "Torque multiplies force by distance ($F \\times d$), rather than dividing force by distance."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Because the push is perpendicular ($\\theta = 90^\\circ$ and $\\sin 90^\\circ = 1$), torque equals force times distance from the hinge. Multiplying $25\\text{ N} \\times 0.6\\text{ m}$ gives $15\\text{ N m}$."
+  },
+  "hints": [
+    {
+      "en": "At $90^\\circ$, $\\sin 90^\\circ = 1$, so use $\\tau = F \\times d$."
+    }
+  ],
+  "tags": [
+    "torque-and-moments",
+    "perpendicular-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

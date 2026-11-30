@@ -1,0 +1,64 @@
+{
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l02-s01: recalls prediction, shows BF3 budget at 0, tests a fluorine lone pair at the gap edge without dropping any counter (PM Q-63b), defines incomplete octet with Li/Be/B table, and closes with a 4-option ask after Beat 2.",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L02/DoubleBondTryScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "Why can boron not add a fourth shared bond in BF₃?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Boron already shared all three outer electrons, leaving none free."
+          },
+          "reply": {
+            "en": "Right. Boron brings only 3 outer electrons, and all three are already shared in the three B-F single bonds."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The three fluorine atoms have no unshared electrons left around them."
+          },
+          "reply": {
+            "en": "Each fluorine still holds three lone pairs (six unshared electrons), yet real BF3 is drawn with only three single bonds."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Boron has only two protons in its nucleus, so it cannot hold more bonds."
+          },
+          "reply": {
+            "en": "Boron has five protons and three outer electrons; it forms three bonds and stops at six electrons around it."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "en": "Six electrons already count as a full octet for every atom."
+          },
+          "reply": {
+            "en": "An octet is eight outer electrons; boron's stable count of six is an incomplete octet, not a full octet."
+          },
+          "tag": "octet-is-hard-ceiling"
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

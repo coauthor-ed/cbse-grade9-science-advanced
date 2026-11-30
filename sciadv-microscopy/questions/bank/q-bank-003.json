@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-003",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Who used tiny $300\\times$ single lenses in the 1670s to see living bacteria and protozoa, becoming the Father of Microscopy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Hans and Zacharias Janssen"
+      },
+      "feedback": {
+        "en": "The Janssens combined two lenses in a tube in 1590; they did not make the 1670s single-lens observations."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Robert Hooke"
+      },
+      "feedback": {
+        "en": "Hooke observed empty box-like oak cork walls in 1665, not living pond microorganisms with a single lens."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zacharias Janssen alone"
+      },
+      "feedback": {
+        "en": "Zacharias worked with his father Hans on an early two-lens tube in 1590, decades before the 1670s."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Antony van Leeuwenhoek"
+      },
+      "feedback": {
+        "en": "Correct. Using tiny single lenses magnifying up to about $300\\times$, Leeuwenhoek first observed living bacteria and protozoa."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In the 1670s, Antony van Leeuwenhoek used a simple single-lens microscope magnifying up to about $300\\times$ to observe living bacteria and protozoa, which he called 'animalcules'. He is regarded as the Father of Microscopy."
+  },
+  "hints": [
+    {
+      "en": "Think of the 1670s lens maker who first saw living 'animalcules' through a single tiny glass lens."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "history",
+    "leeuwenhoek",
+    "animalcules"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A spring is compressed by $x$ within its elastic limit. If its compression triples to $3x$, how does its elastic potential energy change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Becomes $3$ times as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Elastic potential energy depends on $x^2$, not $x$, so tripling $x$ multiplies energy by $3^2$, not $3$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Becomes $6$ times as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You doubled $3$ instead of squaring it; $U = \\frac{1}{2}kx^2$ scales with $3^2 = 9$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Becomes $9$ times as large"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — because $U = \\frac{1}{2}kx^2$, replacing $x$ with $3x$ gives $\\frac{1}{2}k(3x)^2 = 9 \\times \\frac{1}{2}kx^2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Drops to one-third as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A larger compression stores more elastic potential energy, not less."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Stored elastic potential energy increases directly in proportion to the compression $x$."
+      },
+      "feedback": {
+        "en": "Force grows in proportion to $x$, while elastic potential energy grows with $x^2$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Since $U = \\frac{1}{2}kx^2$, tripling $x$ multiplies $x^2$ and therefore $U$ by $3^2 = 9$."
+      },
+      "feedback": {
+        "en": "Yes — both the average force and the compression triple, so their product increases ninefold."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Compressing a spring stores energy at twice the rate of stretching, so tripling $x$ gives $2 \\times 3 = 6$."
+      },
+      "feedback": {
+        "en": "Compressing and stretching both follow $U = \\frac{1}{2}kx^2$, which scales with the square of $x$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Elastic potential energy is $U = \\frac{1}{2}kx^2$. Replacing $x$ with $3x$ gives $\\frac{1}{2}k(3x)^2 = 9 \\times \\frac{1}{2}kx^2$, so the stored energy becomes $9$ times as large."
+  },
+  "hints": [
+    {
+      "en": "Write $U = \\frac{1}{2}kx^2$ and substitute $3x$ in place of $x$."
+    }
+  ],
+  "tags": [
+    "elastic-potential-energy",
+    "scaling",
+    "compression"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-007",
+  "type": "match-categorize@1",
+  "_comment": "L01 bank easy daily: sort 6 downward atomic-hydrogen transitions into Lyman, Balmer, and Paschen series.",
+  "difficulty": "easy",
+  "topicId": "rydberg-and-bohr-model",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each downward hydrogen transition ($n_{\\text{high}} \\to n_{\\text{low}}$) into its spectral series."
+  },
+  "categories": [
+    {
+      "id": "lyman",
+      "label": {
+        "en": "Lyman series"
+      }
+    },
+    {
+      "id": "balmer",
+      "label": {
+        "en": "Balmer series"
+      }
+    },
+    {
+      "id": "paschen",
+      "label": {
+        "en": "Paschen series"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "t-3-1",
+      "text": {
+        "en": "$3 \\to 1$"
+      },
+      "correctCategoryId": "lyman"
+    },
+    {
+      "id": "t-4-1",
+      "text": {
+        "en": "$4 \\to 1$"
+      },
+      "correctCategoryId": "lyman"
+    },
+    {
+      "id": "t-3-2",
+      "text": {
+        "en": "$3 \\to 2$"
+      },
+      "correctCategoryId": "balmer"
+    },
+    {
+      "id": "t-5-2",
+      "text": {
+        "en": "$5 \\to 2$"
+      },
+      "correctCategoryId": "balmer"
+    },
+    {
+      "id": "t-4-3",
+      "text": {
+        "en": "$4 \\to 3$"
+      },
+      "correctCategoryId": "paschen"
+    },
+    {
+      "id": "t-6-3",
+      "text": {
+        "en": "$6 \\to 3$"
+      },
+      "correctCategoryId": "paschen"
+    }
+  ],
+  "explanation": {
+    "en": "Each hydrogen series is determined by its lower integer $n_{\\text{low}}$: drops to $1$ give the Lyman series, drops to $2$ give the Balmer series, and drops to $3$ give the Paschen series."
+  },
+  "hints": [
+    {
+      "en": "Look at the lower number $n_{\\text{low}}$ on the right of each arrow: $1$ is Lyman, $2$ is Balmer, and $3$ is Paschen."
+    }
+  ],
+  "tags": ["spectral-series", "lyman", "balmer", "paschen"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

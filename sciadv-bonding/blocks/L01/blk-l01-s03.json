@@ -1,0 +1,16 @@
+{
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l01-s02: recalls prediction, shows one electron from H and one from F entering the shared pair counted by both atoms simultaneously (H=2, F=8). No L02 exception spoiler.",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L01/SharedPairVerdictScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

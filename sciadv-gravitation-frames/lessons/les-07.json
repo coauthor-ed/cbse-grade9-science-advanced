@@ -1,0 +1,67 @@
+{
+  "id": "les-07",
+  "lessonId": "les-07",
+  "chapterId": "gravitation-frames",
+  "type": "lesson",
+  "title": {
+    "en": "Gravity has a shape"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L07/blk-l07-s01.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s02.json",
+      "core": true
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s03.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L07/q01-whatif-mine-depth.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s04.json",
+      "core": true
+    },
+    {
+      "blockRef": "questions/L07/q02-depth-why-linear.json",
+      "fork": {
+        "on": "idea",
+        "paths": {
+          "closer-stronger": "detours/L07-d-shell-cancel.json",
+          "default": null
+        },
+        "rejoin": "next"
+      }
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s05.json",
+      "compressible": true,
+      "challenge": "questions/L07/qc-l07-s05.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-p00.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-p01.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s06.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s07.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

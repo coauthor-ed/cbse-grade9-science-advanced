@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-041",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "microscope-selection-and-frontiers",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "stem": {
+    "en": "How does a super-resolution microscope differ from an ordinary compound light microscope?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Adds stronger glass zoom lenses"
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Adding stronger glass lenses only increases magnification; without crossing light's diffraction limit, extra zoom only enlarges blur."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Fires electron beams in vacuum"
+      },
+      "feedback": {
+        "en": "Electron beams inside a vacuum belong to TEM and SEM, whereas super-resolution microscopy still works with visible light."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Resolves details under $0.2\\ \\mu\\text{m}$"
+      },
+      "feedback": {
+        "en": "Correct. A super-resolution microscope separates structures smaller than the normal $0.2\\ \\mu\\text{m}$ resolution limit of ordinary light."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Coats dry surfaces in gold film"
+      },
+      "feedback": {
+        "en": "Coating dry samples in gold or palladium is used to prepare conductive surfaces for a scanning electron microscope."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Stacking extra glass lenses always splits closer details cleanly."
+      },
+      "feedback": {
+        "en": "Ordinary light is limited near $0.2\\ \\mu\\text{m}$ by diffraction, so extra glass zoom alone produces empty magnification."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "It resolves details below ordinary light's $0.2\\ \\mu\\text{m}$ limit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It replaces visible light with a vacuum electron beam."
+      },
+      "feedback": {
+        "en": "Electron beams are used by TEM and SEM; super-resolution microscopy overcomes ordinary light's limit using light and special dyes."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Ordinary compound light microscopes cannot separate details below about $0.2\\ \\mu\\text{m}$ because of the diffraction limit of light. A super-resolution microscope goes past that normal light limit to observe smaller structures."
+  },
+  "hints": [
+    {
+      "en": "Check the resolution limit of an ordinary compound light microscope and ask what 'super-resolution' goes beyond."
+    }
+  ],
+  "tags": [
+    "super-resolution",
+    "diffraction",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

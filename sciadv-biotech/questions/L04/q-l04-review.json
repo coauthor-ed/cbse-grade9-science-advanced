@@ -1,0 +1,92 @@
+{
+  "id": "q-l04-review",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Bt cotton builds a bacterial toxin protein in its leaves. Golden Rice builds beta-carotene pigment in its grain. What is the shared idea behind both engineered crops?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "In both crops, farmers supply the missing substance from outside by spraying leaves or dusting grain."
+      },
+      "feedback": {
+        "en": "Neither crop relies on spraying or dusting the new substance from outside; both carry added genes so the plant's own cells make what was missing."
+      },
+      "misconception": "bt-sprayed-or-harms-all",
+      "whatIf": {
+        "text": {
+          "en": "Suppose farmers still had to spray Bt toxin onto cotton or dust beta-carotene onto white rice from outside. Would the crops carry any new DNA recipe, or would farmers have to repeat that treatment every season?"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In both crops, missing genes are placed into the plant so its own cells build what the crop lacked."
+      },
+      "feedback": {
+        "en": "Correct. Both Bt cotton and Golden Rice received genes they lacked, turning the plant's own cells into factories for pest protection or vitamin A nutrition."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "In both crops, plants were only bred to grow faster, and each new trait appears as a side effect."
+      },
+      "feedback": {
+        "en": "Faster growth alone never gives cotton a bacterial toxin or white rice a beta-carotene pathway. Both traits required inserting specific genes from other organisms."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "In both crops, the added genes directly build a pest-killing protein, either Bt toxin or beta-carotene."
+      },
+      "feedback": {
+        "en": "Only Bt cotton builds a pest-killing protein. In Golden Rice, the added genes build enzymes that assemble beta-carotene—a nutritional pigment, not a protein or pesticide."
+      },
+      "misconception": "beta-carotene-is-protein"
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Adding a missing gene lets the crop's own cells produce the toxin protein or pigment-making enzymes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Engineered crops still rely on outside sprays or powders because plant cells cannot read foreign DNA."
+      },
+      "feedback": {
+        "en": "Plant cells do read inserted foreign genes, which is why Bt cotton makes its own toxin protein and Golden Rice builds its own pigment pathway."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every added crop gene builds a pest-killing protein directly, including beta-carotene inside rice grain."
+      },
+      "feedback": {
+        "en": "Beta-carotene is a yellow-orange pigment made by enzymes for human vitamin A nutrition, not a protein and not an insect poison."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both crops were given genes whose recipes the plant lacked: cotton received the Bt toxin gene from *Bacillus thuringiensis* to build toxin protein in its leaves, and rice received two genes from maize and a soil bacterium to build enzymes that manufacture beta-carotene pigment in its grains."
+  },
+  "hints": [
+    {
+      "en": "Ask where each new trait comes from—is it applied from outside, or built inside the plant's own cells from an added gene?"
+    }
+  ],
+  "tags": ["Bt cotton", "Golden Rice", "biofortification", "transgenic crops"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "blk-l04-s04",
+  "type": "content-block@1",
+  "_comment": "Camera switch from road to accelerating bus: introduces pseudo force (fictitious force) F = -m x a opposite to frame acceleration. Includes world lever (road_accel, bus_accel, bus_brake) and two Socratic asks.",
+  "markdownRef": "blocks/L04/blk-l04-s04.md",
+  "simulation": {
+    "src": "simulations/L04/FrameSwitchScene.js",
+    "position": "right",
+    "worlds": [
+      "road_accel",
+      "bus_accel",
+      "bus_brake"
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 1,
+      "ask": {
+        "en": "Inside the accelerating bus, the bob is at rest, yet the two real forces leave a leftover forward pull. Which way must a third arrow point to balance them?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Forward, in the same direction as the bus's acceleration"
+          },
+          "reply": {
+            "en": "Another forward arrow would double the imbalance instead of cancelling it."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Backward, opposite to the bus's acceleration"
+          },
+          "reply": {
+            "en": "Yes — an equal backward arrow cancels the forward part so all forces add to zero."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Straight upward to cancel gravity"
+          },
+          "reply": {
+            "en": "The upward part of the string already cancels gravity."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 2,
+      "ask": {
+        "en": "Try the Braking bus world. The bus still moves forward, but it slows down, so its acceleration points backward. Which way does the pseudo force arrow point?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Backward, opposite to the bus's motion"
+          },
+          "reply": {
+            "en": "Careful — the pseudo force opposes acceleration, not motion. Watch the braking bus."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Forward, opposite to the backward acceleration"
+          },
+          "reply": {
+            "en": "Exactly — because acceleration points backward while braking, the pseudo force points forward."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Zero, because the bus is slowing down"
+          },
+          "reply": {
+            "en": "Slowing down is still acceleration, so the bus frame is non-inertial."
+          }
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

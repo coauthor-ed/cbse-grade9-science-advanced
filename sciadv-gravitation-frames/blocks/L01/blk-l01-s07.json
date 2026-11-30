@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s07",
+  "type": "mini-game@1",
+  "_comment": "Challenge game: three relative-motion rounds (Bus 3 m/s, Ball 3 m/s, Road 0 m/s); choose the speaking watcher and set that watcher's road speed so both reports match at once.",
+  "src": "simulations/L01/RelativeMotionGameScene.js",
+  "objective": {
+    "en": "Choose the speaking watcher and set their speed along the road so both reports match at once, and clear all three rounds."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

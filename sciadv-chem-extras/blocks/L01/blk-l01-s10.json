@@ -1,0 +1,16 @@
+{
+  "id": "blk-l01-s10",
+  "type": "mini-game@1",
+  "_comment": "Challenge-slot game: assign three real spectral lines (0.75 R_E -> 2->1, 0.1875 R_E -> 4->2, 0.1389 R_E -> 3->2) to jumps on a four-rung ladder and mark 0.50 R_E as impossible. Win condition is the fixed-gap rule itself - tie level L2.",
+  "src": "simulations/L01/JumpChallengeScene.js",
+  "objective": {
+    "en": "Match each of the three real spectral lines to its starting and ending rungs on the four-rung hydrogen ladder, and mark the fake line as impossible because no pair of rungs has that gap."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

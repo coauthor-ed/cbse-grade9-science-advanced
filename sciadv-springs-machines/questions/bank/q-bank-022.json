@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-022",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "conservative-forces-efficiency",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A hand-operated grain hoist does $640\\text{ J}$ of useful output work from $800\\text{ J}$ of total input work. Find its efficiency as a percentage."
+  },
+  "expectedValue": 80,
+  "tolerance": 0.5,
+  "unit": "%",
+  "wrongValues": [
+    {
+      "value": 125,
+      "feedback": {
+        "en": "$125\\%$ divides total input work by useful output work ($800 / 640$). Efficiency is useful output work divided by total input work."
+      }
+    },
+    {
+      "value": 0.8,
+      "feedback": {
+        "en": "$0.8$ is the ratio $640 / 800$. Multiply by $100$ to express efficiency as a percentage."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "$20\\%$ is the share of input work lost to friction ($160 / 800 \\times 100\\%$), not the useful efficiency."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Efficiency equals useful output work divided by total input work, multiplied by $100\\%$: $\\eta = \\frac{640}{800} \\times 100\\% = 80\\%$."
+  },
+  "hints": [
+    {
+      "en": "Use $\\eta = (\\text{useful output work} / \\text{total input work}) \\times 100\\%$."
+    }
+  ],
+  "tags": [
+    "efficiency",
+    "work"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

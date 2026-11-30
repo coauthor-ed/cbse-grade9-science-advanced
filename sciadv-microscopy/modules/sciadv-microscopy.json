@@ -1,0 +1,70 @@
+{
+  "id": "sciadv-microscopy",
+  "moduleId": "sciadv-microscopy",
+  "type": "module",
+  "authorId": "sciadv-microscopy",
+  "title": {
+    "en": "Microscope and Microscopy"
+  },
+  "curriculumAlignment": "core",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "microscopy",
+      "resolution",
+      "magnification",
+      "compound-microscope",
+      "ray-optics",
+      "contrast",
+      "phase-contrast",
+      "fluorescence",
+      "slide-preparation",
+      "electron-microscope",
+      "tem",
+      "sem"
+    ]
+  },
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01.json",
+      "questions/entry/q-entry-02.json",
+      "questions/entry/q-entry-03.json"
+    ],
+    "compress": {}
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "The smallest thing you can see"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Two lenses, one image"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Making the invisible visible"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Under the light barrier"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Which microscope, and what for"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

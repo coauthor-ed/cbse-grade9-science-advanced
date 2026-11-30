@@ -1,0 +1,39 @@
+{
+  "id": "blk-l01-s04",
+  "type": "content-block@1",
+  "compressible": true,
+  "challenge": "questions/L01/qc-l01-s04.json",
+  "_comment": "Corridor floor vs 1.0 m/s moving walkway using D17 exact whole-number speeds (1.0/2.0/3.0/0 m/s), trimmed to 3 beats. Includes WORLDS (floor_walk, belt_walk, belt_run) and breakIt goal (zero-belt-report).",
+  "markdownRef": "blocks/L01/blk-l01-s04.md",
+  "simulation": {
+    "src": "simulations/L01/WalkRunTimingScene.js",
+    "position": "right",
+    "world": "floor_walk",
+    "worlds": [
+      "floor_walk",
+      "belt_walk",
+      "belt_run"
+    ],
+    "breakIt": [
+      {
+        "id": "zero-belt-report",
+        "goal": {
+          "en": "Make the belt's report read 0 m/s while Anu walks"
+        },
+        "world": "belt_walk",
+        "when": {
+          "surface": "floor",
+          "pace": "walk"
+        },
+        "done": {
+          "en": "Walking on the floor at 1.0 m/s beside a 1.0 m/s belt keeps you even with one mark on the belt — just like two friends walking side by side at the same speed."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

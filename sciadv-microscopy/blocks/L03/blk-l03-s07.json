@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s07.md",
+  "simulation": {
+    "src": "simulations/L03/LightWallScene.js",
+    "position": "below"
+  },
+  "_comment": "Closing hook to L04: the 0.2 um light barrier observed as empty magnification and a light ripple wider than the gap, keeping next-lesson terms for L04.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

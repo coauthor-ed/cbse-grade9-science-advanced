@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-026",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A school kabaddi court is $13\\text{ m}$ long. Using $1\\text{ m} = 100\\text{ cm}$, find this length in centimetres."
+  },
+  "expectedValue": 1300,
+  "tolerance": 0,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 130,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied by $10$ instead of $100$. One metre equals $100\\text{ cm}$."
+      }
+    },
+    {
+      "value": 0.13,
+      "tol": 0.005,
+      "feedback": {
+        "en": "You divided by $100$ instead of multiplying. Centimetres are smaller than metres, so the number must grow."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Replace $1\\text{ m}$ with $100\\text{ cm}$ and multiply by $13$."
+    }
+  ],
+  "explanation": {
+    "en": "Since $1\\text{ m} = 100\\text{ cm}$, multiply $13$ by $100$ to get $1300\\text{ cm}$. The court keeps the same length while the unit shrinks."
+  },
+  "tags": [
+    "conversion",
+    "centimetre",
+    "centi-"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

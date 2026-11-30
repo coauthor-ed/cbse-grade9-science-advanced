@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge: three jobs (curd, bread dough, bollworm-proof cotton) against a control budget of 5; steering natural microbes costs 1 per job, moving a chosen gene costs 3; only steer+steer+move-gene finishes all three inside budget 5.",
+  "src": "simulations/L01/ControlDialChallengeScene.js",
+  "objective": {
+    "en": "Finish all three jobs — curd, bread dough, and bollworm-proof cotton — within a budget of 5."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

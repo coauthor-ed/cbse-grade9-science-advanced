@@ -1,0 +1,8 @@
+{
+  "id": "blk-l04-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s02.md",
+  "poeRole": "explain",
+  "simulation": { "src": "simulations/L04/SpringHangScene.js", "position": "right" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

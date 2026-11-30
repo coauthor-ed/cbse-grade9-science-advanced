@@ -1,0 +1,16 @@
+{
+  "id": "blk-l01-d01-belt-test",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: tests 'suppose your walk fixed your floor speed' with Anu walking 1.0 m/s forward on a 1.0 m/s backward moving walkway (world: belt_cancel, no world lever).",
+  "markdownRef": "blocks/L01/blk-l01-d01-belt-test.md",
+  "simulation": {
+    "src": "simulations/L01/WalkRunTimingScene.js",
+    "position": "right",
+    "world": "belt_cancel"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

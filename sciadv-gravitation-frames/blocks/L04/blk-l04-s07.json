@@ -1,0 +1,11 @@
+{
+  "id": "blk-l04-s07",
+  "type": "content-block@1",
+  "_comment": "De-spoiled briefing for the challenge game on the next slide (D09). Prose-only; gives the two-step acceleration rule without spoiling any card answer.",
+  "markdownRef": "blocks/L04/blk-l04-s07.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

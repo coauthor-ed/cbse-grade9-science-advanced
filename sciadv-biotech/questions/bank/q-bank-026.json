@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "gm-crops-bt-golden-rice",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Read each statement about genetically modified crops. Mark it true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Farmers must spray live *Bacillus thuringiensis* bacteria onto Bt cotton leaves every week for pest protection."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Bt cotton carries the bacterial toxin gene and makes the Bt toxin protein inside its own leaves and stems without weekly spraying."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The Bt toxin gene has been transferred to corn, potato, and tomato plants as well as cotton."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Golden Rice turns yellow because beta-carotene is a golden protein built directly by one added gene."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Beta-carotene is a yellow-orange pigment, not a protein; Golden Rice's added genes build enzymes that make beta-carotene inside the grain."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Crop genetic engineering improves stress tolerance, viral resistance, productivity, and nutritional value alongside insect resistance."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Bt cotton is never sprayed weekly because its own leaves and stems build the toxin protein, and beta-carotene is a pigment assembled by enzymes rather than a protein built directly by one gene. The Bt gene has been placed into cotton, corn, potato, and tomato, and crop engineering targets all five listed traits."
+  },
+  "hints": [
+    {
+      "en": "Check two common myths: is Bt cotton sprayed from outside, and is beta-carotene itself a protein or a pigment made by enzymes?"
+    }
+  ],
+  "tags": [
+    "bt-crops",
+    "golden-rice",
+    "beta-carotene",
+    "gm-crops"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

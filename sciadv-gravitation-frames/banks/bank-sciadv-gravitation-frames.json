@@ -1,0 +1,667 @@
+{
+  "id": "bank-sciadv-gravitation-frames",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "gravitation-frames",
+  "title": {
+    "en": "Frames of Reference, Gravitation and Torque - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "mcq-single@2",
+      "topicId": "frames-of-reference",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "fill-blank@2",
+      "topicId": "frames-of-reference",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "numeric-value@1",
+      "topicId": "frames-of-reference",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "match-categorize@1",
+      "topicId": "frames-of-reference",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "assertion-reason@1",
+      "topicId": "frames-of-reference",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "numeric-value@1",
+      "topicId": "frames-of-reference",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "mcq-single@2",
+      "topicId": "frames-of-reference",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "match-categorize@1",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "fill-blank@2",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "mcq-single@2",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "numeric-value@1",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "statement-judgment@1",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "mcq-single@2",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "sequence-order@1",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "numeric-value@1",
+      "topicId": "vectors-and-displacement",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "mcq-single@2",
+      "topicId": "equations-of-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "numeric-value@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "mcq-single@2",
+      "topicId": "equations-of-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "statement-judgment@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "sequence-order@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "equations-of-motion",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "numeric-value@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "comprehension-set@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 225,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-024.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-025.json",
+      "type": "numeric-value@1",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-026.json",
+      "type": "match-categorize@1",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-027.json",
+      "type": "assertion-reason@1",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-028.json",
+      "type": "numeric-value@1",
+      "topicId": "pseudo-forces",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-029.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-030.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-031.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-032.json",
+      "type": "fill-blank@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-033.json",
+      "type": "match-categorize@1",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-034.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-035.json",
+      "type": "assertion-reason@1",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-036.json",
+      "type": "statement-judgment@1",
+      "topicId": "orbital-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-037.json",
+      "type": "sequence-order@1",
+      "topicId": "orbital-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-038.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-039.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-040.json",
+      "type": "fill-blank@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-041.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-042.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-043.json",
+      "type": "assertion-reason@1",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-044.json",
+      "type": "statement-judgment@1",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-045.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-046.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-047.json",
+      "type": "numeric-value@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-048.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-049.json",
+      "type": "assertion-reason@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-050.json",
+      "type": "statement-judgment@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-051.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 150,
+      "practice": "test",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-052.json",
+      "type": "numeric-value@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-053.json",
+      "type": "comprehension-set@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 240,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-054.json",
+      "type": "mcq-single@2",
+      "topicId": "torque-and-moments",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-055.json",
+      "type": "numeric-value@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-056.json",
+      "type": "assertion-reason@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-057.json",
+      "type": "statement-judgment@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-058.json",
+      "type": "sequence-order@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 105,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-059.json",
+      "type": "semantic-descriptive@2",
+      "topicId": "torque-and-moments",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-060.json",
+      "type": "numeric-value@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 105,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-061.json",
+      "type": "numeric-value@1",
+      "topicId": "frames-of-reference",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-062.json",
+      "type": "numeric-value@1",
+      "topicId": "equations-of-motion",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-063.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-064.json",
+      "type": "numeric-value@1",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-065.json",
+      "type": "numeric-value@1",
+      "topicId": "torque-and-moments",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-08.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

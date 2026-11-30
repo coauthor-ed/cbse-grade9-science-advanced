@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "unit-systems-and-common-standard",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Which system uses centimetre, gram and second, and is mainly used in laboratory calculations?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "FPS system"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "FPS uses the foot, pound and second, not the centimetre and gram."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "MKS system"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "MKS uses the metre and kilogram, not the centimetre and gram."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "CGS system"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — C stands for centimetre, G for gram and S for second."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "SI system"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "SI grew out of MKS and uses the metre and kilogram, not the centimetre and gram."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Match the first letters of the three units: centimetre, gram and second."
+    }
+  ],
+  "explanation": {
+    "en": "The CGS system uses the centimetre for length, the gram for mass and the second for time. It is mainly used in laboratory and scientific calculations."
+  },
+  "tags": [
+    "unit-systems",
+    "CGS",
+    "laboratory"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "q-l01-s04",
+  "type": "mcq-single@2",
+  "_comment": "Checks the Lewis-symbol rule from s04: only outer (valence) electrons are drawn, and fluorine (2, 7) has seven.",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Fluorine has the electronic configuration 2, 7. What does the Lewis symbol of a fluorine atom show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two dots beside the F, showing only the two inner-shell electrons."
+      },
+      "feedback": {
+        "en": "The two inner-shell electrons are left out of a Lewis symbol; only outer-shell electrons are drawn."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nine dots around the F, showing every electron in the whole atom."
+      },
+      "feedback": {
+        "en": "Fluorine has 9 electrons in total, but a Lewis symbol draws only the 7 outer-shell electrons, leaving out the 2 inner ones."
+      },
+      "misconception": "valency-equals-electrons",
+      "probe": {
+        "en": "In fluorine's configuration 2, 7, only the second number sits in the outer shell. Which electrons does a Lewis symbol draw?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Seven dots around the F, showing only its seven outer electrons."
+      },
+      "feedback": {
+        "en": "Correct. From 2, 7, fluorine has 7 outer-shell electrons, so its Lewis symbol shows seven dots around F and leaves out the two inner electrons."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Eight dots around F, showing a full outer shell before bonding."
+      },
+      "feedback": {
+        "en": "A neutral fluorine atom has 7 outer electrons, not 8; it reaches 8 only after sharing a pair with another atom."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose neutral fluorine already had 8 outer electrons. Then its outer shell would already be full, and it would not sit one electron short."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A Lewis symbol draws only outer electrons, and 2, 7 puts seven in that shell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A Lewis symbol draws every electron of the atom, combining both shells into nine."
+      },
+      "feedback": {
+        "en": "Inner-shell electrons stay hidden in a Lewis symbol; only the outer shell is drawn."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A Lewis symbol draws eight dots for every atom even before any bond forms."
+      },
+      "feedback": {
+        "en": "A Lewis symbol shows the outer electrons a neutral atom actually brings, which is 7 for fluorine."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A Lewis symbol draws only the outer (valence) electrons. Because fluorine has the configuration 2, 7, it has 7 outer electrons and its symbol shows seven dots around F while the two inner electrons stay hidden."
+  },
+  "hints": [
+    {
+      "en": "Count only the outer shell: the second number in 2, 7 tells you how many dots to draw."
+    }
+  ],
+  "tags": [
+    "lewis-symbol",
+    "valence-electrons"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

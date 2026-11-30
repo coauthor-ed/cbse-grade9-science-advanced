@@ -1,0 +1,59 @@
+{
+  "id": "blk-l03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s01.md",
+  "simulation": {
+    "src": "simulations/L03/GhostCellScene-highmag.js",
+    "position": "below",
+    "world": "baseline-400x",
+    "worlds": [
+      "baseline-400x",
+      "max-mag",
+      "max-lamp"
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "When stretching to 1,000× and brightening the lamp both fail, what is still missing from the image?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "A clear brightness difference between the cell and the water around it."
+          },
+          "reply": {
+            "en": "Right. Stretching and brightening lift cell and water together, so the image still lacks a brightness difference between them."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "An even stronger lamp setting so extra light floods through the clear slide."
+          },
+          "reply": {
+            "en": "Raising the lamp brightens the water and the clear cell side by side, washing the faint edge out even more."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "A stronger eyepiece lens to stretch the faint outer ring past 1,000×."
+          },
+          "reply": {
+            "en": "Magnification only stretches what is already there, so a wider faint outline still hides the nucleus inside."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "_comment": "Hook: unstained 70 um cheek cell under 400x, 1000x, and 95% lamp shows size and brightness alone fail; carries world lever and closing ask.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

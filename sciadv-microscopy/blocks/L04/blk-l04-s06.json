@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s06.md",
+  "simulation": {
+    "src": "simulations/L04/ParameciumViewsScene.js",
+    "position": "right"
+  },
+  "_comment": "Four honest panels of one single-celled protist (Paramecium): faint living brightfield (low contrast, not low resolution), flat 2D TEM interior section, 3D SEM exterior cilia, and three-landmark anatomical sketch.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

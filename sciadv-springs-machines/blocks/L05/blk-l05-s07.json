@@ -1,0 +1,8 @@
+{
+  "id": "blk-l05-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L05/TargetLaunchGameScene.js",
+  "objective": { "en": "Set the spring constant and the pull-back so the stored energy matches each zone's printed requirement, and land a shot in all three zones." },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

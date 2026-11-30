@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "confidence": true,
+  "stem": {
+    "en": "A student records an illustrative table of force $F$ and extension $x$ for a spring:\n\n| Force $F$ (N) | Extension $x$ (cm) |\n| --- | --- |\n| 3 | 2 |\n| 6 | 4 |\n| 9 | 6 |\n| 12 | 11 |\n\nWhat is the spring constant $k$ in the Hooke's-law region, and what happened before the fourth reading?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$k = 150\\text{ N/m}$, and $k$ increased once the force reached $12\\text{ N}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A larger $k$ would give a smaller extension than expected, not a larger jump to $11\\text{ cm}$; instead Hooke's law broke down."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$k = 1.5\\text{ N/m}$, and the elastic limit was exceeded before $12\\text{ N}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dividing $3\\text{ N}$ by $2\\text{ cm}$ without converting centimetres to metres ($0.02\\text{ m}$) makes $k$ too small by a factor of $100$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$k = 109\\text{ N/m}$, and Hooke's law held across all four readings"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first three rows keep $F/x = 150\\text{ N/m}$, while the fourth drops sharply, showing Hooke's law no longer held at $12\\text{ N}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$k = 150\\text{ N/m}$, and the elastic limit was exceeded before $12\\text{ N}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — the first three rows give $k = 150\\text{ N/m}$, and the jump to $11\\text{ cm}$ at $12\\text{ N}$ shows the elastic limit was exceeded."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "For the first three rows, $F/x$ is constant at $3/0.02 = 6/0.04 = 9/0.06 = 150\\text{ N/m}$. At $12\\text{ N}$, Hooke's law would predict $8\\text{ cm}$, so the jump to $11\\text{ cm}$ shows the elastic limit was exceeded."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-034-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-034-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-034-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compute $F/x$ in $\\text{N/m}$ (converting cm to m) for each row to see where the ratio stays constant."
+    },
+    {
+      "en": "Compare the fourth extension with what proportionality from the first three rows would give at $12\\text{ N}$."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "elastic-limit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

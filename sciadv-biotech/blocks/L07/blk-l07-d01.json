@@ -1,0 +1,11 @@
+{
+  "id": "blk-l07-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L07-d-selection-not-training: 1 beat, no asks, mounts L07/ResistanceSetupScene (position: right) refuting Lamarckian training and diet/spray DNA editing.",
+  "markdownRef": "blocks/L07/blk-l07-d01.md",
+  "simulation": {
+    "src": "simulations/L07/ResistanceSetupScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

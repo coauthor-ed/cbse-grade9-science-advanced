@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "_comment": "L01 bank medium daily: compute wavenumber of hydrogen's first Paschen line (3,4) to 1 dp using dp: 1 and diagnostic wrongValues.",
+  "difficulty": "medium",
+  "topicId": "rydberg-and-bohr-model",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Using $\\bar{\\nu}=R_E Z^2\\left(\\frac{1}{n_{\\text{low}}^2}-\\frac{1}{n_{\\text{high}}^2}\\right)$ with $Z=1$ and $R_E=109677\\,\\mathrm{cm}^{-1}$, find hydrogen's first Paschen line ($n_{\\text{low}}=3$, $n_{\\text{high}}=4$) wavenumber in $\\mathrm{cm}^{-1}$ to $1$ decimal place."
+  },
+  "expectedValue": 5331.520833333333,
+  "tolerance": 0,
+  "dp": 1,
+  "unit": "cm⁻¹",
+  "wrongValues": [
+    {
+      "value": 9139.8,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You subtracted $\\frac{1}{3} - \\frac{1}{4}$ without squaring the integers. Square both first: $\\frac{1}{9} - \\frac{1}{16} = \\frac{7}{144}$."
+      }
+    },
+    {
+      "value": 15232.9,
+      "tol": 1,
+      "feedback": {
+        "en": "That is the first Balmer line ($n_{\\text{low}} = 2$, $n_{\\text{high}} = 3$). For the first Paschen line, use $n_{\\text{low}} = 3$ and $n_{\\text{high}} = 4$."
+      }
+    },
+    {
+      "value": -5331.5,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You subtracted in reverse order ($\\frac{1}{16} - \\frac{1}{9}$). Subtract the smaller fraction from the larger one for a positive wavenumber."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Compute $\\frac{1}{3^2} - \\frac{1}{4^2} = \\frac{1}{9} - \\frac{1}{16} = \\frac{7}{144}$. Multiply by $109677\\text{ cm}^{-1}$ to get $5331.5208\\dots\\text{ cm}^{-1}$, which is $5331.5\\text{ cm}^{-1}$ correct to $1$ decimal place."
+  },
+  "hints": [
+    {
+      "en": "Square $3$ and $4$ first, write $\\frac{1}{9} - \\frac{1}{16}$ over the common denominator $144$, then multiply by $109677\\text{ cm}^{-1}$."
+    }
+  ],
+  "tags": ["rydberg", "paschen", "wavenumber"],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

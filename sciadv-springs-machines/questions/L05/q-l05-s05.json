@@ -1,0 +1,61 @@
+{
+  "id": "q-l05-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The k = 100 N/m spring releases from 6 cm, and the 0.5 kg ball passes the rest mark at 0.85 m/s. If the same ball is released from 12 cm instead, what speed does it reach at the rest mark, assuming no energy is lost?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About 1.2 m/s, because twice the stretch stores twice the energy, and the speed grows with the energy."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "About 1.7 m/s: four times the energy gives twice the speed."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "About 3.4 m/s, because twice the stretch stores four times the energy, and the speed grows four times with it."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "About 0.85 m/s, because the speed at the rest mark is set by the spring constant alone."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Stretching to 12 cm stores 1/2 x 100 x 0.12^2 = 0.72 J, four times the 0.18 J stored at 6 cm. Then 1/2 x 0.5 x v^2 = 0.72 gives v^2 = 2.88, so v = 1.7 m/s: the speed scales as the square root of the stored energy."
+  },
+  "hints": [
+    {
+      "en": "First work out how many times more energy 12 cm stores than 6 cm does. Watch the square."
+    },
+    {
+      "en": "Kinetic energy grows with v^2, so the speed grows only as the square root of the stored energy."
+    }
+  ],
+  "tags": [
+    "elastic potential energy",
+    "kinetic energy",
+    "energy conversion"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

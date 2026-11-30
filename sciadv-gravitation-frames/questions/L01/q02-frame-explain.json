@@ -1,0 +1,211 @@
+{
+  "id": "q02-frame-explain",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "A passenger sits inside a moving train while Anu walks forward down the aisle. The seated passenger measures Anu's speed as 1 m/s, while a friend on the station platform measures 11 m/s. Explain why the two observers report different speeds for the same walk, yet both are right."
+  },
+  "selfMark": true,
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "definition",
+      "label": {
+        "en": "Speed is always measured relative to a chosen reference point or frame of reference, and neither frame is more true"
+      },
+      "level1": {
+        "en": "Think about what every observer must choose before measuring a speed."
+      },
+      "clue": {
+        "en": "Each observer measures from their own reference point or frame of reference — both the train and the platform are valid frames."
+      },
+      "level2Template": {
+        "en": "Speed is always measured relative to a chosen ___ of reference, so both the train and the platform are valid."
+      },
+      "accepted": [
+        "frame",
+        "frame of reference",
+        "reference point",
+        "point of reference"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "absolute-motion",
+          "anchors": [
+            "Only the platform is truly still so only 11 m/s is right.",
+            "The seated passenger is wrong because the train is moving.",
+            "Anu has only one true speed and the other observer made a mistake."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Does any rule say the platform is the only valid reference point, or can the moving train also be a frame of reference?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Name what each observer chooses before measuring Anu's speed (starting with the reference point or frame)."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "The platform friend measures Anu's walk combined with the moving train (11 m/s), while the seated passenger moves with the train and measures only Anu's walk past the train (1 m/s)"
+      },
+      "level1": {
+        "en": "Why does the platform observer get a larger speed than the seated passenger?"
+      },
+      "clue": {
+        "en": "The train itself moves past the platform at 10 m/s and carries Anu along with it, whereas the seated passenger moves together with the train."
+      },
+      "level2Template": {
+        "en": "The platform friend measures Anu's walk combined with the moving ___, giving 11 m/s, while the passenger measures only her 1 m/s walk past the train."
+      },
+      "accepted": [
+        "train",
+        "train's motion",
+        "train's speed",
+        "moving train"
+      ],
+      "probes": {
+        "partial": {
+          "kind": "contrast",
+          "text": {
+            "en": "Which answer better explains why both numbers are true?"
+          },
+          "samples": [
+            {
+              "text": {
+                "en": "The platform friend measures Anu's walk plus the train's speed, while the seated passenger measures only her walk past the train, so each number fits its own frame."
+              },
+              "earns": true
+            },
+            {
+              "text": {
+                "en": "They get different numbers because they are standing in two different places."
+              },
+              "earns": false
+            }
+          ],
+          "why": {
+            "en": "The first answer explains how the train's own motion adds into the platform measurement while leaving the train-frame measurement unchanged."
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Both observers are watching Anu make the exact same walk down the train aisle."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why both are right"
+      },
+      "text": {
+        "en": "Speed is always measured relative to a chosen ___ of reference, so both the train and the platform are valid frames."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Why the numbers differ"
+      },
+      "text": {
+        "en": "The platform friend measures Anu's walk combined with the moving ___, giving 11 m/s, while the seated passenger moves with the train and measures only her 1 m/s walk past the aisle."
+      },
+      "rubricId": "p2"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-only-one-right",
+      "label": {
+        "en": "Does not claim that only one observer is right"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "(only\\s+(the\\s+)?(platform|ground|one)\\s+(is\\s+)?(right|correct|true)|passenger\\s+is\\s+wrong)",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You wrote that only one observer is right. Re-check: is the train also a valid frame of reference?"
+        }
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "by": "kabir",
+      "name": {
+        "en": "Kabir"
+      },
+      "text": {
+        "en": "Each observer uses a different reference point, so they report different speeds."
+      },
+      "marks": {
+        "p1": "covered",
+        "p2": "missed"
+      },
+      "note": {
+        "en": "Kabir names different reference points, but skips explaining how the train's motion changes the platform reading to 11 m/s."
+      }
+    },
+    {
+      "id": "s2",
+      "by": "meera",
+      "name": {
+        "en": "Meera"
+      },
+      "text": {
+        "en": "The platform is the only true inertial frame, so only 11 m/s is right; the passenger forgets to add the train's 10 m/s speed."
+      },
+      "marks": {
+        "p1": "missed",
+        "p2": "partial"
+      },
+      "note": {
+        "en": "Meera spots the train's 10 m/s speed, but wrongly claims only the platform frame is true — both frames are valid."
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72,
+    "whatIf": {
+      "high": 0.6,
+      "low": 0.45
+    }
+  },
+  "explanation": {
+    "en": "Speed is always measured relative to a chosen reference point or frame of reference, and both the moving train and the station platform are valid frames. Because the train moves past the platform at 10 m/s, the platform friend measures Anu's 1 m/s walk combined with the train's motion (11 m/s), while the seated passenger moves with the train and measures only Anu's 1 m/s walk past the aisle. Both numbers accurately describe the same walk from their own frames."
+  },
+  "tags": [
+    "frame-of-reference",
+    "reference-point",
+    "relative-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

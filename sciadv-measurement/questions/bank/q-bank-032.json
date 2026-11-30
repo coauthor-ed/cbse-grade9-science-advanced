@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-032",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "unit-conversion-and-unit-powers",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about unit conversion as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "During unit conversion, the number and unit change, while the magnitude of the quantity stays the same."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "When converting $\\text{m}^2$ to $\\text{cm}^2$, the factor $100$ is applied twice because the power on metre is $2$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "In CGS units, $1\\text{ N}$ is equal to $10^3\\text{ dyne}$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Since $1\\text{ kg} = 1000\\text{ g}$ and $1\\text{ m} = 100\\text{ cm}$, $1\\text{ N} = 1000 \\times 100 = 10^5\\text{ dyne}$."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A tank of volume $1\\text{ m}^3$ holds $100\\text{ L}$ of water."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A volume of $1\\text{ m}^3$ equals $1000\\text{ L}$, not $100\\text{ L}$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check the power on each unit, convert $1\\text{ kg}\\cdot\\text{m/s}^2$ into $\\text{g}\\cdot\\text{cm/s}^2$, and recall how many litres fill $1\\text{ m}^3$."
+    }
+  ],
+  "explanation": {
+    "en": "Magnitude stays constant during conversion, and squared units apply their factor twice. However, $1\\text{ N} = 10^5\\text{ dyne}$ (not $10^3$) and $1\\text{ m}^3 = 1000\\text{ L}$ (not $100\\text{ L}$)."
+  },
+  "tags": [
+    "conversion",
+    "magnitude",
+    "power",
+    "dyne"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

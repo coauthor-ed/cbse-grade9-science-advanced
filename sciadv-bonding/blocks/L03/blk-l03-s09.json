@@ -1,0 +1,14 @@
+{
+  "id": "blk-l03-s09",
+  "type": "mini-game@1",
+  "_comment": "Challenge slot game: tune the three model settings (Electrons: Trapped/Fixed pairs/Free sea, Ions: Loose/Fixed lattice, Bond direction: Directional/Non-directional) and run all four metal tests until every test passes at once.",
+  "src": "simulations/L03/RepairTheModelChallengeScene.js",
+  "objective": {
+    "en": "Set Electrons, Ions, and Bond so all four metal tests pass."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

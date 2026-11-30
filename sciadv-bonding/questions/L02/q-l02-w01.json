@@ -1,0 +1,110 @@
+{
+  "id": "q-l02-w01",
+  "type": "mcq-single@2",
+  "_comment": "L02 spine counterfactual ('what if') on SF6: if sulfur were capped at 8 like row-2 oxygen, it would stop at two single bonds (SF2) with two lone pairs.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L02/ExpandedOctetScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "What if sulfur could hold at most 8 electrons in its outer shell, like oxygen in row 2?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It would still form SF6 with six bonds, since sulfur brings 6 outer electrons."
+      },
+      "feedback": {
+        "en": "Six single bonds put 12 electrons around the central atom. Under an 8-electron limit, sulfur could not hold six shared pairs."
+      },
+      "misconception": "expanded-octet-any-atom",
+      "whatIf": {
+        "text": {
+          "en": "Suppose bringing 6 outer electrons always forced six bonds even with an 8-electron cap. Then row-2 oxygen (also 6 outer electrons) would form OF6, which does not exist."
+        },
+        "world": "limit-8"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It would form at most two single bonds (SF2), keeping two lone pairs on S."
+      },
+      "feedback": {
+        "en": "Correct. Starting from 6 outer electrons, sharing two pairs reaches 8 around sulfur (two bonds plus two lone pairs), just like oxygen in OF2."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It would form zero bonds, because six outer electrons block any sharing."
+      },
+      "feedback": {
+        "en": "Six outer electrons leave room for two more electrons to reach 8, so sulfur can still share two pairs."
+      },
+      "probe": {
+        "en": "Oxygen also brings 6 outer electrons and stops at 8. How many single bonds does oxygen form with fluorine in OF2?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It would form four single bonds (SF4) and leave zero lone pairs around sulfur."
+      },
+      "feedback": {
+        "en": "Four single bonds count 8 shared electrons plus sulfur's 2 remaining unbonded electrons, giving 10 around sulfur — past an 8-electron cap."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each single bond adds two electrons from fluorine, so one bond raises 6 up to 8."
+      },
+      "feedback": {
+        "en": "In a single bond, sulfur shares one of its own electrons and fluorine shares one, raising sulfur's count by 1 (not 2)."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "From 6 outer electrons, two shared pairs add 2 from fluorine to hit the cap of 8."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "All 6 of sulfur's outer electrons must form bonds, giving SF6 under every shell limit."
+      },
+      "feedback": {
+        "en": "Unbonded electrons stay as lone pairs. Under an 8-electron cap, four stay as two lone pairs and only two bond."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Sulfur brings 6 outer electrons, two short of 8. If its outer shell stopped at 8 like row-2 oxygen, sharing two pairs with two fluorines (SF2) would bring its count to 8 while its other four electrons stayed as two lone pairs."
+  },
+  "hints": [
+    {
+      "en": "Compare with row-2 oxygen: oxygen brings 6 outer electrons and stops at 8 by forming two single bonds (OF2) with two lone pairs."
+    }
+  ],
+  "tags": [
+    "expanded-octet",
+    "what-if",
+    "periodic-table"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

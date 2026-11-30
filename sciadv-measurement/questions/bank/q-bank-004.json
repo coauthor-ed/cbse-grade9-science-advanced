@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "measurement-and-inverse-unit-rule",
+  "stem": {
+    "en": "Mark each statement about measurement as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Measurement compares an unknown quantity with a known standard quantity of the same kind."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Using a larger unit gives a larger numerical value for the same length."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Using a larger unit gives a smaller numerical value because the unit size and the number are inversely proportional."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The magnitude of a physical quantity stays constant even when its unit changes."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Inaccuracy is the gap between an estimated value and the measured value."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check how a count changes when you switch from a short stick to a long stick on the same wall."
+    }
+  ],
+  "explanation": {
+    "en": "Numerical value is inversely proportional to unit size: a larger unit fits fewer times, giving a smaller number while magnitude $Q = n u$ stays constant."
+  },
+  "estimatedTimeSec": 75,
+  "tags": [
+    "measurement",
+    "inversely-proportional",
+    "magnitude",
+    "inaccuracy"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:35:52.030Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

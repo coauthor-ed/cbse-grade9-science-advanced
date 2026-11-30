@@ -1,0 +1,19 @@
+{
+  "id": "blk-l06-d01-freefall-refute",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: separates the feeling of floating (cabin floor falling at the same rate, nothing pushing back) from the presence of gravity (turning Earth's pull off sends the station straight along its tangent) on FallingAroundScene with setupMode detour_freefall.",
+  "markdownRef": "blocks/L06/blk-l06-d01-freefall-refute.md",
+  "simulation": {
+    "src": "simulations/L06/FallingAroundScene.js",
+    "position": "right",
+    "setupMode": "detour_freefall",
+    "config": {
+      "setupMode": "detour_freefall"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

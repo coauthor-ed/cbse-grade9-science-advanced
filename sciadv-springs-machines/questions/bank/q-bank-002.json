@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A village well windlass has a $35\\text{ cm}$ crank wheel fixed to a $7\\text{ cm}$ rope axle. Find its ideal mechanical advantage."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 0.2,
+      "tol": 0,
+      "feedback": {
+        "en": "You divided axle radius by wheel radius ($7 / 35$). Mechanical advantage is wheel radius divided by axle radius."
+      }
+    },
+    {
+      "value": 28,
+      "tol": 0,
+      "feedback": {
+        "en": "You subtracted the two radii ($35 - 7$) instead of taking their ratio."
+      }
+    },
+    {
+      "value": 245,
+      "tol": 0,
+      "feedback": {
+        "en": "You multiplied the radii ($35 \\times 7$) instead of dividing wheel radius by axle radius."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "For an ideal wheel and axle, $\\text{MA} = \\text{radius of wheel} / \\text{radius of axle} = 35\\text{ cm} / 7\\text{ cm} = 5$."
+  },
+  "hints": [
+    {
+      "en": "Divide the crank wheel radius by the rope axle radius."
+    }
+  ],
+  "tags": [
+    "wheel-and-axle",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

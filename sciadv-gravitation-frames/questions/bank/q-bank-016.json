@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "topicId": "equations-of-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A toy car rolls down a smooth ramp, leaving chalk marks every second. Steadily wider gaps between marks show the car is:"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "moving at steady velocity"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steady velocity would leave equal spacing between every consecutive pair of chalk marks."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "gaining velocity each second"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — wider 1-second gaps mean the car covers more distance each second, so its velocity increases."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "slowing down at a steady rate"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A car slowing down would cover less distance each second, making the gaps shrink."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "stopping at every chalk mark"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The chalk marks record positions each second while the car rolls continuously forward."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each chalk mark is placed after an equal 1-second time interval. Because consecutive gaps grow wider, the car covers more distance in each later second, showing increasing velocity and accelerated motion."
+  },
+  "hints": [
+    {
+      "en": "Compare the distance covered in each 1-second gap to see whether speed stays constant, rises, or falls."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "accelerated-motion",
+    "strobe-marks"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

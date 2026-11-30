@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-030",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Mark each statement about Hooke's law and the spring constant $k$ as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The SI unit of the spring constant $k$ is $\\text{N/m}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Within the elastic limit, doubling the hanging weight doubles the spring constant $k$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The spring constant $k$ depends only on the spring itself, not the load; doubling the weight doubles the extension so $k = F/x$ stays unchanged."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Within the elastic limit, a graph of force $F$ against extension $x$ is a straight line through the origin."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A spring pulled past its elastic limit always returns to its natural length when unloaded."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Once pulled past its elastic limit, a spring stays partly deformed and does not return to its natural length."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Inside the elastic limit, $F = kx$ gives a straight line through the origin and a constant $k$ in $\\text{N/m}$ that belongs to the spring. Past the elastic limit, the spring does not recover its natural length."
+  },
+  "hints": [
+    {
+      "en": "Check whether $k$ belongs to the spring or changes with the weight hung on it."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "elastic-limit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

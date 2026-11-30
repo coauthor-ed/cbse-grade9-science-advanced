@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-038",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "fermenters-and-growth",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each bioreactor design into laboratory-scale fermenters or industrial-scale fermenters."
+  },
+  "categories": [
+    {
+      "id": "lab",
+      "label": {
+        "en": "Laboratory-scale fermenters"
+      }
+    },
+    {
+      "id": "ind",
+      "label": {
+        "en": "Industrial-scale fermenters"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Benchtop fermenter"
+      },
+      "correctCategoryId": "lab"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Large-scale stainless-steel stirred-tank fermenter"
+      },
+      "correctCategoryId": "ind"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Airlift fermenter"
+      },
+      "correctCategoryId": "lab"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Bubble-column fermenter"
+      },
+      "correctCategoryId": "ind"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Packed-bed fermenter"
+      },
+      "correctCategoryId": "lab"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Tower fermenter"
+      },
+      "correctCategoryId": "ind"
+    }
+  ],
+  "explanation": {
+    "en": "Small glass laboratory-scale fermenters include benchtop, small stirred-tank, airlift, and packed-bed fermenters. Industrial-scale production units include large-scale stainless-steel stirred-tank, bubble-column, and tower fermenters."
+  },
+  "hints": [
+    {
+      "en": "Separate compact glass lab vessels (benchtop, airlift, packed-bed) from massive factory production vessels (large stirred-tank, bubble-column, tower)."
+    }
+  ],
+  "tags": [
+    "fermenter",
+    "bioreactor",
+    "laboratory-fermenter",
+    "industrial-fermenter"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

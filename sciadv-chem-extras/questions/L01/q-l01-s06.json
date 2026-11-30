@@ -1,0 +1,115 @@
+{
+  "id": "q-l01-s06",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier Rutherford failure check with companion CollapseScene (world: bohr setup), probe on opt b, and required rutherford whatIf on opt d.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Rutherford's model places a light electron circling a heavy positive nucleus. Why does this classical model fail to explain hydrogen's sharp spectral lines?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A circling charge should radiate continuously, spiral inward, and emit a smooth smear of colour."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Classical electricity and magnetism predict that a circling charge radiates energy continuously, spiralling into the nucleus while giving a continuous smear."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The electron is far too light to disturb the heavy nucleus, so the atom could never emit any light at all."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Does radiation from a circling particle depend on how heavy the particle is, or on the fact that an electric charge is accelerating in a circle?"
+      },
+      "feedback": {
+        "en": "Classical radiation comes from an accelerating electric charge, regardless of how small the electron's mass is."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The positive nucleus repels the circling electron outward, so it can never complete even one full orbit."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Opposite charges attract — the positive nucleus pulls the negative electron inward rather than pushing it away."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A circling electron could keep any energy and lose it smoothly, which would still produce sharp separate lines."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose the electron could keep any energy and lose it smoothly while circling. Watch the orbit tighten and the meter widen into a continuous smear — no sharp lines, and the atom collapses."
+        },
+        "world": "rutherford"
+      },
+      "feedback": {
+        "en": "Losing energy smoothly produces every wavelength in a continuous smear as the electron spirals in, never thin separate lines."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An orbiting electron loses energy only when it strikes the nucleus directly, so its orbit stays steady until the final crash."
+      },
+      "feedback": {
+        "en": "In classical physics, an accelerating charge radiates energy throughout its curved motion, shrinking the orbit continuously."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Because the electron has a tiny mass, classical electricity and magnetism predict it cannot emit any light."
+      },
+      "feedback": {
+        "en": "Any accelerating electric charge radiates under classical physics, no matter how small its mass is."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Classical physics predicts a circling charge radiates continuously, causing a colour smear and atomic collapse."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "simulation": {
+    "src": "simulations/L01/CollapseScene.js",
+    "position": "right",
+    "role": "setup",
+    "world": "bohr"
+  },
+  "explanation": {
+    "en": "Classical electricity and magnetism predict that a charged particle moving in a circle radiates energy continuously. The electron would lose energy smoothly, spiral into the nucleus, and emit a continuous smear of colours instead of sharp lines. Because real hydrogen atoms are stable and produce thin separate lines, Rutherford's classical picture fails."
+  },
+  "hints": [
+    {
+      "en": "What does classical physics predict when an electric charge moves in a circle? Follow that prediction to its result."
+    }
+  ],
+  "tags": [
+    "rutherford-model",
+    "radiation",
+    "stability",
+    "what-if"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

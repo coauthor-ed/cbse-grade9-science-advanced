@@ -1,0 +1,7 @@
+{
+  "id": "blk-l02-s08",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s08.md",
+  "simulation": { "src": "simulations/L02/StretchedBandScene.js", "position": "right" },
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+}

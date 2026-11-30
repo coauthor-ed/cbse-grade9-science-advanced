@@ -1,0 +1,13 @@
+{
+  "id": "blk-l03-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L03-d-enzyme-not-alive: 1 beat, no asks, mounts EnzymeLockScene pinned to denatured world showing an enzyme as a single non-living protein molecule (no cell, no DNA, cannot divide) unfolding in boiling water.",
+  "markdownRef": "blocks/L03/blk-l03-d01.md",
+  "simulation": {
+    "src": "simulations/L03/EnzymeLockScene.js",
+    "position": "right",
+    "world": "denatured",
+    "worlds": ["warm-fit", "denatured"]
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

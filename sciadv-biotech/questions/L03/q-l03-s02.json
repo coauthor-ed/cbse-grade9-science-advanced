@@ -1,0 +1,95 @@
+{
+  "id": "q-l03-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A student washes two shirts with identical egg-white stains, both pre-soaked in the same protease solution. One wash runs at 30 °C and comes out clean. The other runs at 100 °C and the stain stays. Why did the protease fail in the hot wash?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Protease needs boiling water to work on egg white, so the student must have swapped the shirts."
+      },
+      "feedback": {
+        "en": "Warm water around 30 °C is right for protease; boiling water ruins the enzyme rather than helping it dissolve egg white."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "At 100 °C the folded protease unfolds, so it can no longer grip and cut the egg-white stain."
+      },
+      "feedback": {
+        "en": "Correct. Protease is a folded protein whose pocket grips egg white only in warm water; boiling heat unfolds it permanently."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The protease worked so fast in boiling water that it used itself up before reaching the stain."
+      },
+      "feedback": {
+        "en": "Enzymes speed up reactions without being used up. Protease failed because boiling heat unfolded its shape, not because it ran out."
+      },
+      "probe": {
+        "en": "Does an enzyme get consumed as it cuts stains, or does each intact molecule stay ready to cut the next stain?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "At 100 °C the living detergent germs are killed by boiling water, so they stop eating the stain."
+      },
+      "feedback": {
+        "en": "Detergent protease is a non-living protein molecule, not a living germ. Boiling water unfolded its shape rather than killing microbes."
+      },
+      "misconception": "enzymes-are-living-germs",
+      "whatIf": {
+        "text": {
+          "en": "Suppose detergent powder held living germs that needed food and water to survive. How could those germs stay active inside a dry sealed detergent box on a shelf for months?"
+        }
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Enzymes are used up after cutting a few stain molecules, especially when heated fast."
+      },
+      "feedback": {
+        "en": "Enzymes are not used up during a reaction; the same folded molecule repeats its cut again and again."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Detergent enzymes are living microbes that survive warm washes but die in boiling water."
+      },
+      "feedback": {
+        "en": "Detergent enzymes have no cell or DNA and are not alive; they are protein molecules made earlier by microbes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "An enzyme's folded pocket fits its stain only while mild warmth keeps its shape intact."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "An enzyme's folded shape is what lets it grip one material and cut it, and that shape survives only in a mild temperature range. Boiling water unfolds the non-living protein permanently, so the protease stops fitting the egg-white stain."
+  },
+  "hints": [
+    {
+      "en": "Think of the shaped pocket picture. Protease is a non-living folded protein — what does boiling heat do to a folded protein?"
+    }
+  ],
+  "tags": ["enzymes", "protease", "temperature"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

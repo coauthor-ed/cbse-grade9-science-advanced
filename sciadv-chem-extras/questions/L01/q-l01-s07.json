@@ -1,0 +1,112 @@
+{
+  "id": "q-l01-s07",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier Bohr absorption check specifying photon energy between the 2->3 and 2->4 gaps, with electron-planet-orbit probe on opt b and whatIf on opt c.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A hydrogen electron sits in orbit 2. A photon arrives with slightly less energy than the exact gap from orbit 2 to orbit 4 — and more energy than the gap from orbit 2 to orbit 3. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nothing happens — the photon passes straight through, because no allowed orbit sits at that energy."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The photon's energy matches neither the 2-to-3 gap nor the 2-to-4 gap, so the electron cannot absorb it and stays in orbit 2."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The electron absorbs the photon, jumps partway toward orbit 4, and hovers between orbit 3 and orbit 4."
+      },
+      "isCorrect": false,
+      "misconception": "electron-planet-orbit",
+      "probe": {
+        "en": "A planet can orbit the Sun at any distance if nudged. Does Bohr's model let an electron sit at any distance between orbits, or only on allowed rungs?"
+      },
+      "feedback": {
+        "en": "Unlike a planet, a Bohr electron cannot rest between orbit 3 and orbit 4; it can occupy only allowed orbits."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The electron absorbs the near-miss photon and still climbs all the way up to settle in orbit 4."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose near-miss photons could still lift the electron into orbit 4. Then a broad range of nearby colours would be absorbed instead of one exact wavelength, smearing hydrogen's sharp line."
+        }
+      },
+      "feedback": {
+        "en": "A photon carrying less than the 2-to-4 energy gap cannot supply enough energy to reach orbit 4."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The electron absorbs the photon, stays inside orbit 2, and immediately releases the exact same photon."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Absorption happens only when the photon lifts the electron to a higher allowed orbit; a mismatched photon simply passes through without being absorbed."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An electron can absorb the photon, hover partway between orbit 3 and orbit 4, and wait for a second photon to finish."
+      },
+      "feedback": {
+        "en": "Bohr's model permits no resting orbit between orbit 3 and orbit 4, so partial jumps never occur."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "An electron absorbs a photon only if its energy matches an exact orbit gap; otherwise it passes through."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any photon close to the 2-to-4 energy gap can still lift the electron straight up into orbit 4."
+      },
+      "feedback": {
+        "en": "Even a small mismatch fails because the electron's new energy would not land on orbit 3 or on orbit 4."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In Bohr's model, an electron can occupy only fixed allowed orbits, so it absorbs a photon only when the photon's energy equals the exact gap to another allowed orbit. Because this photon matches neither the orbit 2-to-3 gap nor the orbit 2-to-4 gap, no allowed orbit sits at that energy; the photon passes straight through and the electron stays in orbit 2."
+  },
+  "hints": [
+    {
+      "en": "Check whether the photon's energy equals the gap from orbit 2 to orbit 3, or from orbit 2 to orbit 4."
+    },
+    {
+      "en": "In Bohr's model, an electron cannot stop between orbit 3 and orbit 4 — it jumps only for an exact orbit-to-orbit energy match."
+    }
+  ],
+  "tags": [
+    "absorption",
+    "bohr",
+    "energy-levels",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

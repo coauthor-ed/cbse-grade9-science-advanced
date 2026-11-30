@@ -1,0 +1,59 @@
+{
+  "id": "q-l03-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A friend says: the mercury column has a length, so temperature is a length and its unit is the metre. Why is the friend wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The column only points at the reading; temperature is its own quantity, in kelvin."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Thermometers are not accurate enough to measure a length."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mercury has mass, so temperature is really a mass, in kilograms."
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Temperature cannot be measured, so it has no unit."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The length of the column is how the thermometer shows its reading. Temperature is not built from length, mass or time, so SI gives it its own base unit, the kelvin (K)."
+  },
+  "hints": [
+    {
+      "en": "What does the doctor read: a length, or how hot the body is?"
+    }
+  ],
+  "tags": [
+    "SI",
+    "base-quantity",
+    "temperature",
+    "kelvin"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

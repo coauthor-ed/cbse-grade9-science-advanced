@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "How are outer electrons shared in solid metallic bonding, unlike ionic or covalent bonding?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Shared in fixed neighbour pairs"
+      },
+      "feedback": {
+        "en": "Sharing electrons in localised pairs between specific neighbouring atoms describes covalent bonding, not metallic bonding."
+      },
+      "misconception": "metal-bond-is-covalent-pairs"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Lost completely to single atoms"
+      },
+      "feedback": {
+        "en": "Complete transfer of electrons from one specific atom to another describes ionic bonding, whereas in metals outer electrons remain in a shared sea."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Held tightly by just one nucleus"
+      },
+      "feedback": {
+        "en": "Metal outer electrons are not held tightly by a single nucleus; they spread out and move freely through the entire solid."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Shared across all metal atoms"
+      },
+      "feedback": {
+        "en": "Correct. In metallic bonding, delocalised outer electrons are shared collectively by all atoms in the metal rather than between specific pairs."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Outer electrons become delocalised and are shared collectively by all metal atoms."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each pair of neighbouring metal atoms shares a fixed covalent pair of outer electrons."
+      },
+      "feedback": {
+        "en": "Metallic bonds are not localised covalent pairs between two specific atoms; the electron sea is shared across the whole solid."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every metal atom transfers its outer electrons completely to a neighbouring metal atom."
+      },
+      "feedback": {
+        "en": "In a metal, outer electrons are not completely lost to another atom as in ionic bonding; they form a shared delocalised sea."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Ionic bonding transfers electrons between specific atoms and covalent bonding shares localised pairs between specific atoms. In metallic bonding, outer electrons are not completely lost or held between two atoms; they are shared collectively by all atoms in the metal."
+  },
+  "hints": [
+    {
+      "en": "Compare bonding between two specific atoms (ionic transfer or covalent pairs) with a delocalised sea belonging to the entire piece of metal."
+    }
+  ],
+  "tags": [
+    "metallic-bonding",
+    "covalent-bonding",
+    "ionic-bonding",
+    "delocalised"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

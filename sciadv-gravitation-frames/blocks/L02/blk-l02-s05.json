@@ -1,0 +1,115 @@
+{
+  "id": "blk-l02-s05",
+  "type": "content-block@1",
+  "_comment": "Parallelogram method from shared corner O: sum (u+v) and difference (u-v = u+(-v)) diagonals, exact obtuse-angle rule (theta < 90: sum > diff; theta = 90: equal; theta > 90: sum < diff), live subtraction (no hardcoded 2.8 on beat 2), World lever (acute, right, obtuse), breakIt (sum-shorter), and 2 Socratic asks.",
+  "markdownRef": "blocks/L02/blk-l02-s05.md",
+  "simulation": {
+    "src": "simulations/L02/ParallelogramScene.js",
+    "position": "right",
+    "world": "acute",
+    "worlds": [
+      "acute",
+      "right",
+      "obtuse"
+    ],
+    "breakIt": [
+      {
+        "id": "sum-shorter",
+        "goal": {
+          "en": "Make the sum arrow shorter than the difference arrow"
+        },
+        "world": "acute",
+        "when": {
+          "angleDeg": {
+            "min": 95,
+            "max": 175
+          }
+        },
+        "done": {
+          "en": "Past 90°, the two arrows partly point against each other, so the sum diagonal becomes shorter than the difference diagonal."
+        }
+      }
+    ]
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 1,
+      "ask": {
+        "en": "Start at 45° and widen the angle between the two arrows past 90°. How do the sum and difference diagonals compare?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "The sum diagonal always stays longer than the difference diagonal."
+          },
+          "reply": {
+            "en": "Check an obtuse angle like 135° — the sum shrinks to 2.8 while the difference grows to 6.5."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Past 90°, the sum diagonal becomes shorter than the difference."
+          },
+          "reply": {
+            "en": "Yes — at 90° they are equal (5.0), and past 90° the vectors partly oppose each other so their sum is shorter."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Both diagonals stay the same length at every angle."
+          },
+          "reply": {
+            "en": "They are equal only at 90°, when the parallelogram is a rectangle."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 2,
+      "ask": {
+        "en": "To draw u - v head-to-tail starting from u, what do you do to v first?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Keep its length and reverse its direction by 180°."
+          },
+          "reply": {
+            "en": "Exactly — adding -v head-to-tail after u gives the exact same arrow as the difference diagonal."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Double its length while pointing in the same direction."
+          },
+          "reply": {
+            "en": "That would make the sum bigger instead of subtracting v."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Turn it by 90° to meet the first arrow."
+          },
+          "reply": {
+            "en": "Subtracting reverses a vector completely (180°), not by 90°."
+          }
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

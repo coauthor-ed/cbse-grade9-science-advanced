@@ -1,0 +1,22 @@
+{
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "_comment": "Verdict for blk-l02-s01: separates distance (scalar) from displacement (vector, 5 m at 53 deg N of E), defines magnitude and velocity, and shows Activity 2.3 out-and-back (10 m distance, 0 m displacement). World lever: right_angle, straight, round_trip.",
+  "poeRole": "explain",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "simulation": {
+    "src": "simulations/L02/WalkLegsScene.js",
+    "position": "right",
+    "world": "right_angle",
+    "worlds": [
+      "right_angle",
+      "straight",
+      "round_trip"
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "q-l03-r01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Both kitchen curd and bio-enzyme washing powder come from biotechnology, yet what sits inside the bowl of curd and the dry detergent box is different. Which statement compares them accurately?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Curd contains living bacteria that divide, while detergent holds non-living enzyme proteins."
+      },
+      "feedback": {
+        "en": "Correct. Curd uses living curd bacteria that divide in warm milk, while detergent uses non-living enzyme protein molecules."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both curd and dry detergent hold living germs that multiply inside milk and on dirty clothes."
+      },
+      "feedback": {
+        "en": "Only curd holds living bacteria that divide. Detergent enzymes are non-living protein molecules made earlier by microbes."
+      },
+      "misconception": "enzymes-are-living-germs",
+      "probe": {
+        "en": "Does a detergent enzyme have a cell or DNA so it can divide, or is it just a single folded protein molecule?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither curd nor detergent can use bacteria, because living microbes only spoil food and cloth."
+      },
+      "feedback": {
+        "en": "Many microbes are helpful: living curd bacteria turn milk into curd, and microbes also make the enzymes put into detergent."
+      },
+      "misconception": "all-microbes-are-harmful",
+      "whatIf": {
+        "text": {
+          "en": "Suppose all living microbes only spoiled food and could never help. Then adding a spoon of live curd bacteria starter to warm milk would ruin it instead of setting fresh curd."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither curd nor detergent uses biological molecules, because warm water alone does both jobs."
+      },
+      "feedback": {
+        "en": "Warm water alone cannot set curd or digest dried egg white; curd relies on living bacteria and detergent relies on enzyme proteins."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Enzymes in washing powder are tiny living cells that stay asleep until warm water wakes them."
+      },
+      "feedback": {
+        "en": "An enzyme has no cell or DNA and cannot divide; it is a single folded protein molecule, not a dormant microbe."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Living curd bacteria have cells and divide, whereas enzymes are single non-living proteins."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "All bacteria spoil food or cloth, so neither kitchen curd nor detergent relies on microbes."
+      },
+      "feedback": {
+        "en": "Helpful bacteria set curd directly and produce the non-living enzyme proteins used in bio-enzyme detergents."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Biotechnology uses either whole living microbes or non-living parts made by them. Curd contains living bacteria with cells and DNA that multiply in warm milk, whereas bio-enzyme detergent contains purified, non-living folded protein molecules that survive dry in a box and unfold if boiled."
+  },
+  "hints": [
+    {
+      "en": "Ask which one has living cells that can divide, and which one is a dry protein molecule with no cell or DNA."
+    }
+  ],
+  "tags": ["enzymes", "microbes", "curd", "detergent", "detour-check"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

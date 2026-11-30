@@ -1,0 +1,88 @@
+{
+  "id": "q-l01-c01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A farmer improves a crop by crossing two strong rice plants over several seasons, while a laboratory inserts a pest-resistance gene directly into cotton cells. How does control differ between these two methods?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Crossing rice gives greater control because farmers pick whole plants directly by hand."
+      },
+      "feedback": {
+        "en": "Crossing whole plants mixes many traits at once over many seasons, so it gives limited control compared with moving one chosen gene directly."
+      },
+      "probe": {
+        "en": "When you cross two whole rice plants, do you transfer only one chosen trait, or do thousands of traits mix together across seasons?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both give equal control because both methods end up producing a stronger crop plant."
+      },
+      "feedback": {
+        "en": "Both improve crops, but traditional crossing steers traits indirectly from outside while modern gene transfer places a single chosen gene directly inside the organism."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the laboratory method is biotechnology because farm crossing uses no lab tools."
+      },
+      "feedback": {
+        "en": "Selective breeding on farms is traditional biotechnology — using living organisms for human benefit — even without laboratory equipment."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Traditional crossing steers from outside; modern gene transfer gives greater control."
+      },
+      "feedback": {
+        "en": "Correct. Traditional curd and dough making, along with selective breeding, steer organisms from outside with limited control, while moving a chosen gene gives greater control."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Crossing whole plants from outside transfers one exact trait faster than moving a gene."
+      },
+      "feedback": {
+        "en": "Crossing mixes many traits together across seasons; moving one chosen gene directly gives far greater precision."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any method that improves a farm crop automatically gives the same level of genetic control."
+      },
+      "feedback": {
+        "en": "Steering traits across generations offers limited control, whereas deliberate gene transfer reaches the organism's DNA directly."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Steering natural organisms limits control; moving a chosen gene gives greater control."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Traditional biotechnology — such as setting curd or selectively breeding rice across seasons — steers natural organisms from outside, so control is limited. Modern biotechnology moves a chosen gene directly into an organism using recombinant DNA techniques, giving much greater control."
+  },
+  "hints": [
+    {
+      "en": "Compare steering whole organisms from outside (warmth, time, or crossing plants) with moving one specific gene into the organism."
+    }
+  ],
+  "tags": ["traditional-vs-modern", "selective-breeding", "gene-transfer", "shortcut-challenge"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

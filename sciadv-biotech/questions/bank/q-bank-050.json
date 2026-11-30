@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-050",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "microbes-as-tools",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A warm bacterial culture doubles every $20\\text{ min}$ with plenty of sugar and nitrogen. Flask A starts with $25$ bacteria and grows for $2\\text{ hours}$. Then exactly one-eighth of the bacteria in Flask A are transferred into fresh Flask B. Flask B grows under the same ideal conditions until it reaches $12\\,800$ bacteria. Find the total time in minutes from the start of Flask A until Flask B reaches $12\\,800$ bacteria."
+  },
+  "expectedValue": 240,
+  "tolerance": 0,
+  "unit": "min",
+  "wrongValues": [
+    {
+      "value": 180,
+      "tol": 0,
+      "feedback": {
+        "en": "$180\\text{ min}$ ($9$ doublings) reaches $12\\,800$ from $25$ without any transfer. Transferring one-eighth sets the population back by $3$ doublings ($60\\text{ min}$), giving $240\\text{ min}$."
+      }
+    },
+    {
+      "value": 120,
+      "tol": 0,
+      "feedback": {
+        "en": "$120\\text{ min}$ is only the growth time inside Flask B. Add the first $120\\text{ min}$ spent growing in Flask A to get $240\\text{ min}$."
+      }
+    },
+    {
+      "value": 200,
+      "tol": 0,
+      "feedback": {
+        "en": "Dividing by $8 = 2^3$ removes $3$ doublings ($60\\text{ min}$), not $1$ doubling ($20\\text{ min}$). Adding $60\\text{ min}$ to $180\\text{ min}$ gives $240\\text{ min}$."
+      }
+    },
+    {
+      "value": 220,
+      "tol": 0,
+      "feedback": {
+        "en": "Check Flask B's doublings again: growing from $200$ to $12\\,800$ is a factor of $64 = 2^6$, which takes $6$ doublings ($120\\text{ min}$), not $5$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In $2\\text{ hours}$ ($120\\text{ min}$), Flask A completes $120 \\div 20 = 6$ doublings, reaching $25 \\times 2^6 = 1600$ bacteria. Transferring one-eighth puts $1600 \\div 8 = 200$ bacteria into Flask B. Growing from $200$ to $12\\,800$ is a factor of $12\\,800 \\div 200 = 64 = 2^6$, taking $6 \\times 20 = 120\\text{ min}$ more. Total time is $120 + 120 = 240\\text{ min}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find how many bacteria sit in Flask A after 120 minutes, divide by 8 to get Flask B's starting count, and then count the doublings to 12,800."
+    }
+  ],
+  "tags": [
+    "doubling-time",
+    "exponential-growth",
+    "dilution-transfer",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

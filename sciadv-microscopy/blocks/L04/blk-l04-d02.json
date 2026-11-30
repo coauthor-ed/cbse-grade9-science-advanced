@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-d02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-d02.md",
+  "simulation": {
+    "src": "simulations/L04/ElectronPathScene.js",
+    "position": "right"
+  },
+  "_comment": "Refutation detour block for em-sees-living-cells: air scatters electrons so the column requires a vacuum, where water boils off and kills living cells before imaging starts; 1 beat, 0 asks.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

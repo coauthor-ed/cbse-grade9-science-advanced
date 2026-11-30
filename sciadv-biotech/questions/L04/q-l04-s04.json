@@ -1,0 +1,95 @@
+{
+  "id": "q-l04-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "What do the two added genes in Golden Rice directly build inside the rice cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Beta-carotene itself, because beta-carotene is built as a golden protein."
+      },
+      "feedback": {
+        "en": "Beta-carotene is a yellow-orange pigment, not a protein. Genes code directly for proteins—here, the enzymes that assemble beta-carotene inside the grain."
+      },
+      "misconception": "beta-carotene-is-protein",
+      "probe": {
+        "en": "A gene is the DNA recipe for a protein — is beta-carotene itself a protein, or a carrot-like pigment that enzymes have to assemble?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Enzymes (proteins) that run the pathway to assemble beta-carotene pigment."
+      },
+      "feedback": {
+        "en": "Correct. The two added genes code for enzyme proteins, and those enzymes run the chemical pathway that builds golden beta-carotene pigment inside the rice grain."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Finished vitamin A molecules that get stored directly inside the outer husk."
+      },
+      "feedback": {
+        "en": "Golden Rice makes beta-carotene pigment inside the edible grain, not finished vitamin A in the husk. Our body converts beta-carotene into vitamin A after we eat the rice."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose Golden Rice stored finished vitamin A only in the outer husk. Milling removes the husk to make polished rice — what would happen to the nutrition if the pigment were not built inside the grain?"
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A yellow vitamin coating sprayed onto white rice grains right after harvest."
+      },
+      "feedback": {
+        "en": "Nothing is sprayed onto Golden Rice after harvest. Biofortification builds the nutrient pathway inside the growing rice grain itself."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Genes can directly build non-protein pigments like beta-carotene without using any enzymes first."
+      },
+      "feedback": {
+        "en": "Genes code for proteins. To make a non-protein pigment such as beta-carotene, the genes first build enzyme proteins that run the synthesis steps."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Rice cells copy ready-made vitamin A straight from the added genes and pack it into the dry husk."
+      },
+      "feedback": {
+        "en": "Genes do not store vitamin A, and the husk is removed during milling; the added genes build enzymes inside the grain that make beta-carotene."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Genes code for proteins, so the added genes build enzymes that make beta-carotene in the grain."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A gene is a recipe for a protein, whereas beta-carotene is a yellow-orange pigment, not a protein. In Golden Rice, the two added genes build enzyme proteins inside the rice grain, and those enzymes manufacture beta-carotene that our body converts into vitamin A."
+  },
+  "hints": [
+    {
+      "en": "Remember two facts together: a gene directly builds a protein, and beta-carotene is a carrot-like pigment—not a protein. What protein link connects the genes to the pigment?"
+    }
+  ],
+  "tags": ["Golden Rice", "beta-carotene", "enzymes", "biofortification"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

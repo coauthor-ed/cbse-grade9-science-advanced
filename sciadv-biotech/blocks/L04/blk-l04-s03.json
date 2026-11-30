@@ -1,0 +1,66 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "_comment": "POE explain for blk-l04-s02 (3 beats): recalls prediction, defines gene as DNA recipe for one protein across cotton/corn/potato/tomato, explains alkaline midgut + receptor activation in moth/butterfly caterpillars vs acidic human gut, attaches bollworm-gut/human-gut worlds, bi-bt-safe breakIt goal, and closing what-if ask after Beat 2.",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L04/BtMechanismScene.js",
+    "position": "right",
+    "worlds": ["bollworm-gut", "human-gut"],
+    "breakIt": [
+      {
+        "id": "bi-bt-safe",
+        "world": "bollworm-gut",
+        "goal": {
+          "en": "Make the Bt protein harmless in the gut without taking it out of the leaf."
+        },
+        "when": {
+          "poresOpen": 0
+        },
+        "done": {
+          "en": "No pores open: without both an alkaline gut and a matching receptor, Bt toxin cannot act."
+        }
+      }
+    ]
+  },
+  "asks": [
+    {
+      "after": 2,
+      "ask": {
+        "en": "What if a bollworm's gut were acidic like a human stomach?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Strong gut acid would dissolve the crystal faster and punch larger gut holes."
+          },
+          "reply": {
+            "en": "Acidic fluid does the opposite: Bt crystals dissolve only in strongly alkaline conditions, so acid leaves them inactive."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The Bt crystal would stay inactive and fail to open pores in the gut wall."
+          },
+          "reply": {
+            "en": "Right. Bt toxin crystals need strongly alkaline gut fluid to dissolve and activate, so an acidic gut keeps the wall sealed."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "The caterpillar would spit out the leaf before swallowing any Bt protein."
+          },
+          "reply": {
+            "en": "The change happens inside the gut after eating; in acidic fluid, swallowed crystals stay inactive and pass harmlessly."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

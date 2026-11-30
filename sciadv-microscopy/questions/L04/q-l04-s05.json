@@ -1,0 +1,110 @@
+{
+  "id": "q-l04-s05",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier TEM preparation and output check with confidence, whatIf on opt a, and probe + Fork 2 trigger (em-sees-living-cells) on opt b.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "confidence": true,
+  "stem": {
+    "en": "A laboratory wants to study fine membranes inside a cell using a transmission electron microscope (TEM). Which preparation and result match what a TEM actually does?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A whole specimen coated in gold and palladium, swept by the beam to build a three-dimensional view of the outer surface."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose you placed a gold-coated whole cell in a TEM: electrons cannot pass through a thick whole specimen, so the beam stops instead of building a 3D outside."
+        }
+      },
+      "feedback": {
+        "en": "Coating a whole mount in gold and palladium and sweeping its exterior is SEM preparation for 3D surfaces, not TEM."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A living cell in a water drop held briefly in the vacuum, giving a flat two-dimensional view while it stays alive."
+      },
+      "isCorrect": false,
+      "misconception": "em-sees-living-cells",
+      "probe": {
+        "en": "Air scatters electrons, so the column is pumped to a vacuum. What happens to water and a living cell inside a vacuum?"
+      },
+      "feedback": {
+        "en": "No living cell can survive an electron microscope's vacuum: water boils off immediately and the cell collapses dead before imaging begins."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "An ultra-thin 50–90 nm slice cut on an ultramicrotome, letting electrons pass through for a flat 2D interior view."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Because a TEM beam must pass straight through the specimen, the cell is sliced 50–90 nm thin on an ultramicrotome to form a flat 2D picture of the interior."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "An air-dried smear on a glass slide, giving a brightfield outline of the cell at about 1,000× magnification."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An air-dried smear on a glass slide viewed at about 1,000× is a compound light microscope preparation, not a TEM sample."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "TEM electrons must cross the sample in a vacuum, so only a dead 50–90 nm slice shows flat internal membranes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A vacuum preserves water droplets briefly enough for electrons to cross a living cell and show its membranes moving."
+      },
+      "feedback": {
+        "en": "In a vacuum, water boils off instantly and living cells collapse; both TEM and SEM examine only dead, dry, prepared specimens."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "TEM beams bounce off a gold-coated whole cell to trace 3D outer ridges without slicing the sample."
+      },
+      "feedback": {
+        "en": "Bouncing electrons off a metal-coated surface is how an SEM builds a 3D exterior view, whereas a TEM transmits electrons through an ultra-thin slice."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A TEM beam reports only what it passes straight through inside a vacuum, so the cell must be fixed, stained, and cut into a dead 50–90 nm section on an ultramicrotome to form a flat 2D interior image. Metal-coated whole mounts belong to SEM for 3D exteriors, and no living cell survives a vacuum."
+  },
+  "hints": [
+    {
+      "en": "Transmission means sent through: ask what an electron beam can pass through in a vacuum, and what kind of picture that path builds."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "tem",
+    "specimen-preparation",
+    "vacuum",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

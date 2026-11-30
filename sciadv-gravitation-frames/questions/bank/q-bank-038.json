@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Planet Y has twice Planet X's mass and orbits the same star at twice the distance. How does the star's pull on Planet Y compare with Planet X? Also, what path does Planet X follow if its speed becomes $1.2$ times circular speed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Half the pull on Planet Y; Planet X enters a wider closed ellipse."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — doubling mass and distance gives $2/2^2 = 1/2$ the pull, and $1.2$ times circular speed gives a wider closed ellipse."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Equal pull on both planets; Planet X escapes the star into open space."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Distance is squared in the denominator ($2/4 = 1/2$, not $1$), and escape requires passing about $1.41$ times circular speed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Half the pull on Planet Y; Planet X escapes the star into open space."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Half the pull is right, but $1.2$ times circular speed is still below the $1.41$ escape threshold, so the orbit stays closed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Quarter the pull on Planet Y; Planet X enters a wider closed ellipse."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wider closed ellipse is right, but Planet Y also has twice the mass, giving $2/4 = 1/2$ rather than $1/4$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Doubling mass and doubling distance cancel each other, and any speed above circular speed causes escape."
+      },
+      "feedback": {
+        "en": "Distance is squared in $F = \\frac{GMm}{r^2}$ so the two changes do not cancel, and escape needs more than $1.41$ times circular speed."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pull scales as mass over distance squared ($2/4 = 1/2$), and $1.2$ stays below the $1.41$ escape limit."
+      },
+      "feedback": {
+        "en": "Correct — mass over distance squared gives $2 / 2^2 = 1/2$. Any speed between $1.0$ and $1.41$ times circular speed forms a wider closed ellipse."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only distance changes gravitational pull, so doubling distance cuts pull to one-fourth while keeping a closed ellipse."
+      },
+      "feedback": {
+        "en": "Gravitational pull depends on both masses as well as distance squared, so Planet Y's doubled mass multiplies the quarter back up to half."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "By $F = \\frac{GMm}{r^2}$, doubling mass multiplies the pull by $2$ while doubling distance divides it by $2^2 = 4$. That leaves half the pull on Planet Y. Raising Planet X's speed to $1.2$ times circular speed stays below the $1.41$ escape limit, so it enters a wider closed ellipse."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compare the numerator factor ($2$ for mass) with the denominator factor ($2^2$ for distance), then compare $1.2$ with $1.41$."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "gravitation",
+    "elliptical-orbit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

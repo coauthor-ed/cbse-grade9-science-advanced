@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "frames-of-reference",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Rohan covers a 24 m corridor in 8 s walking and 3 s jogging at steady paces. Find the speed difference in m/s."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 3,
+      "tol": 0,
+      "feedback": {
+        "en": "That is only the walking speed. Subtract it from the jogging speed of 8 m/s."
+      }
+    },
+    {
+      "value": 8,
+      "tol": 0,
+      "feedback": {
+        "en": "That is only the jogging speed. Subtract the walking speed of 3 m/s."
+      }
+    },
+    {
+      "value": 11,
+      "tol": 0,
+      "feedback": {
+        "en": "You added the two speeds instead of taking their difference."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In the corridor's frame, walking speed is $24 / 8 = 3\\text{ m/s}$ and jogging speed is $24 / 3 = 8\\text{ m/s}$. The difference between the two speeds is $8 - 3 = 5\\text{ m/s}$."
+  },
+  "hints": [
+    {
+      "en": "Divide 24 m by each time to find both speeds, then subtract."
+    }
+  ],
+  "tags": [
+    "frames-of-reference",
+    "speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

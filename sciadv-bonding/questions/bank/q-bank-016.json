@@ -1,0 +1,109 @@
+{
+  "id": "q-bank-016",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "medium",
+  "topicId": "octet-rule-exceptions",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "prompt": {
+    "en": "In $\\text{NO}_2$, nitrogen brings $5$ outer electrons and each oxygen brings $6$. Explain why $\\text{NO}_2$ is an exception to the octet rule, and state the two features every odd-electron molecule must have."
+  },
+  "rubric": [
+    {
+      "id": "odd-electron-budget",
+      "label": {
+        "en": "$\\text{NO}_2$ has $17$ total valence electrons ($5 + 6 + 6$), an odd number that cannot all form pairs."
+      },
+      "level1": {
+        "en": "First add the outer electrons from one nitrogen atom and two oxygen atoms, and check whether the total is even or odd."
+      },
+      "clue": {
+        "en": "Nitrogen brings $5$ outer electrons and two oxygens bring $12$, giving $17$ in total — an odd number that cannot divide evenly into pairs."
+      },
+      "level2Template": {
+        "en": "Adding $5$ valence electrons from nitrogen and $6$ from each oxygen gives ___."
+      },
+      "accepted": [
+        "17 total valence electrons, which is an odd number that cannot all form pairs",
+        "a total of 17 valence electrons, an odd count that cannot pair up completely",
+        "17 outer electrons in total, an odd number so not every electron can be paired"
+      ]
+    },
+    {
+      "id": "two-structural-features",
+      "label": {
+        "en": "Every odd-electron molecule has at least one atom with an incomplete octet and at least one unpaired electron."
+      },
+      "level1": {
+        "en": "When a molecule's total valence electron count is odd, what two features must always appear in its structure?"
+      },
+      "clue": {
+        "en": "With one electron left without a partner, at least one atom cannot reach eight electrons and one electron stays unpaired."
+      },
+      "level2Template": {
+        "en": "Because this electron count is odd, every odd-electron molecule must contain ___."
+      },
+      "accepted": [
+        "at least one atom with an incomplete octet and at least one unpaired electron",
+        "an incomplete octet on at least one atom along with an unpaired electron",
+        "at least one unpaired electron and at least one atom short of an octet"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Opening context"
+      },
+      "text": {
+        "en": "Nitrogen dioxide ($\\text{NO}_2$) is a stable odd-electron molecule that does not follow the octet rule."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Odd electron count"
+      },
+      "text": {
+        "en": "Adding $5$ valence electrons from nitrogen and $6$ from each oxygen gives ___."
+      },
+      "rubricId": "odd-electron-budget"
+    },
+    {
+      "eyebrow": {
+        "en": "Two required features"
+      },
+      "text": {
+        "en": "Because this electron count is odd, every odd-electron molecule must contain ___."
+      },
+      "rubricId": "two-structural-features"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Add the outer electrons of all three atoms. Is the total even or odd?"
+    },
+    {
+      "en": "Think about what happens to the one electron that has no partner."
+    }
+  ],
+  "explanation": {
+    "en": "Nitrogen brings $5$ outer electrons and each oxygen brings $6$, so $\\text{NO}_2$ has $17$. This is an odd number, so the electrons cannot all form pairs. One electron stays unpaired and at least one atom cannot reach eight electrons. Every odd-electron molecule therefore has an unpaired electron and an atom with an incomplete octet."
+  },
+  "tags": [
+    "octet-rule-exceptions",
+    "odd-electron-molecule",
+    "unpaired-electron"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

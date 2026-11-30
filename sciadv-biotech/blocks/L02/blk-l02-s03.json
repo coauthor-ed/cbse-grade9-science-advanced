@@ -1,0 +1,11 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "_comment": "Three microbe groups at diagram scale (bacteria as rods/spheres/spirals, budding yeast as a single-celled fungus, thread-forming fungi) plus the 15-minute warm sugar-water fermentation test (froth = carbon dioxide, sharp smell = ethanol).",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "simulation": {
+    "src": "simulations/L02/MicrobeGalleryScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

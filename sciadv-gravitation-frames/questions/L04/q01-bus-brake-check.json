@@ -1,0 +1,113 @@
+{
+  "id": "q01-bus-brake-check",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "simulation": {
+    "src": "simulations/L04/FrameSwitchScene.js",
+    "role": "setup",
+    "setupMode": "brake"
+  },
+  "stem": {
+    "en": "What if a steady-speed bus braked hard and a standing passenger lurched forward? In the road's frame, what horizontal force pushed the passenger forward?"
+  },
+  "confidence": true,
+  "recall": "commit",
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A forward push coming from the braking bus floor."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose the floor pushed the passenger forward. Watch from the road: the passenger actually keeps moving at her old steady speed while the bus slows underneath her."
+        },
+        "world": "road_brake"
+      },
+      "feedback": {
+        "en": "The braking bus floor slows down under the passenger's feet; it does not push her forward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No forward force; inertia kept the body moving ahead."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — from the road, nothing pushes the passenger forward. Inertia keeps her moving while the bus slows down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A forward pseudo force acting inside the road frame."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Check which observer sees a pseudo force: is the road accelerating, or is the bus accelerating?"
+      },
+      "feedback": {
+        "en": "The road is a steady inertial frame, so no pseudo force acts there; only the braking bus frame adds a forward pseudo force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The passenger's downward weight tipping straight ahead."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Weight always pulls straight down toward Earth, never horizontally forward."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Whatever lurches forward must be pushed forward by something in contact with it."
+      },
+      "feedback": {
+        "en": "The only thing touching the passenger is the bus, and the braking floor slows down under her feet — from the road, nothing pushes her forward."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A braking bus means a forward pseudo force, and a pseudo force acts for every observer alike."
+      },
+      "feedback": {
+        "en": "A pseudo force is added only inside the accelerating frame itself; in the steady road frame no pseudo force exists at all."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pseudo forces appear only inside an accelerating frame, and the steady road frame is not one — inertia alone carries the passenger ahead there."
+      },
+      "feedback": {
+        "en": "Yes — from the road her body simply keeps the steady speed it had while the bus slows down beneath her; the forward pseudo force lives only in the braking bus frame."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "From the steady road frame, no horizontal forward force acts on the passenger. Her upper body keeps moving forward by inertia while the braking bus slows down beneath her; a forward pseudo force is added only inside the braking bus frame."
+  },
+  "hints": [],
+  "tags": [
+    "pseudo-force",
+    "inertial-frame",
+    "braking-bus"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

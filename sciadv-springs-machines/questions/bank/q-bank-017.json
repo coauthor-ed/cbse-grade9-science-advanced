@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A light rope passes over a frictionless pulley with a $3\\text{ kg}$ block on the left. On the right, a $4\\text{ kg}$ block hangs from the rope. A second $3\\text{ kg}$ block hangs below that $4\\text{ kg}$ block on a light thread. Taking $g = 9.8\\text{ m/s}^2$ and no air drag, find the lower thread tension in N while moving."
+  },
+  "expectedValue": 17.64,
+  "tolerance": 0.01,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 29.4,
+      "feedback": {
+        "en": "$29.4\\text{ N}$ is the weight of the bottom $3\\text{ kg}$ block at rest. Because it accelerates downward at $3.92\\text{ m/s}^2$, the thread tension is $3(g - a) = 17.64\\text{ N}$."
+      }
+    },
+    {
+      "value": 41.16,
+      "feedback": {
+        "en": "$41.16\\text{ N}$ is the tension in the main pulley rope, not the lower thread that holds only the bottom $3\\text{ kg}$ block."
+      }
+    },
+    {
+      "value": 3.92,
+      "feedback": {
+        "en": "$3.92\\text{ m/s}^2$ is the acceleration $a$ of the blocks. Use $3g - T_2 = 3a$ on the bottom block to find the lower thread tension."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Total right-side mass is $7\\text{ kg}$ against $3\\text{ kg}$ on the left, giving acceleration $a = \\frac{7 - 3}{7 + 3}g = 3.92\\text{ m/s}^2$ downward on the right. For the bottom $3\\text{ kg}$ block, $3g - T_2 = 3a$, so $T_2 = 3(9.8 - 3.92) = 17.64\\text{ N}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First treat the $4\\text{ kg}$ and $3\\text{ kg}$ blocks on the right together ($7\\text{ kg}$ total) to find the system's acceleration $a$."
+    },
+    {
+      "en": "Then draw the forces on the bottom $3\\text{ kg}$ block alone as it accelerates downward at $a$."
+    }
+  ],
+  "tags": [
+    "tension",
+    "pulley",
+    "atwood"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

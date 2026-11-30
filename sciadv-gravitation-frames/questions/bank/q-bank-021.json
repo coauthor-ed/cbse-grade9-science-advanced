@@ -1,0 +1,180 @@
+{
+  "id": "q-bank-021",
+  "type": "semantic-descriptive@2",
+  "topicId": "equations-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A car accelerates uniformly along a straight road. Explain how the distance in the 4th second differs from total distance in $4\\text{ s}$. Also explain how two consecutive 1-second strobe gaps directly give its acceleration."
+  },
+  "rubric": [
+    {
+      "id": "p1",
+      "kind": "definition",
+      "label": {
+        "en": "Total distance in 4 seconds adds all four seconds from the start, whereas distance in the 4th second covers only the single second from 3 s to 4 s"
+      },
+      "level1": {
+        "en": "Compare the full time span from $0\\text{ s}$ to $4\\text{ s}$ with the single second called the 4th second."
+      },
+      "clue": {
+        "en": "Total distance in $4\\text{ s}$ covers the whole trip from $0\\text{ s}$ to $4\\text{ s}$, while the 4th-second distance covers only the 1-second interval from $3\\text{ s}$ to $4\\text{ s}$."
+      },
+      "level2Template": {
+        "en": "Total distance in $4\\text{ s}$ adds all four seconds from the start, whereas distance in the 4th second covers ___."
+      },
+      "accepted": [
+        "only the single second between 3 s and 4 s",
+        "only the one-second interval from 3 s to 4 s",
+        "just the fourth one-second interval alone",
+        "only the distance covered during the fourth second"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "same-as-total",
+          "anchors": [
+            "The distance in the 4th second is the same as the total distance in 4 seconds.",
+            "Both values measure the complete distance travelled from zero to four seconds.",
+            "The 4th second includes all the distance covered in the first three seconds."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "If the car already moved during the first 3 seconds, should that earlier travel be included inside the 4th second alone?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "State the exact start and end times of the 4th second, and contrast that with all 4 seconds."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "mechanism",
+      "label": {
+        "en": "Each 1-second strobe gap grows by the constant acceleration over the previous gap, so subtracting two consecutive gaps directly gives the acceleration"
+      },
+      "level1": {
+        "en": "Look at how much each 1-second strobe gap increases compared with the 1-second gap right before it."
+      },
+      "clue": {
+        "en": "With uniform acceleration, each 1-second gap is wider than the previous one by $a$, so subtracting two consecutive gaps gives $a$ directly."
+      },
+      "level2Template": {
+        "en": "Because each 1-second strobe gap increases by $a$ over the previous gap, you find the acceleration directly by ___."
+      },
+      "accepted": [
+        "subtracting two consecutive one-second strobe gaps",
+        "taking the difference between two consecutive one-second gaps",
+        "subtracting the earlier gap from the next one-second gap",
+        "finding the difference of neighbouring one-second gaps"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "divide-gap-by-n",
+          "anchors": [
+            "Divide the fourth strobe gap by four seconds to get the acceleration.",
+            "Divide any single strobe gap by the total time elapsed to find acceleration.",
+            "Add two consecutive strobe gaps together to calculate the acceleration."
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "Each strobe gap lasts only 1 second. What operation between two consecutive gaps gives the extra distance gained in one second?"
+            }
+          }
+        }
+      ],
+      "probes": {
+        "partial": {
+          "kind": "ask",
+          "text": {
+            "en": "Which operation on two consecutive 1-second gaps gives the car's acceleration directly?"
+          }
+        }
+      }
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "For a car moving with uniform acceleration, cumulative distance and single-second gaps measure different intervals."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "4th second vs 4 seconds"
+      },
+      "text": {
+        "en": "Total distance in $4\\text{ s}$ adds all four seconds from the start, whereas distance in the 4th second covers ___."
+      },
+      "rubricId": "p1"
+    },
+    {
+      "eyebrow": {
+        "en": "Reading acceleration from gaps"
+      },
+      "text": {
+        "en": "Because each 1-second strobe gap increases by $a$ over the previous gap, you find the acceleration directly by ___."
+      },
+      "rubricId": "p2"
+    }
+  ],
+  "formatChecks": [
+    {
+      "id": "no-equal-to-total",
+      "label": {
+        "en": "Does not equate 4th-second distance with total 4-second distance"
+      },
+      "mustNot": true,
+      "point": "p1",
+      "pattern": "4th\\s+second\\s+(is|equals|means)\\s+(the\\s+)?(same\\s+as\\s+)?(the\\s+)?total\\s+distance",
+      "flags": "i",
+      "probe": {
+        "kind": "ask",
+        "text": {
+          "en": "You equated the 4th-second distance with the total distance. Check which time interval each quantity measures."
+        }
+      }
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78,
+    "wrongIdea": 0.72
+  },
+  "explanation": {
+    "en": "Total distance in $4\\text{ s}$ adds all travel from $t = 0\\text{ s}$ to $t = 4\\text{ s}$, whereas distance in the 4th second is only the 1-second interval from $t = 3\\text{ s}$ to $t = 4\\text{ s}$. Under uniform acceleration, each 1-second strobe gap is wider than the previous gap by $a$, so subtracting two consecutive 1-second gaps directly gives the acceleration."
+  },
+  "hints": [
+    {
+      "en": "Think about which time interval each distance covers: from the start, or only one second."
+    },
+    {
+      "en": "For the acceleration part, compare how far the car goes in one second with the next second."
+    }
+  ],
+  "tags": [
+    "equations-of-motion",
+    "nth-second",
+    "strobe-gaps"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

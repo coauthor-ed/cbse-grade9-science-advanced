@@ -1,0 +1,149 @@
+{
+  "id": "q-l02-g01",
+  "type": "predict-grid@1",
+  "_comment": "Flagship L02 predict-grid across short-low, short-high, and tall-high worlds of ColumnRunScene: first band to flask, lagging top band, and band separation quality.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The same three-band leaf mixture (band a gripped most strongly, band b in the middle, band c gripped least) is run on three column setups that differ in packing height and how much eluent is poured. For each setup, predict which band reaches the flask first, which band lags nearest the top, and how cleanly the three bands separate."
+  },
+  "columns": [
+    {
+      "id": "short-low",
+      "label": {
+        "en": "Short packing, low solvent"
+      },
+      "world": "short-low"
+    },
+    {
+      "id": "short-high",
+      "label": {
+        "en": "Short packing, full eluent"
+      },
+      "world": "short-high"
+    },
+    {
+      "id": "tall-high",
+      "label": {
+        "en": "Tall packing, full eluent"
+      },
+      "world": "tall-high"
+    }
+  ],
+  "rows": [
+    {
+      "id": "first",
+      "text": {
+        "en": "Which band reaches the flask first?"
+      },
+      "outcomes": [
+        "none-yet",
+        "weak",
+        "strong"
+      ]
+    },
+    {
+      "id": "last",
+      "text": {
+        "en": "Which band lags nearest the top?"
+      },
+      "outcomes": [
+        "weak",
+        "strong"
+      ]
+    },
+    {
+      "id": "separation",
+      "text": {
+        "en": "How cleanly are the three bands separated?"
+      },
+      "outcomes": [
+        "partly",
+        "cleanly"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "none-yet",
+      "text": {
+        "en": "None yet"
+      }
+    },
+    {
+      "id": "weak",
+      "text": {
+        "en": "Weakly held (c)"
+      }
+    },
+    {
+      "id": "strong",
+      "text": {
+        "en": "Strongly held (a)"
+      }
+    },
+    {
+      "id": "partly",
+      "text": {
+        "en": "Partly separated"
+      }
+    },
+    {
+      "id": "cleanly",
+      "text": {
+        "en": "Cleanly separated"
+      }
+    }
+  ],
+  "answers": {
+    "short-low": {
+      "first": "none-yet",
+      "last": "strong",
+      "separation": "partly"
+    },
+    "short-high": {
+      "first": "weak",
+      "last": "strong",
+      "separation": "partly"
+    },
+    "tall-high": {
+      "first": "weak",
+      "last": "strong",
+      "separation": "cleanly"
+    }
+  },
+  "skin": "table",
+  "reveal": "worlds",
+  "confidence": true,
+  "explain": {
+    "short-low": {
+      "en": "With low solvent on a short packing, the solvent front stops partway down: no band reaches the flask yet, strongly held band a lags near the top, and bands b and c are only partly split."
+    },
+    "short-high": {
+      "en": "With full eluent on a short packing, weakly held band c reaches the flask first and strongly held band a lags near the top, but the short tube leaves only a narrow gap between bands b and c."
+    },
+    "tall-high": {
+      "en": "With full eluent on a tall packing, the order stays the same — band c leaves first and band a lags near the top — while the longer path spreads all three bands cleanly apart."
+    }
+  },
+  "simulation": {
+    "src": "simulations/L02/ColumnRunScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "explanation": {
+    "en": "In every setup, strongly held band a lags nearest the top and weakly held band c moves fastest. Low solvent leaves all bands inside the tube before any reaches the flask; full eluent washes band c out first, and taller packing widens the gaps so all three bands separate cleanly."
+  },
+  "tags": [
+    "column-chromatography",
+    "elution-order",
+    "packing-height",
+    "predict-grid"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s07",
+  "type": "content-block@1",
+  "_comment": "Hard-word decode (kit NameDecoderScene, decode mode, fed by glossary.json): delocalised, malleability, ductility. Zero root spoilers in prose; compressible on les-03 spine with shortcut challenge q-l03-c01.",
+  "markdownRef": "blocks/L03/blk-l03-s07.md",
+  "simulation": {
+    "src": "simulations/L03/BondNamesDecodeScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "q-entry-01",
+  "type": "mcq-single@2",
+  "_comment": "Module entry/end check (L01-L02): visual angle limit at 25 cm vs 50 cm + what the eyepiece magnifies (objective's real image, not specimen). Tags eye-limit-fixed-length (a), eyepiece-magnifies-specimen (c). No probe/whatIf (assess mode).",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "confidence": true,
+  "stem": {
+    "en": "Two dots 0.1 mm apart just look separate when you hold a card 25 cm from your eye, and you then move the card to 50 cm. Later, you view a slide through a compound microscope. What happens to the dots at 50 cm, and what does the eyepiece magnify?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The dots stay separate because 0.1 mm is a fixed length on the card, and the eyepiece magnifies the objective's real image."
+      },
+      "isCorrect": false,
+      "misconception": "eye-limit-fixed-length",
+      "feedback": {
+        "en": "The eyepiece does magnify the objective's real image, but the eye's limit is a smallest angle rather than a fixed length; moving the card to 50 cm halves that angle so the 0.1 mm dots fuse."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The dots fuse because the eye's limit is a smallest angle, and the eyepiece magnifies the objective's real image."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Moving the card from 25 cm to 50 cm halves the visual angle so the 0.1 mm dots fuse into one mark, and inside a compound microscope the eyepiece magnifies the real inverted image made by the objective."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The dots fuse into one mark at 50 cm, and the eyepiece magnifies the specimen on the stage a second time directly."
+      },
+      "isCorrect": false,
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "The two dots do fuse at 50 cm, but the eyepiece does not look straight at the specimen on the stage; it magnifies the intermediate real image formed by the objective inside the tube."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The dots look wider apart at 50 cm, and the eyepiece passes light through without magnifying."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Moving the card farther shrinks the visual angle so the dots fuse rather than spreading apart, and the eyepiece is a second magnifying lens that enlarges the objective's real image."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The printed 0.1 mm gap on the card does not shrink when moved to 50 cm, so your eye keeps separating both dots."
+      },
+      "feedback": {
+        "en": "The ink gap on the card stays 0.1 mm, yet doubling the viewing distance to 50 cm halves the angle at your eye, raising the smallest separable gap to 0.2 mm."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Doubling the distance halves the angle at your eye, and the objective's intermediate image feeds the eyepiece."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both lenses look straight at the slide on the stage together, magnifying the same specimen twice in one step."
+      },
+      "feedback": {
+        "en": "A compound microscope works in two stages: the objective forms a real inverted image inside the body tube, and the eyepiece magnifies that image."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The human eye resolves a smallest visual angle (about 1.4 arc-minutes), not a fixed millimetre length. At 25 cm that angle matches 0.1 mm (100 µm); at 50 cm the smallest separable gap doubles to 0.2 mm (200 µm), so two 0.1 mm dots fuse into one mark. In a compound microscope, the objective lens forms a real inverted image inside the tube, and the eyepiece magnifies that intermediate image rather than the specimen on the stage directly."
+  },
+  "hints": [
+    {
+      "en": "Check how the angle between two 0.1 mm dots changes when you double the viewing distance from 25 cm to 50 cm, and ask what image sits inside the body tube before light reaches the eyepiece."
+    }
+  ],
+  "tags": [
+    "entry-check",
+    "visual-angle",
+    "two-lens-chain",
+    "eyepiece",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

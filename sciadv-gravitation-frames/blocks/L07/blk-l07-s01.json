@@ -1,0 +1,73 @@
+{
+  "id": "blk-l07-s01",
+  "type": "poe-predict@1",
+  "core": true,
+  "_comment": "Two-tier predict on the 800 km tower gauge with HeightGravityScene locked in predict_800 setup mode. Key b (about 7.7 m/s²) strictly mid-length (52 chars vs 51..59); reasons key r2 strictly mid-length (72 chars vs 63..74). deferVerdict hands reveal to blk-l07-s02.",
+  "promptRef": "blocks/L07/blk-l07-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The same 9.8 m/s² — height does not change gravity."
+    },
+    {
+      "id": "b",
+      "text": "About 7.7 m/s² — slightly weaker than at the ground."
+    },
+    {
+      "id": "c",
+      "text": "Zero m/s² — above the air there is no gravity at all."
+    },
+    {
+      "id": "d",
+      "text": "About 4.9 m/s² — half as strong, since 800 km is very high."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Gravity stops completely once you rise above Earth's air layer."
+      },
+      "feedback": {
+        "en": "Earth's gravity holds the air in place and reaches far into space — it does not end with the atmosphere."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "800 km is small compared with Earth's size, so gravity weakens slightly."
+      },
+      "feedback": {
+        "en": "Right — distance is measured from Earth's centre, so climbing 800 km is only a small step compared with Earth's huge radius."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Climbing 800 km doubles your height above Earth, so gravity drops by half."
+      },
+      "feedback": {
+        "en": "Gravity depends on the square of distance from Earth's centre, and 800 km is much smaller than Earth's 6400 km radius."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "simulation": {
+    "src": "simulations/L07/HeightGravityScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "predict_800",
+    "config": {
+      "role": "setup",
+      "setupMode": "predict_800"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

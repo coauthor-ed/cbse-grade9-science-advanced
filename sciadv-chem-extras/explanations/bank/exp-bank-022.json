@@ -1,0 +1,12 @@
+{
+  "id": "exp-bank-022",
+  "type": "content-block@1",
+  "_comment": "Step-by-step worked explanation for q-bank-022 analysing four plant pigments partway down a silica-gel chromatography column.",
+  "markdownRef": "explanations/bank/exp-bank-022.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

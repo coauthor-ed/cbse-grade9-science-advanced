@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-004",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "traditional-vs-modern-biotech",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Modern biotechnology allows bacteria to produce human insulin, whereas traditional biotechnology cannot do this."
+  },
+  "reason": {
+    "en": "Modern biotechnology deliberately cuts a chosen gene from one organism and inserts it into another organism."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and deliberate gene transfer directly explains why engineered bacteria can make human insulin."
+    },
+    "c": {
+      "en": "The Reason is true: modern biotechnology cuts a specific gene from one organism and pastes it into another."
+    },
+    "d": {
+      "en": "The Assertion is true: bacteria naturally lack the human insulin gene, so traditional methods cannot make them produce it."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, and the Reason correctly explains the Assertion. Bacteria do not carry the human insulin gene naturally, so only modern biotechnology's deliberate gene transfer enables bacteria to build human insulin."
+  },
+  "hints": [
+    {
+      "en": "Ask whether bacteria naturally carry the human insulin gene, and how modern methods give them that instruction."
+    }
+  ],
+  "tags": [
+    "traditional-vs-modern",
+    "gene-transfer",
+    "insulin"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

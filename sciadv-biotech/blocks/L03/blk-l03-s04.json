@@ -1,0 +1,11 @@
+{
+  "id": "blk-l03-s04",
+  "type": "content-block@1",
+  "_comment": "Section 10.4.3 fermented foods counter: curd/cheese/buttermilk (Lactobacillus) and idli/dosa/dhokla (lactic acid bacteria and yeasts working together) plus chosen starter vs left open showing controlled microbial action.",
+  "markdownRef": "blocks/L03/blk-l03-s04.md",
+  "simulation": {
+    "src": "simulations/L03/FermentedFoodsScene.js",
+    "position": "right"
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

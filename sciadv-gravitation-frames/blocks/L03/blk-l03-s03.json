@@ -1,0 +1,203 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "core": true,
+  "poeRole": "explain",
+  "_comment": "Settles blk-l03-s02 prediction (10 m = 18 m - 8 m), recalls the three equations of motion with acceleration named, and compares steep ramp, gentle ramp, and steady speed across three worlds with two inline asks.",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "simulation": {
+    "src": "simulations/L03/RampEquationsScene.js",
+    "position": "right",
+    "world": "steep_ramp",
+    "worlds": [
+      "steep_ramp",
+      "steady_ramp",
+      "flat_constant"
+    ],
+    "whatIf": {
+      "id": "whatif-nth",
+      "ask": {
+        "en": "Pick one change. Before you look, call each reading: up, down, or the same?"
+      },
+      "params": {
+        "u": 4,
+        "a": 0,
+        "maxM": 16,
+        "n": 3
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "tilt",
+          "label": {
+            "en": "Tilt it: a = 2 m/s²"
+          },
+          "set": {
+            "a": 2,
+            "maxM": 32
+          },
+          "why": {
+            "en": "Now the speed grows by 2 m/s every second, so each gap is longer than the last: 4, 4, 4 m become 5, 7, 9 m."
+          }
+        },
+        {
+          "id": "faster-start",
+          "label": {
+            "en": "Start at 8 m/s instead"
+          },
+          "set": {
+            "u": 8,
+            "maxM": 32
+          },
+          "why": {
+            "en": "Twice the steady speed doubles every gap, but they stay equal: 4 m becomes 8 m each second."
+          }
+        },
+        {
+          "id": "fourth-second",
+          "label": {
+            "en": "Look at the 4th second"
+          },
+          "set": {
+            "n": 4
+          },
+          "why": {
+            "en": "With no acceleration the 4th gap is the same 4 m as every other gap; only the total grows, to 16 m."
+          }
+        },
+        {
+          "id": "steep",
+          "label": {
+            "en": "Switch to the steep ramp"
+          },
+          "world": "steep_ramp",
+          "why": {
+            "en": "Starting from rest with a = 4 m/s², the gaps grow: 2, 6, 10 m instead of 4, 4, 4 m."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "totalAfterN",
+          "label": {
+            "en": "Total after n seconds"
+          },
+          "kind": "number",
+          "unit": "m"
+        },
+        {
+          "id": "nthSecond",
+          "label": {
+            "en": "Distance in the nth second"
+          },
+          "kind": "number",
+          "unit": "m"
+        },
+        {
+          "id": "gapPattern",
+          "label": {
+            "en": "The 1-second gaps"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "growing",
+              "label": {
+                "en": "Keep growing"
+              },
+              "value": "growing"
+            },
+            {
+              "id": "steady",
+              "label": {
+                "en": "Stay equal"
+              },
+              "value": "steady"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "On this same steep ramp (a = 4 m/s²), the car reaches 2 m after 1 s and 8 m after 2 s. How far does it travel in the 2nd second alone?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "8 m"
+          },
+          "reply": {
+            "en": "That 8 m is the total after both seconds — subtract the first 2 m."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "6 m"
+          },
+          "reply": {
+            "en": "Right — 8 m minus 2 m leaves 6 m for the 2nd second alone."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "4 m"
+          },
+          "reply": {
+            "en": "That 4 m/s is the speed at 1 s, while the car keeps speeding up to 8 m/s during that second."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": 2,
+      "ask": {
+        "en": "Switch to Steady speed (u = 4 m/s, a = 0 m/s²). What happens to the 1-second gap s(n) − s(n − 1) as n moves from 1 to 4?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It grows by 4 m each second"
+          },
+          "reply": {
+            "en": "Only the total distance grows by 4 m; each single-second gap stays the same."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It stays 4 m in every second"
+          },
+          "reply": {
+            "en": "Yes — with zero acceleration, the car covers 4 m in every single second."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It shrinks to 0 m"
+          },
+          "reply": {
+            "en": "Zero acceleration means steady speed, not stopping — the car still moves 4 m each second."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

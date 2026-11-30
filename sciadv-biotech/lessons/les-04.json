@@ -1,0 +1,33 @@
+{
+  "id": "les-04",
+  "lessonId": "les-04",
+  "type": "lesson",
+  "title": { "en": "Engineering the field: Bt cotton and Golden Rice" },
+  "blocks": [
+    { "blockRef": "blocks/L04/blk-l04-s01.json" },
+    { "blockRef": "blocks/L04/blk-l04-s02.json" },
+    { "blockRef": "blocks/L04/blk-l04-s03.json" },
+    {
+      "blockRef": "questions/L04/q-l04-s03.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "bt-sprayed-or-harms-all": "detours/L04-d-bt-receptor.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    { "blockRef": "questions/L04/q-l04-e01.json" },
+    { "blockRef": "questions/L04/q-l04-s03b.json" },
+    { "blockRef": "blocks/L04/blk-l04-s04.json" },
+    { "blockRef": "questions/L04/q-l04-s04.json" },
+    { "blockRef": "blocks/L04/blk-l04-s05.json" },
+    { "blockRef": "blocks/L04/blk-l04-game.json" },
+    { "blockRef": "questions/L04/q-l04-review.json" },
+    { "blockRef": "blocks/L04/blk-l04-s07.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

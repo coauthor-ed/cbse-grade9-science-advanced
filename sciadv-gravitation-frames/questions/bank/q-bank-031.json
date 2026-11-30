@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Rohan whirls a rubber ring in a flat circle on a thread. He slows it below the threshold speed. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Thread tightens; ring flies out"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Slowing the ring reduces thread tension rather than tightening it, and nothing pushes the ring outward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Thread goes slack; ring drops"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — below the threshold speed, tension falls too low, the thread goes slack, and the ring drops inward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Ring keeps its flat circle"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A flat circular path cannot continue once the speed drops below the threshold needed to keep the thread taut."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Ring shoots along the tangent"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ring flies straight along the tangent only if the taut thread breaks, not when it slows and goes slack."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Slowing the whirled ring lowers the tension in the thread. Below the threshold speed, the thread can no longer stay taut to hold the circle, so it goes slack and the ring drops inward."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to the tension in a thread when a whirled ring slows down too much."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "centripetal-force",
+    "whirled-ring"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

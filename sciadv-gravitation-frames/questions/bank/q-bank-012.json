@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Judge whether each statement about scalars, vectors, and displacement is true or false."
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Speed and distance are vector quantities because both always include a direction."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Speed and distance are scalar quantities because they have magnitude only, with no direction."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Adding two vectors head to tail gives the same resultant in either order."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "If an object's total displacement is zero, the distance it travelled must also be zero."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "An object returning to its starting point has zero displacement even after covering a non-zero distance."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Speed and distance are scalars with magnitude only. Vector addition does not depend on order, so the second statement is true. Finally, any round trip ends where it began, giving zero displacement with non-zero distance."
+  },
+  "hints": [
+    {
+      "en": "Test the third statement with a full walk around a playground."
+    }
+  ],
+  "tags": [
+    "scalars-and-vectors",
+    "displacement",
+    "vector-addition"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

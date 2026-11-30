@@ -1,0 +1,99 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "simulation": {
+    "src": "simulations/L04/WavelengthScene.js",
+    "position": "right",
+    "world": "visible-light",
+    "worlds": [
+      "visible-light",
+      "light-high-zoom",
+      "electron-beam"
+    ],
+    "whatIf": {
+      "id": "wavelength-whatif",
+      "ask": {
+        "en": "Starting from visible light (550 nm) at 1,000× zoom, pick a change and predict how the beam wavelength and the two close points respond."
+      },
+      "pick": "learner",
+      "params": {
+        "wl": 0,
+        "zoom": 1000
+      },
+      "levers": [
+        {
+          "id": "shorten-wave",
+          "label": {
+            "en": "Shorten wavelength from light (550 nm) to electrons (0.005 nm), same aperture"
+          },
+          "world": "electron-beam",
+          "set": {
+            "wl": 1,
+            "zoom": 1000
+          },
+          "why": {
+            "en": "Electrons act as ~0.005 nm waves — about 110,000× shorter than 550 nm light — tightening both blur discs so the two close points split cleanly through the same opening."
+          }
+        },
+        {
+          "id": "push-zoom",
+          "label": {
+            "en": "Keep visible light (550 nm), push magnification to 5,000×"
+          },
+          "world": "light-high-zoom",
+          "set": {
+            "wl": 0,
+            "zoom": 5000
+          },
+          "why": {
+            "en": "With visible light still at 550 nm, raising magnification from 1,000× to 5,000× only enlarges both overlapping blur discs, leaving them fused."
+          },
+          "misconceptions": [
+            {
+              "output": "state",
+              "misconception": "more-mag-more-detail"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "wavelengthNm",
+          "label": {
+            "en": "Beam wavelength"
+          },
+          "kind": "number",
+          "unit": "nm"
+        },
+        {
+          "id": "state",
+          "label": {
+            "en": "Two close points"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "fused",
+              "label": {
+                "en": "Fused (one smudge)"
+              }
+            },
+            {
+              "id": "split",
+              "label": {
+                "en": "Split (two dots)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_comment": "Wavelength mechanism (550 nm light vs 0.005 nm electrons, 0.1-0.2 nm real limit, filament/vacuum/coils, Ruska 1930s) in 3 compact beats <= 42w each; carries world lever and spine simulation.whatIf (0 asks).",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

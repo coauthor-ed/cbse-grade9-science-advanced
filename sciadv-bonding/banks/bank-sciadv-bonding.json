@@ -1,0 +1,306 @@
+{
+  "id": "bank-sciadv-bonding",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": 9,
+  "title": {
+    "en": "Chemical Bonding - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "fill-blank@2",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "numeric-value@1",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "match-categorize@1",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "assertion-reason@1",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "statement-judgment@1",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "sequence-order@1",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-lewis-approach",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "numeric-value@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "match-categorize@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "assertion-reason@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "statement-judgment@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "assertion-reason@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "mcq-single@2",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "statement-judgment@1",
+      "topicId": "octet-rule-exceptions",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "mcq-single@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "fill-blank@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "mcq-single@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "match-categorize@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-024.json",
+      "type": "statement-judgment@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-025.json",
+      "type": "sequence-order@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-026.json",
+      "type": "statement-judgment@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-027.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "hard",
+      "weight": 3,
+      "estimatedTimeSec": 180,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-028.json",
+      "type": "assertion-reason@1",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-029.json",
+      "type": "mcq-single@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

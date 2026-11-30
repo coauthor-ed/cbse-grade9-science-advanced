@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-004",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "wheel-axle-gears",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "In a wristwatch gear train, the small motor connects directly to the second-hand gear instead of the hour-hand gear."
+  },
+  "reason": {
+    "en": "Driving from the fastest gear lets each next gear slow down, whereas driving from the hour hand demands much more effort to speed up."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and slowing each stage down from the fast end directly explains why the small motor drives the second-hand gear."
+    },
+    "c": {
+      "en": "The Reason is also true: slowing a turn step by step needs far less motor effort than speeding a slow turn up."
+    },
+    "d": {
+      "en": "The Assertion is true: in a mechanical watch, the small motor connects to the fastest second-hand gear."
+    }
+  },
+  "explanation": {
+    "en": "Both Assertion and Reason are true, and the Reason explains the Assertion. Connecting the small motor to the fastest gear lets the gear train slow the turn step by step. This moves the minute and hour hands with small effort."
+  },
+  "hints": [
+    {
+      "en": "Compare the effort needed when a small motor slows a fast gear versus speeding up a slow gear."
+    }
+  ],
+  "tags": [
+    "gear-train",
+    "effort"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T14:51:40.131Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

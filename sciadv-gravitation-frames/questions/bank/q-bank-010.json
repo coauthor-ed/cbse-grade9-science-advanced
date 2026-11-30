@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "A runner completes one 400 m rectangular lap and stops at the start. Give distance and displacement, in that order."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "400 m and 0 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — the full lap adds up to 400 m of distance, while returning to the start leaves 0 m displacement."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "400 m and 400 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Displacement measures start to finish only, not the full perimeter of the field."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 m and 400 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those values are reversed: distance counts the path run, while displacement drops to 0 m at the start."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "200 m and 200 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The runner finished the entire 400 m lap and returned to the starting corner, not halfway around."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Distance counts the full path covered around the field, which is $400\\text{ m}$. Because the runner finishes back at the starting corner, the straight-line displacement from start to finish is $0\\text{ m}$."
+  },
+  "hints": [
+    {
+      "en": "Compare the total path run with the straight gap between start and finish."
+    }
+  ],
+  "tags": [
+    "distance",
+    "displacement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

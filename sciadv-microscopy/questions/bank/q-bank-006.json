@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-006",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "eye-limit-and-history",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "Two dots $0.05\\text{ mm}$ apart appear as one mark from $25\\text{ cm}$ away."
+  },
+  "reason": {
+    "en": "At $25\\text{ cm}$, the unaided human eye resolves points separated by at least $0.1\\text{ mm}$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and the $0.1\\text{ mm}$ resolution limit directly explains why a smaller $0.05\\text{ mm}$ gap merges into one mark."
+    },
+    "c": {
+      "en": "The Reason is true: at the $25\\text{ cm}$ near point, the eye's resolution limit is about $0.1\\text{ mm}$ ($100\\ \\mu\\text{m}$)."
+    },
+    "d": {
+      "en": "The Assertion is true: because $0.05\\text{ mm}$ is half the $0.1\\text{ mm}$ limit, the unaided eye merges the two dots."
+    }
+  },
+  "explanation": {
+    "en": "At the $25\\text{ cm}$ near point, the human eye's limit of resolution is about $0.1\\text{ mm}$. Because $0.05\\text{ mm}$ is smaller than $0.1\\text{ mm}$, the two dots blend into a single mark, so Reason correctly explains Assertion."
+  },
+  "hints": [
+    {
+      "en": "Compare the $0.05\\text{ mm}$ gap between the dots with the eye's $0.1\\text{ mm}$ limit at $25\\text{ cm}$."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "eye-limit",
+    "near-point",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

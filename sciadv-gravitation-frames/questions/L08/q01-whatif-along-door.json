@@ -1,0 +1,120 @@
+{
+  "id": "q01-whatif-along-door",
+  "type": "mcq-single@2",
+  "topicId": "torque-and-moments",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "simulation": {
+    "src": "simulations/L08/DoorTorqueScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "whatif_along",
+    "config": {
+      "role": "setup",
+      "setupMode": "whatif_along"
+    }
+  },
+  "stem": {
+    "en": "What if you push hard (100 N) straight into a 1.0 m door's edge toward the hinge (θ = 180°)? What turning effect do you produce?"
+  },
+  "confidence": true,
+  "recall": "commit",
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "0 N m — the push produces no turning at all."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — pushing straight toward the hinge means θ = 180°, so sin 180° = 0 and τ = 100 × 1.0 × 0 = 0 N m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "100 N m — the full 100 N push at 1.0 m."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Does pushing straight into the hinge push the door sideways around its arc, or only press against the hinge pin?"
+      },
+      "feedback": {
+        "en": "A torque of 100 N × 1.0 m applies only at 90°. At 180°, the force acts straight through the pivot, so sin 180° = 0 and torque is 0 N m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "50 N m — half of the push still turns the door."
+      },
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Watch the 180° push: it presses straight along the door into the hinge pin, leaving zero sideways part and 0 N m of torque."
+        },
+        "world": "zero_along"
+      },
+      "feedback": {
+        "en": "Half the turning happens at 30° (sin 30° = 0.5), not at 180° where sin 180° = 0 and the door cannot turn."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "200 N m — pushing straight inward doubles the turning."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Torque never exceeds F × d. Aiming straight toward the hinge (180°) gives sin 180° = 0, so the torque is 0 N m."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any force applied at the far edge turns the door."
+      },
+      "feedback": {
+        "en": "Distance alone is not enough — the force must also have a part perpendicular to the door."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At 180°, sin 180° = 0 because the push aims straight through the hinge."
+      },
+      "feedback": {
+        "en": "Right — a force whose line passes through the pivot has no perpendicular component, so τ = F d sin 180° = 0."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The heavy door resists any push of 100 N, no matter which angle you choose."
+      },
+      "feedback": {
+        "en": "A 100 N push at 90° would give 100 N m and swing the door easily; it is the 180° angle that makes torque zero."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Torque is given by τ = F × d × sin θ, where θ is the angle between the push and the door. Pushing straight along the door into the hinge makes θ = 180° and sin 180° = 0, so no part of the 100 N force acts across the door and τ = 100 N × 1.0 m × 0 = 0 N m."
+  },
+  "hints": [],
+  "tags": [
+    "torque",
+    "moment-of-force",
+    "angle-sine",
+    "what-if",
+    "two-tier"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

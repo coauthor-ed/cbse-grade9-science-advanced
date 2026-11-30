@@ -1,0 +1,13 @@
+{
+  "id": "blk-l01-d01",
+  "type": "content-block@1",
+  "_comment": "Detour block for L01-d-kitchen-biotech: starts KitchenFermentScene in boiled-starter world (0 live cells, liquid milk) so learner contrasts it with live-starter curd and sees living microbes do the useful work in a kitchen.",
+  "markdownRef": "blocks/L01/blk-l01-d01.md",
+  "simulation": {
+    "src": "simulations/L01/KitchenFermentScene.js",
+    "position": "right",
+    "world": "boiled-starter",
+    "worlds": ["live-starter", "boiled-starter"]
+  },
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "blk-l08-s02",
+  "type": "poe-predict@1",
+  "core": true,
+  "_comment": "Lesson predict on left-hinge classroom door (near hinge vs near handle with equal straight push). Plain-string options with key c strictly mid-length (62 chars vs 57..72). DoorPushScene locked in setup/predict_spots mode (top-level + config). deferVerdict resolves on blk-l08-s03.",
+  "promptRef": "blocks/L08/blk-l08-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Both spots turn it equally, because the push is the same."
+    },
+    {
+      "id": "b",
+      "text": "Pushing near the hinge turns it more, since the door attaches there."
+    },
+    {
+      "id": "c",
+      "text": "Pushing near the handle turns it more, farther from the hinge."
+    },
+    {
+      "id": "d",
+      "text": "Neither spot matters — only the direction of your push decides the turn."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "confidence": true,
+  "simulation": {
+    "src": "simulations/L08/DoorPushScene.js",
+    "position": "right",
+    "role": "setup",
+    "setupMode": "predict_spots",
+    "config": {
+      "role": "setup",
+      "setupMode": "predict_spots"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

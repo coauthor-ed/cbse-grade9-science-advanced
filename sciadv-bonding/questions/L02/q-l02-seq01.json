@@ -1,0 +1,92 @@
+{
+  "id": "q-l02-seq01",
+  "type": "sequence-order@1",
+  "_comment": "Explain-the-chain for building NO from 11 outer electrons, with 2 octet-forcing decoys and cardBeat seeking NitricOxideScene (no teach).",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "simulation": {
+    "src": "simulations/L02/NitricOxideScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "stem": {
+    "en": "Put the four real steps in order to build the Lewis structure of nitric oxide (NO) from its 11 outer electrons, and set aside the two decoy cards that do not belong."
+  },
+  "rateBefore": {
+    "en": "Before ordering the cards, how well can you explain why nitrogen ends at 7 electrons in NO?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the steps, how well can you explain why nitrogen ends at 7 electrons in NO?"
+  },
+  "items": [
+    {
+      "id": "no1",
+      "text": {
+        "en": "Pool nitrogen's 5 outer electrons and oxygen's 6 outer electrons into an odd budget of 11."
+      }
+    },
+    {
+      "id": "no2",
+      "text": {
+        "en": "Place a double bond (4 electrons) between N and O, leaving 7 electrons in the budget."
+      }
+    },
+    {
+      "id": "no3",
+      "text": {
+        "en": "Place two lone pairs (4 electrons) on oxygen so oxygen reaches 8, leaving 3 electrons."
+      }
+    },
+    {
+      "id": "no4",
+      "text": {
+        "en": "Place one lone pair and one unpaired dot (3 electrons) on nitrogen so N reads 7 and 0 remain."
+      }
+    }
+  ],
+  "correctOrder": [
+    "no1",
+    "no2",
+    "no3",
+    "no4"
+  ],
+  "decoys": [
+    {
+      "id": "dc1",
+      "text": {
+        "en": "Add a 12th electron from outside so both nitrogen and oxygen reach 8."
+      }
+    },
+    {
+      "id": "dc2",
+      "text": {
+        "en": "Make a triple bond so both nitrogen and oxygen reach 8 with 11 electrons."
+      }
+    }
+  ],
+  "cardBeat": {
+    "no1": 0,
+    "no2": 1,
+    "no3": 2,
+    "no4": 2
+  },
+  "explanation": {
+    "en": "First pool 5 electrons from nitrogen and 6 from oxygen into an 11-electron budget. Next place a double bond (4 electrons, 7 left), then two lone pairs on oxygen to bring O to 8 (3 left), and finally one lone pair plus one unpaired electron on nitrogen so N reads 7 with 0 left. You cannot add an extra 12th electron, and a triple bond still leaves 5 (an odd number) from 11."
+  },
+  "hints": [
+    {
+      "en": "Track the 11-electron budget as it drains: 11 at the start, 7 after the double bond, 3 after oxygen's two lone pairs, and 0 after nitrogen."
+    }
+  ],
+  "tags": [
+    "odd-electron-molecule",
+    "nitric-oxide",
+    "electron-budget",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-25T15:56:02.863Z"
+  }
+}

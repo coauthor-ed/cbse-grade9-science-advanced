@@ -1,0 +1,34 @@
+{
+  "id": "blk-l04-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "2 cm, because the 100 g has already stretched it as far as it goes."
+    },
+    {
+      "id": "b",
+      "text": "6 cm, because three times the weight gives three times the stretch."
+    },
+    {
+      "id": "c",
+      "text": "More than 6 cm, because a spring gets easier to stretch as it stretches."
+    },
+    {
+      "id": "d",
+      "text": "Less than 6 cm, because a spring gets harder to stretch as it stretches."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/SpringHangScene.js",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

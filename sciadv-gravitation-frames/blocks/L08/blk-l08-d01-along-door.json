@@ -1,0 +1,20 @@
+{
+  "id": "blk-l08-d01-along-door",
+  "type": "content-block@1",
+  "_comment": "Refutation detour block 1: takes the learner's answer (the full 100 N turns the door) as a hypothesis and derives the contradiction - the drawn 180-degree push produces 0 N m, and if a push along the door's length turned it, pressing at the hinge along the door would swing the door, which it never does. Reuses DoorTorqueScene in its q01 whatif_along pose with the zero_along world applied: 100 N straight into the hinge, bar reading 0.0 N m, no swing.",
+  "markdownRef": "blocks/L08/blk-l08-d01-along-door.md",
+  "simulation": {
+    "src": "simulations/L08/DoorTorqueScene.js",
+    "position": "right",
+    "setupMode": "whatif_along",
+    "world": "zero_along",
+    "config": {
+      "setupMode": "whatif_along",
+      "world": "zero_along"
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-29T07:07:30.798Z"
+  }
+}

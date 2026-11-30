@@ -1,0 +1,66 @@
+{
+  "id": "qc-l04-s05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 50 kg passenger (weight 500 N) stands on a weighing scale inside a lift. Suddenly the cable snaps, and the lift falls downward with an acceleration of 10 m/s². Inside the lift's frame, what are the pseudo force on her and the scale reading?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "500 N downward; scale reads 1000 N."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Because the lift accelerates downward, the pseudo force points upward (opposite to acceleration), not downward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No pseudo force; scale reads 500 N."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A falling lift is accelerating at 10 m/s², so inside the lift a 500 N upward pseudo force acts."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "500 N upward, so the scale reads 0 N."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — the 500 N upward pseudo force cancels her 500 N downward weight, so the floor pushes with 0 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "500 N upward, so the scale reads 500 N."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Her 500 N weight downward and 500 N pseudo force upward already cancel each other, leaving 0 N for the floor to support."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Inside the falling lift, the downward acceleration of 10 m/s² produces an upward pseudo force of 50 kg × 10 m/s² = 500 N. That upward 500 N cancels her 500 N downward weight, so the floor pushes with 0 N and the scale reads 0 N."
+  },
+  "hints": [],
+  "tags": [
+    "pseudo-force",
+    "accelerating-lift",
+    "compression-challenge"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T01:48:44.064Z"
+  }
+}

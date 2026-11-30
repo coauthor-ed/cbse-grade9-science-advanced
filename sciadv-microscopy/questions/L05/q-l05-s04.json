@@ -1,0 +1,71 @@
+{
+  "id": "q-l05-s04",
+  "type": "mcq-single@2",
+  "_comment": "Single-tier MCQ (keeps L05 spine MCQ reasons = 3/4, plainWith = 0); all tested facts taught on blk-l05-s04; key d strictly mid-length.",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A college buys a super-resolution fluorescence microscope. Which statement about its remaining trade-offs is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It still requires a vacuum chamber and heavy-metal-stained dead slices, just like a transmission electron microscope."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Super-resolution works with visible light and switchable fluorescent dyes, so it needs neither a vacuum chamber nor heavy-metal-stained dead slices."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It still cannot separate any two points closer than 0.2 µm, so only an electron beam can cross light's barrier."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "By flashing switchable fluorescent dyes in turns, super-resolution locates centres down to about 20 nm — crossing ordinary light's 0.2 µm barrier."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It still cannot image a living cell, because switched dyes work only on dried tissue."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Super-resolution fluorescence can tag and image living cells without a vacuum — that is one of its key advantages over electron microscopes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It still needs special dyes, costs far more than plain light, and leaves 0.1 nm interiors to a TEM."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Super-resolution passes 0.2 µm inside living cells without vacuum or metal stains, yet still requires special fluorescent dyes, costs much more than a school light microscope, and leaves 0.1 nm interiors to TEM."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Super-resolution fluorescence uses switchable dyes flashing in turns to separate points down to ~20 nm inside living cells, avoiding vacuum chambers and heavy-metal stains. Its remaining trade-offs are the special fluorescent dyes, much higher cost than a school light microscope, and leaving the finest 0.1 nm cell interiors to a TEM."
+  },
+  "hints": [
+    {
+      "en": "Super-resolution works with visible light and switchable fluorescent dyes, so check which electron-microscope constraints disappear and which trade-offs remain."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "super-resolution",
+    "limits"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Add methylene blue dye so the cell parts turn dark and clear.",
+      "misconception": "stains-show-true-colour",
+      "feedback": {
+        "en": "Methylene blue darkens cell parts quickly, but the chemical kills the pond protists so they stop swimming at once."
+      }
+    },
+    {
+      "id": "b",
+      "text": "Use a lens setting that turns tiny light delays into dark edges.",
+      "feedback": {
+        "en": "Right. Using light delays alone creates sharp dark outlines without adding any chemical, so the protists keep swimming."
+      }
+    },
+    {
+      "id": "c",
+      "text": "Turn the microscope lamp up until the entire field shines bright.",
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "Raising the lamp brightens the clear protists and the pond water together, washing their faint rims out further."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Press the coverslip down flat to squeeze the drop into a thin layer.",
+      "feedback": {
+        "en": "Pressing the coverslip crushes delicate protists and traps them still without making clear cell parts stand out from water."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Chemicals like methylene blue darken clear parts quickly while leaving pond protists swimming safely."
+      },
+      "feedback": {
+        "en": "Stains such as methylene blue are chemicals that darken cell parts at the cost of killing living protists."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "An optical setting builds dark edges from light alone, so no harmful chemical touches the protists."
+      },
+      "feedback": {
+        "en": "Right. Turning tiny light-path delays inside clear cells into dark edges uses only optics, leaving living protists unharmed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Brighter light or a flatter water layer lets clear cell walls block far more rays than water does."
+      },
+      "feedback": {
+        "en": "Transparent cells pass almost the same light as water, so extra brightness or pressure never makes their edges stand out."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/PondDropScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "_comment": "Setup mount: live faint pond protists without dyes or labels; balanced plain-string options (61-68 chars, key b mid-length), confidence + reasons (key r2 mid-length); verdict deferred to next block.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

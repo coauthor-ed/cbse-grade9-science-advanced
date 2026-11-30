@@ -1,0 +1,105 @@
+{
+  "id": "q-l05-t01",
+  "type": "mcq-single@2",
+  "_comment": "Two-tier price-vs-resolution check with confidence, Fork 1 trigger (em-always-better-choice) on opt a, and probe on opt c; key b mid-length, reason r3 mid-length.",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "confidence": true,
+  "stem": {
+    "en": "A district pathology lab has ₹10 lakh to equip its bench for daily blood smears, tissue biopsies, and urine checks (all structures wider than 1 µm). Should it buy light microscopes now or save for a ₹50 lakh TEM?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Save for the TEM, because 1,000× finer resolution gives a far better medical reading on every hospital slide."
+      },
+      "isCorrect": false,
+      "misconception": "em-always-better-choice",
+      "feedback": {
+        "en": "Higher resolution buys nothing when all diagnostic structures exceed 1 µm — saving for a ₹50 lakh TEM delays routine care and adds vacuum, slicing, and staffing overhead."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Buy light microscopes now, because they resolve structures above 0.2 µm in minutes at ₹10,000–50,000 each."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Routine blood smears, biopsies, and urine samples sit well above light's 0.2 µm limit, so affordable ₹10,000–50,000 light microscopes deliver rapid answers in minutes."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Save for the TEM, because red blood cells and malaria parasites are too tiny for any glass-lens light microscope to separate."
+      },
+      "isCorrect": false,
+      "probe": {
+        "en": "Red blood cells are about 7 µm wide and malaria parasites are about 1.5 µm wide. How do those sizes compare with a light microscope's 0.2 µm limit?"
+      },
+      "feedback": {
+        "en": "Red blood cells (~7 µm) and malaria parasites (~1.5 µm) are many times wider than light's 0.2 µm limit, so a standard light microscope resolves them cleanly."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Buy an SEM instead, because scanning a coated blood smear shows colour and living cells much faster."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An SEM costs ₹20–50 lakh (over the ₹10 lakh budget), runs in a vacuum on dead metal-coated surfaces, and produces greyscale surface views — not living colour slides."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Spending extra lakhs for 0.1 nm electron resolution directly improves hospital readings even on structures over 1 µm."
+      },
+      "feedback": {
+        "en": "Once features sit above 0.2 µm, a light microscope already separates them; paying for 0.1 nm resolution adds cost and days of preparation with zero diagnostic gain."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A ₹50 lakh TEM works faster than a school light microscope and needs no vacuum or slicing."
+      },
+      "feedback": {
+        "en": "A TEM requires embedding, 50–90 nm slicing, a vacuum chamber, and hours to days of preparation — far slower than a 15-minute light smear."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "For structures above 0.2 µm, light gives rapid low-cost answers while a TEM adds cost and delay."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Every daily sample in this lab has structures wider than 1 µm — well above a light microscope's 0.2 µm limit. Buying ₹10,000–50,000 light microscopes lets the lab equip multiple benches immediately and read slides in minutes, whereas saving for a ₹50 lakh TEM buys unused resolution at the cost of long delays, vacuum prep, and specialist staffing."
+  },
+  "hints": [
+    {
+      "en": "Check whether structures wider than 1 µm cross light's 0.2 µm limit, then weigh cost and turnaround time for daily patients."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "choosing-instruments",
+    "price-vs-resolution",
+    "hospital",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

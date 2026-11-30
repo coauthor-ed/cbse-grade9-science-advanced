@@ -1,0 +1,7 @@
+{
+  "id": "blk-l03-s07",
+  "type": "content-block@1",
+  "_comment": "Briefing slide for WashChallengeScene (mini-game@1 carries no prose): three washes and one shared water temperature (20-100 C, boiling 100 C unfolds all three enzymes).",
+  "markdownRef": "blocks/L03/blk-l03-s07.md",
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

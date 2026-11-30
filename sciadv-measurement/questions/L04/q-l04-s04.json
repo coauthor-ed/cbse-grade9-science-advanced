@@ -1,0 +1,58 @@
+{
+  "id": "q-l04-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Your school is 2 km from the bus stop. What is that distance in cm?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "200 cm"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "2,000 cm"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "200,000 cm"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2,000,000 cm"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Two factors in a row: 2 km = 2 × 1000 m = 2000 m, and 2000 m = 2000 × 100 cm = 200,000 cm."
+  },
+  "hints": [
+    {
+      "en": "km to m first, then m to cm."
+    }
+  ],
+  "tags": [
+    "conversion",
+    "chain",
+    "length"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "blk-l07-game",
+  "type": "mini-game@1",
+  "_comment": "Challenge (tie L2): one seed deal balancing 3 parties (Farmer, Company, Community) with 4 deal controls (seed price, royalty, community share, seed-saving toggle) so all 3 passing meters turn green at once. No timer; retries free.",
+  "src": "simulations/L07/SeedDealChallengeScene.js",
+  "objective": {
+    "en": "Adjust seed price, royalty, community share, and the seed-saving toggle so the Farmer, Company, and Community meters all pass at once."
+  },
+  "xp": 15,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

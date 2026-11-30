@@ -1,0 +1,128 @@
+{
+  "id": "q-bank-022",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "To make a permanent slide, the specimen first undergoes {a} to kill and preserve cell structure. After staining, {b} removes water before sealing in {c} under a coverslip."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "fixation"
+      ],
+      "options": [
+        {
+          "value": "dehydration",
+          "label": {
+            "en": "dehydration"
+          }
+        },
+        {
+          "value": "fixation",
+          "label": {
+            "en": "fixation"
+          }
+        },
+        {
+          "value": "staining",
+          "label": {
+            "en": "staining"
+          }
+        },
+        {
+          "value": "focusing",
+          "label": {
+            "en": "focusing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "dehydration"
+      ],
+      "options": [
+        {
+          "value": "fixation",
+          "label": {
+            "en": "fixation"
+          }
+        },
+        {
+          "value": "magnification",
+          "label": {
+            "en": "magnification"
+          }
+        },
+        {
+          "value": "dehydration",
+          "label": {
+            "en": "dehydration"
+          }
+        },
+        {
+          "value": "staining",
+          "label": {
+            "en": "staining"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "expected": [
+        "Canada balsam or DPX"
+      ],
+      "options": [
+        {
+          "value": "plain tap water",
+          "label": {
+            "en": "plain tap water"
+          }
+        },
+        {
+          "value": "methylene blue",
+          "label": {
+            "en": "methylene blue"
+          }
+        },
+        {
+          "value": "salt solution",
+          "label": {
+            "en": "salt solution"
+          }
+        },
+        {
+          "value": "Canada balsam or DPX",
+          "label": {
+            "en": "Canada balsam or DPX"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Permanent slide preparation starts with fixation to kill and preserve cell structure, follows staining with dehydration to remove water, and ends by sealing the specimen in Canada balsam or DPX under a coverslip."
+  },
+  "hints": [
+    {
+      "en": "Recall the three chemical roles in permanent mounting: preserving structure, removing water, and sealing the specimen."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "permanent-slide",
+    "fixation",
+    "dehydration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

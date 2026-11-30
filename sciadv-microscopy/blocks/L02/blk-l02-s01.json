@@ -1,0 +1,81 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The specimen on the stage, magnified directly a second time.",
+      "misconception": "eyepiece-magnifies-specimen",
+      "feedback": {
+        "en": "The eyepiece does not view the specimen on the stage directly; the objective has already bent those rays into a small inverted picture inside the tube."
+      }
+    },
+    {
+      "id": "b",
+      "text": "The bright light climbing straight from the lamp under the stage.",
+      "feedback": {
+        "en": "The lamp lights the slide from below, whereas the eyepiece magnifies the sharp inverted picture formed inside the tube, not raw lamp light."
+      }
+    },
+    {
+      "id": "c",
+      "text": "The small inverted picture formed by the objective in the tube.",
+      "feedback": {
+        "en": "Right. Light from the specimen crosses inside the tube to form that small inverted picture, and the eyepiece magnifies that picture."
+      }
+    },
+    {
+      "id": "d",
+      "text": "Nothing at all — the eyepiece only keeps your eye steady.",
+      "feedback": {
+        "en": "The eyepiece is a magnifying lens, not just a tube rim; it enlarges the small inverted picture formed inside the tube."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Light from the slide passes through the objective unchanged, so the upper lens still sees the slide."
+      },
+      "feedback": {
+        "en": "The objective bends the rays so they cross inside the tube, forming a new inverted picture before light ever reaches the top."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The objective bends the rays to meet inside the tube, so the eyepiece looks at that new picture."
+      },
+      "feedback": {
+        "en": "Right. Once rays from the specimen cross inside the tube, the eyepiece receives light spreading from that inverted picture, not directly from the slide."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The frosted screen blocks all light from below, so the eyepiece can only show lamp brightness."
+      },
+      "feedback": {
+        "en": "When you remove the screen to look through the eyepiece, the crossing rays keep travelling upward from the objective's inverted picture."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/TwoLensChainScene.js",
+    "position": "below",
+    "role": "setup",
+    "world": "screen-in"
+  },
+  "_comment": "Setup mount: screen-in world without eyepiece drawn. Balanced plain-string options (57-65 chars, key c not longest), confidence + reasons (key r2 not longest), misconception tag on opt a; verdict deferred to next block.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

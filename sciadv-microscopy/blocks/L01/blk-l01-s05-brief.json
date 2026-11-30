@@ -1,0 +1,11 @@
+{
+  "id": "blk-l01-s05-brief",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s05-brief.md",
+  "_comment": "Briefing for the SplitThePairChallengeScene mini-game mounted on the next block; carries no scene itself.",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}

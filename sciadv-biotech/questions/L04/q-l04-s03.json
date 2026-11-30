@@ -1,0 +1,95 @@
+{
+  "id": "q-l04-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "confidence": true,
+  "stem": {
+    "en": "Bt toxin is a protein that kills bollworm caterpillars, yet it is harmless to humans. Why does the same protein act in one gut and not the other?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bt cotton carries a broad poison sprayed onto leaves, and humans stay safe only because we avoid eating it."
+      },
+      "feedback": {
+        "en": "Bt cotton is not sprayed with a broad poison—its own leaves build the protein, and even if eaten it cannot activate in our acidic stomach."
+      },
+      "misconception": "bt-sprayed-or-harms-all",
+      "probe": {
+        "en": "Bt crops like Bt potato and Bt tomato carry the same gene inside plant cells, not as an outside spray. If someone eats that protein, what do acidic stomach fluid and missing receptors do to the crystal?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The water we drink with meals dilutes the swallowed Bt protein until it becomes far too weak to harm cells."
+      },
+      "feedback": {
+        "en": "Water dilution is not what protects us. Bt toxin stays harmless in humans because our gut is acidic and lacks the docking receptor the toxin needs."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose plain water diluted Bt toxin until it stopped working. Bollworms chew wet, juicy cotton leaves full of sap — why would the toxin still kill them if water alone made it harmless?"
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bt toxin activates only in an alkaline gut with a matching receptor, and human guts are acidic with none."
+      },
+      "feedback": {
+        "en": "Correct. Bt toxin crystals dissolve only in a strongly alkaline insect midgut and open pores only after binding a matching gut-wall receptor, neither of which exists in humans."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Helpful bacteria living inside the human intestine destroy the Bt protein before it reaches the gut lining."
+      },
+      "feedback": {
+        "en": "Human gut bacteria are not what block Bt toxin. In our acidic stomach, the crystal never activates and has no matching receptor, so normal digestion breaks it down like food protein."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any insect-killing protein sprayed on a crop poisons every animal that swallows it, unless the animal avoids the plant."
+      },
+      "feedback": {
+        "en": "Bt toxin is built inside plant cells rather than sprayed, and it acts only in guts that are both alkaline and carry the matching receptor."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Drinking plenty of water or carrying gut bacteria neutralizes every bacterial toxin protein before it can act on cells."
+      },
+      "feedback": {
+        "en": "Neither water dilution nor gut bacteria explain Bt safety; specificity comes from gut pH and the absence of the matching docking receptor."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bt toxin needs both an alkaline gut to dissolve and a matching gut-wall receptor, and human stomachs have neither."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Bt toxin works only after it dissolves in a strongly alkaline insect midgut and binds a specific receptor on the gut wall to open pores. Human stomachs are acidic and lack that docking receptor, so the protein stays inactive and is digested like any other food protein."
+  },
+  "hints": [
+    {
+      "en": "Think of the two locks from the gut view: what gut chemistry dissolves the crystal, and what docking spot must sit on the gut wall?"
+    }
+  ],
+  "tags": ["Bt toxin", "receptor", "transgenic crops"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+}

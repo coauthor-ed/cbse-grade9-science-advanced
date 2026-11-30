@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "contrast-and-slide-mounts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "When making a temporary water mount, why should you lower the coverslip gently at an angle instead of dropping it flat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Pushes air out to stop bubbles"
+      },
+      "feedback": {
+        "en": "Correct. Lowering the coverslip gently at an angle lets air escape so dark air bubbles do not block the cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stops the water from ever drying"
+      },
+      "feedback": {
+        "en": "Even a well-placed coverslip cannot stop water in a temporary mount from drying out over a few hours."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stains the peel during mounting"
+      },
+      "feedback": {
+        "en": "The coverslip is plain clear glass; it flattens the peel and keeps air out but adds no stain."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Keeps cells alive for weeks"
+      },
+      "feedback": {
+        "en": "Temporary water mounts are only for short-term viewing because the water dries and cells soon shrink."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Lowering a coverslip slowly at an angle pushes air out ahead of the glass. Dropping it flat traps air bubbles, which hide cells and distort the view under the microscope."
+  },
+  "hints": [
+    {
+      "en": "Think about what gets trapped under the glass if you drop a coverslip flat onto a water drop."
+    }
+  ],
+  "tags": [
+    "microscopy",
+    "temporary-mount",
+    "coverslip",
+    "air-bubbles"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T06:31:50.608Z"
+  }
+}
