@@ -31,7 +31,7 @@
       "example": "In HF all eight dots around fluorine belong only to fluorine",
       "card": {
         "title": "One-owner pair",
-        "killedBy": "A shared pair sits between two atoms and counts toward both shells — in HF, H reaches 2 and F reaches 8."
+        "killedBy": "A shared pair sits between two atoms and counts toward both shells \u2014 in HF, H reaches 2 and F reaches 8."
       }
     },
     {
@@ -72,6 +72,76 @@
       "card": {
         "title": "Marching-ion current",
         "killedBy": "Positive ions stay fixed in the metal lattice; drifting delocalised electrons carry electric current."
+      }
+    },
+    {
+      "id": "metal-layers-cannot-slide",
+      "topic": "bonding",
+      "en": "Atoms in a solid metal lattice are locked rigidly in place and cannot slide sideways without cracking",
+      "example": "Thinking any hammered metal lattice must either stay frozen or shatter like a brittle crystal",
+      "card": {
+        "title": "Locked-rigid metal",
+        "killedBy": "In real metals, layers of positive ions slide over each other under a hammer while the shared electron sea keeps holding them intact."
+      }
+    },
+    {
+      "id": "metal-electrons-stay-on-own-atoms",
+      "topic": "bonding",
+      "en": "Outer electrons in a solid metal stay bound to their own individual atoms instead of forming a shared sea",
+      "example": "Thinking each silver or copper atom keeps its outer electron locked in its own orbit during bending",
+      "card": {
+        "title": "Atom-locked electrons",
+        "killedBy": "Metal atoms release outer electrons into a delocalised sea shared across all positive ions in the lattice."
+      }
+    },
+    {
+      "id": "count-one-outer-atom-only",
+      "topic": "bonding",
+      "en": "Total valence electrons in a molecule can be found by adding the central atom's outer electrons to just one outer atom's outer electrons",
+      "example": "Adding 5 + 7 = 12 for NF3 instead of 5 + 3 × 7 = 26",
+      "card": {
+        "title": "One outer atom only",
+        "killedBy": "Every outer atom brings its own valence electrons, so multiply by the number of outer atoms before adding the central atom."
+      }
+    },
+    {
+      "id": "multiply-central-by-outer-count",
+      "topic": "bonding",
+      "en": "Multiplying the sum of one central atom and one outer atom by the number of outer atoms gives the molecule's total valence electrons",
+      "example": "Computing 3 × (5 + 7) = 36 for NF3, which counts three central atoms instead of one",
+      "card": {
+        "title": "Multiplied central atom",
+        "killedBy": "There is only one central atom in the molecule; only the outer atoms are multiplied by their count."
+      }
+    },
+    {
+      "id": "single-bond-as-one-electron",
+      "topic": "bonding",
+      "en": "Each single covalent bond uses only one electron from the valence pool instead of a shared pair of two electrons",
+      "example": "Subtracting 3 instead of 6 bonding electrons for three single bonds in NF3",
+      "card": {
+        "title": "One-electron bond",
+        "killedBy": "Every single covalent bond is a shared pair of 2 electrons, so n single bonds use 2n electrons."
+      }
+    },
+    {
+      "id": "double-count-shared-electrons",
+      "topic": "bonding",
+      "en": "Shared bonding electrons are added on top of the molecule's valence electrons instead of being drawn from them",
+      "example": "Adding 26 + 6 = 32 lone-pair electrons in NF3 instead of subtracting 6 from 26",
+      "card": {
+        "title": "Added bonding pairs",
+        "killedBy": "Bonding pairs come out of the molecule's existing outer electrons, so subtract 2n from the total to find unshared lone-pair electrons."
+      }
+    },
+    {
+      "id": "count-outer-lone-pairs-on-central",
+      "topic": "bonding",
+      "en": "All unshared lone-pair electrons in a molecule count around the central atom without subtracting the lone pairs on the outer atoms",
+      "example": "Counting all 20 lone-pair electrons plus 6 shared electrons around N in NF3 instead of subtracting 18 lone-pair electrons on the three F atoms",
+      "card": {
+        "title": "Outer lone pairs on centre",
+        "killedBy": "Lone pairs sitting on outer atoms belong only to those outer atoms; subtract them first to find the central atom's own lone-pair electrons."
       }
     }
   ]

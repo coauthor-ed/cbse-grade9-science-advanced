@@ -56,6 +56,9 @@
     },
     {
       "blockRef": "questions/L01/q-l01-s08.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-p01.json"
     }
   ],
   "flow": {},
@@ -63,5 +66,7 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
-  }
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-bonding-ch1"
 }

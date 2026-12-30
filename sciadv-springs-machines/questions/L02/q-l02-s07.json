@@ -45,8 +45,13 @@
     "tension"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
-  }
+  },
+  "skills": [
+    "springs-machines.tension-along-string",
+    "springs-machines.unbalanced-pulley-motion"
+  ]
 }

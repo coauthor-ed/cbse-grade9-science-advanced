@@ -6,7 +6,7 @@
   "bloomLevel": "analyze",
   "confidence": true,
   "stem": {
-    "en": "You view an unstained, transparent cheek cell in a drop of water at 400×. Raising magnification to 1,000× and turning the lamp to 95% still leaves the cell pale and its nucleus hidden. Why did neither change make the cell stand out?"
+    "en": "You view an unstained, transparent cheek cell in a drop of water at 400\u00d7. Raising magnification to 1,000\u00d7 and turning the lamp to 95% still leaves the cell pale and its nucleus hidden. Why did neither change make the cell stand out?"
   },
   "options": [
     {
@@ -37,13 +37,13 @@
     {
       "id": "c",
       "text": {
-        "en": "A 1,000× lens is still too weak; stronger magnification always darkens transparent cell edges."
+        "en": "A 1,000\u00d7 lens is still too weak; stronger magnification always darkens transparent cell edges."
       },
       "isCorrect": false,
       "misconception": "more-mag-more-detail",
       "whatIf": {
         "text": {
-          "en": "Watch 1,000× in the scene: the faint outline only grows wider without gaining a single sharper or darker edge."
+          "en": "Watch 1,000\u00d7 in the scene: the faint outline only grows wider without gaining a single sharper or darker edge."
         },
         "world": "max-mag"
       },
@@ -82,7 +82,7 @@
     {
       "id": "r3",
       "text": {
-        "en": "Transparent cells reflect every light ray away until a lens magnifies them past 1,000×."
+        "en": "Transparent cells reflect every light ray away until a lens magnifies them past 1,000\u00d7."
       },
       "feedback": {
         "en": "Transparent cells let almost all light pass right through rather than reflecting it away, and magnification cannot change how light passes through the cell."
@@ -97,7 +97,7 @@
     "world": "baseline-400x"
   },
   "explanation": {
-    "en": "An unstained cheek cell is mostly clear water, so it transmits nearly the same light as the drop around it. Raising magnification stretches that faint outline without darkening it, and turning up the lamp brightens the background and cell together — neither step builds a brightness difference between the cell and the water."
+    "en": "An unstained cheek cell is mostly clear water, so it transmits nearly the same light as the drop around it. Raising magnification stretches that faint outline without darkening it, and turning up the lamp brightens the background and cell together \u2014 neither step builds a brightness difference between the cell and the water."
   },
   "hints": [
     {
@@ -114,5 +114,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-26T06:31:50.608Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-microscopy/pack.json",
+    "targetSkillId": "bio.c09.cell.osmosis-tonicity-compartments",
+    "optionMisconceptions": {
+      "a": "bio.mc.c09-water-moves-toward-lower-solute",
+      "c": "bio.mc.c09-water-moves-toward-lower-solute",
+      "d": "bio.mc.c09-water-moves-toward-lower-solute"
+    },
+    "defaultMisconceptionId": "bio.mc.c09-water-moves-toward-lower-solute",
+    "returnCheckCellId": "bio.c09.ch05.osmosis.check.mc1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "PathwayMetabolismBench": "simulations/workbenches/PathwayMetabolismBench.js"
+    }
   }
 }

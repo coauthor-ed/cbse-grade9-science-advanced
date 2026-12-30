@@ -1,0 +1,634 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch04.isotopes.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How did you compare the chemical behaviour of two isotopes?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I mixed up mass number A with atomic number Z."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Isotopes have different mass numbers, so they must have different valencies and chemical properties."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am also unsure how electrons fill outer shells."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+                  "targetSkillId": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Isotope electron shells vs nuclear neutrons",
+                    "contextNote": "Valency comes from outer-shell electrons"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Chemical properties depend on valence electrons (determined by atomic number Z), which are identical across isotopes; only neutrons differ."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Protium (1p, 0n), Deuterium (1p, 1n), and Tritium (1p, 2n) are isotopes of hydrogen. Do they have the same chemical valency?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "No — extra neutrons change their valency."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Yes — all three have 1 proton and 1 valence electron, giving identical chemical valency (1)."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the neutron slider (0, 1, 2) to watch mass number change while proton and electron counts stay fixed."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "AtomNuclearBench",
+            "presetId": "isotopes-valency",
+            "requiredObservations": [
+              {
+                "controlId": "quantumAction",
+                "value": "vary-frequency-vs-intensity"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why do isotopes of an element have identical chemical properties?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Chemical properties depend on valence electrons (determined by atomic number Z), which are identical across isotopes; only neutrons differ."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Because isotopes have identical mass numbers."
+                },
+                "misconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.check.at1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.isotopes",
+      "variantId": "at1",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Protium, deuterium, and tritium all have 1 proton with 0, 1, and 2 neutrons. Why do they react identically with oxygen?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "All three have the exact same atomic number (1 proton, 1 valence electron), which governs chemical bonding."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because neutrons have negative charge."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "isotopes-valency",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "neutrons": 1,
+          "scenarioTitle": "Hydrogen Isotopes: Same 1e⁻ → Identical Chemistry"
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.check.bd1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.isotopes",
+      "variantId": "bd1",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In metallic copper, outer valence electrons form a shared mobile sea. What happens when a battery is connected?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The mobile valence electrons drift steadily as an electric current."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The copper nuclei flow through the wire."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.isotopes",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Do Cl-35 and Cl-37 have the same valency?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No."
+                },
+                "misconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "isotopes-valency",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.isotopes",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Nuclear Atom, Bohr K-L-M-N Valence Shells & Isotope Mass Averaging."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch04-isotopes",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Nuclear Atom, Bohr K-L-M-N Valence Shells & Isotope Mass Averaging"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Nuclear Atom, Bohr K-L-M-N Valence Shells & Isotope Mass Averaging"
+                  },
+                  "accepted": [
+                    "Same Z → same electron configuration → identical valency and chemical properties.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Watch the single outer electron stay unchanged as neutrons vary."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Same Z → same electron configuration → identical valency and chemical properties."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Isotopes have different mass numbers, so they must have different valencies and chemical properties."
+                },
+                "misconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "isotopes-valency",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.isotopes.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.atom.bohr-shells-isotopes"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Do isobars (same mass number A, different atomic number Z, like Ar-40 and Ca-40) share the same chemical properties?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — different Z means different electron configurations and different chemical properties."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — same mass means same chemistry."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the single outer electron stay unchanged as neutrons vary."
+            },
+            "concreteScaffold": {
+              "en": "Neutrons sit in the nucleus and affect mass number A, not electron shells."
+            },
+            "conciseExplanation": {
+              "en": "Same Z → same electron configuration → identical valency and chemical properties."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do Cl-35 and Cl-37 have the same valency?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes (both have Z = 17 -> 2, 8, 7 -> valency 1)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

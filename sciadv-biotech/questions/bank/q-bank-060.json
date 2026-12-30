@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.enzyme-nonliving-catalyst"
+  ],
+  "stem": {
+    "en": "Under a microscope, a student expects to see dividing bacteria swimming in a warm protease solution. What is actually true about protease?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is a non-living folded protein with no cell wall or DNA, though microbes may have produced it earlier"
+      },
+      "feedback": {
+        "en": "Correct. Microbes can manufacture protease in a fermenter, but the purified enzyme itself is a non-living protein."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is a colony of tiny living bacteria that chew protein stains into pieces"
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Protease is a molecule, not a living cell; it has no DNA and cannot grow or divide."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is a single-use chemical that breaks apart as soon as it cuts one egg-white strand"
+      },
+      "misconception": "catalyst-is-consumed",
+      "feedback": {
+        "en": "Protease detaches intact after cutting and stays ready to cut the next strand."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is a universal cleaner that digests protein, starch, and oil equally well"
+      },
+      "misconception": "one-enzyme-cleans-all-stains",
+      "feedback": {
+        "en": "Protease is specific to protein bonds; starch needs amylase and fat needs lipase."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

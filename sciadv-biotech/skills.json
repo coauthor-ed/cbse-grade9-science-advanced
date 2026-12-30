@@ -1,0 +1,37 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "sciadv-biotech",
+  "skills": [
+    {
+      "id": "science.enzyme-specificity",
+      "title": {
+        "en": "Match enzymes to stain targets by pocket shape"
+      },
+      "description": {
+        "en": "Explain why each laundry enzyme (protease, amylase, lipase) acts only on a matching substrate shape."
+      },
+      "lessonRef": "lessons/les-03.json"
+    },
+    {
+      "id": "science.enzyme-heat-denaturation",
+      "title": {
+        "en": "Explain why boiling water unfolds and disables enzymes"
+      },
+      "description": {
+        "en": "Explain why warm water keeps an enzyme pocket folded and active while boiling heat unfolds it permanently."
+      },
+      "lessonRef": "lessons/les-03.json"
+    },
+    {
+      "id": "science.enzyme-nonliving-catalyst",
+      "title": {
+        "en": "Distinguish non-living reusable enzymes from living microbes"
+      },
+      "description": {
+        "en": "Explain that enzymes are non-living protein molecules with no cell or DNA that detach intact after cutting a stain."
+      },
+      "lessonRef": "lessons/les-03.json"
+    }
+  ]
+}

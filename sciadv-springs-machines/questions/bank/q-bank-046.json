@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "practice": "daily",
+  "confidence": true,
+  "skills": [
+    "springs-machines.unbalanced-pulley-motion",
+    "springs-machines.tension-along-string"
+  ],
+  "stem": {
+    "en": "Equal $150\\text{ g}$ bobs hang still over a smooth pulley. You drop $2\\text{ g}$ on the left bob. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Left speeds down; right rises"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — the $2\\text{ g}$ difference breaks equilibrium and speeds the left bob down while lifting the right bob."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both stay still ($2\\text{ g}$ too small)"
+      },
+      "isCorrect": false,
+      "misconception": "small-imbalance-too-weak",
+      "feedback": {
+        "en": "On a smooth pulley with balanced weights, even $2\\text{ g}$ breaks equilibrium and moves both bobs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Left stretches; right stays still"
+      },
+      "isCorrect": false,
+      "misconception": "tension-local-to-heavy-side",
+      "feedback": {
+        "en": "Tension runs continuously over the smooth pulley, lifting the right bob upward as the left drops."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Thread pull cancels to $0\\text{ N}$"
+      },
+      "isCorrect": false,
+      "misconception": "equal-pulls-cancel-tension-to-zero",
+      "feedback": {
+        "en": "The string stays taut under tension and the extra $2\\text{ g}$ sets both connected bobs moving."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal weights already cancelled, so the $2\\text{ g}$ washer leaves a net force that travels along the string and speeds up both bobs."
+      },
+      "feedback": {
+        "en": "Yes — once equal weights cancel, any added weight creates a net force on the whole connected mass."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A $2\\text{ g}$ difference is too tiny next to $150\\text{ g}$ to move the pulley."
+      },
+      "feedback": {
+        "en": "With no friction, there is no threshold mass needed to break equilibrium."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A thread holds tension only on its heavier end and cannot lift the opposite side."
+      },
+      "feedback": {
+        "en": "In one light string over a smooth pulley, tension acts all along the string and pulls both bobs up."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The two $150\\text{ g}$ weights balance each other, so the $2\\text{ g}$ washer produces a net downward pull on the left that transmits tension over the pulley, speeding the left bob down and the right bob up."
+  },
+  "hints": [
+    {
+      "en": "Cancel the two equal $150\\text{ g}$ weights first, then check what the leftover $2\\text{ g}$ does to the whole string."
+    }
+  ],
+  "tags": [
+    "tension",
+    "pulley",
+    "equilibrium"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

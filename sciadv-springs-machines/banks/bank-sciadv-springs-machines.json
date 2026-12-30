@@ -456,6 +456,90 @@
       "estimatedTimeSec": 120,
       "practice": "test",
       "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-046.json",
+      "type": "mcq-single@2",
+      "topicId": "rope-tension-pulleys",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "springs-machines.unbalanced-pulley-motion",
+        "springs-machines.tension-along-string"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-047.json",
+      "type": "numeric-value@1",
+      "topicId": "rope-tension-pulleys",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "springs-machines.tension-along-string",
+        "springs-machines.unbalanced-pulley-motion"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-048.json",
+      "type": "mcq-single@2",
+      "topicId": "rope-tension-pulleys",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "springs-machines.tension-along-string",
+        "springs-machines.unbalanced-pulley-motion"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-049.json",
+      "type": "mcq-single@2",
+      "topicId": "hookes-law-spring-constant",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "springs-machines.hookes-law-proportionality",
+        "springs-machines.spring-stiffness-property"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-050.json",
+      "type": "numeric-value@1",
+      "topicId": "hookes-law-spring-constant",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "springs-machines.hookes-law-proportionality",
+        "springs-machines.spring-stiffness-property"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-051.json",
+      "type": "mcq-single@2",
+      "topicId": "hookes-law-spring-constant",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "springs-machines.spring-stiffness-property",
+        "springs-machines.hookes-law-proportionality"
+      ]
     }
   ],
   "authoring": {

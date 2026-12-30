@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-049",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "confidence": true,
+  "skills": [
+    "springs-machines.hookes-law-proportionality",
+    "springs-machines.spring-stiffness-property"
+  ],
+  "stem": {
+    "en": "Within its elastic limit, a spring extends $2.5\\text{ cm}$ under $50\\text{ g}$. How far does it extend under $200\\text{ g}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$10\\text{ cm}$ ($4\\times$ stretch)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — within the elastic limit, $4\\times$ the load produces $4\\times$ the extension: $4 \\times 2.5 = 10\\text{ cm}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Less than $10\\text{ cm}$ (harder)"
+      },
+      "isCorrect": false,
+      "misconception": "spring-hardens-as-it-stretches",
+      "feedback": {
+        "en": "Inside the elastic limit, each $50\\text{ g}$ step adds the exact same $2.5\\text{ cm}$; the spring does not harden."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More than $10\\text{ cm}$ (easier)"
+      },
+      "isCorrect": false,
+      "misconception": "spring-softens-as-it-stretches",
+      "feedback": {
+        "en": "Until the elastic limit is passed, equal load steps produce equal extension steps, giving $10\\text{ cm}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$2.5\\text{ cm}$ (already maxed)"
+      },
+      "isCorrect": false,
+      "misconception": "spring-saturates-at-first-load",
+      "feedback": {
+        "en": "Adding more load inside the elastic limit continues stretching the spring proportionally up to $10\\text{ cm}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Within the elastic limit, extension is directly proportional to load, so $200\\text{ g}$ ($4 \\times 50\\text{ g}$) stretches the spring $4 \\times 2.5 = 10\\text{ cm}$."
+      },
+      "feedback": {
+        "en": "Yes — Hooke's law gives equal extension steps for equal weight steps."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each extra $50\\text{ g}$ stretches the spring by a smaller distance as the coils pull tight."
+      },
+      "feedback": {
+        "en": "Inside the elastic limit, the spring constant stays fixed so every $50\\text{ g}$ adds another $2.5\\text{ cm}$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Once stretched by the first $50\\text{ g}$, the spring becomes weaker and gives extra stretch per disc."
+      },
+      "feedback": {
+        "en": "The force-extension line stays straight within the elastic limit, giving $10\\text{ cm}$ at $200\\text{ g}$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Inside the elastic limit, Hooke's law states that extension is proportional to applied load. Since $200\\text{ g}$ is four times $50\\text{ g}$, the extension is $4 \\times 2.5\\text{ cm} = 10\\text{ cm}$."
+  },
+  "hints": [
+    {
+      "en": "Find how many times larger $200\\text{ g}$ is than $50\\text{ g}$, then multiply $2.5\\text{ cm}$ by that factor."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "proportionality",
+    "elastic-limit"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-microscopy-ch1",
+  "topicId": "compound-microscope-magnification",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Compound microscope: two lenses to real cell size"
+  },
+  "stem": {
+    "en": "A stained cheek cell is examined under a compound light microscope, and its apparent image diameter is measured against a millimetre scale.\n\n- Objective lens power: ${{p.mObj}}\\times$\n- Eyepiece lens power: ${{p.mEye}}\\times$\n- Observed image diameter: ${{p.imgMm}}\\text{ mm}$\n\n> **Definitions:**\n> - **Total magnification:** overall enlargement produced by both lenses in series ($\\times$)\n> - **Image diameter in micrometres:** apparent size of the magnified cell expressed in $\\mu\\text{m}$\n> - **Actual specimen size:** true diameter of the real cell on the glass slide ($\\mu\\text{m}$)"
+  },
+  "hero": {
+    "en": "compound microscope optical bench"
+  },
+  "params": {
+    "mObj": 40,
+    "mEye": 10,
+    "imgMm": 24
+  },
+  "simulation": {
+    "src": "simulations/L02/CompoundMicroscopeScaleScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Light from the cheek cell passes first through the ${{p.mObj}}\\times$ objective lens to form an inverted image inside the tube, and then through the ${{p.mEye}}\\times$ eyepiece lens. You need the microscope's **total magnification**."
+      },
+      "ask": {
+        "en": "How do you find the total magnification of the two lenses?"
+      },
+      "options": [
+        {
+          "id": "addLenses",
+          "method": "addLenses",
+          "kind": "trap",
+          "misconception": "add-lens-magnifications",
+          "label": {
+            "en": "Add the objective and eyepiece powers: ${{p.mObj}} + {{p.mEye}}$"
+          },
+          "work": [
+            {
+              "en": "Treat the two lenses as additive: $M_{\\text{obj}} + M_{\\text{eye}}$"
+            },
+            {
+              "en": "Put in both lens powers: ${{p.mObj}} + {{p.mEye}}$"
+            },
+            {
+              "en": "Claimed total magnification: ${{claim.mTotal}}\\times$"
+            }
+          ],
+          "result": {
+            "en": "It claims a total magnification of ${{claim.mTotal}}\\times$."
+          },
+          "contradiction": {
+            "en": "The eyepiece does not add a separate view of the slide — it magnifies the already-${{p.mObj}}\\times$-enlarged image inside the tube by another factor of ${{p.mEye}}$. Two lenses in series multiply: ${{p.mObj}} \\times {{p.mEye}} = {{truth.mTotal}}\\times$."
+          }
+        },
+        {
+          "id": "mulLenses",
+          "method": "mulLenses",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the objective power by the eyepiece power: ${{p.mObj}} \\times {{p.mEye}}$"
+          },
+          "work": [
+            {
+              "en": "The eyepiece magnifies the objective's intermediate image, so the powers multiply"
+            },
+            {
+              "en": "Put in both lens powers: ${{p.mObj}} \\times {{p.mEye}}$"
+            },
+            {
+              "en": "Total magnification: ${{truth.mTotal}}\\times$"
+            }
+          ],
+          "result": {
+            "en": "Compounding both stages gives ${{truth.mTotal}}\\times$ total magnification."
+          }
+        },
+        {
+          "id": "useObjOnly",
+          "method": "useObjOnly",
+          "kind": "trap",
+          "misconception": "ignore-eyepiece-magnification",
+          "label": {
+            "en": "Use the objective lens power alone: ${{p.mObj}}\\times$"
+          },
+          "work": [
+            {
+              "en": "Read the objective lens power directly: ${{p.mObj}}\\times$"
+            },
+            {
+              "en": "Leave out the ${{p.mEye}}\\times$ eyepiece lens"
+            },
+            {
+              "en": "Claimed total magnification: ${{claim.mTotal}}\\times$"
+            }
+          ],
+          "result": {
+            "en": "It claims a total magnification of only ${{claim.mTotal}}\\times$."
+          },
+          "contradiction": {
+            "en": "${{p.mObj}}\\times$ is only the first stage inside the tube; the ${{p.mEye}}\\times$ eyepiece enlarges that image a second time before it reaches your eye. Multiply both powers: ${{p.mObj}} \\times {{p.mEye}} = {{truth.mTotal}}\\times$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The magnified cell image spans ${{p.imgMm}}\\text{ mm}$ across the reticle scale. Before calculating the real cell's size in micrometres ($\\mu\\text{m}$), you convert the **observed image diameter** from $\\text{mm}$ to $\\mu\\text{m}$."
+      },
+      "ask": {
+        "en": "How do you convert ${{p.imgMm}}\\text{ mm}$ into micrometres ($\\mu\\text{m}$)?"
+      },
+      "options": [
+        {
+          "id": "mul100",
+          "method": "mul100",
+          "kind": "trap",
+          "misconception": "mm-to-um-factor-100",
+          "label": {
+            "en": "Multiply ${{p.imgMm}}\\text{ mm}$ by a hundred to convert to $\\mu\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "Assume one millimetre equals ${{truth.badFactor}}\\,\\mu\\text{m}$"
+            },
+            {
+              "en": "Multiply millimetres by ${{truth.badFactor}}$: ${{p.imgMm}} \\times {{truth.badFactor}}$"
+            },
+            {
+              "en": "Claimed image diameter: ${{claim.imgUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the image spans ${{claim.imgUm}}\\,\\mu\\text{m}$."
+          },
+          "contradiction": {
+            "en": "One millimetre is ${{truth.umPerMm}}$ micrometres, not ${{truth.badFactor}}$. Multiplying by ${{truth.badFactor}}$ makes the image ten times too small; really ${{p.imgMm}} \\times {{truth.umPerMm}} = {{truth.imgUm}}\\,\\mu\\text{m}$."
+          }
+        },
+        {
+          "id": "div1000",
+          "method": "div1000",
+          "kind": "trap",
+          "misconception": "mm-to-um-divide",
+          "label": {
+            "en": "Divide ${{p.imgMm}}\\text{ mm}$ by a thousand to convert to $\\mu\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "Use the conversion factor ${{truth.umPerMm}}$ in the wrong direction"
+            },
+            {
+              "en": "Divide millimetres by ${{truth.umPerMm}}$: ${{p.imgMm}} \\div {{truth.umPerMm}}$"
+            },
+            {
+              "en": "Claimed image diameter: ${{claim.imgUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the image spans only ${{claim.imgUm}}\\,\\mu\\text{m}$."
+          },
+          "contradiction": {
+            "en": "A micrometre is much smaller than a millimetre, so a length measured in $\\mu\\text{m}$ must have a larger number, not a smaller one. Multiply by ${{truth.umPerMm}}$: ${{p.imgMm}} \\times {{truth.umPerMm}} = {{truth.imgUm}}\\,\\mu\\text{m}$."
+          }
+        },
+        {
+          "id": "mul1000",
+          "method": "mul1000",
+          "kind": "right",
+          "label": {
+            "en": "Multiply ${{p.imgMm}}\\text{ mm}$ by a thousand to convert to $\\mu\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "Use the metric conversion: one millimetre equals ${{truth.umPerMm}}\\,\\mu\\text{m}$"
+            },
+            {
+              "en": "Multiply the image diameter by ${{truth.umPerMm}}$: ${{p.imgMm}} \\times {{truth.umPerMm}}$"
+            },
+            {
+              "en": "Image diameter in micrometres: ${{truth.imgUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "Converting from millimetres gives ${{truth.imgUm}}\\,\\mu\\text{m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You now have the microscope's total magnification and the observed image diameter in $\\mu\\text{m}$. Working backwards from the magnified picture, you need the **actual specimen size** of the real cheek cell in $\\mu\\text{m}$."
+      },
+      "ask": {
+        "en": "How do you find the actual diameter of the cell in $\\mu\\text{m}$?"
+      },
+      "options": [
+        {
+          "id": "divByMag",
+          "method": "divByMag",
+          "kind": "right",
+          "label": {
+            "en": "Divide the image diameter in $\\mu\\text{m}$ by the total magnification"
+          },
+          "work": [
+            {
+              "en": "Undo the ${{truth.mTotal}}\\times$ enlargement by dividing the image size by total magnification"
+            },
+            {
+              "en": "Put in image size and total magnification: ${{truth.imgUm}} \\div {{truth.mTotal}}$"
+            },
+            {
+              "en": "Actual specimen size: ${{truth.realUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "Undoing the enlargement reveals a real cell diameter of ${{truth.realUm}}\\,\\mu\\text{m}$."
+          }
+        },
+        {
+          "id": "mulByMag",
+          "method": "mulByMag",
+          "kind": "trap",
+          "misconception": "real-size-multiplies-magnification",
+          "label": {
+            "en": "Multiply the image diameter in $\\mu\\text{m}$ by the total magnification"
+          },
+          "work": [
+            {
+              "en": "Set up image diameter times total magnification"
+            },
+            {
+              "en": "Put in image size and total magnification: ${{truth.imgUm}} \\times {{truth.mTotal}}$"
+            },
+            {
+              "en": "Claimed actual size: ${{claim.realUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the real cell is ${{claim.realUm}}\\,\\mu\\text{m}$ wide."
+          },
+          "contradiction": {
+            "en": "The microscope already enlarged the cell ${{truth.mTotal}}$ times, so the real cell must be ${{truth.mTotal}}$ times *smaller* than its image, not larger. Divide instead: ${{truth.imgUm}} \\div {{truth.mTotal}} = {{truth.realUm}}\\,\\mu\\text{m}$."
+          }
+        },
+        {
+          "id": "forgotConvert",
+          "method": "forgotConvert",
+          "kind": "trap",
+          "misconception": "real-size-unconverted-mm",
+          "label": {
+            "en": "Divide the raw ${{p.imgMm}}\\text{ mm}$ reading by the total magnification and report it in $\\mu\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "Divide the unconverted millimetre reading by total magnification: ${{p.imgMm}} \\div {{truth.mTotal}}$"
+            },
+            {
+              "en": "Report that number directly as $\\mu\\text{m}$"
+            },
+            {
+              "en": "Claimed actual size: ${{claim.realUm}}\\,\\mu\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the real cell is only ${{claim.realUm}}\\,\\mu\\text{m}$ wide."
+          },
+          "contradiction": {
+            "en": "${{p.imgMm}} \\div {{truth.mTotal}} = {{claim.realUm}}$ is still in millimetres, not micrometres — smaller than a single virus! Using the converted image size gives ${{truth.imgUm}} \\div {{truth.mTotal}} = {{truth.realUm}}\\,\\mu\\text{m}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "mObj": 20,
+      "mEye": 15,
+      "imgMm": 21
+    },
+    "stem": {
+      "en": "On a second slide, an onion epidermal cell is viewed under a compound light microscope and its apparent image diameter is measured against a millimetre scale.\n\n- Objective lens power: ${{p.mObj}}\\times$\n- Eyepiece lens power: ${{p.mEye}}\\times$\n- Observed image diameter: ${{p.imgMm}}\\text{ mm}$\n\n> **Definitions:**\n> - **Total magnification:** overall enlargement produced by both lenses in series ($\\times$)\n> - **Image diameter in micrometres:** apparent size of the magnified cell expressed in $\\mu\\text{m}$\n> - **Actual specimen size:** true diameter of the real cell on the glass slide ($\\mu\\text{m}$)"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "mTotal",
+        "unit": "×",
+        "units": [
+          "×"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) total magnification of the compound microscope, in ×"
+        },
+        "hints": [
+          {
+            "en": "The eyepiece magnifies the intermediate image already formed by the objective lens."
+          },
+          {
+            "en": "Multiply the objective lens power by the eyepiece lens power: ${{p.mObj}} \\times {{p.mEye}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Two lenses in series multiply their powers"
+          },
+          {
+            "en": "Put in both lens powers: ${{p.mObj}} \\times {{p.mEye}}$"
+          },
+          {
+            "en": "Total magnification: ${{truth.mTotal}}\\times$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "imgUm",
+        "unit": "µm",
+        "units": [
+          "µm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) observed image diameter, in µm"
+        },
+        "hints": [
+          {
+            "en": "Each millimetre equals ${{truth.umPerMm}}$ micrometres."
+          },
+          {
+            "en": "Multiply the millimetre reading by ${{truth.umPerMm}}$: ${{p.imgMm}} \\times {{truth.umPerMm}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use the metric conversion: one millimetre equals ${{truth.umPerMm}}\\,\\mu\\text{m}$"
+          },
+          {
+            "en": "Multiply by ${{truth.umPerMm}}$: ${{p.imgMm}} \\times {{truth.umPerMm}}$"
+          },
+          {
+            "en": "Observed image diameter: ${{truth.imgUm}}\\,\\mu\\text{m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "realUm",
+        "unit": "µm",
+        "units": [
+          "µm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) actual specimen diameter, in µm"
+        },
+        "hints": [
+          {
+            "en": "The real specimen is smaller than its magnified image by the total magnification factor."
+          },
+          {
+            "en": "Divide the image diameter in $\\mu\\text{m}$ by the total magnification: ${{truth.imgUm}} \\div {{truth.mTotal}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Divide the converted image diameter by the total magnification"
+          },
+          {
+            "en": "Compute ${{truth.imgUm}} \\div {{truth.mTotal}}$"
+          },
+          {
+            "en": "Actual specimen size: ${{truth.realUm}}\\,\\mu\\text{m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "×",
+      "µm"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "mObj",
+        "param": "mObj",
+        "values": [
+          10,
+          40,
+          100
+        ],
+        "unit": "×",
+        "label": {
+          "en": "Objective lens power"
+        }
+      },
+      {
+        "id": "mEye",
+        "param": "mEye",
+        "values": [
+          5,
+          10,
+          20
+        ],
+        "unit": "×",
+        "label": {
+          "en": "Eyepiece lens power"
+        }
+      },
+      {
+        "id": "imgMm",
+        "param": "imgMm",
+        "values": [
+          12,
+          24,
+          36
+        ],
+        "unit": "mm",
+        "label": {
+          "en": "Observed image diameter"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "mTotal",
+      "imgUm"
+    ],
+    "rows": [
+      "mTotal",
+      "imgUm",
+      "realUm"
+    ]
+  },
+  "method": {
+    "en": "In a compound microscope, the eyepiece magnifies the intermediate image formed by the objective lens, so multiply the objective and eyepiece powers to get the total magnification. Next, multiply the observed image diameter in millimetres by a thousand to convert it to micrometres. Finally, divide the image diameter in micrometres by the total magnification to recover the actual specimen size."
+  },
+  "explanation": {
+    "en": "(a) Multiply objective power ${{p.mObj}}\\times$ by eyepiece power ${{p.mEye}}\\times$ to get the total magnification. (b) Multiply ${{p.imgMm}}\\text{ mm}$ by a thousand to convert the image diameter into micrometres. (c) Divide the image diameter in micrometres by the total magnification to find the actual specimen diameter."
+  },
+  "tags": [
+    "microscopy",
+    "compound-microscope",
+    "magnification",
+    "unit-conversion",
+    "real-size",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

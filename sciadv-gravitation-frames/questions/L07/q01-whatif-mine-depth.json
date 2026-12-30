@@ -31,7 +31,7 @@
         "en": "Does lowering a rock to Earth's centre remove the matter inside it, or only change Earth's gravitational pull on it?"
       },
       "feedback": {
-        "en": "Mass is the amount of matter in the rock, so it stays 10 kg anywhere; only weight (m × g) becomes 0 N."
+        "en": "Mass is the amount of matter in the rock, so it stays 10 kg anywhere; only weight (m \u00d7 g) becomes 0 N."
       }
     },
     {
@@ -41,7 +41,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Correct — mass stays 10 kg everywhere, while weight W = m × g drops to 0 N because g = 0 m/s² at Earth's centre."
+        "en": "Correct \u2014 mass stays 10 kg everywhere, while weight W = m \u00d7 g drops to 0 N because g = 0 m/s\u00b2 at Earth's centre."
       }
     },
     {
@@ -52,12 +52,12 @@
       "isCorrect": false,
       "whatIf": {
         "text": {
-          "en": "Look at Earth's centre: the surrounding layers act equally from every direction and cancel out, leaving g = 0 m/s² and weight 0 N."
+          "en": "Look at Earth's centre: the surrounding layers act equally from every direction and cancel out, leaving g = 0 m/s\u00b2 and weight 0 N."
         },
         "world": "centre"
       },
       "feedback": {
-        "en": "At Earth's centre, surrounding layers cancel equally in every direction, so g = 0 m/s² and weight is 0 N, not huge."
+        "en": "At Earth's centre, surrounding layers cancel equally in every direction, so g = 0 m/s\u00b2 and weight is 0 N, not huge."
       }
     },
     {
@@ -67,7 +67,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Weight depends on g, which is 0 m/s² at the centre, while mass (matter in the rock) never becomes zero."
+        "en": "Weight depends on g, which is 0 m/s\u00b2 at the centre, while mass (matter in the rock) never becomes zero."
       }
     }
   ],
@@ -97,13 +97,13 @@
         "en": "The matter in the rock travels down with it unchanged, while the pulls of Earth's surrounding layers cancel at the centre, so its weight vanishes there."
       },
       "feedback": {
-        "en": "Yes — mass stays 10 kg anywhere, and with the surrounding layers cancelling equally in every direction the pull (g) is zero at the centre, so weight is 0 N."
+        "en": "Yes \u2014 mass stays 10 kg anywhere, and with the surrounding layers cancelling equally in every direction the pull (g) is zero at the centre, so weight is 0 N."
       }
     }
   ],
   "correctReasonId": "r3",
   "explanation": {
-    "en": "Mass is the amount of matter in the rock, so it stays 10 kg wherever the rock goes. Weight is W = m × g. At Earth's centre (d = R = 6400 km), Earth's surrounding layers cancel equally in every direction, making g = 0 m/s², so the rock's weight drops to 10 kg × 0 m/s² = 0 N."
+    "en": "Mass is the amount of matter in the rock, so it stays 10 kg wherever the rock goes. Weight is W = m \u00d7 g. At Earth's centre (d = R = 6400 km), Earth's surrounding layers cancel equally in every direction, making g = 0 m/s\u00b2, so the rock's weight drops to 10 kg \u00d7 0 m/s\u00b2 = 0 N."
   },
   "hints": [],
   "tags": [
@@ -116,5 +116,24 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "skills": [
+    "gravitation-frames.distance-from-earth-centre"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+      "c": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+      "d": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+    "returnCheckCellId": "phys.c09.ch09.vacuum-drop.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

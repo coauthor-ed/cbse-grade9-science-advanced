@@ -54,8 +54,11 @@
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
-  }
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-springs-machines-ch1"
 }

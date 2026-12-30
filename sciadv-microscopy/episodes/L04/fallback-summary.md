@@ -1,0 +1,1 @@
+**Key takeaway:** Raising **magnification** (5,000× zoom), brightening the lamp, or adding dye stain cannot separate gaps smaller than visible light's 0.2 µm limit. Only a shorter-wavelength probe like an **electron beam** increases **resolution** enough to split 100 nm viruses.

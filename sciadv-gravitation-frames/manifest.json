@@ -40,7 +40,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-30",
   "features": {
     "story": false,
     "games": true,
@@ -94,6 +94,6 @@
       "gravitation-frames"
     ]
   },
-  "sizeMB": 1.7,
+  "sizeMB": 2.4,
   "estHours": 2.5
 }

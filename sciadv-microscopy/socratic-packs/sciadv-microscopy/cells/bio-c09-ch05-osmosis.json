@@ -1,0 +1,618 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch05.osmosis.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": "bio.mc.c09-water-moves-toward-lower-solute",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Which way did you predict water moves across a semi-permeable membrane?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped reversing solute vs water concentration."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Water moves by osmosis toward the lower-solute side."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-water-moves-toward-lower-solute"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": "bio.mc.c09-water-moves-toward-lower-solute",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply From higher water concentration (lower solute) to lower water concentration (higher solute)."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "A peeled potato strip is placed in a concentrated salt solution. Which way does net water move?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "Into the potato (from salt water to lower solute inside)."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Out of the potato toward the higher-solute salt water."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the outside salt concentration slider to watch the cell swell in pure water and shrink in salt water."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "ChemLabBench",
+            "presetId": "osmosis-tonicity",
+            "requiredObservations": [
+              {
+                "controlId": "labAction",
+                "value": "add-reagent-or-stress"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "In osmosis, which direction does net water flow?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "From higher water concentration (lower solute) to lower water concentration (higher solute)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "From higher solute to lower solute."
+                },
+                "misconceptionId": "bio.mc.c09-water-moves-toward-lower-solute"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.check.cl1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.osmosis",
+      "variantId": "cl1",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A cell membrane is neither a sealed bag nor an open net — what makes it selectively permeable?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "It allows water and selected small molecules across while blocking other solutes, enabling osmosis."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "It lets every solute pass freely."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "osmosis-tonicity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "extSolute": 0.78,
+          "scenarioTitle": "Selectively Permeable Membrane & Osmosis"
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.check.mc1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.osmosis",
+      "variantId": "mc1",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "When viewing an unstained transparent cheek cell in water at 400x, why doesn't raising magnification to 1000x reveal clear membranes?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Without contrast (staining or diaphragm adjustment), transparent cell boundaries remain invisible regardless of magnification."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because magnification always fixes low contrast."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.osmosis",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Does water enter or leave a cell placed in concentrated salt water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Leaves the cell."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Enters the cell."
+                },
+                "misconceptionId": "bio.mc.c09-water-moves-toward-lower-solute"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "osmosis-tonicity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.osmosis",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Selective Permeability, Osmotic Tonicity & Eukaryotic Organelle Roles."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch05-osmosis",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Selective Permeability, Osmotic Tonicity & Eukaryotic Organelle Roles"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Selective Permeability, Osmotic Tonicity & Eukaryotic Organelle Roles"
+                  },
+                  "accepted": [
+                    "In strong salt water, water exits the cell causing shrinkage/plasmolysis.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Higher salt concentration means LOWER free water concentration."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Water moves by osmosis toward the lower-solute side."
+                },
+                "misconceptionId": "bio.mc.c09-water-moves-toward-lower-solute"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "osmosis-tonicity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.osmosis.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.cell.osmosis-tonicity-compartments"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "What happens to net water movement when a cell is placed in an isotonic solution?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No net gain or loss of water — water enters and leaves at equal rates."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Water stops moving completely."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Higher salt concentration means LOWER free water concentration."
+            },
+            "concreteScaffold": {
+              "en": "Water diffuses down its own concentration gradient — toward higher solute."
+            },
+            "conciseExplanation": {
+              "en": "In strong salt water, water exits the cell causing shrinkage/plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does water enter or leave a cell placed in concentrated salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Leaves the cell."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Enters the cell."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

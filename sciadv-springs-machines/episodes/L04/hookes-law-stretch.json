@@ -1,0 +1,772 @@
+{
+  "id": "ep-l04-hookes-law",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "How Far Does the Spring Stretch?"
+  },
+  "description": {
+    "en": "Guides learners from predicting 300 g spring extension through live slotted-weight testing, causal ordering, stiffness separation, and extension-vs-total-length numeric transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict-stretch",
+  "skills": [
+    "springs-machines.hookes-law-proportionality",
+    "springs-machines.spring-stiffness-property"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes cover competing hardening/softening/saturation models, interactive 100-300 g and stiff-vs-soft spring labs, causal ordering, multi-select rules, and 500 g extension transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-stretch": {
+      "kind": "choice",
+      "storeAs": "pred-stretch",
+      "promptRef": "episodes/L04/predict-stretch.md",
+      "simulationState": "setup-100g",
+      "options": [
+        {
+          "id": "six-cm",
+          "text": {
+            "en": "6 cm, because three times the weight gives three times the stretch."
+          }
+        },
+        {
+          "id": "less-than-six",
+          "text": {
+            "en": "Less than 6 cm, because a spring gets harder to stretch as it stretches."
+          }
+        },
+        {
+          "id": "more-than-six",
+          "text": {
+            "en": "More than 6 cm, because a spring gets easier to stretch as it stretches."
+          }
+        },
+        {
+          "id": "stays-two",
+          "text": {
+            "en": "2 cm, because the 100 g has already stretched it as far as it goes."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-stretch": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-stretch"
+    },
+    "reason-stretch": {
+      "kind": "choice",
+      "storeAs": "reason-stretch",
+      "promptRef": "episodes/L04/reason-stretch.md",
+      "simulationState": "setup-100g",
+      "options": [
+        {
+          "id": "equal-steps",
+          "text": {
+            "en": "Each equal 100 g disc adds the same 2 cm step inside the spring's working range."
+          }
+        },
+        {
+          "id": "harder-coils",
+          "text": {
+            "en": "As coils open out, they pull back harder, so extra weights add smaller steps."
+          },
+          "misconception": "spring-hardens-as-it-stretches"
+        },
+        {
+          "id": "easier-coils",
+          "text": {
+            "en": "Once the first weight loosens the coils, extra weights stretch the spring by bigger steps."
+          },
+          "misconception": "spring-softens-as-it-stretches"
+        },
+        {
+          "id": "already-maxed",
+          "text": {
+            "en": "One weight already stretches the coils out to their stop, so adding more changes nothing."
+          },
+          "misconception": "spring-saturates-at-first-load"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-stretch": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence-stretch"
+    },
+    "confidence-stretch": {
+      "kind": "confidence",
+      "storeAs": "conf-stretch",
+      "promptRef": "episodes/L04/confidence-stretch.md",
+      "simulationState": "setup-100g",
+      "appliesTo": [
+        "pred-stretch",
+        "reason-stretch"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-stretch": "harder-coils",
+            "conf-stretch": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-harder"
+        },
+        {
+          "when": {
+            "reason-stretch": "harder-coils"
+          },
+          "next": "narrow-harder"
+        },
+        {
+          "when": {
+            "reason-stretch": "easier-coils"
+          },
+          "next": "narrow-easier"
+        },
+        {
+          "when": {
+            "reason-stretch": "already-maxed"
+          },
+          "next": "narrow-maxed"
+        },
+        {
+          "when": {
+            "reason-stretch": "equal-steps",
+            "pred-stretch": "six-cm"
+          },
+          "next": "observe-stretch"
+        }
+      ],
+      "default": "narrow-harder"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "simulationState": "setup-100g",
+      "scaffold": "direct-explanation",
+      "next": "observe-stretch"
+    },
+    "refute-harder": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-harder.md",
+      "simulationState": "setup-100g",
+      "scaffold": "refutation",
+      "next": "observe-stretch"
+    },
+    "narrow-harder": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-harder.md",
+      "simulationState": "setup-100g",
+      "scaffold": "narrowing",
+      "next": "observe-stretch"
+    },
+    "narrow-easier": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-easier.md",
+      "simulationState": "setup-100g",
+      "scaffold": "narrowing",
+      "next": "observe-stretch"
+    },
+    "narrow-maxed": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-maxed.md",
+      "simulationState": "setup-100g",
+      "scaffold": "narrowing",
+      "next": "observe-stretch"
+    },
+    "observe-stretch": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-stretch.md",
+      "simulationState": "observe-stretch-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "300 g"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-stretch": "equal-steps",
+            "@first.pred-stretch": "six-cm",
+            "@scaffoldCount": 0
+          },
+          "next": "order-stretch-pattern"
+        }
+      ],
+      "default": "revise-stretch"
+    },
+    "revise-stretch": {
+      "kind": "choice",
+      "storeAs": "revise-stretch",
+      "promptRef": "episodes/L04/revise-stretch.md",
+      "simulationState": "observe-stretch-lab",
+      "correctOptionId": "equal-steps-6",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Right — each 100 g disc added an equal 2 cm step (2, 4, 6 cm), so 300 g gave 6 cm."
+      },
+      "incorrectFeedback": {
+        "en": "Check the readings card and step brackets on the spring for 100 g, 200 g, and 300 g."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the 100 g, 200 g, and 300 g readings together."
+      },
+      "options": [
+        {
+          "id": "equal-steps-6",
+          "text": {
+            "en": "6 cm — each 100 g added an equal 2 cm step (2, 4, 6 cm)."
+          }
+        },
+        {
+          "id": "harder-less",
+          "text": {
+            "en": "Less than 6 cm, because the third 100 g added a smaller step."
+          },
+          "misconception": "spring-hardens-as-it-stretches",
+          "feedback": {
+            "en": "Every bracket on the spring reads +2 cm: 2, 4, and 6 cm — the steps never shrank."
+          }
+        },
+        {
+          "id": "easier-more",
+          "text": {
+            "en": "More than 6 cm, because each extra weight stretched it further than 2 cm."
+          },
+          "misconception": "spring-softens-as-it-stretches",
+          "feedback": {
+            "en": "At 300 g the pointer stopped right at 6 cm, never past 6 cm."
+          }
+        },
+        {
+          "id": "stops-at-2",
+          "text": {
+            "en": "2 cm, because 100 g had already stretched the spring fully."
+          },
+          "misconception": "spring-saturates-at-first-load",
+          "feedback": {
+            "en": "Adding 200 g and 300 g moved the pointer straight down past 2 cm to 4 cm and 6 cm."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-stretch": "correct"
+          },
+          "next": "order-stretch-pattern"
+        },
+        {
+          "when": {
+            "revise-stretch": "harder-less"
+          },
+          "next": "coach-hardens-lab"
+        },
+        {
+          "when": {
+            "revise-stretch": "easier-more"
+          },
+          "next": "coach-softens-lab"
+        },
+        {
+          "when": {
+            "revise-stretch": "stops-at-2"
+          },
+          "next": "coach-saturates-lab"
+        }
+      ],
+      "default": "coach-hardens-lab"
+    },
+    "coach-hardens-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-hardens-lab.md",
+      "simulationState": "coach-hardens-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "300 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-stretch"
+    },
+    "coach-softens-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-softens-lab.md",
+      "simulationState": "coach-softens-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "300 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-stretch"
+    },
+    "coach-saturates-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-saturates-lab.md",
+      "simulationState": "coach-saturates-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "300 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-stretch"
+    },
+    "order-stretch-pattern": {
+      "kind": "order",
+      "storeAs": "order-stretch",
+      "promptRef": "episodes/L04/order-stretch-pattern.md",
+      "simulationState": "summary-hooke",
+      "items": [
+        {
+          "id": "empty-zero",
+          "text": {
+            "en": "Mark the zero position of the empty hanging spring."
+          }
+        },
+        {
+          "id": "equal-steps",
+          "text": {
+            "en": "Hang 100 g, 200 g, and 300 g and observe equal +2 cm steps past zero."
+          }
+        },
+        {
+          "id": "check-ratio",
+          "text": {
+            "en": "Verify that load divided by extension stays fixed for that spring."
+          }
+        },
+        {
+          "id": "stiffer-spring",
+          "text": {
+            "en": "Test a thicker spring with 200 g and see a smaller extension (2 cm vs 4 cm)."
+          }
+        }
+      ],
+      "correctOrder": [
+        "empty-zero",
+        "equal-steps",
+        "check-ratio",
+        "stiffer-spring"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Well ordered — measure from empty zero, confirm equal steps on one spring, then compare a thicker spring."
+      },
+      "incorrectFeedback": {
+        "en": "Start with the empty spring's zero mark and end with comparing a different spring."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the measurement sequence together."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-stretch-pattern": "correct"
+          },
+          "next": "multi-spring-rule"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-order-steps.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "narrowing",
+      "next": "order-stretch-pattern"
+    },
+    "multi-spring-rule": {
+      "kind": "multi",
+      "storeAs": "multi-spring",
+      "promptRef": "episodes/L04/multi-spring-rule.md",
+      "simulationState": "summary-hooke",
+      "correctOptionIds": [
+        "proportional-load",
+        "belongs-to-spring"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "spring-hardens-as-it-stretches",
+        "spring-softens-as-it-stretches",
+        "spring-saturates-at-first-load"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — extension past empty scales proportionally with load, and stiffness belongs to the spring itself."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the 100-300 g readings on one spring with the soft-vs-stiff spring test."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what decides how far a spring stretches."
+      },
+      "options": [
+        {
+          "id": "proportional-load",
+          "component": "proportional",
+          "text": {
+            "en": "Doubling or tripling the weight doubles or triples the extension past empty zero."
+          }
+        },
+        {
+          "id": "belongs-to-spring",
+          "component": "stiffness",
+          "text": {
+            "en": "Adding more weight keeps the stretch per 100 g fixed; only changing the spring changes it."
+          }
+        },
+        {
+          "id": "k-grows-with-load",
+          "component": "load-changes-k",
+          "misconception": "stiffness-changes-with-load",
+          "text": {
+            "en": "Hanging a heavier weight makes the spring itself stiffer, shrinking the stretch per 100 g."
+          },
+          "feedback": {
+            "en": "On the same spring, 100 g, 200 g, and 300 g all gave 2 cm per 100 g — let us compare against a thicker spring."
+          }
+        },
+        {
+          "id": "uses-total-length",
+          "component": "total-len",
+          "misconception": "total-length-confused-with-extension",
+          "text": {
+            "en": "Proportionality applies to the spring's total hanging length, not the extra stretch past empty."
+          },
+          "feedback": {
+            "en": "Proportionality starts at 0 cm when empty — it applies only to extension past the empty mark."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-spring-rule": "correct"
+          },
+          "next": "numeric-spring-transfer"
+        },
+        {
+          "when": {
+            "@component.multi-spring.load-changes-k": "extra"
+          },
+          "next": "coach-stiff-lab"
+        },
+        {
+          "when": {
+            "@component.multi-spring.total-len": "extra"
+          },
+          "next": "coach-extension-vs-total"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-stiff-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-stiff-lab.md",
+      "simulationState": "coach-stiff-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Stiff 200 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-spring-rule"
+    },
+    "coach-extension-vs-total": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-extension-vs-total.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "refutation",
+      "next": "multi-spring-rule"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-missing.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "narrowing",
+      "next": "multi-spring-rule"
+    },
+    "numeric-spring-transfer": {
+      "kind": "numeric",
+      "storeAs": "num-stretch",
+      "promptRef": "episodes/L04/numeric-spring-transfer.md",
+      "simulationState": "summary-hooke",
+      "answer": 15,
+      "tolerance": 0.1,
+      "units": [
+        "cm",
+        "m"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "stiffness-changes-with-load",
+        "total-length-confused-with-extension",
+        "spring-hardens-as-it-stretches",
+        "spring-saturates-at-first-load"
+      ],
+      "confirmFeedback": {
+        "en": "Correct! 200 g gave 6 cm extension (3 cm per 100 g), so 500 g stretches it 15 cm past empty."
+      },
+      "incorrectFeedback": {
+        "en": "Use the 6 cm extension for 200 g (3 cm per 100 g) and scale proportionally to 500 g."
+      },
+      "exhaustedFeedback": {
+        "en": "With 3 cm per 100 g, 500 g gives 15 cm of extension. Let us wrap up."
+      },
+      "wrongValues": [
+        {
+          "value": 27,
+          "tolerance": 0.2,
+          "misconception": "total-length-confused-with-extension",
+          "feedback": {
+            "en": "27 cm is the spring's total length (12 cm empty + 15 cm stretch). Give only the extension past empty."
+          }
+        },
+        {
+          "value": 45,
+          "tolerance": 0.5,
+          "misconception": "total-length-confused-with-extension",
+          "feedback": {
+            "en": "45 cm scales the 18 cm total length by 2.5 instead of scaling only the 6 cm extension past empty."
+          }
+        },
+        {
+          "value": 9,
+          "tolerance": 0.2,
+          "misconception": "spring-hardens-as-it-stretches",
+          "feedback": {
+            "en": "9 cm assumes extra weight stretches less per 100 g — here each 100 g keeps adding 3 cm, giving 15 cm."
+          }
+        },
+        {
+          "value": 6,
+          "tolerance": 0.2,
+          "misconception": "spring-saturates-at-first-load",
+          "feedback": {
+            "en": "6 cm is only the extension for 200 g; hanging 500 g stretches the spring 2.5 times farther."
+          }
+        }
+      ],
+      "next": "route-numeric"
+    },
+    "route-numeric": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-spring-transfer": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "num-stretch": {
+                  "gte": 26.5,
+                  "lte": 27.5
+                }
+              },
+              {
+                "num-stretch": {
+                  "gte": 44.5,
+                  "lte": 45.5
+                }
+              }
+            ]
+          },
+          "next": "coach-num-total-len"
+        },
+        {
+          "when": {
+            "num-stretch": {
+              "gte": 8.5,
+              "lte": 9.5
+            }
+          },
+          "next": "coach-num-hardens"
+        },
+        {
+          "when": {
+            "num-stretch": {
+              "gte": 5.5,
+              "lte": 6.5
+            }
+          },
+          "next": "coach-num-saturates"
+        }
+      ],
+      "default": "coach-num-ratio"
+    },
+    "coach-num-total-len": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-total-len.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "refutation",
+      "next": "numeric-spring-transfer"
+    },
+    "coach-num-hardens": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-hardens.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "refutation",
+      "next": "numeric-spring-transfer"
+    },
+    "coach-num-saturates": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-saturates.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "refutation",
+      "next": "numeric-spring-transfer"
+    },
+    "coach-num-ratio": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-ratio.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "direct-explanation",
+      "next": "numeric-spring-transfer"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary-hooke",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-complete.md",
+      "simulationState": "summary-hooke",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "order-stretch-pattern",
+          "skillId": "springs-machines.spring-stiffness-property"
+        },
+        {
+          "from": "numeric-spring-transfer",
+          "skillId": "springs-machines.hookes-law-proportionality"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-supported.md",
+      "simulationState": "summary-hooke",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "revise-stretch",
+          "skillId": "springs-machines.hookes-law-proportionality"
+        },
+        {
+          "from": "order-stretch-pattern",
+          "skillId": "springs-machines.spring-stiffness-property"
+        },
+        {
+          "from": "numeric-spring-transfer",
+          "skillId": "springs-machines.hookes-law-proportionality"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary-hooke",
+      "outcome": "unresolved",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-skipped.md",
+      "simulationState": "setup-100g",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

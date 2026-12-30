@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-059",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.enzyme-nonliving-catalyst"
+  ],
+  "stem": {
+    "en": "Why does a tiny spoonful of bio-enzyme detergent clean a whole bucket of stained clothes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Each enzyme molecule detaches intact after cutting a stain and works again on the next strand"
+      },
+      "feedback": {
+        "en": "Correct. Enzymes are reusable catalysts that are not consumed when they cut stain molecules."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The enzymes are living microbes that divide every 20 minutes inside the bucket"
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Enzymes have no cells or DNA and cannot divide; a small dose works because each molecule is reused."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Each enzyme molecule is used up on one stain, so one spoonful only works on tiny marks"
+      },
+      "misconception": "catalyst-is-consumed",
+      "feedback": {
+        "en": "Enzymes are not used up after one reaction; each intact enzyme cuts thousands of bonds."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One enzyme shape cuts protein, starch, and oil all at the same time"
+      },
+      "misconception": "one-enzyme-cleans-all-stains",
+      "feedback": {
+        "en": "Each enzyme matches one stain type; reuse, not a universal shape, lets a small dose go far."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

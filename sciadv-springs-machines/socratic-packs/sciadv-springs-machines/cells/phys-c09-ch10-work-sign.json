@@ -1,0 +1,1296 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch10.work-sign.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 4 kg box is lifted straight up by 2 m (g = 10 m/s^2, so lifting force F = 40 N upward). How much work does the lifting force do?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "80 J (W = F x s = 40 N x 2 m, force and displacement both upward)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "8 J (multiplying mass 4 kg by 2 m without weight)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "0 J (because the box is lifted slowly)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "First find the upward lifting force F = m g, then multiply by the upward displacement s."
+            },
+            "concreteScaffold": {
+              "en": "Weight = 4 kg x 10 m/s^2 = 40 N. Moving 2 m along that force gives W = 40 x 2 = 80 J."
+            },
+            "conciseExplanation": {
+              "en": "Positive work equals force times displacement in the direction of the force: 40 N x 2 m = 80 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the lifting force needed to raise a 4 kg box steadily?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "40 N (since mg = 4 x 10)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4 N"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Lifting a 4 kg Box by 2 m",
+          "workCase": "lift-box",
+          "dispM": 2,
+          "forceN": 40
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A weightlifter holds a heavy barbell still above her head for 5 seconds, and coins slide to a stop across a rough table. What work is done on the barbell and by friction on the coins?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Zero on the barbell (s = 0), negative by friction on the sliding coins"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Positive on the barbell because her arms get tired, and negative on the coins"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Positive on both because a force acts on both"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the barbell moves at all while held still, and which way friction pushes the sliding coins."
+            },
+            "concreteScaffold": {
+              "en": "Barbell has s = 0 m -> W = 0 J. Friction points opposite to the coins' slide -> negative work."
+            },
+            "conciseExplanation": {
+              "en": "Mechanical work requires displacement along the force line: zero displacement gives 0 J, and opposing force gives negative work."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a heavy barbell stays completely stationary for 5 s, what is its displacement s?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 m (so mechanical work = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "5 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Holding a Barbell Still (s = 0 m)",
+          "workCase": "hold-barbell",
+          "dispM": 0,
+          "forceN": 80
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A fast football strikes a goalkeeper's gloves. During contact, the ball moves forward while the gloves push backward on the ball to stop it. What is the sign of work done by the gloves on the ball?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Negative work on the ball (force backward opposes forward displacement)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Positive work because the goalkeeper exerts a strong force"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Zero work because the contact is very brief"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the direction of the gloves' push on the ball with the direction the ball moves during contact."
+            },
+            "concreteScaffold": {
+              "en": "The ball moves forward while the gloves push backward — opposite directions mean negative work."
+            },
+            "conciseExplanation": {
+              "en": "When force opposes displacement, mechanical work is negative and removes kinetic energy from the ball."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When a force points opposite to an object's motion, is its work positive or negative?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Negative work"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Positive work"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Stopping a Moving Ball: Opposing Force",
+          "workCase": "slide-friction",
+          "dispM": 1,
+          "forceN": 50,
+          "initKE": 50
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A trolley with 60 J of kinetic energy crosses a 2 m rough patch where friction pushes back with 10 N. How much kinetic energy remains after the patch?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "40 J (friction does -10 N x 2 m = -20 J of work, leaving 60 - 20 = 40 J)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "50 J (subtracting the 10 N force directly from 60 J)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "60 J (friction does no work on a level floor)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compute the work done by backward friction over 2 m: W = -F x s."
+            },
+            "concreteScaffold": {
+              "en": "W_friction = -10 N x 2 m = -20 J. Adding -20 J to 60 J leaves 40 J."
+            },
+            "conciseExplanation": {
+              "en": "Negative work by friction (-20 J) converts 20 J of kinetic energy into heat, leaving 40 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How much work does a 10 N backward friction force do over 2 m?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "-20 J"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "-10 J"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Trolley (60 J) Crossing 2 m Rough Patch (10 N)",
+          "workCase": "slide-friction",
+          "dispM": 2,
+          "forceN": 10,
+          "initKE": 60
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v5",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Compare holding a bucket still versus lifting that bucket straight up from the ground. In which case does your upward pull do positive mechanical work?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only while lifting the bucket straight up (force and displacement both upward)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Both cases, because a force is applied even when nothing moves"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Neither case, because gravity pulls downward"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check which case has non-zero displacement in the direction of your upward pull."
+            },
+            "concreteScaffold": {
+              "en": "Holding still has s = 0 -> W = 0 J. Lifting upward has F up and s up -> positive work."
+            },
+            "conciseExplanation": {
+              "en": "Positive mechanical work is done only when the bucket actually moves upward along the upward force."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does pushing on an immovable wall do mechanical work?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (s = 0, so W = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes, because you push hard"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Lifting a Bucket Straight Up vs Holding Still",
+          "workCase": "lift-box",
+          "dispM": 1.5,
+          "forceN": 50
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Edge case: You push a heavy crate 3 m forward with 20 N, then push it 3 m back to the start against 20 N of friction. Is the total work done by friction zero?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — friction opposes motion on BOTH legs, so total friction work is -120 J"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — because net displacement is zero, friction work cancels to 0 J"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the direction of friction on the outward leg AND on the return leg."
+            },
+            "concreteScaffold": {
+              "en": "Friction reverses to oppose motion on both legs: (-60 J) + (-60 J) = -120 J."
+            },
+            "conciseExplanation": {
+              "en": "Friction always opposes instantaneous motion, so negative work accumulates along the full path."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does friction do positive work on the return trip?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it still opposes motion (negative work)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": "phys.mc.c09-holding-load-does-mechanical-work",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check what tripped you up on mechanical work:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know mechanical work needs displacement along the force line (s = 0 gives W = 0 J)."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought holding a heavy load still or pushing hard always counts as positive mechanical work."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": "phys.mc.c09-holding-load-does-mechanical-work",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply W = F x s back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the mechanics sandbox, if the weightlifter applies 40 N upward while holding the barbell stationary (s = 0 m), predict the mechanical work counter reading:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-pos",
+                "label": {
+                  "en": "Positive work because 40 N is applied"
+                }
+              },
+              {
+                "id": "p-zero",
+                "label": {
+                  "en": "Exactly 0 J because displacement s = 0 m"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Displacement slider in the mechanics sandbox from 0 m to 2 m and watch how the work readout changes."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "work-sign",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the scientific rule for when a force does positive, zero, or negative mechanical work."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Work W = F x s is 0 J when s = 0, positive when displacement is along F, and negative when F opposes motion."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Any force that makes muscles tired performs positive mechanical work even at zero displacement."
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Look at the work counter when s = 0 m vs s = 2 m."
+            },
+            "concreteScaffold": {
+              "en": "W = 40 N x 0 m = 0 J; lifting 2 m gives +80 J; friction opposing motion gives negative work."
+            },
+            "conciseExplanation": {
+              "en": "Biological fatigue is not mechanical work on the object; mechanical work requires displacement along the force."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If F = 50 N and s = 0 m, what is W?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 J"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "50 J"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm1",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A steering wheel of radius 30 cm is fixed to a 3 cm axle. Why can a 50 N push at the outer rim turn a stiff axle that the same 50 N push on the bare column cannot?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The push acts 10 times farther from the centre, so its turning effect is 10 times larger."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The spokes of the wheel create extra energy out of nothing."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The rim stores part of the push and releases a bigger force later."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the outer wheel radius (30 cm) with the inner axle radius (3 cm)."
+            },
+            "concreteScaffold": {
+              "en": "Pushing 10 times farther out makes your hand travel 10 times farther for the same turn, multiplying the turning effect by 30 / 3 = 10."
+            },
+            "conciseExplanation": {
+              "en": "A wheel and axle trades a longer rim travel for a smaller effort (MA = R / r = 10), keeping work conserved."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if R = 30 cm and r = 3 cm, what is the mechanical advantage R / r?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "10 (rim push acts 10 times farther out)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "1 (both turn together so no gain)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "wheel-axle",
+        "params": {
+          "scenarioMode": "wheel-axle",
+          "wheelCase": "steering",
+          "wheelR": 30,
+          "axleR": 3,
+          "effortN": 50,
+          "turnDeg": 20,
+          "hideObsText": true,
+          "scenarioTitle": "Steering Wheel (R = 30 cm) vs Axle (r = 3 cm)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm2",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A winch has two drums fixed on one shaft: drum P (radius 24 cm) and drum Q (radius 6 cm). The load rope winds on drum Q. Where should the operator push for the smallest effort?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "On drum P, because its larger radius gives MA = 24 / 6 = 4."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "On drum Q, because pushing right next to the rope transfers force directly."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "On either drum, because both drums turn together on the same shaft."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the radius of drum P (24 cm) with the load drum Q (6 cm)."
+            },
+            "concreteScaffold": {
+              "en": "Pushing at the larger radius moves the effort 4 times farther than the load rope, so effort drops to one-fourth of the load."
+            },
+            "conciseExplanation": {
+              "en": "For a fixed load drum Q, applying effort on the larger drum P gives MA = 24 / 6 = 4 and the smallest effort."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: to minimise effort on a wheel-and-axle winch, push at the..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "larger radius drum (drum P)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "smaller radius drum (drum Q)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "wheel-axle",
+        "params": {
+          "scenarioMode": "wheel-axle",
+          "wheelCase": "winch-drums",
+          "wheelR": 24,
+          "axleR": 6,
+          "effortN": 100,
+          "turnDeg": 25,
+          "hideObsText": true,
+          "scenarioTitle": "Winch Drums: Drum P (24 cm) vs Drum Q (6 cm)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm3",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Within its elastic limit, a coil spring stretches 1.5 cm under a 50 g load. How far does a 150 g load stretch the same spring?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "4.5 cm, because 3 times the load produces 3 times the extension."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Less than 4.5 cm, because the spring grows stiffer as it stretches."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Still 1.5 cm, because the spring has already reached its stretch."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 150 g with 50 g: how many 50 g weights make 150 g?"
+            },
+            "concreteScaffold": {
+              "en": "Within the elastic limit, each 50 g weight adds the same 1.5 cm stretch: 3 × 1.5 cm = 4.5 cm."
+            },
+            "conciseExplanation": {
+              "en": "By Hooke's law (F = kx), extension is directly proportional to load within the elastic limit."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if 50 g stretches a spring by 1.5 cm, then 100 g stretches it by..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "3.0 cm (twice the load -> twice the stretch)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "1.5 cm (unchanged)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "spring-hooke",
+        "params": {
+          "scenarioMode": "spring-hooke",
+          "loadG": 50,
+          "cmPer50g": 1.5,
+          "hideObsText": true,
+          "scenarioTitle": "Hooke's Law: 50 g -> 1.5 cm, What About 150 g?",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm4",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A pull grows steadily from 0 N to 4 N while stretching a spring by 4 cm (0.04 m). Why is the work done 0.08 J instead of 4 N × 0.04 m = 0.16 J?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The force starts at 0 N and averages only 2 N over the stretch, so W = 2 N × 0.04 m = 0.08 J."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The spring's pull cancels your pull completely so net work is zero."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Only the final 4 N at the end counts toward work."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Look at the shaded triangle under the F-x line: is it a full rectangle or half a rectangle?"
+            },
+            "concreteScaffold": {
+              "en": "The pull rises linearly from 0 N to 4 N, so its average value is (0 + 4)/2 = 2 N, giving W = ½ × 4 N × 0.04 m = 0.08 J."
+            },
+            "conciseExplanation": {
+              "en": "Work done stretching a spring equals the triangle area under F = kx: W = ½ F_max x = ½ k x²."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: the area of the triangle under F = kx is..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "half the rectangle (average force × stretch)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "the full rectangle (maximum force × stretch)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "spring-energy",
+        "params": {
+          "scenarioMode": "spring-energy",
+          "energyCase": "avg-pull",
+          "springK": 100,
+          "stretchCm": 4,
+          "hideObsText": true,
+          "scenarioTitle": "Growing Pull (0 N -> 4 N over 4 cm): Triangle Area Work",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm5",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A k = 100 N/m spring launcher released from 6 cm launches a 0.5 kg ball at 0.85 m/s. If released from 12 cm (twice the stretch) with no energy lost, what speed does the ball reach?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "About 1.7 m/s: doubling stretch stores 4 times the energy, which gives 2 times the speed."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "About 3.4 m/s: 4 times the energy gives 4 times the speed."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "About 0.85 m/s: speed depends only on k, not on stretch."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "How does stored elastic energy U = ½ k x² change when x doubles from 6 cm to 12 cm?"
+            },
+            "concreteScaffold": {
+              "en": "Doubling x makes x² four times larger (4× energy). Since kinetic energy is ½ m v², 4× energy means v² is 4× larger, so v doubles (2 × 0.85 = 1.7 m/s)."
+            },
+            "conciseExplanation": {
+              "en": "Both elastic energy (½ k x²) and kinetic energy (½ m v²) scale with the square, so v is proportional to x."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if kinetic energy ½ m v² becomes 4 times larger, speed v becomes..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2 times larger (since 2² = 4)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4 times larger"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "spring-energy",
+        "params": {
+          "scenarioMode": "spring-energy",
+          "energyCase": "launcher-speed",
+          "springK": 100,
+          "stretchCm": 6,
+          "hideObsText": true,
+          "scenarioTitle": "Spring Launcher (k = 100 N/m): 6 cm vs 12 cm Pull-Back",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.sm6",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.work-sign.check",
+      "variantId": "sm6",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A stiff spring (k = 200 N/m) pulled back 5 cm stores 0.25 J. How far must a soft spring (k = 50 N/m, one-fourth as stiff) be pulled back to store the same 0.25 J?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "10 cm, because a quarter of k needs twice the pull-back (2² = 4) for the same ½ k x²."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "20 cm, because one-fourth the stiffness needs four times the pull-back."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "5 cm, because the same target energy always needs the same pull-back."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In U = ½ k x², if k becomes ¼ as large, how much larger must x² become to keep U = 0.25 J?"
+            },
+            "concreteScaffold": {
+              "en": "To keep ½ k x² constant when k drops by 4×, x² must grow by 4×, so x grows by √4 = 2×: 2 × 5 cm = 10 cm."
+            },
+            "conciseExplanation": {
+              "en": "Check: ½ × 50 N/m × (0.10 m)² = 25 × 0.01 = 0.25 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: to make x² four times larger, you multiply x by..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2 (twice the stretch)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4 (four times the stretch)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "spring-energy",
+        "params": {
+          "scenarioMode": "spring-energy",
+          "energyCase": "stiff-vs-soft",
+          "springK": 50,
+          "stretchCm": 5,
+          "targetJ": 0.25,
+          "hideObsText": true,
+          "scenarioTitle": "Soft Spring (k = 50 N/m): Find Pull-Back for 0.25 J",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

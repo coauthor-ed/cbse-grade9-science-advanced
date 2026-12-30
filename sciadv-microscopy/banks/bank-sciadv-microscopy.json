@@ -305,7 +305,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "science.magnification-vs-resolution"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-031.json",
@@ -335,7 +338,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "science.wavelength-sets-resolution"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-034.json",
@@ -486,6 +492,34 @@
       "estimatedTimeSec": 120,
       "practice": "test",
       "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-049.json",
+      "type": "mcq-single@2",
+      "topicId": "resolution-and-electron-microscopy",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "science.magnification-vs-resolution",
+        "science.wavelength-sets-resolution"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-050.json",
+      "type": "mcq-single@2",
+      "topicId": "resolution-and-electron-microscopy",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "science.magnification-vs-resolution",
+        "science.wavelength-sets-resolution"
+      ]
     }
   ],
   "authoring": {

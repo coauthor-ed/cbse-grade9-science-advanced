@@ -1,0 +1,631 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch04.octet-cap.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How did you distribute electrons into K, L, M, N shells?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped counting total electrons."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Since M shell has 2n^2 = 18 capacity, potassium (Z = 19) is 2, 8, 9."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Bohr-Bury rules cap the outermost shell at 8 electrons, so the 19th electron enters the N shell."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Potassium has atomic number Z = 19. What is its Bohr electron configuration?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "2, 8, 9 (putting the 19th electron in M shell)."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "2, 8, 8, 1 (outermost shell holds at most 8, so the 19th starts the N shell)."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the 19th electron out from the M shell to the N shell to satisfy the outer-shell cap of 8."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "AtomNuclearBench",
+            "presetId": "octet-shell-cap",
+            "requiredObservations": [
+              {
+                "controlId": "quantumAction",
+                "value": "vary-frequency-vs-intensity"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why is potassium's configuration 2, 8, 8, 1 instead of 2, 8, 9?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Bohr-Bury rules cap the outermost shell at 8 electrons, so the 19th electron enters the N shell."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Because M shell can never hold more than 8 electrons in any element."
+                },
+                "misconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.check.at1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.octet-cap",
+      "variantId": "at1",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "An atom has 17 electrons (Chlorine). Which is its valence shell and how many valence electrons does it have?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "M shell (3rd shell) with 7 valence electrons (2, 8, 7)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "L shell with 8 valence electrons."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "octet-shell-cap",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "shellFrac": 0.25,
+          "scenarioTitle": "Chlorine (Z = 17): Shell Configuration 2, 8, 7"
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.check.bd1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.octet-cap",
+      "variantId": "bd1",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Fluorine has configuration 2, 7. What does its Lewis symbol show?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only the 7 outermost (valence) electrons around F."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "All 9 electrons."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "octet-shell-cap",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "shellFrac": 0.25,
+          "scenarioTitle": "Fluorine (2, 7): 7 Valence Electrons"
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.check.bd2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.octet-cap",
+      "variantId": "bd2",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In hydrogen fluoride (H-F), fluorine has 2 shared electrons plus 6 non-bonding electrons. Why is that stable?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Together they complete F's outer octet of 8 valence electrons."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because F needs 9 electrons."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "octet-shell-cap",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "shellFrac": 0.85,
+          "scenarioTitle": "Completing the Outer Octet (8 Electrons)"
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.octet-cap",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Outermost-Shell Octet Cap in Potassium (2,8,8,1) and Calcium (2,8,8,2)."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch04-octet-cap",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Outermost-Shell Octet Cap in Potassium (2,8,8,1) and Calcium (2,8,8,2)"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Outermost-Shell Octet Cap in Potassium (2,8,8,1) and Calcium (2,8,8,2)"
+                  },
+                  "accepted": [
+                    "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2).",
+                    "So K is 2, 8, 8, 1 and Ca is 2, 8, 8, 2.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Since M shell has 2n^2 = 18 capacity, potassium (Z = 19) is 2, 8, 9."
+                },
+                "misconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "octet-shell-cap",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.octet-cap.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "What is the Bohr configuration of Calcium (Z = 20)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "2, 8, 8, 2 (2 valence electrons in N shell)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "2, 8, 10."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the Bohr-Bury rule: outermost shell <= 8 electrons."
+            },
+            "concreteScaffold": {
+              "en": "After 2, 8, 8 (Argon, 18), the 19th electron must start shell N."
+            },
+            "conciseExplanation": {
+              "en": "So K (19) is 2, 8, 8, 1 (valency 1) and Ca (20) is 2, 8, 8, 2 (valency 2)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the configuration of chlorine (Z = 17)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2, 8, 7 (M shell, 7 valence electrons)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "2, 9, 6."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

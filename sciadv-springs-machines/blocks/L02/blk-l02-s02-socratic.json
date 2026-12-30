@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-s02-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L02/pulley-tension.json",
+  "simulation": {
+    "src": "simulations/L02/PulleyTensionLabScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

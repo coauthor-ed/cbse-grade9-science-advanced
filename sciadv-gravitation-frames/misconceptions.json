@@ -38,6 +38,215 @@
         "title": "Same distance, same gravity",
         "killedBy": "Above the surface g falls with the square of R/(R+h) and never reaches zero; below it, g falls in a straight line with depth to zero at the centre. So the same distance up and down gives two different readings."
       }
+    },
+    {
+      "id": "radial-outward-escape",
+      "topic": "motion",
+      "en": "Thinking an object released from circular motion shoots straight outward away from the centre along the radius",
+      "example": "Predicting a marble flies straight outward from the centre of the ring when the ring is lifted",
+      "provisional": true,
+      "card": {
+        "title": "Outward along the radius",
+        "killedBy": "When the ring is lifted, the marble leaves straight ahead along the tangent line at the release point, 90 degrees from the outward radius."
+      }
+    },
+    {
+      "id": "curved-impetus-continues",
+      "topic": "motion",
+      "en": "Expecting an object moving round a circle to keep curving on its own after the circular wall or string is removed",
+      "example": "Predicting a marble keeps going round in a circle or wide curve after lifting the ring",
+      "provisional": true,
+      "card": {
+        "title": "Curved path carries on",
+        "killedBy": "Once the tape ring is lifted, equal-time dots lie along a ruler-straight tangent line because nothing pushes the marble sideways anymore."
+      }
+    },
+    {
+      "id": "backward-push-in-accelerating-frame",
+      "topic": "motion",
+      "en": "A real backward push acts on a tilted bob or passenger inside a forward-accelerating bus, even from the road",
+      "example": "Claiming air, the seat, or motion pushes a hanging bob backward inside an accelerating bus",
+      "provisional": true,
+      "card": {
+        "title": "Real backward push idea",
+        "killedBy": "From the pavement, no object touches or pushes the bob backward: Earth pulls straight down and the tilted string pulls up and forward to speed the bob up with the bus."
+      }
+    },
+    {
+      "id": "gravity-tilts-with-motion",
+      "topic": "motion",
+      "en": "When a vehicle accelerates, Earth's gravity tilts sideways with the motion instead of pulling straight down",
+      "example": "Saying gravity itself tilts the hanging bob backward while the bus pulls away",
+      "provisional": true,
+      "card": {
+        "title": "Tilting-gravity idea",
+        "killedBy": "Gravity always pulls straight down toward Earth's centre; only the string leans forward so its horizontal pull accelerates the bob."
+      }
+    },
+    {
+      "id": "still-in-bus-means-zero-net-force",
+      "topic": "motion",
+      "en": "If an object sits still relative to an accelerating bus, the real forces on it must add to zero in the road frame too",
+      "example": "Saying the forces on a tilted hanging bob cancel to zero from the pavement",
+      "provisional": true,
+      "card": {
+        "title": "Still-inside means zero net force",
+        "killedBy": "From the road, the bob speeds up forward alongside the bus, so the real forces leave an unbalanced forward pull."
+      }
+    },
+    {
+      "id": "centrifugal-is-real-outward-force",
+      "topic": "motion",
+      "en": "A real outward centrifugal force acts on an orbiting body in the Sun's or Earth's frame to balance gravity",
+      "example": "Saying Earth stays in orbit because a real outward push balances the Sun's pull",
+      "provisional": true,
+      "card": {
+        "title": "Real outward balance force",
+        "killedBy": "Nothing outside Earth pushes it outward: when gravity cuts off, Earth flies straight along the tangent at 90 degrees to the radius, proving only the inward pull was real."
+      }
+    },
+    {
+      "id": "compact-shape-falls-faster",
+      "topic": "motion",
+      "en": "A compact or crumpled shape naturally falls faster than a wide flat shape even when no air is present",
+      "example": "Predicting a crumpled paper ball still lands before an equal-mass flat sheet inside a pumped-out vacuum tube",
+      "provisional": true,
+      "card": {
+        "title": "Compact shape always wins",
+        "killedBy": "Once all air is pumped out of the tubes, a flat paper sheet and a crumpled ball fall side by side and touch the bottom at the exact same instant."
+      }
+    },
+    {
+      "id": "no-air-means-no-gravity",
+      "topic": "motion",
+      "en": "Pumping out the air removes gravity too, so objects float or hover in a vacuum",
+      "example": "Predicting paper pieces float inside an evacuated glass tube or that a hammer floats on the airless Moon",
+      "provisional": true,
+      "card": {
+        "title": "No air means no gravity",
+        "killedBy": "Gravity does not need air — in a pumped-out tube or on the airless Moon, dropped objects still fall straight down."
+      }
+    },
+    {
+      "id": "gravity-constant-with-height",
+      "topic": "motion",
+      "en": "Earth's gravity stays fixed at 9.8 m/s² at every height above the ground",
+      "example": "Predicting a probe 800 km or 6400 km above Earth still reads 9.80 m/s²",
+      "provisional": true,
+      "card": {
+        "title": "Same 9.8 everywhere up",
+        "killedBy": "Moving farther from Earth's centre weakens gravity: the gauge drops from 9.80 m/s² at the ground to 7.74 m/s² at 800 km and 2.45 m/s² at 6400 km."
+      }
+    },
+    {
+      "id": "distance-subtracts-perpendicular-legs",
+      "topic": "motion",
+      "en": "Turning 90 degrees cancels part of the distance already walked, so total distance is the difference of the two legs",
+      "example": "Walking 60 m east then 80 m north reported as 20 m of total distance",
+      "provisional": true,
+      "card": {
+        "title": "Turning erases distance",
+        "killedBy": "A pedometer never counts backward when you turn a corner — every leg adds positively to total distance (60 m + 80 m = 140 m)."
+      }
+    },
+    {
+      "id": "distance-uses-straight-shortcut",
+      "topic": "motion",
+      "en": "Total distance walked along a bent path equals the straight-line shortcut joining start and finish",
+      "example": "Using the Pythagorean hypotenuse (100 m) as the distance walked along 60 m east and 80 m north",
+      "provisional": true,
+      "card": {
+        "title": "Shortcut equals path",
+        "killedBy": "The straight hypotenuse is the displacement; the distance actually walked follows every metre of the two legs (60 m + 80 m = 140 m)."
+      }
+    },
+    {
+      "id": "displacement-equals-distance-on-turn",
+      "topic": "motion",
+      "en": "Displacement after a right-angle turn equals the sum of the two leg lengths walked",
+      "example": "Reporting 60 m + 80 m = 140 m as the displacement after walking 60 m east and 80 m north",
+      "provisional": true,
+      "card": {
+        "title": "Bent path is displacement",
+        "killedBy": "Displacement is the straight-line arrow from start to finish — the hypotenuse of the right triangle (100 m), always shorter than the bent path (140 m)."
+      }
+    },
+    {
+      "id": "displacement-subtracts-perpendicular-legs",
+      "topic": "motion",
+      "en": "Displacement for two perpendicular legs is found by subtracting the shorter leg from the longer leg",
+      "example": "Reporting 80 m - 60 m = 20 m as the displacement for 60 m east then 80 m north",
+      "provisional": true,
+      "card": {
+        "title": "Subtracting right-angle legs",
+        "killedBy": "Legs subtract only when they point in exact opposite directions (180 degrees apart); at 90 degrees they form a right triangle whose hypotenuse is found by Pythagoras."
+      }
+    },
+    {
+      "id": "average-velocity-uses-distance",
+      "topic": "motion",
+      "en": "Average velocity magnitude is found by dividing total distance walked by total time",
+      "example": "Dividing 140 m distance by 20 s to report 7 m/s as average velocity instead of 100 m / 20 s = 5 m/s",
+      "provisional": true,
+      "card": {
+        "title": "Distance gives velocity",
+        "killedBy": "Distance divided by time is average speed (a scalar); average velocity is displacement divided by time (5 m/s along the straight shift)."
+      }
+    },
+    {
+      "id": "velocity-multiplies-displacement-by-time",
+      "topic": "motion",
+      "en": "Average velocity is found by multiplying displacement by time instead of dividing by time",
+      "example": "Multiplying 100 m by 20 s to get 2000 instead of 5 m/s",
+      "provisional": true,
+      "card": {
+        "title": "Multiplying by time",
+        "killedBy": "Multiplying metres by seconds makes a slower trip give a bigger number; velocity measures displacement per second, so you divide by time."
+      }
+    },
+    {
+      "id": "freefall-speed-equals-g",
+      "topic": "motion",
+      "en": "Treating gravitational acceleration g as a constant falling speed rather than the speed gained each second",
+      "example": "Reporting 10 m/s as the speed after 3 s of free fall at g = 10 m/s² instead of 30 m/s",
+      "provisional": true,
+      "card": {
+        "title": "Gravity is a steady speed",
+        "killedBy": "10 m/s² means speed grows by 10 m/s every second — after 3 s from rest, the falling object reaches 30 m/s."
+      }
+    },
+    {
+      "id": "freefall-distance-uses-final-speed",
+      "topic": "motion",
+      "en": "Multiplying final speed by fall time (v × t) for free-fall distance from rest instead of using half the final speed",
+      "example": "Using 30 m/s × 3 s = 90 m instead of 0.5 × 30 × 3 = 45 m for a 3 s drop from rest",
+      "provisional": true,
+      "card": {
+        "title": "Full final speed all the way",
+        "killedBy": "A dropped ball starts at 0 m/s, not its final speed — its average speed is half the final speed, giving the triangle area 0.5 × v × t."
+      }
+    },
+    {
+      "id": "freefall-distance-uses-average-speed-only",
+      "topic": "motion",
+      "en": "Reporting average speed (half the final speed) directly as the distance fallen without multiplying by total fall time",
+      "example": "Reporting 15 m as the distance fallen in 3 s when average speed is 15 m/s instead of 15 × 3 = 45 m",
+      "provisional": true,
+      "card": {
+        "title": "Average speed equals distance",
+        "killedBy": "Average speed tells how many metres are covered in one second; over 3 s of fall, you must multiply by 3 s to get 45 m."
+      }
+    },
+    {
+      "id": "height-above-floor-uses-distance-fallen",
+      "topic": "motion",
+      "en": "Reporting the distance fallen from the top release bar directly as the height remaining above the floor",
+      "example": "Reporting 45 m as the height above the floor after falling 45 m from a 100 m tower instead of 100 - 45 = 55 m",
+      "provisional": true,
+      "card": {
+        "title": "Drop distance equals height",
+        "killedBy": "Distance fallen is measured downward from the top bar; subtract it from the tower height to find how high the object remains above the floor."
+      }
     }
   ]
 }

@@ -1,0 +1,177 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "ChemLabBench",
+      "title": {
+        "en": "Stoichiometry, Titration, Equilibrium & Colligative Wet-Lab Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models chemical purity, mass percentage, Tyndall scattering, closed-system mass conservation, constant proportions, and polyatomic brackets."
+      },
+      "controls": {
+        "labAction": {
+          "type": "enum",
+          "values": [
+            "initial-mix",
+            "add-reagent-or-stress",
+            "equilibrium-readout"
+          ],
+          "default": "initial-mix"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "labAction": "initial-mix"
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Measured reagents, indicators, or solution compartments before perturbation."
+              },
+              "add-reagent-or-stress": {
+                "en": "Adding limiting/excess reagent, acid/base titrant, inert gas, or concentration/temperature stress updates Q, K, pH, or osmotic flow."
+              },
+              "equilibrium-readout": {
+                "en": "Final mole table, pH/equivalence point, or colligative van 't Hoff i factor readout displayed."
+              }
+            }
+          }
+        },
+        "polyatomic-brackets": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "polyatomic-brackets",
+            "bracketOn": 0.85
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Compare Ca(OH)2 with CaOH2."
+              },
+              "add-reagent-or-stress": {
+                "en": "Brackets multiply every atom inside the polyatomic ion: Ca(OH)2 has 2 O and 2 H, whereas CaOH2 has only 1 O."
+              },
+              "equilibrium-readout": {
+                "en": "Always enclose a polyatomic ion in brackets whenever its subscript is 2 or more."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/LewisDotScene.js",
+          "onInteractObserve": {
+            "control": "labAction",
+            "value": "add-reagent-or-stress"
+          }
+        }
+      }
+    },
+    {
+      "id": "AtomNuclearBench",
+      "title": {
+        "en": "Atomic Shells, Quantum Orbitals, Photoelectric & Nuclear Decay Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models circular orbital acceleration, Bohr shell octet caps, and nuclear isotopes with identical valency."
+      },
+      "controls": {
+        "quantumAction": {
+          "type": "enum",
+          "values": [
+            "ground-state",
+            "vary-frequency-vs-intensity",
+            "transition-or-decay"
+          ],
+          "default": "ground-state"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "quantumAction": "ground-state"
+          },
+          "interactiveControls": [
+            "quantumAction"
+          ],
+          "observations": {
+            "quantumAction": {
+              "ground-state": {
+                "en": "Atom, metal cathode, or parent nuclide sample in baseline state."
+              },
+              "vary-frequency-vs-intensity": {
+                "en": "Sweeping photon frequency above/below nu_0 vs intensity tests K_max = h(nu - nu_0) vs photocurrent."
+              },
+              "transition-or-decay": {
+                "en": "Discrete level jump or half-life step updates spectral photon energy or statistical undecayed fraction (N/N_0 = (1/2)^(t/T_1/2))."
+              }
+            }
+          }
+        },
+        "isotopes-valency": {
+          "params": {
+            "quantumAction": "ground-state",
+            "scenarioMode": "isotopes-valency",
+            "neutrons": 1
+          },
+          "interactiveControls": [
+            "quantumAction"
+          ],
+          "observations": {
+            "quantumAction": {
+              "ground-state": {
+                "en": "Hydrogen isotopes Protium, Deuterium, and Tritium."
+              },
+              "vary-frequency-vs-intensity": {
+                "en": "Adding neutrons changes mass number A, while proton count Z, electron configuration, and chemical valency stay identical."
+              },
+              "transition-or-decay": {
+                "en": "Isotopes share identical chemical properties because their valence electrons are identical."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/ValenceShellScene.js",
+          "onInteractObserve": {
+            "control": "quantumAction",
+            "value": "vary-frequency-vs-intensity"
+          }
+        },
+        "octet-shell-cap": {
+          "params": {
+            "quantumAction": "ground-state",
+            "scenarioMode": "octet-shell-cap",
+            "shellFrac": 0.25
+          },
+          "interactiveControls": [
+            "quantumAction"
+          ],
+          "observations": {
+            "quantumAction": {
+              "ground-state": {
+                "en": "Potassium (Z = 19) shell model."
+              },
+              "vary-frequency-vs-intensity": {
+                "en": "The outermost shell can hold at most 8 electrons, so the 19th electron goes to the N shell giving 2, 8, 8, 1 (not 2, 8, 9)."
+              },
+              "transition-or-decay": {
+                "en": "Valence electrons sit in the outermost shell."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/ValenceShellScene.js",
+          "onInteractObserve": {
+            "control": "quantumAction",
+            "value": "vary-frequency-vs-intensity"
+          }
+        }
+      }
+    }
+  ]
+}

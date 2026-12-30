@@ -1,0 +1,290 @@
+{
+  "ids": [
+    {
+      "id": "small-imbalance-too-weak",
+      "topic": "motion",
+      "en": "A tiny extra weight on one side of a balanced pulley is too small to break equilibrium or start motion",
+      "example": "Predicting a 1 g washer added to a 200 g bob over a smooth pulley leaves both bobs motionless",
+      "provisional": true,
+      "card": {
+        "title": "Too small to move",
+        "killedBy": "Dropping a 1 g washer onto one of two balanced 200 g bobs makes the 201 g side descend faster and faster while the 200 g side rises."
+      }
+    },
+    {
+      "id": "tension-local-to-heavy-side",
+      "topic": "motion",
+      "en": "The pull inside a stretched thread acts only on the heavier side instead of pulling all along the string",
+      "example": "Claiming adding 1 g on the left tightens only the left strand without lifting the right bob",
+      "provisional": true,
+      "card": {
+        "title": "Pull stays on one side",
+        "killedBy": "When 1 g lands on the left bob, the string carries the pull right over the pulley and lifts the 200 g bob on the other side."
+      }
+    },
+    {
+      "id": "tension-adds-both-ends",
+      "topic": "motion",
+      "en": "Equal weights W hanging from both ends of a string add together to double the tension inside it to 2W",
+      "example": "Predicting a spring scale between two 200 g (1.96 N) weights reads 3.92 N instead of 1.96 N",
+      "provisional": true,
+      "card": {
+        "title": "Double pull from two ends",
+        "killedBy": "Replacing one 200 g bob with a wall hook leaves the middle spring scale reading the exact same 1.96 N; the second weight only anchors the far end."
+      }
+    },
+    {
+      "id": "equal-pulls-cancel-tension-to-zero",
+      "topic": "motion",
+      "en": "When equal weights pull opposite ends of a string at rest, the tension inside the middle cancels to zero",
+      "example": "Predicting a middle spring scale between two equal hanging weights reads 0 N",
+      "provisional": true,
+      "card": {
+        "title": "Equal pulls mean zero stretch",
+        "killedBy": "A spring scale spliced between two balanced 200 g (1.96 N) bobs stretches clearly and reads 1.96 N, showing the string is taut inside."
+      }
+    },
+    {
+      "id": "spring-hardens-as-it-stretches",
+      "topic": "motion",
+      "en": "A spring gets harder to stretch as its coils open, so tripling the weight gives less than triple the extension",
+      "example": "Predicting 300 g stretches a spring less than 6 cm when 100 g stretched it 2 cm",
+      "provisional": true,
+      "card": {
+        "title": "Hardening spring",
+        "killedBy": "Adding 100 g discs one by one moves the pointer in equal 2 cm steps: 2 cm, 4 cm, and 6 cm within the elastic limit."
+      }
+    },
+    {
+      "id": "spring-softens-as-it-stretches",
+      "topic": "motion",
+      "en": "A spring gets easier to stretch once pulled, so tripling the weight gives more than triple the extension",
+      "example": "Predicting 300 g stretches a spring more than 6 cm when 100 g stretched it 2 cm",
+      "provisional": true,
+      "card": {
+        "title": "Softening spring",
+        "killedBy": "Hanging 100 g, 200 g, and 300 g gives 2 cm, 4 cm, and 6 cm; each 100 g step adds the exact same 2 cm within the elastic limit."
+      }
+    },
+    {
+      "id": "spring-saturates-at-first-load",
+      "topic": "motion",
+      "en": "Once an initial weight stretches a spring, hanging extra weight adds no further extension",
+      "example": "Predicting 300 g keeps the pointer stuck at 2 cm because 100 g already stretched it out",
+      "provisional": true,
+      "card": {
+        "title": "Maxed-out at first load",
+        "killedBy": "Adding a second and third 100 g weight stretches the spring straight past 2 cm to 4 cm and 6 cm."
+      }
+    },
+    {
+      "id": "stiffness-changes-with-load",
+      "topic": "motion",
+      "en": "Hanging a heavier load makes a spring stiffer or changes its stretch per unit force inside the elastic limit",
+      "example": "Claiming a 300 g stack changes the spring constant instead of scaling extension proportionally",
+      "provisional": true,
+      "card": {
+        "title": "Weight changes the spring",
+        "killedBy": "On the same spring, 100 g, 200 g, and 300 g all give 2 cm per 100 g; only swapping to a thicker spring changes that ratio to 1 cm per 100 g."
+      }
+    },
+    {
+      "id": "total-length-confused-with-extension",
+      "topic": "motion",
+      "en": "Scaling a spring's total hanging length directly with load instead of scaling only the extension past natural length",
+      "example": "Multiplying total length (empty length + stretch) by 2.5 when load increases 2.5 times",
+      "provisional": true,
+      "card": {
+        "title": "Total length instead of stretch",
+        "killedBy": "Proportionality applies only to the stretch measured from the empty dashed zero mark, not to the unstretched coil length."
+      }
+    },
+    {
+      "id": "k-from-total-length",
+      "topic": "motion",
+      "en": "Computing the spring constant k by dividing load F by the total stretched length L instead of the extension L - L0",
+      "example": "Dividing 10 N by 25 cm total length to get 0.4 N/cm instead of dividing by the 5 cm extension to get 2 N/cm",
+      "provisional": true,
+      "card": {
+        "title": "Dividing by total length",
+        "killedBy": "In F = kx, x is only the stretch past the unloaded natural length L0; the unstretched coils take zero force."
+      }
+    },
+    {
+      "id": "invert-spring-constant",
+      "topic": "motion",
+      "en": "Computing the spring constant as extension divided by force (x / F) instead of force per unit extension (F / x)",
+      "example": "Dividing 5 cm by 10 N to get 0.5 instead of 10 N / 5 cm = 2 N/cm",
+      "provisional": true,
+      "card": {
+        "title": "Flipped spring constant",
+        "killedBy": "A stiffer spring needs more newtons per centimetre of stretch, so k = F / x has units N/cm, not cm/N."
+      }
+    },
+    {
+      "id": "multiply-force-by-k",
+      "topic": "motion",
+      "en": "Multiplying load F by spring constant k instead of dividing F by k when finding extension x from F = kx",
+      "example": "Computing x = 16 x 2 = 32 cm instead of x = 16 / 2 = 8 cm for a 16 N load on a 2 N/cm spring",
+      "provisional": true,
+      "card": {
+        "title": "Multiplying instead of dividing",
+        "killedBy": "From F = kx, solving for x divides both sides by k: x = F / k. Multiplying makes a stiffer spring stretch farther, which is backwards."
+      }
+    },
+    {
+      "id": "add-force-difference-to-extension",
+      "topic": "motion",
+      "en": "Adding the extra force (F2 - F1) directly to the first extension x1 as if every extra newton adds one centimetre",
+      "example": "Adding 16 - 10 = 6 cm to 5 cm to get 11 cm instead of dividing 16 N by k = 2 N/cm to get 8 cm",
+      "provisional": true,
+      "card": {
+        "title": "Adding newtons to centimetres",
+        "killedBy": "You cannot add newtons to centimetres directly; each extra newton adds 1/k cm, not 1 cm."
+      }
+    },
+    {
+      "id": "add-extension-to-calibrated-length",
+      "topic": "motion",
+      "en": "Adding a new load's total extension x2 to an already-stretched calibration length L1 instead of the natural length L0",
+      "example": "Adding 8 cm to 25 cm to get 33 cm instead of adding 8 cm to the 20 cm natural length to get 28 cm",
+      "provisional": true,
+      "card": {
+        "title": "Double-counting the calibration stretch",
+        "killedBy": "Extension x2 is measured from the unloaded natural length L0; adding it to L1 counts the calibration stretch x1 a second time."
+      }
+    },
+    {
+      "id": "force-from-delta-x",
+      "topic": "motion",
+      "en": "Computing the spring force at a stretched position x2 using only the extra stretch (x2 - x1) instead of the full extension x2 from rest",
+      "example": "Using k(x2 - x1) = 200 x 0.4 = 80 N instead of k x2 = 200 x 0.6 = 120 N for the force at 0.6 m",
+      "provisional": true,
+      "card": {
+        "title": "Force from extra stretch only",
+        "killedBy": "The spring already pulls back with k x1 at the first notch; the total force at x2 depends on the full stretch x2 from rest."
+      }
+    },
+    {
+      "id": "peak-force-confused-with-average-force",
+      "topic": "motion",
+      "en": "Using the average pull 1/2 k x when asked for the peak spring force F = k x at full stretch",
+      "example": "Computing 0.5 x 200 x 0.6 = 60 N instead of 200 x 0.6 = 120 N for the peak force at 0.6 m",
+      "provisional": true,
+      "card": {
+        "title": "Half-force at full stretch",
+        "killedBy": "1/2 k x is the average force during the pull; at full stretch x, Hooke's law gives the peak force F = k x."
+      }
+    },
+    {
+      "id": "spring-work-as-full-rectangle",
+      "topic": "motion",
+      "en": "Computing elastic potential energy as F x = k x^2 instead of 1/2 F x = 1/2 k x^2, treating the growing spring force as constant at its peak",
+      "example": "Multiplying 120 N x 0.6 m = 72 J instead of taking half the triangle area 36 J",
+      "provisional": true,
+      "card": {
+        "title": "Full rectangle instead of triangle",
+        "killedBy": "A spring's pull starts at 0 N and grows evenly to F; the work is the triangle area 1/2 F x, half of the F x rectangle."
+      }
+    },
+    {
+      "id": "elastic-energy-linear-in-x",
+      "topic": "motion",
+      "en": "Computing elastic potential energy as 1/2 k x instead of 1/2 k x^2, forgetting to square the extension",
+      "example": "Computing 0.5 x 200 x 0.6 = 60 J instead of 0.5 x 200 x 0.6^2 = 36 J",
+      "provisional": true,
+      "card": {
+        "title": "Forgetting to square x",
+        "killedBy": "Doubling the stretch doubles both the peak force and the distance pulled, so stored energy scales as x^2 in 1/2 k x^2."
+      }
+    },
+    {
+      "id": "spring-work-from-delta-x-squared",
+      "topic": "motion",
+      "en": "Computing the extra work to stretch a spring from x1 to x2 as 1/2 k (x2 - x1)^2 instead of 1/2 k (x2^2 - x1^2)",
+      "example": "Computing 0.5 x 200 x 0.4^2 = 16 J instead of 36 J - 4 J = 32 J when pulling from 0.2 m to 0.6 m",
+      "provisional": true,
+      "card": {
+        "title": "Squaring the stretch difference",
+        "killedBy": "1/2 k (x2 - x1)^2 misses the base rectangle F1(x2 - x1) of work done against the force already present at x1."
+      }
+    },
+    {
+      "id": "spring-work-as-peak-force-rectangle",
+      "topic": "motion",
+      "en": "Computing the extra work between x1 and x2 as F2 (x2 - x1), treating the spring force as constant at its peak value across the interval",
+      "example": "Multiplying 120 N x 0.4 m = 48 J instead of the trapezoid area 32 J when pulling from 0.2 m to 0.6 m",
+      "provisional": true,
+      "card": {
+        "title": "Peak force across the whole pull",
+        "killedBy": "Between x1 and x2 the force climbs from F1 to F2; using F2 everywhere overcounts by the upper triangle above the F-x line."
+      }
+    },
+    {
+      "id": "pulley-effort-equals-weight",
+      "topic": "motion",
+      "en": "Assuming the effort force on a multi-strand pulley block equals the full crate weight W instead of W / n",
+      "example": "Predicting a 4-strand pulley lifting a 240 N crate requires a 240 N effort pull instead of 60 N",
+      "provisional": true,
+      "card": {
+        "title": "Ignoring supporting strands",
+        "killedBy": "In a multi-strand pulley block, all n vertical strands share the crate's weight equally, so each strand carries F = W / n."
+      }
+    },
+    {
+      "id": "pulley-effort-multiplies-weight",
+      "topic": "motion",
+      "en": "Multiplying the crate weight W by the number of supporting strands n instead of dividing W by n to find rope tension",
+      "example": "Computing F = 240 x 4 = 960 N instead of 240 / 4 = 60 N for a 4-strand pulley",
+      "provisional": true,
+      "card": {
+        "title": "Multiplying weight by strands",
+        "killedBy": "Adding more supporting strands splits the load into smaller shares (F = W / n); multiplying would make a pulley harder to pull than lifting directly."
+      }
+    },
+    {
+      "id": "pulley-pull-equals-lift-height",
+      "topic": "motion",
+      "en": "Assuming the worker pulls a rope length equal to the crate's lift height h on a multi-strand pulley block",
+      "example": "Predicting lifting a crate 3 m on a 4-strand pulley requires pulling only 3 m of rope instead of 12 m",
+      "provisional": true,
+      "card": {
+        "title": "Pull length equals lift height",
+        "killedBy": "To raise the crate by h, each of the n supporting strands must shorten by h, so the worker pulls d = n x h of rope."
+      }
+    },
+    {
+      "id": "pulley-pull-divides-height",
+      "topic": "motion",
+      "en": "Dividing the crate's lift height h by the number of supporting strands n to find the rope pull distance",
+      "example": "Computing d = 3 / 4 = 0.75 m instead of 4 x 3 = 12 m on a 4-strand pulley",
+      "provisional": true,
+      "card": {
+        "title": "Dividing lift height by strands",
+        "killedBy": "A pulley cannot reduce both force and distance; cutting effort by n requires pulling n times as much rope (d = n x h)."
+      }
+    },
+    {
+      "id": "pulley-work-weight-times-pull",
+      "topic": "motion",
+      "en": "Computing work done on a pulley rig by multiplying full crate weight W by rope pull distance d instead of F x d",
+      "example": "Computing 240 N x 12 m = 2880 J instead of 60 N x 12 m = 720 J on a 4-strand pulley",
+      "provisional": true,
+      "card": {
+        "title": "Mixing full weight with long pull",
+        "killedBy": "Work must pair matching force and distance: either worker effort times pull length (F x d) or crate weight times lift height (W x h)."
+      }
+    },
+    {
+      "id": "pulley-work-effort-times-height",
+      "topic": "motion",
+      "en": "Computing work done on a pulley rig by multiplying reduced effort force F by crate lift height h instead of F x d",
+      "example": "Computing 60 N x 3 m = 180 J instead of 60 N x 12 m = 720 J on a 4-strand pulley",
+      "provisional": true,
+      "card": {
+        "title": "Mixing small effort with short lift",
+        "killedBy": "The worker applies the reduced effort F over the full pull length d = n x h, so the work is F x d = W x h, not F x h."
+      }
+    }
+  ]
+}

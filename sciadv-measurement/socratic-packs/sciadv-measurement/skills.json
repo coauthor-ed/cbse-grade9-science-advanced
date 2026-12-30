@@ -1,0 +1,191 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "title": {
+        "en": "Total Path Distance vs Shortest Directed Displacement (s ≤ d)"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "NumberLineBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that distance d sums every segment of path travelled (always positive for a moving body), whereas displacement s measures the shortest directed vector from initial to final position, satisfying |s| ≤ d and vanishing to zero whenever a round trip returns to its start"
+        },
+        "validWhen": {
+          "en": "1D reversals, rectangular/perimeter walks, and circular-lap motions"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Contrasts signed final-minus-initial coordinate change against cumulative unsigned path length."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "title": {
+        "en": "Average Speed Total-Distance/Total-Time Rule vs Arithmetic Mean Trap"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "FuncPlotBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that average speed always equals total distance divided by total elapsed time (d_total / t_total), so covering equal out-and-back distances L at speeds v₁ and v₂ takes unequal times L/v₁ and L/v₂ and yields 2v₁v₂ / (v₁ + v₂), strictly less than (v₁ + v₂)/2"
+        },
+        "validWhen": {
+          "en": "multi-leg journeys where legs have specified distances rather than equal durations"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+        ],
+        "dependsOnSummary": {
+          "en": "Computes elapsed time t_i = d_i / v_i per leg before dividing total distance by total time."
+        }
+      }
+    },
+    {
+      "id": "phys.c11.units.dimensional-analysis",
+      "title": {
+        "en": "Dimensional Analysis and Significant-Figure Error Propagation (Class 11 Extension)"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 rule that every physical measurement pairs a number with an SI unit and consistent unit factors"
+        },
+        "validWhen": {
+          "en": "Class 9 SI base/derived units, scale readings, and unit conversions"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+        ],
+        "dependsOnSummary": {
+          "en": "Uses SI unit definitions and scale factors before Class 11 dimensional analysis."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.meas.units-and-scale-invariance",
+      "title": {
+        "en": "Measurement Units, Scale Invariance, and Physical Quantity vs Indicator"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that every measurement requires both a number and a unit, changing the measuring unit scales the count inversely while the physical quantity stays unchanged, and an instrument indicator is not the quantity itself"
+        },
+        "validWhen": {
+          "en": "comparing measurements made with different rulers, prefixes, or instrument scales"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Core measurement principle separating physical quantity from numerical count and unit choice."
+        }
+      },
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.si-derived-and-unit-conversion",
+      "title": {
+        "en": "SI Base vs Derived Units and Dimensional Unit Conversion"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "refutation",
+      "requires": [
+        {
+          "skillId": "phys.c09.meas.units-and-scale-invariance",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that derived SI units combine base units by multiplication or division, area conversions square the linear scale factor (1 km² = 10⁶ m²), and multi-hop conversions multiply every step factor cleanly"
+        },
+        "validWhen": {
+          "en": "converting between metric prefixes, area units, or SI and CGS force units"
+        },
+        "dependsOnSkills": [
+          "phys.c09.meas.units-and-scale-invariance"
+        ],
+        "dependsOnSummary": {
+          "en": "Builds on unit-number pairing to convert derived and squared units reliably."
+        }
+      },
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "sciadv-microscopy",
+  "skills": [
+    {
+      "id": "science.magnification-vs-resolution",
+      "title": {
+        "en": "Distinguish magnification from resolution under the light barrier"
+      },
+      "description": {
+        "en": "Explain why magnifying an image past a microscope's resolution limit enlarges blur without revealing finer detail."
+      },
+      "lessonRef": "lessons/les-04.json"
+    },
+    {
+      "id": "science.wavelength-sets-resolution",
+      "title": {
+        "en": "Link probe wavelength to resolving power"
+      },
+      "description": {
+        "en": "Explain why shorter wavelengths (such as electron beams) resolve sub-0.2 µm detail that visible light, brighter lamps, and dye stains cannot separate."
+      },
+      "lessonRef": "lessons/les-04.json"
+    }
+  ]
+}

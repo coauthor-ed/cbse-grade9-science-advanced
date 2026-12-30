@@ -1,0 +1,776 @@
+{
+  "id": "ep-l06-sheet-ball-no-air",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "A Sheet, a Ball, and No Air"
+  },
+  "description": {
+    "en": "Guides learners from predicting a vacuum drop of equal-mass paper shapes, through live no-air experiments, causal force ordering, true-statement selection, and an airless Moon hammer-and-feather transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "gravitation-frames.vacuum-free-fall",
+    "gravitation-frames.air-resistance-vs-gravity"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes cover reason-priority entry probes, live vacuum drop observation, distinct simulation coaching labs for compact-shape, no-air-no-gravity, and heavier-falls-faster misconceptions, plus an airless Moon hammer-and-feather transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred-drop",
+      "promptRef": "episodes/L06/predict.md",
+      "simulationState": "setup-vacuum",
+      "options": [
+        {
+          "id": "same-instant",
+          "text": {
+            "en": "Both fall and land at the exact same instant."
+          }
+        },
+        {
+          "id": "ball-first",
+          "text": {
+            "en": "The crumpled ball still lands first."
+          }
+        },
+        {
+          "id": "both-float",
+          "text": {
+            "en": "Both float in place because there is no air."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-drop": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "reason-drop",
+      "promptRef": "episodes/L06/reason.md",
+      "simulationState": "setup-vacuum",
+      "options": [
+        {
+          "id": "equal-pull-no-drag",
+          "text": {
+            "en": "Earth still pulls both equally, and with no air left nothing slows the flat sheet."
+          }
+        },
+        {
+          "id": "compact-faster",
+          "text": {
+            "en": "A compact ball naturally falls faster than a wide flat shape, even without air."
+          },
+          "misconception": "compact-shape-falls-faster"
+        },
+        {
+          "id": "vacuum-no-gravity",
+          "text": {
+            "en": "Pumping out the air removes gravity too, so neither piece is pulled down."
+          },
+          "misconception": "no-air-means-no-gravity"
+        },
+        {
+          "id": "heavier-wins",
+          "text": {
+            "en": "Crumpling makes the ball denser and heavier, so gravity pulls it down faster."
+          },
+          "misconception": "heavier-falls-faster"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-drop": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf-drop",
+      "promptRef": "episodes/L06/confidence.md",
+      "simulationState": "setup-vacuum",
+      "appliesTo": [
+        "pred-drop",
+        "reason-drop"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-drop": "compact-faster",
+            "conf-drop": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-shape"
+        },
+        {
+          "when": {
+            "reason-drop": "compact-faster"
+          },
+          "next": "narrow-shape"
+        },
+        {
+          "when": {
+            "reason-drop": "vacuum-no-gravity"
+          },
+          "next": "narrow-gravity"
+        },
+        {
+          "when": {
+            "reason-drop": "heavier-wins"
+          },
+          "next": "narrow-mass"
+        },
+        {
+          "when": {
+            "reason-drop": "equal-pull-no-drag",
+            "pred-drop": "same-instant"
+          },
+          "next": "observe-vacuum"
+        }
+      ],
+      "default": "narrow-shape"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/setup-minimal.md",
+      "simulationState": "setup-vacuum",
+      "scaffold": "direct-explanation",
+      "next": "observe-vacuum"
+    },
+    "refute-shape": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-shape.md",
+      "simulationState": "setup-vacuum",
+      "scaffold": "refutation",
+      "next": "observe-vacuum"
+    },
+    "narrow-shape": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/narrow-shape.md",
+      "simulationState": "setup-vacuum",
+      "scaffold": "narrowing",
+      "next": "observe-vacuum"
+    },
+    "narrow-gravity": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/narrow-gravity.md",
+      "simulationState": "setup-vacuum",
+      "scaffold": "narrowing",
+      "next": "observe-vacuum"
+    },
+    "narrow-mass": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/narrow-mass.md",
+      "simulationState": "setup-vacuum",
+      "scaffold": "narrowing",
+      "next": "observe-vacuum"
+    },
+    "observe-vacuum": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/observe-vacuum.md",
+      "simulationState": "observe-vacuum-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-drop": "equal-pull-no-drag",
+            "@first.pred-drop": "same-instant",
+            "@scaffoldCount": 0
+          },
+          "next": "order-fall-chain"
+        }
+      ],
+      "default": "revise-vacuum"
+    },
+    "revise-vacuum": {
+      "kind": "choice",
+      "storeAs": "revise-vac",
+      "promptRef": "episodes/L06/revise-vacuum.md",
+      "simulationState": "summary-vacuum",
+      "correctOptionId": "both-together",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "compact-shape-falls-faster",
+        "no-air-means-no-gravity",
+        "heavier-falls-faster"
+      ],
+      "confirmFeedback": {
+        "en": "Right — with no air to slow the flat sheet, Earth's equal pull brings both pieces down at the exact same instant."
+      },
+      "incorrectFeedback": {
+        "en": "Look at both settled tubes: did either piece float or get ahead without air?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the no-air drop result together."
+      },
+      "options": [
+        {
+          "id": "both-together",
+          "text": {
+            "en": "Both fall side by side and land at the same instant."
+          }
+        },
+        {
+          "id": "ball-ahead",
+          "text": {
+            "en": "The crumpled ball still lands first because compact shapes fall faster."
+          },
+          "misconception": "compact-shape-falls-faster",
+          "feedback": {
+            "en": "Without air, the compact ball does not beat the flat sheet — both touch the bottom together."
+          }
+        },
+        {
+          "id": "float-no-air",
+          "text": {
+            "en": "Both pieces float near the top because removing air removes gravity."
+          },
+          "misconception": "no-air-means-no-gravity",
+          "feedback": {
+            "en": "Gravity still acts with zero air — neither piece floated; both fell straight to the bottom."
+          }
+        },
+        {
+          "id": "ball-heavier",
+          "text": {
+            "en": "The crumpled ball lands first because crumpling made it heavier."
+          },
+          "misconception": "heavier-falls-faster",
+          "feedback": {
+            "en": "Both pieces stayed 5 grams after crumpling, and with no air they landed side by side."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-vacuum": "correct"
+          },
+          "next": "order-fall-chain"
+        },
+        {
+          "when": {
+            "revise-vac": "ball-ahead"
+          },
+          "next": "coach-shape-lab"
+        },
+        {
+          "when": {
+            "revise-vac": "float-no-air"
+          },
+          "next": "coach-gravity-lab"
+        },
+        {
+          "when": {
+            "revise-vac": "ball-heavier"
+          },
+          "next": "coach-mass-lab"
+        }
+      ],
+      "default": "coach-shape-lab"
+    },
+    "coach-shape-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-shape-lab.md",
+      "simulationState": "coach-shape-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-vacuum"
+    },
+    "coach-gravity-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-gravity-lab.md",
+      "simulationState": "coach-gravity-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-vacuum"
+    },
+    "coach-mass-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-mass-lab.md",
+      "simulationState": "coach-mass-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-vacuum"
+    },
+    "order-fall-chain": {
+      "kind": "order",
+      "storeAs": "order-fall",
+      "promptRef": "episodes/L06/order-fall-chain.md",
+      "simulationState": "summary-air-forces",
+      "items": [
+        {
+          "id": "equal-pull",
+          "text": {
+            "en": "Earth pulls both 5-gram pieces downward equally."
+          }
+        },
+        {
+          "id": "wide-area",
+          "text": {
+            "en": "In air, the flat sheet's wide face meets strong upward air resistance."
+          }
+        },
+        {
+          "id": "smaller-net",
+          "text": {
+            "en": "That upward drag shrinks the sheet's net downward force, so it lands second."
+          }
+        },
+        {
+          "id": "no-air-tie",
+          "text": {
+            "en": "Pump out the air and air resistance vanishes, so both fall together."
+          }
+        }
+      ],
+      "correctOrder": [
+        "equal-pull",
+        "wide-area",
+        "smaller-net",
+        "no-air-tie"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Exactly — Earth pulls both equally, upward air drag slows the wide sheet in air, and removing air lets them tie."
+      },
+      "incorrectFeedback": {
+        "en": "Start with Earth's equal pull on both pieces, then trace what air adds and what removing air takes away."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how Earth's pull and air resistance explain both drops."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-fall-chain": "correct"
+          },
+          "next": "multi-fall-forces"
+        }
+      ],
+      "default": "coach-order-fall"
+    },
+    "coach-order-fall": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-order-fall.md",
+      "simulationState": "summary-air-forces",
+      "scaffold": "narrowing",
+      "next": "order-fall-chain"
+    },
+    "multi-fall-forces": {
+      "kind": "multi",
+      "storeAs": "multi-fall",
+      "promptRef": "episodes/L06/multi-fall-forces.md",
+      "simulationState": "summary-vacuum",
+      "correctOptionIds": [
+        "gravity-stays",
+        "air-causes-lag"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "compact-shape-falls-faster",
+        "no-air-means-no-gravity"
+      ],
+      "confirmFeedback": {
+        "en": "Right — gravity still acts with zero air, and upward air resistance is what slowed the flat sheet."
+      },
+      "incorrectFeedback": {
+        "en": "Check whether gravity disappeared in the vacuum tube and whether shape mattered without air."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review gravity and air resistance in the drop tubes."
+      },
+      "options": [
+        {
+          "id": "gravity-stays",
+          "component": "gravity",
+          "text": {
+            "en": "Earth's downward pull still acts inside a pumped-out vacuum tube."
+          }
+        },
+        {
+          "id": "air-causes-lag",
+          "component": "airdrag",
+          "text": {
+            "en": "Upward air resistance — not shape alone — made the flat sheet land later in air."
+          }
+        },
+        {
+          "id": "vacuum-turns-off",
+          "component": "noairgrav",
+          "misconception": "no-air-means-no-gravity",
+          "text": {
+            "en": "Pumping air out of a tube switches off gravity inside it."
+          },
+          "feedback": {
+            "en": "Both pieces still fell straight to the bottom with zero air — gravity does not need air."
+          }
+        },
+        {
+          "id": "compact-always-wins",
+          "component": "compact",
+          "misconception": "compact-shape-falls-faster",
+          "text": {
+            "en": "Even with zero air, a compact ball naturally beats a wide flat sheet."
+          },
+          "feedback": {
+            "en": "With zero air, the compact ball and flat sheet landed at the exact same instant."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-fall-forces": "correct"
+          },
+          "next": "transfer-moon-drop"
+        },
+        {
+          "when": {
+            "@component.multi-fall.noairgrav": "extra"
+          },
+          "next": "coach-multi-gravity"
+        },
+        {
+          "when": {
+            "@component.multi-fall.compact": "extra"
+          },
+          "next": "coach-multi-shape"
+        },
+        {
+          "when": {
+            "@component.multi-fall.gravity": "missing"
+          },
+          "next": "coach-multi-pull"
+        },
+        {
+          "when": {
+            "@component.multi-fall.airdrag": "missing"
+          },
+          "next": "coach-multi-drag"
+        }
+      ],
+      "default": "coach-multi-gravity"
+    },
+    "coach-multi-gravity": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-multi-gravity.md",
+      "simulationState": "coach-gravity-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-fall-forces"
+    },
+    "coach-multi-shape": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-multi-shape.md",
+      "simulationState": "coach-shape-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-fall-forces"
+    },
+    "coach-multi-pull": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-pull.md",
+      "simulationState": "summary-vacuum",
+      "scaffold": "narrowing",
+      "next": "multi-fall-forces"
+    },
+    "coach-multi-drag": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-drag.md",
+      "simulationState": "summary-air-forces",
+      "scaffold": "narrowing",
+      "next": "multi-fall-forces"
+    },
+    "transfer-moon-drop": {
+      "kind": "choice",
+      "storeAs": "transfer-moon",
+      "promptRef": "episodes/L06/transfer-moon-drop.md",
+      "simulationState": "setup-moon-drop",
+      "correctOptionId": "moon-tie",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "heavier-falls-faster",
+        "compact-shape-falls-faster",
+        "no-air-means-no-gravity"
+      ],
+      "confirmFeedback": {
+        "en": "Correct — on the airless Moon, with zero air resistance, the heavy hammer and light feather hit the ground together."
+      },
+      "incorrectFeedback": {
+        "en": "Remember the Moon has gravity pulling downward, yet zero air to slow the feather."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the Moon hammer-and-feather drop together."
+      },
+      "options": [
+        {
+          "id": "moon-tie",
+          "text": {
+            "en": "Both fall downward and hit the Moon's ground at the exact same instant."
+          }
+        },
+        {
+          "id": "hammer-heavier",
+          "text": {
+            "en": "The metal hammer hits first because heavier objects always fall faster."
+          },
+          "misconception": "heavier-falls-faster",
+          "feedback": {
+            "en": "Without air resistance, greater mass does not make an object fall faster — both land together."
+          }
+        },
+        {
+          "id": "hammer-compact",
+          "text": {
+            "en": "The hammer hits first because its compact shape falls faster than a wide feather."
+          },
+          "misconception": "compact-shape-falls-faster",
+          "feedback": {
+            "en": "Wide feathers only lag behind when air pushes up on them — on the airless Moon, shape gives no lag."
+          }
+        },
+        {
+          "id": "both-hover",
+          "text": {
+            "en": "Both float beside the astronaut's hand because the Moon has no air."
+          },
+          "misconception": "no-air-means-no-gravity",
+          "feedback": {
+            "en": "The Moon has no air, yet Moon gravity still pulls both objects downward to the surface."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-moon-drop": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer-moon": "hammer-heavier"
+          },
+          "next": "coach-moon-heavy"
+        },
+        {
+          "when": {
+            "transfer-moon": "hammer-compact"
+          },
+          "next": "coach-moon-shape"
+        },
+        {
+          "when": {
+            "transfer-moon": "both-hover"
+          },
+          "next": "coach-moon-gravity"
+        }
+      ],
+      "default": "coach-moon-heavy"
+    },
+    "coach-moon-heavy": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-moon-heavy.md",
+      "simulationState": "coach-moon-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "No-air drop"
+      },
+      "scaffold": "simulation-observation",
+      "next": "transfer-moon-drop"
+    },
+    "coach-moon-shape": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-moon-shape.md",
+      "simulationState": "coach-moon-lab",
+      "scaffold": "refutation",
+      "next": "transfer-moon-drop"
+    },
+    "coach-moon-gravity": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-moon-gravity.md",
+      "simulationState": "coach-moon-lab",
+      "scaffold": "refutation",
+      "next": "transfer-moon-drop"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "summaryRef": "episodes/L06/exit-summary.md",
+      "simulationState": "summary-vacuum",
+      "evidence": [
+        {
+          "from": "order-fall-chain",
+          "skillId": "gravitation-frames.air-resistance-vs-gravity"
+        },
+        {
+          "from": "multi-fall-forces",
+          "skillId": "gravitation-frames.air-resistance-vs-gravity"
+        },
+        {
+          "from": "transfer-moon-drop",
+          "skillId": "gravitation-frames.vacuum-free-fall"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "summaryRef": "episodes/L06/exit-summary.md",
+      "simulationState": "summary-vacuum",
+      "evidence": [
+        {
+          "from": "revise-vacuum",
+          "skillId": "gravitation-frames.vacuum-free-fall"
+        },
+        {
+          "from": "order-fall-chain",
+          "skillId": "gravitation-frames.air-resistance-vs-gravity"
+        },
+        {
+          "from": "multi-fall-forces",
+          "skillId": "gravitation-frames.air-resistance-vs-gravity"
+        },
+        {
+          "from": "transfer-moon-drop",
+          "skillId": "gravitation-frames.vacuum-free-fall"
+        }
+      ]
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/fallback-summary.md",
+      "simulationState": "summary-vacuum",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "summaryRef": "episodes/L06/fallback-summary.md",
+      "simulationState": "summary-vacuum",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "summaryRef": "episodes/L06/exit-skipped.md",
+      "simulationState": "setup-vacuum",
+      "evidence": []
+    }
+  }
+}

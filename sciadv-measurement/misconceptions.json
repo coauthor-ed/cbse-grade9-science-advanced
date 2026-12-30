@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "ids": [
+    {
+      "id": "unit-conv-invert-kmh-ms",
+      "topic": "measurement",
+      "en": "Inverting the km/h to m/s conversion factor by multiplying by 3600/1000 (18/5) instead of 1000/3600 (5/18)",
+      "example": "Converting 72 km/h to 72 x 3.6 = 259.2 m/s instead of 72 / 3.6 = 20 m/s",
+      "provisional": true,
+      "card": {
+        "title": "Inverted speed conversion factor",
+        "killedBy": "Because 1 km = 1000 m and 1 h = 3600 s, converting km/h to m/s multiplies by 1000 and divides by 3600 (multiplying by 5/18), making the numerical value smaller."
+      }
+    },
+    {
+      "id": "unit-conv-hour-as-60-seconds",
+      "topic": "measurement",
+      "en": "Dividing by 60 instead of 3600 when converting hours to seconds in a compound speed unit",
+      "example": "Converting 72 km/h as 72 x 1000 / 60 = 1200 m/s instead of 72 x 1000 / 3600 = 20 m/s",
+      "provisional": true,
+      "card": {
+        "title": "Hour treated as 60 seconds",
+        "killedBy": "Dividing by 60 converts hours to minutes (m/min), not seconds; because 1 h = 60 min = 3600 s, you must divide by 3600 to get m/s."
+      }
+    },
+    {
+      "id": "distance-divides-speed-by-time",
+      "topic": "measurement",
+      "en": "Dividing speed by time instead of multiplying speed by time when computing distance travelled",
+      "example": "Computing d = 20 / 10 = 2 m instead of d = 20 x 10 = 200 m for a train at 20 m/s over 10 s",
+      "provisional": true,
+      "card": {
+        "title": "Dividing speed by time for distance",
+        "killedBy": "Speed is metres per second (m/s), so multiplying by seconds cancels the time unit to give metres (d = v x t); dividing by seconds gives m/s^2, not metres."
+      }
+    },
+    {
+      "id": "clearance-adds-instead-of-subtracts",
+      "topic": "measurement",
+      "en": "Adding the distance travelled to the initial distance to a signal post instead of subtracting to find remaining clearance",
+      "example": "Computing clearance as 250 + 200 = 450 m instead of 250 - 200 = 50 m",
+      "provisional": true,
+      "card": {
+        "title": "Adding instead of subtracting clearance",
+        "killedBy": "As the train travels d metres toward a signal post L metres ahead, the remaining gap shrinks to L - d, not L + d."
+      }
+    },
+    {
+      "id": "clearance-subtracts-raw-speed",
+      "topic": "measurement",
+      "en": "Subtracting the raw speed number in km/h directly from a distance in metres to find remaining clearance",
+      "example": "Computing clearance as 250 - 72 = 178 m instead of 250 - 200 = 50 m",
+      "provisional": true,
+      "card": {
+        "title": "Subtracting speed from distance",
+        "killedBy": "Only quantities with the same unit can be subtracted; you must subtract the distance covered in metres (d) from the signal distance in metres (L)."
+      }
+    },
+    {
+      "id": "unit-conv-area-linear-factor",
+      "topic": "measurement",
+      "en": "Dividing an area in cm^2 by 100 instead of 100^2 (10000) when converting to m^2",
+      "example": "Converting 20000 cm^2 to 20000 / 100 = 200 m^2 instead of 20000 / 10000 = 2 m^2",
+      "provisional": true,
+      "card": {
+        "title": "Linear factor used for area conversion",
+        "killedBy": "Area has two length dimensions: 1 m^2 = 100 cm x 100 cm = 10000 cm^2, so converting cm^2 to m^2 divides by 10000, not 100."
+      }
+    },
+    {
+      "id": "unit-conv-area-uses-kilo-factor",
+      "topic": "measurement",
+      "en": "Dividing an area in cm^2 by 1000 instead of 10000 when converting to m^2",
+      "example": "Converting 20000 cm^2 to 20000 / 1000 = 20 m^2 instead of 20000 / 10000 = 2 m^2",
+      "provisional": true,
+      "card": {
+        "title": "Dividing cm^2 by 1000 for m^2",
+        "killedBy": "Because 1 m = 100 cm on both sides of a square metre, 1 m^2 = 100 x 100 = 10000 cm^2, not 1000 cm^2."
+      }
+    },
+    {
+      "id": "unit-conv-mass-uses-centi-factor",
+      "topic": "measurement",
+      "en": "Dividing mass in grams by 100 instead of 1000 when converting from CGS to MKS kilograms",
+      "example": "Converting 8000 g to 8000 / 100 = 80 kg instead of 8000 / 1000 = 8 kg",
+      "provisional": true,
+      "card": {
+        "title": "Centi- factor used for grams to kilograms",
+        "killedBy": "The prefix kilo- means thousand (1 kg = 1000 g), whereas centi- means hundredth; converting g to kg divides by 1000, not 100."
+      }
+    },
+    {
+      "id": "unit-conv-invert-g-to-kg",
+      "topic": "measurement",
+      "en": "Multiplying mass in grams by 1000 instead of dividing by 1000 when converting to kilograms",
+      "example": "Converting 8000 g to 8000 x 1000 = 8000000 kg instead of 8000 / 1000 = 8 kg",
+      "provisional": true,
+      "card": {
+        "title": "Multiplying instead of dividing for g to kg",
+        "killedBy": "A kilogram is 1000 times larger than a gram, so the same mass is counted by a smaller number in kg: divide by 1000."
+      }
+    },
+    {
+      "id": "areal-density-inverts-ratio",
+      "topic": "measurement",
+      "en": "Dividing area by mass instead of mass by area when computing mass per square metre",
+      "example": "Computing 2 / 8 = 0.25 instead of 8 / 2 = 4 kg/m^2 for an 8 kg sheet of area 2 m^2",
+      "provisional": true,
+      "card": {
+        "title": "Inverting mass per unit area",
+        "killedBy": "Mass per square metre (kg/m^2) puts kilograms in the numerator and square metres in the denominator: divide mass by area."
+      }
+    },
+    {
+      "id": "areal-density-multiplies-mass-area",
+      "topic": "measurement",
+      "en": "Multiplying mass by area instead of dividing mass by area when computing mass per square metre",
+      "example": "Computing 8 x 2 = 16 instead of 8 / 2 = 4 kg/m^2 for an 8 kg sheet of area 2 m^2",
+      "provisional": true,
+      "card": {
+        "title": "Multiplying mass and area for density",
+        "killedBy": "To share the total mass equally over every 1 m^2 square, divide total mass by total area (kg/m^2); multiplying gives kg*m^2."
+      }
+    }
+  ]
+}

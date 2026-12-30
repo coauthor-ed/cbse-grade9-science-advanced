@@ -1,0 +1,782 @@
+{
+  "id": "ep-l07-tower-gravity",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "The Gauge Up the Tower"
+  },
+  "description": {
+    "en": "Guides learners from predicting gravity at the top of an 800 km tower, through live probe measurements, causal ordering from Earth's centre, true-statement selection, and a satellite transfer at one full Earth radius (2R)."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "gravitation-frames.distance-from-earth-centre",
+    "gravitation-frames.inverse-square-altitude-drop"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes cover reason-priority entry probes, live 800 km tower gauge observation, distinct simulation coaching labs for no-air-no-gravity, constant-with-height, and linear-with-height misconceptions, plus a 6400 km (2R) satellite transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred-g",
+      "promptRef": "episodes/L07/predict.md",
+      "simulationState": "setup-tower",
+      "options": [
+        {
+          "id": "slightly-weaker",
+          "text": {
+            "en": "About 7.7 m/s² — slightly weaker than at the ground."
+          }
+        },
+        {
+          "id": "zero-above-air",
+          "text": {
+            "en": "Zero m/s² — above the air there is no gravity at all."
+          }
+        },
+        {
+          "id": "same-98",
+          "text": {
+            "en": "The same 9.8 m/s² — height does not change gravity."
+          }
+        },
+        {
+          "id": "half-49",
+          "text": {
+            "en": "About 4.9 m/s² — half as strong, since 800 km is very high."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-g": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "reason-g",
+      "promptRef": "episodes/L07/reason.md",
+      "simulationState": "setup-tower",
+      "options": [
+        {
+          "id": "centre-distance",
+          "text": {
+            "en": "Distance is measured from Earth's centre (6400 km away), so 800 km is only a small extra step."
+          }
+        },
+        {
+          "id": "no-air-no-grav",
+          "text": {
+            "en": "Gravity stops completely once you rise above Earth's air layer."
+          },
+          "misconception": "no-air-means-no-gravity"
+        },
+        {
+          "id": "always-98",
+          "text": {
+            "en": "Earth's gravity stays fixed at 9.8 m/s² at every height above the ground."
+          },
+          "misconception": "gravity-constant-with-height"
+        },
+        {
+          "id": "linear-surface",
+          "text": {
+            "en": "Gravity drops in direct proportion to height above the surface, cutting it in half high up."
+          },
+          "misconception": "gravity-proportional-to-distance-from-surface"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-g": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf-g",
+      "promptRef": "episodes/L07/confidence.md",
+      "simulationState": "setup-tower",
+      "appliesTo": [
+        "pred-g",
+        "reason-g"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-g": "no-air-no-grav",
+            "conf-g": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-zero"
+        },
+        {
+          "when": {
+            "reason-g": "no-air-no-grav"
+          },
+          "next": "narrow-zero"
+        },
+        {
+          "when": {
+            "reason-g": "always-98"
+          },
+          "next": "narrow-constant"
+        },
+        {
+          "when": {
+            "reason-g": "linear-surface"
+          },
+          "next": "narrow-linear"
+        },
+        {
+          "when": {
+            "reason-g": "centre-distance",
+            "pred-g": "slightly-weaker"
+          },
+          "next": "observe-tower"
+        }
+      ],
+      "default": "narrow-zero"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/setup-minimal.md",
+      "simulationState": "setup-tower",
+      "scaffold": "direct-explanation",
+      "next": "observe-tower"
+    },
+    "refute-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/refute-zero.md",
+      "simulationState": "setup-tower",
+      "scaffold": "refutation",
+      "next": "observe-tower"
+    },
+    "narrow-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/narrow-zero.md",
+      "simulationState": "setup-tower",
+      "scaffold": "narrowing",
+      "next": "observe-tower"
+    },
+    "narrow-constant": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/narrow-constant.md",
+      "simulationState": "setup-tower",
+      "scaffold": "narrowing",
+      "next": "observe-tower"
+    },
+    "narrow-linear": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/narrow-linear.md",
+      "simulationState": "setup-tower",
+      "scaffold": "narrowing",
+      "next": "observe-tower"
+    },
+    "observe-tower": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/observe-tower.md",
+      "simulationState": "observe-tower-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-g": "centre-distance",
+            "@first.pred-g": "slightly-weaker",
+            "@scaffoldCount": 0
+          },
+          "next": "order-height-chain"
+        }
+      ],
+      "default": "revise-tower"
+    },
+    "revise-tower": {
+      "kind": "choice",
+      "storeAs": "revise-g",
+      "promptRef": "episodes/L07/revise-tower.md",
+      "simulationState": "summary-tower-800",
+      "correctOptionId": "weaker-774",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "no-air-means-no-gravity",
+        "gravity-constant-with-height",
+        "gravity-proportional-to-distance-from-surface"
+      ],
+      "confirmFeedback": {
+        "en": "Right — at 800 km above the ground, the gauge drops slightly to 7.74 m/s², weaker than at the surface yet far above zero."
+      },
+      "incorrectFeedback": {
+        "en": "Look closely at the probe dial at 800 km and compare it with the 9.80 m/s² surface reading."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the 800 km tower gauge reading together."
+      },
+      "options": [
+        {
+          "id": "weaker-774",
+          "text": {
+            "en": "Gravity weakens slightly to 7.74 m/s² — smaller than 9.80, yet far above zero."
+          }
+        },
+        {
+          "id": "zero-g",
+          "text": {
+            "en": "Gravity drops to 0 m/s² because the tower top sits above the air."
+          },
+          "misconception": "no-air-means-no-gravity",
+          "feedback": {
+            "en": "The dial at 800 km reads 7.74 m/s², not 0 — Earth's pull reaches far above the air layer."
+          }
+        },
+        {
+          "id": "fixed-98",
+          "text": {
+            "en": "Gravity stays locked at 9.80 m/s² regardless of tower height."
+          },
+          "misconception": "gravity-constant-with-height",
+          "feedback": {
+            "en": "The needle moved down from 9.80 to 7.74 m/s² — moving farther from Earth's centre weakens gravity."
+          }
+        },
+        {
+          "id": "half-49",
+          "text": {
+            "en": "Gravity drops by half to 4.90 m/s² because 800 km is high above the surface."
+          },
+          "misconception": "gravity-proportional-to-distance-from-surface",
+          "feedback": {
+            "en": "Because Earth's centre is 6400 km below the surface, climbing 800 km gives 7.74 m/s², not half."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-tower": "correct"
+          },
+          "next": "order-height-chain"
+        },
+        {
+          "when": {
+            "revise-g": "zero-g"
+          },
+          "next": "coach-zero-lab"
+        },
+        {
+          "when": {
+            "revise-g": "fixed-98"
+          },
+          "next": "coach-constant-lab"
+        },
+        {
+          "when": {
+            "revise-g": "half-49"
+          },
+          "next": "coach-linear-lab"
+        }
+      ],
+      "default": "coach-zero-lab"
+    },
+    "coach-zero-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-zero-lab.md",
+      "simulationState": "coach-zero-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-tower"
+    },
+    "coach-constant-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-constant-lab.md",
+      "simulationState": "coach-constant-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-tower"
+    },
+    "coach-linear-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-linear-lab.md",
+      "simulationState": "coach-linear-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-tower"
+    },
+    "order-height-chain": {
+      "kind": "order",
+      "storeAs": "order-height",
+      "promptRef": "episodes/L07/order-height-chain.md",
+      "simulationState": "summary-tower-800",
+      "items": [
+        {
+          "id": "from-centre",
+          "text": {
+            "en": "Measure distance from Earth's centre, already 6400 km below the surface."
+          }
+        },
+        {
+          "id": "add-height",
+          "text": {
+            "en": "Climbing the 800 km tower raises centre distance from 6400 km to 7200 km."
+          }
+        },
+        {
+          "id": "small-fraction",
+          "text": {
+            "en": "Because 7200 km is only a modest step beyond 6400 km, gravity weakens slightly."
+          }
+        },
+        {
+          "id": "dial-reads",
+          "text": {
+            "en": "The probe gauge drops from 9.80 to 7.74 m/s² — weaker, yet far above zero."
+          }
+        }
+      ],
+      "correctOrder": [
+        "from-centre",
+        "add-height",
+        "small-fraction",
+        "dial-reads"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Exactly — measuring from Earth's centre (6400 km) makes 800 km a modest increase to 7200 km, so g drops slightly to 7.74 m/s²."
+      },
+      "incorrectFeedback": {
+        "en": "Start with measuring from Earth's centre (6400 km), add 800 km to reach 7200 km, and end with the 7.74 m/s² reading."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how distance from Earth's centre explains the 7.74 m/s² reading."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-height-chain": "correct"
+          },
+          "next": "multi-height-gravity"
+        }
+      ],
+      "default": "coach-order-height"
+    },
+    "coach-order-height": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/coach-order-height.md",
+      "simulationState": "summary-tower-800",
+      "scaffold": "narrowing",
+      "next": "order-height-chain"
+    },
+    "multi-height-gravity": {
+      "kind": "multi",
+      "storeAs": "multi-height",
+      "promptRef": "episodes/L07/multi-height-gravity.md",
+      "simulationState": "summary-tower-800",
+      "correctOptionIds": [
+        "reaches-space",
+        "measure-centre"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "no-air-means-no-gravity",
+        "gravity-constant-with-height"
+      ],
+      "confirmFeedback": {
+        "en": "Right — Earth's gravity reaches far above the air, and its strength depends on distance from Earth's centre."
+      },
+      "incorrectFeedback": {
+        "en": "Check whether gravity disappeared above the air or stayed stuck at 9.80 m/s² at 800 km."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how gravity behaves above Earth's surface."
+      },
+      "options": [
+        {
+          "id": "reaches-space",
+          "component": "reach",
+          "text": {
+            "en": "Earth's gravity reaches far above the air layer and still pulls on probes in space."
+          }
+        },
+        {
+          "id": "measure-centre",
+          "component": "centre",
+          "text": {
+            "en": "How much gravity weakens depends on distance from Earth's centre, not just height above ground."
+          }
+        },
+        {
+          "id": "stops-at-air",
+          "component": "noair",
+          "misconception": "no-air-means-no-gravity",
+          "text": {
+            "en": "Gravity drops straight to zero as soon as you climb above the atmosphere."
+          },
+          "feedback": {
+            "en": "At 800 km — well above Earth's air — the probe still measured 7.74 m/s², not zero."
+          }
+        },
+        {
+          "id": "stays-98",
+          "component": "constant",
+          "misconception": "gravity-constant-with-height",
+          "text": {
+            "en": "Earth's gravity stays locked at 9.80 m/s² at every height above the ground."
+          },
+          "feedback": {
+            "en": "The gauge dropped from 9.80 to 7.74 m/s² at 800 km, proving gravity weakens with height."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-height-gravity": "correct"
+          },
+          "next": "transfer-satellite"
+        },
+        {
+          "when": {
+            "@component.multi-height.noair": "extra"
+          },
+          "next": "coach-multi-zero"
+        },
+        {
+          "when": {
+            "@component.multi-height.constant": "extra"
+          },
+          "next": "coach-multi-constant"
+        },
+        {
+          "when": {
+            "@component.multi-height.reach": "missing"
+          },
+          "next": "coach-multi-reach"
+        },
+        {
+          "when": {
+            "@component.multi-height.centre": "missing"
+          },
+          "next": "coach-multi-centre"
+        }
+      ],
+      "default": "coach-multi-zero"
+    },
+    "coach-multi-zero": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-multi-zero.md",
+      "simulationState": "coach-zero-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-height-gravity"
+    },
+    "coach-multi-constant": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-multi-constant.md",
+      "simulationState": "coach-constant-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "800 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-height-gravity"
+    },
+    "coach-multi-reach": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/coach-multi-reach.md",
+      "simulationState": "summary-tower-800",
+      "scaffold": "narrowing",
+      "next": "multi-height-gravity"
+    },
+    "coach-multi-centre": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/coach-multi-centre.md",
+      "simulationState": "summary-tower-800",
+      "scaffold": "narrowing",
+      "next": "multi-height-gravity"
+    },
+    "transfer-satellite": {
+      "kind": "choice",
+      "storeAs": "transfer-sat",
+      "promptRef": "episodes/L07/transfer-satellite.md",
+      "simulationState": "setup-satellite-2r",
+      "correctOptionId": "quarter-245",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "gravity-proportional-to-distance-from-surface",
+        "no-air-means-no-gravity",
+        "gravity-constant-with-height"
+      ],
+      "confirmFeedback": {
+        "en": "Correct — doubling distance from Earth's centre (R to 2R) cuts gravity by 2 × 2 = 4, dropping g to 2.45 m/s²."
+      },
+      "incorrectFeedback": {
+        "en": "Gravity falls with the square of distance from Earth's centre — what is 9.80 divided by 2 squared?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the satellite reading at one full Earth radius up."
+      },
+      "options": [
+        {
+          "id": "quarter-245",
+          "text": {
+            "en": "About 2.45 m/s² — one quarter of 9.80, since doubling distance cuts gravity by 4."
+          }
+        },
+        {
+          "id": "half-490",
+          "text": {
+            "en": "About 4.90 m/s² — half of 9.80, since distance from Earth's centre doubled."
+          },
+          "misconception": "gravity-proportional-to-distance-from-surface",
+          "feedback": {
+            "en": "Because gravity weakens with distance squared, doubling distance to 2R divides g by 4 (to 2.45 m/s²), not by 2."
+          }
+        },
+        {
+          "id": "zero-space",
+          "text": {
+            "en": "0 m/s² — at 6400 km into space there is no air, so Earth's pull is gone."
+          },
+          "misconception": "no-air-means-no-gravity",
+          "feedback": {
+            "en": "Earth's gravity still pulls strongly on the satellite at 6400 km — that inward pull keeps it in orbit."
+          }
+        },
+        {
+          "id": "still-980",
+          "text": {
+            "en": "Still 9.80 m/s² — Earth's pull stays the same at any altitude."
+          },
+          "misconception": "gravity-constant-with-height",
+          "feedback": {
+            "en": "At twice the distance from Earth's centre, gravity drops to one quarter (2.45 m/s²), not 9.80 m/s²."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-satellite": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer-sat": "half-490"
+          },
+          "next": "coach-sat-linear"
+        },
+        {
+          "when": {
+            "transfer-sat": "zero-space"
+          },
+          "next": "coach-sat-zero"
+        },
+        {
+          "when": {
+            "transfer-sat": "still-980"
+          },
+          "next": "coach-sat-constant"
+        }
+      ],
+      "default": "coach-sat-linear"
+    },
+    "coach-sat-linear": {
+      "kind": "observe",
+      "promptRef": "episodes/L07/coach-sat-linear.md",
+      "simulationState": "coach-satellite-lab",
+      "requiredObservation": {
+        "control": "altitude",
+        "value": "6400 km"
+      },
+      "scaffold": "simulation-observation",
+      "next": "transfer-satellite"
+    },
+    "coach-sat-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/coach-sat-zero.md",
+      "simulationState": "summary-radius-2r",
+      "scaffold": "refutation",
+      "next": "transfer-satellite"
+    },
+    "coach-sat-constant": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/coach-sat-constant.md",
+      "simulationState": "summary-radius-2r",
+      "scaffold": "refutation",
+      "next": "transfer-satellite"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "summaryRef": "episodes/L07/exit-summary.md",
+      "simulationState": "summary-radius-2r",
+      "evidence": [
+        {
+          "from": "order-height-chain",
+          "skillId": "gravitation-frames.distance-from-earth-centre"
+        },
+        {
+          "from": "multi-height-gravity",
+          "skillId": "gravitation-frames.distance-from-earth-centre"
+        },
+        {
+          "from": "transfer-satellite",
+          "skillId": "gravitation-frames.inverse-square-altitude-drop"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "summaryRef": "episodes/L07/exit-summary.md",
+      "simulationState": "summary-radius-2r",
+      "evidence": [
+        {
+          "from": "revise-tower",
+          "skillId": "gravitation-frames.distance-from-earth-centre"
+        },
+        {
+          "from": "order-height-chain",
+          "skillId": "gravitation-frames.distance-from-earth-centre"
+        },
+        {
+          "from": "multi-height-gravity",
+          "skillId": "gravitation-frames.distance-from-earth-centre"
+        },
+        {
+          "from": "transfer-satellite",
+          "skillId": "gravitation-frames.inverse-square-altitude-drop"
+        }
+      ]
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L07/fallback-summary.md",
+      "simulationState": "summary-radius-2r",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "summaryRef": "episodes/L07/fallback-summary.md",
+      "simulationState": "summary-radius-2r",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "summaryRef": "episodes/L07/exit-skipped.md",
+      "simulationState": "setup-tower",
+      "evidence": []
+    }
+  }
+}

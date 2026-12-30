@@ -19,7 +19,7 @@
         "en": "If Earth's pull dropped to zero, what real force would still bend the station's path into a circle around Earth?"
       },
       "feedback": {
-        "en": "Astronauts float because station and crew fall together — if gravity truly became zero, nothing could keep the station curving around Earth."
+        "en": "Astronauts float because station and crew fall together \u2014 if gravity truly became zero, nothing could keep the station curving around Earth."
       }
     },
     {
@@ -29,7 +29,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Correct — Earth's pull is what keeps bending the station into an orbit. Without that pull, inertia sends it straight along its tangent."
+        "en": "Correct \u2014 Earth's pull is what keeps bending the station into an orbit. Without that pull, inertia sends it straight along its tangent."
       }
     },
     {
@@ -44,7 +44,7 @@
         }
       },
       "feedback": {
-        "en": "Gravity is the pull toward Earth. If gravity vanished completely, nothing would pull the station downward — it would keep moving along its tangent."
+        "en": "Gravity is the pull toward Earth. If gravity vanished completely, nothing would pull the station downward \u2014 it would keep moving along its tangent."
       }
     },
     {
@@ -54,7 +54,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "In airless space, no friction or air resistance brakes the station — without gravity, it keeps moving at steady speed along its tangent."
+        "en": "In airless space, no friction or air resistance brakes the station \u2014 without gravity, it keeps moving at steady speed along its tangent."
       }
     }
   ],
@@ -66,7 +66,7 @@
         "en": "In real orbit Earth's pull still acts at 400 km and astronauts float because they fall around Earth with the station. Remove that pull and nothing bends the station's path, so it carries on in a straight line along its tangent."
       },
       "feedback": {
-        "en": "Yes — an orbit is a continuous fall around Earth. If that pull truly vanished, nothing would bend the path any more and the station would coast straight off along its tangent."
+        "en": "Yes \u2014 an orbit is a continuous fall around Earth. If that pull truly vanished, nothing would bend the path any more and the station would coast straight off along its tangent."
       }
     },
     {
@@ -75,7 +75,7 @@
         "en": "Astronauts float because gravity is absent up there, so zero gravity would change nothing at all."
       },
       "feedback": {
-        "en": "The floating comes from falling together with the station, not from missing gravity — Earth's pull is still there at 400 km, and that pull is what holds the orbit."
+        "en": "The floating comes from falling together with the station, not from missing gravity \u2014 Earth's pull is still there at 400 km, and that pull is what holds the orbit."
       }
     },
     {
@@ -84,7 +84,7 @@
         "en": "Take gravity away and the station instantly begins dropping straight down toward the ground."
       },
       "feedback": {
-        "en": "Dropping down needs a downward pull — with gravity gone, nothing pulls the station toward Earth, and its sideways motion carries it along the tangent."
+        "en": "Dropping down needs a downward pull \u2014 with gravity gone, nothing pulls the station toward Earth, and its sideways motion carries it along the tangent."
       }
     }
   ],
@@ -104,5 +104,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "c": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "d": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+    "returnCheckCellId": "phys.c09.ch09.mutual-gravity.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

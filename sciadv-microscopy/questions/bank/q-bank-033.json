@@ -94,5 +94,8 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-26T06:31:50.608Z"
-  }
+  },
+  "skills": [
+    "science.wavelength-sets-resolution"
+  ]
 }

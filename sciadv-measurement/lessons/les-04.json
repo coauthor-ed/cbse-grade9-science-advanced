@@ -31,6 +31,9 @@
       "blockRef": "questions/L04/q-l04-s03b.json"
     },
     {
+      "blockRef": "questions/L04/q-l04-p01.json"
+    },
+    {
       "blockRef": "blocks/L04/blk-l04-s05-brief.json"
     },
     {
@@ -42,8 +45,11 @@
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
-  }
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-measurement-ch1"
 }

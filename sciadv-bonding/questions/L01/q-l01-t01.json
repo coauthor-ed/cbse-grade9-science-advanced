@@ -6,13 +6,13 @@
   "bloomLevel": "understand",
   "confidence": true,
   "stem": {
-    "en": "In hydrogen fluoride (H–F), fluorine has eight dots around it: two between H and F (often drawn as a dash), and six on its other sides. Are all eight dots around fluorine the same kind?"
+    "en": "In hydrogen fluoride (H\u2013F), fluorine has eight dots around it: two between H and F (often drawn as a dash), and six on its other sides. Are all eight dots around fluorine the same kind?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "Yes — all eight dots belong only to fluorine once the bond forms."
+        "en": "Yes \u2014 all eight dots belong only to fluorine once the bond forms."
       },
       "feedback": {
         "en": "Not all eight belong to fluorine alone. The two dots between H and F are shared with hydrogen so both atoms reach full outer shells."
@@ -25,7 +25,7 @@
     {
       "id": "b",
       "text": {
-        "en": "No — two form a shared bonding pair; six are lone pairs on F alone."
+        "en": "No \u2014 two form a shared bonding pair; six are lone pairs on F alone."
       },
       "feedback": {
         "en": "Correct. The two dots between H and F form one bonding pair counted by both atoms, while the other six stay on fluorine as three lone pairs."
@@ -34,7 +34,7 @@
     {
       "id": "c",
       "text": {
-        "en": "No — the six outer dots are shared with H, while two stay on fluorine."
+        "en": "No \u2014 the six outer dots are shared with H, while two stay on fluorine."
       },
       "feedback": {
         "en": "It is the other way round. Only the two dots between H and F are shared; the six dots on fluorine's other sides are lone pairs."
@@ -48,7 +48,7 @@
     {
       "id": "d",
       "text": {
-        "en": "No — the six outer dots are electrons, while the dash is a solid stick."
+        "en": "No \u2014 the six outer dots are electrons, while the dash is a solid stick."
       },
       "feedback": {
         "en": "The dash between H and F is not a solid stick. It stands for the shared bonding pair of two electrons counted by both atoms."
@@ -101,5 +101,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-bonding/pack.json",
+    "targetSkillId": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "c": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "d": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+    "returnCheckCellId": "chem.c09.ch04.octet-cap.check.bd2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
   }
 }

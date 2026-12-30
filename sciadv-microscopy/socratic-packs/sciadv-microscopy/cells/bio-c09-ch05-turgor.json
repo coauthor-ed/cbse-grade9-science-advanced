@@ -1,0 +1,635 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch05.turgor.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": "bio.mc.c09-plant-cells-burst-in-pure-water",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How does a plant cell respond compared to an animal cell in pure water or strong salt water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped forgetting the rigid cellulose cell wall."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Plant cells burst in pure water just like animal red blood cells."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-plant-cells-burst-in-pure-water"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am also unsure which direction water flows during osmosis."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "bio.mc.c09-water-moves-toward-lower-solute",
+                  "targetSkillId": "bio.c09.cell.osmosis-tonicity-compartments",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Plant cell turgor & plasmolysis",
+                    "contextNote": "Direction of water inflow/outflow drives turgor vs plasmolysis"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.turgor.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": "bio.mc.c09-plant-cells-burst-in-pure-water",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Its rigid cellulose cell wall exerts equal outward-resisting wall pressure (turgor), stopping further swelling."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "An animal red blood cell and a plant leaf cell are both placed in pure distilled water. What happens?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "Both cells burst."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "The animal cell bursts, while the plant cell becomes turgid and stays intact thanks to its rigid cellulose cell wall."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the water inflow slider to compare an animal cell with a walled plant cell in pure water."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "ChemLabBench",
+            "presetId": "cell-wall-turgor",
+            "requiredObservations": [
+              {
+                "controlId": "labAction",
+                "value": "add-reagent-or-stress"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why doesn't a plant cell burst in pure water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Its rigid cellulose cell wall exerts equal outward-resisting wall pressure (turgor), stopping further swelling."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Because water cannot enter a plant cell."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-burst-in-pure-water"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.turgor.check.cl1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.turgor",
+      "variantId": "cl1",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A plant cell is kept in strong salt solution: its outer outline does not change, while the green contents pull away inside. Why?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Water leaves by osmosis (plasmolysis), shrinking the plasma membrane away from the rigid cellulose cell wall."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The cell wall melted away."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "cell-wall-turgor",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "waterIn": 0.25,
+          "scenarioTitle": "Plasmolysis: Rigid Cell Wall vs Shrinking Cytoplasm"
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.turgor.check.mc1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.turgor",
+      "variantId": "mc1",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In Robert Hooke's cork slice, what were the box-like compartments he saw under the microscope?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Empty rigid cellulose cell walls of dead cork cells."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Living animal cell membranes."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.turgor.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.turgor",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "What happens to a plant cell's outer outline in strong salt water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The whole wall collapses completely."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-burst-in-pure-water"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "cell-wall-turgor",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.turgor.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.turgor",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Cellulose Cell Wall Turgor Pressure Resistance vs Hypertonic Plasmolysis."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch05-turgor",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Cellulose Cell Wall Turgor Pressure Resistance vs Hypertonic Plasmolysis"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Cellulose Cell Wall Turgor Pressure Resistance vs Hypertonic Plasmolysis"
+                  },
+                  "accepted": [
+                    "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Notice the green outer cellulose cell wall around the plant cell."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Plant cells burst in pure water just like animal red blood cells."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-burst-in-pure-water"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "cell-wall-turgor",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.turgor.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Which organisms have cell walls that protect them in hypotonic environments?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Plants, fungi, and most bacteria (unlike animal cells)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Only animals."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice the green outer cellulose cell wall around the plant cell."
+            },
+            "concreteScaffold": {
+              "en": "In strong salt water, the cytoplasm shrinks away from the unchanged cell wall (plasmolysis)."
+            },
+            "conciseExplanation": {
+              "en": "The rigid cell wall prevents bursting in pure water and keeps its outer outline fixed during plasmolysis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens to a plant cell's outer outline in strong salt water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The rigid cell wall keeps its outline while the inner cytoplasm shrinks (plasmolysis)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The whole wall collapses completely."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

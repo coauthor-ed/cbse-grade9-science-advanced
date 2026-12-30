@@ -1,0 +1,200 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "title": {
+        "en": "Signed Mechanical Work and Potential-Kinetic Energy Conservation"
+      },
+      "ncertChapter": "c09-science-chapter-10",
+      "courseCrossLinks": [
+        "iter-2-courses/work-energy",
+        "adv-grade9-science/sciadv-springs-machines"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "work-sign"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that work by force F is positive (+Fs) along displacement, negative (\u2212Fs) opposing displacement, and zero when displacement is zero or perpendicular to F, while in free fall without drag total mechanical energy E_p + E_k = mgh + \u00bdmv\u00b2 stays invariant as potential energy converts into kinetic energy"
+        },
+        "validWhen": {
+          "en": "evaluating work done by specific forces and tracking mechanical energy under conservative gravity"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Links signed force\u2013displacement work with constant E_p + E_k energy transfer during free fall."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force-and-action-reaction",
+      "title": {
+        "en": "Net Force for Acceleration and Two-Body Action-Reaction Pairs"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that constant velocity requires zero net force on the moving body (forward push merely equals opposing friction when cruising, and vanishes in frictionless space), whereas nonzero net force produces acceleration F_net = ma, and third-law action\u2013reaction forces act simultaneously on two different bodies"
+        },
+        "validWhen": {
+          "en": "Newtonian mechanics in inertial reference frames"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Unifies zero-net-force constant velocity, single-body net-force acceleration, and two-body interaction symmetry."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "title": {
+        "en": "Path-Independent Gravitational Potential Energy E_p = mgh"
+      },
+      "ncertChapter": "c09-science-chapter-10",
+      "courseCrossLinks": [
+        "iter-2-courses/work-energy",
+        "adv-grade9-science/sciadv-springs-machines"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "work-sign"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that gravitational potential energy gained in raising mass m from a chosen datum depends solely on vertical height difference \u0394h via E_p = mg \u0394h, remaining identical whether lifted straight up or carried along a long zig-zag staircase because horizontal steps are perpendicular to gravity"
+        },
+        "validWhen": {
+          "en": "elevations near Earth's surface where g is uniform, relative to a fixed reference level"
+        },
+        "dependsOnSkills": [
+          "phys.c09.energy.work-sign-and-mechanical-conservation"
+        ],
+        "dependsOnSummary": {
+          "en": "Combines +mgh vertical work with zero gravitational work on horizontal segments."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "title": {
+        "en": "Zero Mechanical Work When Force Acts Perpendicular to Displacement (Satellite Gravity & Horizontal Porter)"
+      },
+      "ncertChapter": "c09-science-chapter-10",
+      "courseCrossLinks": [
+        "iter-2-courses/work-energy",
+        "adv-grade9-science/sciadv-springs-machines"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "work-sign"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that when a force acts at 90\u00b0 to the instantaneous displacement\u2014such as Earth's radial gravity on a satellite in circular orbit or a porter's vertical head support while walking on a level platform\u2014zero component of displacement lies along the force, so work done by that force is zero"
+        },
+        "validWhen": {
+          "en": "forces perpendicular to straight or circular paths"
+        },
+        "dependsOnSkills": [
+          "phys.c09.energy.work-sign-and-mechanical-conservation"
+        ],
+        "dependsOnSummary": {
+          "en": "Extends zero-displacement work vanishing to zero-projection perpendicular motion."
+        }
+      }
+    },
+    {
+      "id": "phys.c11.work.elastic-oscillation-shm",
+      "title": {
+        "en": "Elastic Restoring Force and Simple Harmonic Motion (Class 11 Extension)"
+      },
+      "ncertChapter": "c09-science-chapter-10",
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 rule that stretched springs obey F = kx and store elastic energy U = 1/2 k x^2"
+        },
+        "validWhen": {
+          "en": "Class 9 springs and simple machines within the elastic limit"
+        },
+        "dependsOnSkills": [
+          "phys.c09.energy.work-sign-and-mechanical-conservation"
+        ],
+        "dependsOnSummary": {
+          "en": "Uses linear Hooke's law and triangle-area spring energy before Class 11 oscillation equations."
+        }
+      }
+    }
+  ]
+}

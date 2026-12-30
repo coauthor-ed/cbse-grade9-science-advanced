@@ -52,6 +52,9 @@
       "blockRef": "questions/L02/q-l02-m01.json"
     },
     {
+      "blockRef": "questions/L02/q-l02-p01.json"
+    },
+    {
       "blockRef": "blocks/L02/blk-l02-s05-brief.json"
     },
     {
@@ -66,5 +69,6 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-26T06:31:50.608Z"
-  }
+  },
+  "chapterId": "sciadv-microscopy-ch1"
 }

@@ -1,0 +1,155 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "title": {
+        "en": "Parentheses Rule Around Multi-Atom Polyatomic Ions When Subscript Exceeds One"
+      },
+      "ncertChapter": "c09-science-chapter-03",
+      "courseCrossLinks": [
+        "grade9/science/atomic-foundations-ox-alpha",
+        "adv-grade9-science/atomic-foundations-ox-alpha"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that whenever two or more copies of a polyatomic ion appear in a formula, the entire radical must be enclosed in brackets before writing the subscript\u2014as in Ca(OH)\u2082, Mg(HCO\u2083)\u2082, and Al\u2082(SO\u2084)\u2083\u2014whereas a single copy omits brackets as in NaOH"
+        },
+        "validWhen": {
+          "en": "writing chemical formulae containing any multi-atom polyatomic cation or anion"
+        },
+        "dependsOnSkills": [
+          "chem.c09.atom.mass-conservation-valency-formula"
+        ],
+        "dependsOnSummary": {
+          "en": "Enforces group-multiplier notation so every atom inside a polyatomic radical scales equally."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "title": {
+        "en": "Outermost-Shell Octet Cap in Potassium (2,8,8,1) and Calcium (2,8,8,2)"
+      },
+      "ncertChapter": "c09-science-chapter-04",
+      "courseCrossLinks": [
+        "grade9/science/atomic-foundations-ox-alpha",
+        "adv-grade9-science/sciadv-bonding"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "AtomNuclearBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that because an outermost shell cannot accommodate more than 8 electrons under Bohr\u2013Bury rules, the 19th electron of potassium and 20th of calcium enter the N shell (2,8,8,1 and 2,8,8,2) even though an interior M shell can later hold up to 18"
+        },
+        "validWhen": {
+          "en": "extending Bohr\u2013Bury shell filling to Z = 19 (potassium) and Z = 20 (calcium)"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch04.bohr-klmn-2n2-octet-filling-z1-to-18"
+        ],
+        "dependsOnSummary": {
+          "en": "Checks the outermost-shell \u2264 8 constraint against raw 2n\u00b2 = 18 M-shell capacity."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.atom.bohr-shells-isotopes",
+      "title": {
+        "en": "Nuclear Atom, Bohr K-L-M-N Valence Shells & Isotope Mass Averaging"
+      },
+      "ncertChapter": "c09-science-chapter-04",
+      "courseCrossLinks": [
+        "grade9/science/atomic-foundations-ox-alpha",
+        "adv-grade9-science/sciadv-bonding"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "AtomNuclearBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that isotopes of an element share identical nuclear proton count Z and therefore identical neutral electron shell configuration and chemical valency, differing only in nuclear neutron count (mass number A) and physical mass-dependent properties"
+        },
+        "validWhen": {
+          "en": "comparing chemical reactivity, valency, and nuclear masses of isotopic species such as \u00b9\u2081H/\u00b2\u2081H/\u00b3\u2081H or \u00b3\u2075\u2081\u2087Cl/\u00b3\u2077\u2081\u2087Cl"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch04.rutherford-alpha-gold-foil-nuclear-inference",
+          "chem.c09.ch04.valency-from-outermost-shell-eight-minus-n",
+          "chem.c09.ch04.atomic-number-mass-number-nuclide-notation"
+        ],
+        "dependsOnSummary": {
+          "en": "Synthesises nuclear Z identity, K-L-M-N valence shell control of chemistry, and neutron-driven mass differences."
+        }
+      }
+    },
+    {
+      "id": "chem.c11.atom.quantum-orbitals-spdf",
+      "title": {
+        "en": "Class 11 Quantum Numbers & s, p, d, f Subshell Orbitals"
+      },
+      "ncertChapter": "c11-chemistry-chapter-02",
+      "fidelityTier": 2,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 Bohr-Bury shell rule (2n^2 and outer cap 8) without Class 11 orbital subshells"
+        },
+        "validWhen": {
+          "en": "solving Class 9 chemistry"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Class 9 Bohr shells"
+        }
+      }
+    }
+  ]
+}

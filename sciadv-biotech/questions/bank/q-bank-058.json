@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-058",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "skills": [
+    "science.enzyme-heat-denaturation"
+  ],
+  "stem": {
+    "en": "A student accidentally pours boiling 95 °C water onto lipase detergent, then cools the bucket back down to 35 °C before adding an oily cloth. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The oil stain stays because boiling permanently unfolded the lipase pocket"
+      },
+      "feedback": {
+        "en": "Correct. Cooling cannot refold a heat-denatured laundry enzyme back into its working pocket."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The oil stain lifts faster because pre-boiling activated the lipase"
+      },
+      "misconception": "hotter-water-always-cleans-enzymes",
+      "feedback": {
+        "en": "Boiling unfolds lipase rather than activating it, so it fails even after cooling."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The oil stain stays because the lipase bacteria died and left dead cells behind"
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Lipase is a non-living protein molecule with no cells; heat unfolded its pocket."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The oil stain lifts cleanly because any enzyme works once the water is warm"
+      },
+      "misconception": "one-enzyme-cleans-all-stains",
+      "feedback": {
+        "en": "Warm water helps only if the enzyme's matching pocket is still folded; boiling already ruined it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

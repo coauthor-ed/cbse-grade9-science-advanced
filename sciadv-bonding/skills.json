@@ -1,0 +1,27 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "sciadv-bonding",
+  "skills": [
+    {
+      "id": "science.metallic-bonding-model",
+      "title": {
+        "en": "Contrast metallic electron-sea bonding with fixed covalent pairs"
+      },
+      "description": {
+        "en": "Explain why a shared, non-directional electron sea holds positive metal ions together instead of fixed two-atom covalent pairs."
+      },
+      "lessonRef": "lessons/les-03.json"
+    },
+    {
+      "id": "science.metal-layer-sliding",
+      "title": {
+        "en": "Explain why metal layers slide without cracking under a hammer"
+      },
+      "description": {
+        "en": "Trace how positive metal ion layers shift sideways while the surrounding delocalised electron sea flows around them and keeps the solid intact."
+      },
+      "lessonRef": "lessons/les-03.json"
+    }
+  ]
+}

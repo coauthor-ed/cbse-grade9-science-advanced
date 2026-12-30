@@ -1,0 +1,659 @@
+{
+  "id": "ep-l03-hammer-metal",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why Does Hammered Metal Bend Instead of Cracking?"
+  },
+  "description": {
+    "en": "Test fixed covalent pairs against a shared electron sea under a sideways hammer push to discover why real metals flatten instead of cracking."
+  },
+  "estimatedMinutes": 5,
+  "skills": [
+    "science.metallic-bonding-model",
+    "science.metal-layer-sliding"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "Pre-rule discovery episode replacing legacy poe-predict@1 on sciadv-bonding L03 Slide 2; includes mastery-gated per-misconception coaching across fixed-pair crack test, electron-sea slide test, silver foil multi-select, and gold leaf causal order.",
+    "reviewedBy": "owner"
+  },
+  "start": "predict-hammer",
+  "nodes": {
+    "predict-hammer": {
+      "kind": "choice",
+      "storeAs": "pred-hammer",
+      "promptRef": "episodes/L03/predict-hammer.md",
+      "simulationState": "setup-poised",
+      "options": [
+        {
+          "id": "pairs-snap-crack",
+          "text": {
+            "en": "The fixed neighbour pairs snap, and the metal cracks apart."
+          }
+        },
+        {
+          "id": "pairs-stretch-bend",
+          "text": {
+            "en": "The shared pairs stretch like rubber bands, so the metal flattens."
+          }
+        },
+        {
+          "id": "pairs-slide-hold",
+          "text": {
+            "en": "The shared pairs slide with the atoms and keep holding them tight."
+          }
+        },
+        {
+          "id": "stays-rigid",
+          "text": {
+            "en": "Nothing moves because the fixed pairs lock every atom in place."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-hammer": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-hammer"
+    },
+    "reason-hammer": {
+      "kind": "choice",
+      "storeAs": "reason-hammer",
+      "promptRef": "episodes/L03/reason-hammer.md",
+      "simulationState": "setup-poised",
+      "options": [
+        {
+          "id": "r-fixed-neighbours",
+          "text": {
+            "en": "Each fixed pair ties two specific neighbours, so shifting a layer pulls those pairs apart."
+          }
+        },
+        {
+          "id": "r-elastic-pairs",
+          "text": {
+            "en": "Shared pairs stretch or slide smoothly whenever metal layers move sideways."
+          },
+          "misconception": "metal-bond-is-covalent-pairs"
+        },
+        {
+          "id": "r-locked-grid",
+          "text": {
+            "en": "Solid metal atoms are locked rigid and cannot slide sideways at all."
+          },
+          "misconception": "metal-layers-cannot-slide"
+        },
+        {
+          "id": "r-trapped-own",
+          "text": {
+            "en": "Every atom keeps its outer electrons trapped on itself rather than sharing across the metal."
+          },
+          "misconception": "metal-electrons-stay-on-own-atoms"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am just guessing — I want to test it."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-hammer": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence-hammer"
+    },
+    "confidence-hammer": {
+      "kind": "confidence",
+      "storeAs": "conf-hammer",
+      "promptRef": "episodes/L03/confidence-hammer.md",
+      "simulationState": "setup-poised",
+      "appliesTo": [
+        "pred-hammer",
+        "reason-hammer"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-hammer": "r-elastic-pairs",
+            "conf-hammer": "high"
+          },
+          "next": "refute-elastic"
+        },
+        {
+          "when": {
+            "reason-hammer": "r-locked-grid",
+            "conf-hammer": "high"
+          },
+          "next": "refute-locked"
+        },
+        {
+          "when": {
+            "reason-hammer": "r-trapped-own",
+            "conf-hammer": "high"
+          },
+          "next": "refute-trapped"
+        },
+        {
+          "when": {
+            "reason-hammer": {
+              "in": [
+                "r-elastic-pairs",
+                "r-locked-grid",
+                "r-trapped-own"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "pred-hammer": {
+              "not": "pairs-snap-crack"
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-fixed-pairs"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup-poised",
+      "scaffold": "minimal-framing",
+      "next": "observe-fixed-pairs"
+    },
+    "refute-elastic": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-elastic.md",
+      "simulationState": "setup-poised",
+      "scaffold": "refutation",
+      "next": "observe-fixed-pairs"
+    },
+    "refute-locked": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-locked.md",
+      "simulationState": "setup-poised",
+      "scaffold": "refutation",
+      "next": "observe-fixed-pairs"
+    },
+    "refute-trapped": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-trapped.md",
+      "simulationState": "setup-poised",
+      "scaffold": "refutation",
+      "next": "observe-fixed-pairs"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "simulationState": "setup-poised",
+      "scaffold": "narrowing-probe",
+      "next": "observe-fixed-pairs"
+    },
+    "observe-fixed-pairs": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe-fixed-pairs.md",
+      "simulationState": "observe-fixed-pairs",
+      "requiredObservation": {
+        "control": "action",
+        "value": "Strike"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-hammer": "pairs-snap-crack",
+            "reason-hammer": "r-fixed-neighbours"
+          },
+          "next": "observe-electron-sea"
+        }
+      ],
+      "default": "revise-fixed-pairs"
+    },
+    "revise-fixed-pairs": {
+      "kind": "choice",
+      "storeAs": "rev-fixed",
+      "promptRef": "episodes/L03/revise-fixed-pairs.md",
+      "simulationState": "coach-elastic-pairs",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "correctOptionId": "snap-on-shift",
+      "confirmFeedback": {
+        "en": "Exactly. Fixed pairs link two specific neighbours, so shifting a layer snaps them and cracks the slab."
+      },
+      "incorrectFeedback": {
+        "en": "Check the cracked seam in the fixed-pair model and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Fixed pairs link specific neighbours and snap when pushed sideways. Let us review the takeaway."
+      },
+      "options": [
+        {
+          "id": "snap-on-shift",
+          "text": {
+            "en": "Fixed pairs tie two specific neighbours, so shifting a layer snaps them and cracks the solid."
+          },
+          "feedback": {
+            "en": "Right! Because each pair belongs to two fixed neighbours, sideways force snaps those bonds."
+          }
+        },
+        {
+          "id": "stretch-fine",
+          "text": {
+            "en": "Fixed pairs normally stretch like rubber bands, so the crack was just a one-time flaw."
+          },
+          "misconception": "metal-bond-is-covalent-pairs",
+          "feedback": {
+            "en": "Covalent pairs do not stretch like rubber bands — pulling neighbours apart breaks the fixed bond every time."
+          }
+        },
+        {
+          "id": "atoms-cant-move",
+          "text": {
+            "en": "No solid metal's layers can ever slide sideways under a hammer."
+          },
+          "misconception": "metal-layers-cannot-slide",
+          "feedback": {
+            "en": "Real copper and silver flatten smoothly into sheets, so metal layers do slide when bonded differently."
+          }
+        },
+        {
+          "id": "electrons-vanish",
+          "text": {
+            "en": "The hammer knocks the outer electrons out of the solid into the air."
+          },
+          "misconception": "metal-electrons-stay-on-own-atoms",
+          "feedback": {
+            "en": "Hammering does not eject electrons into the air; it snapped the fixed directional bonds between neighbours."
+          }
+        }
+      ],
+      "next": "route-revise-fixed"
+    },
+    "route-revise-fixed": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-fixed-pairs": "correct"
+          },
+          "next": "observe-electron-sea"
+        },
+        {
+          "when": {
+            "rev-fixed": "stretch-fine"
+          },
+          "next": "coach-fixed-snap"
+        },
+        {
+          "when": {
+            "rev-fixed": "atoms-cant-move"
+          },
+          "next": "coach-layers-can-slide"
+        },
+        {
+          "when": {
+            "rev-fixed": "electrons-vanish"
+          },
+          "next": "coach-electrons-stay-in-metal"
+        }
+      ],
+      "default": "coach-fixed-snap"
+    },
+    "coach-fixed-snap": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-fixed-snap.md",
+      "simulationState": "coach-elastic-pairs",
+      "scaffold": "direct-explanation",
+      "next": "revise-fixed-pairs"
+    },
+    "coach-layers-can-slide": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-layers-can-slide.md",
+      "simulationState": "coach-elastic-pairs",
+      "scaffold": "direct-explanation",
+      "next": "revise-fixed-pairs"
+    },
+    "coach-electrons-stay-in-metal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-electrons-stay-in-metal.md",
+      "simulationState": "coach-elastic-pairs",
+      "scaffold": "direct-explanation",
+      "next": "revise-fixed-pairs"
+    },
+    "observe-electron-sea": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe-electron-sea.md",
+      "simulationState": "observe-electron-sea",
+      "requiredObservation": {
+        "control": "action",
+        "value": "Strike"
+      },
+      "next": "multi-metal-model"
+    },
+    "multi-metal-model": {
+      "kind": "multi",
+      "storeAs": "multi-metal",
+      "promptRef": "episodes/L03/multi-metal-model.md",
+      "simulationState": "summary-sea-holds",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "correctOptionIds": [
+        "sea-shared-all",
+        "layers-slide-intact"
+      ],
+      "resolvesMisconceptions": [
+        "metal-layers-cannot-slide"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! The electron sea is shared across the whole lattice and holds sliding positive ion layers together."
+      },
+      "incorrectFeedback": {
+        "en": "Re-check which statements match the shared electron sea model."
+      },
+      "exhaustedFeedback": {
+        "en": "In a metal, outer electrons form a shared sea that holds sliding positive ion layers together."
+      },
+      "options": [
+        {
+          "id": "sea-shared-all",
+          "component": "shared-sea",
+          "correct": true,
+          "text": {
+            "en": "Outer electrons are shared across the whole lattice, not locked between two neighbours."
+          },
+          "feedback": {
+            "en": "Right — delocalised electrons belong to the whole metal lattice."
+          }
+        },
+        {
+          "id": "layers-slide-intact",
+          "component": "layers-slide",
+          "correct": true,
+          "text": {
+            "en": "Layers of positive ions slide past each other while the electron sea holds them intact."
+          },
+          "feedback": {
+            "en": "Right — the non-directional electron sea keeps attracting the shifted layers."
+          }
+        },
+        {
+          "id": "trap-pairs-stretch",
+          "component": "trap-pairs",
+          "correct": false,
+          "misconception": "metal-bond-is-covalent-pairs",
+          "text": {
+            "en": "Fixed covalent pairs between neighbour atoms stretch like rubber bands as the bar flattens."
+          },
+          "feedback": {
+            "en": "Fixed covalent pairs snap under sideways push rather than stretching like rubber bands."
+          }
+        },
+        {
+          "id": "trap-electrons-trapped",
+          "component": "trap-trapped",
+          "correct": false,
+          "misconception": "metal-electrons-stay-on-own-atoms",
+          "text": {
+            "en": "Each outer electron stays locked on its own original silver atom while the bar bends."
+          },
+          "feedback": {
+            "en": "In a metal, outer electrons leave individual atoms to form a shared delocalised sea."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-metal-model": "correct"
+          },
+          "next": "order-layer-slide"
+        },
+        {
+          "when": {
+            "@component.multi-metal.trap-pairs": "extra"
+          },
+          "next": "coach-multi-pairs"
+        },
+        {
+          "when": {
+            "@component.multi-metal.trap-trapped": "extra"
+          },
+          "next": "coach-multi-trapped"
+        },
+        {
+          "when": {
+            "@component.multi-metal.shared-sea": "missing"
+          },
+          "next": "coach-multi-missing-sea"
+        },
+        {
+          "when": {
+            "@component.multi-metal.layers-slide": "missing"
+          },
+          "next": "coach-multi-missing-slide"
+        }
+      ],
+      "default": "coach-multi-missing-sea"
+    },
+    "coach-multi-pairs": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-pairs.md",
+      "simulationState": "coach-elastic-pairs",
+      "scaffold": "direct-explanation",
+      "next": "multi-metal-model"
+    },
+    "coach-multi-trapped": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-trapped.md",
+      "simulationState": "coach-trapped-electrons",
+      "scaffold": "direct-explanation",
+      "next": "multi-metal-model"
+    },
+    "coach-multi-missing-sea": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-missing-sea.md",
+      "simulationState": "summary-sea-holds",
+      "scaffold": "direct-explanation",
+      "next": "multi-metal-model"
+    },
+    "coach-multi-missing-slide": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-missing-slide.md",
+      "simulationState": "summary-sea-holds",
+      "scaffold": "direct-explanation",
+      "next": "multi-metal-model"
+    },
+    "order-layer-slide": {
+      "kind": "order",
+      "storeAs": "ord-slide",
+      "promptRef": "episodes/L03/order-layer-slide.md",
+      "simulationState": "summary-sea-holds",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "metal-bond-is-covalent-pairs",
+        "metal-layers-cannot-slide",
+        "metal-electrons-stay-on-own-atoms"
+      ],
+      "confirmFeedback": {
+        "en": "Well ordered! The hammer pushes, the positive ion layers slide, and the electron sea flows around them to keep the gold leaf intact."
+      },
+      "incorrectFeedback": {
+        "en": "Check which event starts the shift and what holds the shifted ions together at the end."
+      },
+      "exhaustedFeedback": {
+        "en": "First the hammer pushes, then the ion layers slide, and the shared electron sea holds the shifted ions intact."
+      },
+      "items": [
+        {
+          "id": "ions-slide",
+          "text": {
+            "en": "Layers of positive gold ions slide sideways to new positions."
+          }
+        },
+        {
+          "id": "sea-flows-holds",
+          "text": {
+            "en": "The shared electron sea flows around the shifted ions and holds the sheet intact."
+          }
+        },
+        {
+          "id": "hammer-pushes",
+          "text": {
+            "en": "The hammer strikes and pushes the top layers of ions sideways."
+          }
+        }
+      ],
+      "correctOrder": [
+        "hammer-pushes",
+        "ions-slide",
+        "sea-flows-holds"
+      ],
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-layer-slide": "correct"
+          },
+          "next": "route-finish"
+        }
+      ],
+      "default": "coach-order-slide"
+    },
+    "coach-order-slide": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-order-slide.md",
+      "simulationState": "coach-sea-slide",
+      "scaffold": "direct-explanation",
+      "next": "order-layer-slide"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "summary-sea-holds",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-complete.md",
+      "simulationState": "summary-sea-holds",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "multi-metal-model",
+          "skillId": "science.metallic-bonding-model"
+        },
+        {
+          "from": "order-layer-slide",
+          "skillId": "science.metal-layer-sliding"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-supported.md",
+      "simulationState": "summary-sea-holds",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "multi-metal-model",
+          "skillId": "science.metallic-bonding-model"
+        },
+        {
+          "from": "order-layer-slide",
+          "skillId": "science.metal-layer-sliding"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-unresolved.md",
+      "simulationState": "summary-sea-holds",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "multi-metal-model",
+          "skillId": "science.metallic-bonding-model"
+        },
+        {
+          "from": "order-layer-slide",
+          "skillId": "science.metal-layer-sliding"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-skipped.md",
+      "simulationState": "setup-poised",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

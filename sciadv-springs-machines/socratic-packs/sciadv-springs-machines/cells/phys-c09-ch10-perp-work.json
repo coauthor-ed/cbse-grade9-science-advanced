@@ -1,0 +1,568 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch10.perp-work.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A shopkeeper carries a tray of jars horizontally across a level shop floor at constant waist height. How much work does the upward force of her hands do on the tray?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Zero: her upward force is perpendicular (90°) to the horizontal displacement"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Positive: she carries the tray across the whole shop floor"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Positive: her arms hold up the weight of the jars"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the direction of her hands' force (straight up) with the tray's displacement (horizontal)."
+            },
+            "concreteScaffold": {
+              "en": "Upward force and horizontal motion meet at 90° — zero vertical displacement means W = 0 J."
+            },
+            "conciseExplanation": {
+              "en": "Whenever a force acts at 90° to displacement, the displacement along the force line is zero, so W = 0 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How far does the tray move UPWARD while carried along a level floor?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 m (so upward force does 0 J of work)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The full length of the shop"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-perpendicular",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Shopkeeper Carrying Tray Across Level Floor",
+          "perpCase": "carry-tray",
+          "walkFrac": 0.45
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.perp-work.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A trolley rolls along a level corridor while a crane lifts a box straight upward. Which object gains gravitational potential energy (work done against downward gravity)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only the lifted box — the level trolley moves perpendicular to gravity (zero height gain)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Both, because both move a long distance while gravity pulls down"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Only the trolley, because it is pushed along the corridor"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check which object moves vertically (along the line of gravity) vs horizontally (at 90° to gravity)."
+            },
+            "concreteScaffold": {
+              "en": "On a level corridor, gravity is perpendicular to motion (Δh = 0 -> ΔEp = 0). Lifting vertically increases h."
+            },
+            "conciseExplanation": {
+              "en": "Gravity does zero work on horizontal motion; only vertical elevation changes gravitational potential energy."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does rolling horizontally across a level floor change gravitational potential energy?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (height h stays unchanged)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes, because distance increases"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-perpendicular",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Level Corridor Motion vs Vertical Lift",
+          "perpCase": "carry-tray",
+          "walkFrac": 0.55
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.perp-work.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A satellite completes one full circular orbit around Earth under Earth's inward gravitational pull. How much work does Earth's gravity do on the satellite?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Zero — gravity always points inward at 90° to the satellite's tangential motion"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Large positive work because the satellite covers a huge circumference"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Negative work because gravity pulls inward"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the angle between Earth's inward pull and the satellite's tangential displacement at every point."
+            },
+            "concreteScaffold": {
+              "en": "Inward radius is always 90° to the tangent, so displacement along gravity is zero -> W = 0 J."
+            },
+            "conciseExplanation": {
+              "en": "Centripetal gravitational force bends the orbit without doing mechanical work or changing orbital speed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the angle between radial gravity and tangential orbital velocity?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "90° (perpendicular -> W = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0° (parallel)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-perpendicular",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Circular Satellite Orbit: Gravity Perpendicular to Motion",
+          "perpCase": "satellite-orbit",
+          "walkFrac": 0.25
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.perp-work.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A coolie walks 25 m along a level railway platform carrying a 15 kg suitcase balanced on his head. How much work does the downward force of gravity do on the suitcase?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "0 J — downward gravity is at 90° to the horizontal 25 m walk"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "3750 J (150 N x 25 m)"
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "150 J because he supports its weight"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the suitcase rises or falls vertically along the direction of gravity."
+            },
+            "concreteScaffold": {
+              "en": "Vertical height change is 0 m; force is vertical while displacement is horizontal (90°) -> W = 0 J."
+            },
+            "conciseExplanation": {
+              "en": "Zero displacement along the vertical force line means gravity does zero mechanical work."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a suitcase stays at the same height along a level platform, what work does gravity do?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 J"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Weight times horizontal distance"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-perpendicular",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Porter Walking 25 m Along Level Platform",
+          "perpCase": "carry-tray",
+          "walkFrac": 0.7
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.perp-work.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us pinpoint the snag on perpendicular forces:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know a force at 90° to displacement does zero mechanical work."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought moving a long horizontal or circular distance while a force acts must do positive work."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am still unsure about the basic rule for when a force does zero mechanical work."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-holding-load-does-mechanical-work",
+                  "targetSkillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Level tray carrying and circular satellite orbit",
+                    "contextNote": "checking displacement specifically along the direction of the force"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.perp-work.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "forMisconception": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+      "skills": [
+        "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply 90° perpendicular zero work back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the mechanics sandbox, as the student walks horizontally carrying a box with upward force F perpendicular to horizontal motion s, predict the work counter reading:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-grow",
+                "label": {
+                  "en": "Work increases steadily the farther she walks"
+                }
+              },
+              {
+                "id": "p-zero",
+                "label": {
+                  "en": "Work stays 0 J the whole way because F is perpendicular to s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Horizontal Walk Progress slider in the mechanics sandbox and watch the 90° angle between F and s."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "work-perpendicular",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why does Earth's gravity do zero work on a satellite in a circular orbit (and a porter's upward force do zero work on level ground)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "At every instant the force is perpendicular (90°) to the displacement, so displacement along the force line is zero (W = 0 J)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "The force does large positive work because the distance travelled is large."
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the angle between upward F and horizontal s (or inward gravity and tangential velocity)."
+            },
+            "concreteScaffold": {
+              "en": "At 90°, there is zero displacement along the force direction, so W = 0 J."
+            },
+            "conciseExplanation": {
+              "en": "Perpendicular forces change direction (like in circular orbit) or support weight without doing mechanical work."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the angle between inward gravity and a circular satellite's motion?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "90° (so W = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0°"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

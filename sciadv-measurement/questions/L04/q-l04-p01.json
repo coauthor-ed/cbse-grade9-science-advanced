@@ -1,0 +1,484 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-measurement-ch1",
+  "topicId": "converting-units",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Express train speed conversion and signal clearance"
+  },
+  "stem": {
+    "en": "An express train cruises at a steady speed along a straight track toward a crossing signal post.\n\n- Train speed: $v_{\\text{kmh}} = {{p.vKmh}}\\text{ km/h}$\n- Steady travel time: $t = {{p.t}}\\text{ s}$\n- Distance from the train to the signal post ahead: $L = {{p.L}}\\text{ m}$\n\nRecall that one kilometre equals ${{p.mPerKm}}\\text{ m}$ and one hour equals ${{p.sPerHr}}\\text{ s}$ (${{p.sPerMin}}$ minutes of ${{p.sPerMin}}$ seconds each).\n\n> **Symbols:** Let $v$ be the train's speed in $\\text{m/s}$, $d$ be the distance the train covers in $t$ seconds (in $\\text{m}$), and $m = L - d$ be the signed clearance margin before the signal post (in $\\text{m}$, positive before the post and negative past it)."
+  },
+  "hero": {
+    "en": "railway track clearance diagram and speedometer conversion gauge"
+  },
+  "params": {
+    "vKmh": 72,
+    "t": 10,
+    "L": 250,
+    "mPerKm": 1000,
+    "sPerHr": 3600,
+    "sPerMin": 60
+  },
+  "simulation": {
+    "src": "simulations/L04/TrainSpeedConversionScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The train's speedometer reads $v_{\\text{kmh}} = {{p.vKmh}}\\text{ km/h}$, while the travel time is in seconds ($t = {{p.t}}\\text{ s}$) and the signal post is measured in metres ($L = {{p.L}}\\text{ m}$). First convert the speed to SI units ($\\text{m/s}$)."
+      },
+      "ask": {
+        "en": "How do you convert $v_{\\text{kmh}} = {{p.vKmh}}\\text{ km/h}$ into metres per second ($v$)?"
+      },
+      "options": [
+        {
+          "id": "invertFactor",
+          "method": "invertFactor",
+          "kind": "trap",
+          "misconception": "unit-conv-invert-kmh-ms",
+          "label": {
+            "en": "Multiply $v_{\\text{kmh}}$ by ${{p.sPerHr}}$ and divide by ${{p.mPerKm}}$ ($v = v_{\\text{kmh}} \\times \\frac{{{p.sPerHr}}}{{{p.mPerKm}}}$)"
+          },
+          "work": [
+            {
+              "en": "Multiply by ${{p.sPerHr}}$ and divide by ${{p.mPerKm}}$: $v = v_{\\text{kmh}} \\times \\frac{{{p.sPerHr}}}{{{p.mPerKm}}}$"
+            },
+            {
+              "en": "Substitute $v_{\\text{kmh}} = {{p.vKmh}}$"
+            },
+            {
+              "en": "Claimed speed: $v = {{p.vKmh}} \\times {{p.sPerHr}} \\div {{p.mPerKm}} = {{claim.v}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It gives a speed of ${{claim.v}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "Multiplying by $\\frac{{{p.sPerHr}}}{{{p.mPerKm}}}$ inverts the conversion factor and turns ${{p.vKmh}}\\text{ km/h}$ into ${{claim.v}}\\text{ m/s}$. Each kilometre is ${{p.mPerKm}}\\text{ m}$ and each hour is ${{p.sPerHr}}\\text{ s}$, so $v = {{p.vKmh}} \\times {{p.mPerKm}} \\div {{p.sPerHr}} = {{truth.v}}\\text{ m/s}$, not ${{claim.v}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "convertToMs",
+          "method": "convertToMs",
+          "kind": "right",
+          "label": {
+            "en": "Multiply $v_{\\text{kmh}}$ by ${{p.mPerKm}}$ to get metres per hour, then divide by ${{p.sPerHr}}$ to get metres per second"
+          },
+          "work": [
+            {
+              "en": "Convert kilometres to metres: ${{p.vKmh}}\\text{ km/h} = {{p.vKmh}} \\times {{p.mPerKm}} = {{truth.mPerHour}}\\text{ m/h}$"
+            },
+            {
+              "en": "Convert hours to seconds (one hour $= {{p.sPerHr}}\\text{ s}$): $v = {{truth.mPerHour}} \\div {{p.sPerHr}}$"
+            },
+            {
+              "en": "SI speed: $v = {{truth.v}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "Converting both kilometres and hours gives $v = {{truth.v}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "divBy60Only",
+          "method": "divBy60Only",
+          "kind": "trap",
+          "misconception": "unit-conv-hour-as-60-seconds",
+          "label": {
+            "en": "Multiply $v_{\\text{kmh}}$ by ${{p.mPerKm}}$ to get metres per hour, then divide by ${{p.sPerMin}}$"
+          },
+          "work": [
+            {
+              "en": "Convert kilometres to metres: ${{p.vKmh}} \\times {{p.mPerKm}} = {{truth.mPerHour}}\\text{ m/h}$"
+            },
+            {
+              "en": "Divide by ${{p.sPerMin}}$: $v = {{truth.mPerHour}} \\div {{p.sPerMin}}$"
+            },
+            {
+              "en": "Claimed speed: $v = {{claim.v}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It gives a speed of ${{claim.v}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "Dividing ${{truth.mPerHour}}\\text{ m/h}$ by ${{p.sPerMin}}$ gives ${{claim.v}}\\text{ m/min}$ (metres per minute), not metres per second. Because one hour is ${{p.sPerMin}} \\times {{p.sPerMin}} = {{p.sPerHr}}\\text{ s}$, you must divide by ${{p.sPerHr}}$ to get $v = {{truth.v}}\\text{ m/s}$, not ${{claim.v}}\\text{ m/s}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now that you have converted $v_{\\text{kmh}} = {{p.vKmh}}\\text{ km/h}$ into the SI speed $v$ (in $\\text{m/s}$), the train runs steadily for $t = {{p.t}}\\text{ s}$."
+      },
+      "ask": {
+        "en": "How do you find the distance $d$ (in metres) that the train covers in $t = {{p.t}}\\text{ s}$?"
+      },
+      "options": [
+        {
+          "id": "mixKmhAndSec",
+          "method": "mixKmhAndSec",
+          "kind": "trap",
+          "misconception": "speed-units-not-converted",
+          "label": {
+            "en": "Multiply the original speed $v_{\\text{kmh}}$ directly by the time $t$ in seconds"
+          },
+          "work": [
+            {
+              "en": "Multiply $v_{\\text{kmh}}$ by $t$: $d = v_{\\text{kmh}} \\times t$"
+            },
+            {
+              "en": "Substitute $v_{\\text{kmh}} = {{p.vKmh}}$ and $t = {{p.t}}$"
+            },
+            {
+              "en": "Claimed distance: $d = {{p.vKmh}} \\times {{p.t}} = {{claim.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a distance of ${{claim.d}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Multiplying ${{p.vKmh}}\\text{ km/h}$ directly by ${{p.t}}\\text{ s}$ mixes hours with seconds and kilometres with metres, giving ${{claim.d}}\\text{ m}$. Using the matched SI speed $v = {{truth.v}}\\text{ m/s}$ gives $d = v \\times t = {{truth.v}} \\times {{p.t}} = {{truth.d}}\\text{ m}$, not ${{claim.d}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "divSpeedByTime",
+          "method": "divSpeedByTime",
+          "kind": "trap",
+          "misconception": "distance-divides-speed-by-time",
+          "label": {
+            "en": "Divide the converted speed $v$ in $\\text{m/s}$ by the travel time $t$ in seconds"
+          },
+          "work": [
+            {
+              "en": "Divide speed by time: $d = v \\div t$"
+            },
+            {
+              "en": "Substitute $v = {{truth.v}}\\text{ m/s}$ and $t = {{p.t}}\\text{ s}$"
+            },
+            {
+              "en": "Claimed distance: $d = {{truth.v}} \\div {{p.t}} = {{claim.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a distance of ${{claim.d}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Dividing $\\text{m/s}$ by $\\text{s}$ produces $\\text{m/s}^2$, not metres, and predicts only ${{claim.d}}\\text{ m}$. At ${{truth.v}}\\text{ m/s}$ for ${{p.t}}\\text{ s}$, the train covers $d = v \\times t = {{truth.v}} \\times {{p.t}} = {{truth.d}}\\text{ m}$, not ${{claim.d}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "speedTimesTime",
+          "method": "speedTimesTime",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the converted speed $v$ in $\\text{m/s}$ by the travel time $t$ in seconds"
+          },
+          "work": [
+            {
+              "en": "With matched SI units ($\\text{m/s}$ and $\\text{s}$): $d = v \\times t$"
+            },
+            {
+              "en": "Substitute $v = {{truth.v}}\\text{ m/s}$ and $t = {{p.t}}\\text{ s}$"
+            },
+            {
+              "en": "Distance covered: $d = {{truth.v}} \\times {{p.t}} = {{truth.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "In ${{p.t}}\\text{ s}$ at ${{truth.v}}\\text{ m/s}$, the train covers $d = {{truth.d}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The crossing signal post stands $L = {{p.L}}\\text{ m}$ ahead of the train's starting point, and you now have the distance $d$ (in metres) covered in $t = {{p.t}}\\text{ s}$. Check the clearance margin $m$ before the signal post."
+      },
+      "ask": {
+        "en": "How do you find the clearance margin $m$ (in metres) before the signal post?"
+      },
+      "options": [
+        {
+          "id": "subtractDistFromLimit",
+          "method": "subtractDistFromLimit",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the distance covered $d$ from the signal-post distance $L$ ($m = L - d$)"
+          },
+          "work": [
+            {
+              "en": "Clearance margin before the signal post: $m = L - d$"
+            },
+            {
+              "en": "Substitute $L = {{p.L}}\\text{ m}$ and $d = {{truth.d}}\\text{ m}$: $m = {{p.L}} - {{truth.d}} = {{truth.margin}}\\text{ m}$"
+            },
+            {
+              "when": "safe",
+              "en": "Check clearance: $d = {{truth.d}}\\text{ m} \\le L = {{p.L}}\\text{ m}$ (safe, ${{truth.margin}}\\text{ m}$ before the signal post)"
+            },
+            {
+              "when": "!safe",
+              "en": "Check clearance: $d = {{truth.d}}\\text{ m} > L = {{p.L}}\\text{ m}$ (overshoots the signal post by ${{truth.overDist}}\\text{ m}$)"
+            }
+          ],
+          "result": {
+            "en": "Subtracting ${{truth.d}}\\text{ m}$ from ${{p.L}}\\text{ m}$ gives a clearance margin of $m = {{truth.margin}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "addDistAndLimit",
+          "method": "addDistAndLimit",
+          "kind": "trap",
+          "misconception": "clearance-adds-instead-of-subtracts",
+          "label": {
+            "en": "Add the distance covered $d$ to the signal-post distance $L$ ($m = L + d$)"
+          },
+          "work": [
+            {
+              "en": "Add signal distance and travel distance: $m = L + d$"
+            },
+            {
+              "en": "Substitute $L = {{p.L}}\\text{ m}$ and $d = {{truth.d}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed clearance: $m = {{p.L}} + {{truth.d}} = {{claim.margin}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a clearance of ${{claim.margin}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Adding $L + d = {{claim.margin}}\\text{ m}$ makes the gap grow as the train moves toward the signal post. Moving ${{truth.d}}\\text{ m}$ toward a post ${{p.L}}\\text{ m}$ away leaves $m = L - d = {{p.L}} - {{truth.d}} = {{truth.margin}}\\text{ m}$, not ${{claim.margin}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "subtractKmhFromLimit",
+          "method": "subtractKmhFromLimit",
+          "kind": "trap",
+          "misconception": "clearance-subtracts-raw-speed",
+          "label": {
+            "en": "Subtract the original speed number $v_{\\text{kmh}}$ from the signal-post distance $L$ ($m = L - v_{\\text{kmh}}$)"
+          },
+          "work": [
+            {
+              "en": "Subtract raw speed from signal distance: $m = L - v_{\\text{kmh}}$"
+            },
+            {
+              "en": "Substitute $L = {{p.L}}$ and $v_{\\text{kmh}} = {{p.vKmh}}$"
+            },
+            {
+              "en": "Claimed clearance: $m = {{p.L}} - {{p.vKmh}} = {{claim.margin}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a clearance of ${{claim.margin}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.vKmh}}\\text{ km/h}$ from ${{p.L}}\\text{ m}$ subtracts a speed from a distance in mismatched units. Only distances in the same unit can be subtracted: $m = L - d = {{p.L}} - {{truth.d}} = {{truth.margin}}\\text{ m}$, not ${{claim.margin}}\\text{ m}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "vKmh": 90,
+      "t": 12,
+      "L": 360,
+      "mPerKm": 1000,
+      "sPerHr": 3600,
+      "sPerMin": 60
+    },
+    "stem": {
+      "en": "A faster express train approaches a different level-crossing signal post along a straight track.\n\n- Train speed: $v_{\\text{kmh}} = {{p.vKmh}}\\text{ km/h}$\n- Steady travel time: $t = {{p.t}}\\text{ s}$\n- Distance from the train to the signal post ahead: $L = {{p.L}}\\text{ m}$\n\nRecall that one kilometre equals ${{p.mPerKm}}\\text{ m}$ and one hour equals ${{p.sPerHr}}\\text{ s}$.\n\n> **Symbols:** Let $v$ be the train's speed in $\\text{m/s}$, $d$ be the distance the train covers in $t$ seconds (in $\\text{m}$), and $m = L - d$ be the clearance margin before the signal post (in $\\text{m}$)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "v",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) train speed $v$, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Convert $\\text{km/h}$ to $\\text{m/s}$ by multiplying by ${{p.mPerKm}}$ and dividing by ${{p.sPerHr}}$."
+          },
+          {
+            "en": "Compute $v = {{p.vKmh}} \\times {{p.mPerKm}} \\div {{p.sPerHr}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Convert kilometres to metres: ${{p.vKmh}} \\times {{p.mPerKm}} = {{truth.mPerHour}}\\text{ m/h}$"
+          },
+          {
+            "en": "Divide by ${{p.sPerHr}}\\text{ s/h}$: $v = {{truth.mPerHour}} \\div {{p.sPerHr}}$"
+          },
+          {
+            "en": "SI speed: $v = {{truth.v}}\\text{ m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "d",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) distance covered $d$ in $t$ seconds, in m"
+        },
+        "hints": [
+          {
+            "en": "Multiply the SI speed $v$ (in $\\text{m/s}$) by the travel time $t$ (in $\\text{s}$): $d = v \\times t$."
+          },
+          {
+            "en": "Compute $d = {{truth.v}} \\times {{p.t}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use matched SI units: $d = v \\times t$"
+          },
+          {
+            "en": "Substitute $v = {{truth.v}}\\text{ m/s}$ and $t = {{p.t}}\\text{ s}$"
+          },
+          {
+            "en": "Distance covered: $d = {{truth.v}} \\times {{p.t}} = {{truth.d}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "margin",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) clearance margin $m = L - d$ before the signal post, in m"
+        },
+        "hints": [
+          {
+            "en": "Subtract the distance covered $d$ (in $\\text{m}$) from the signal-post distance $L$ (in $\\text{m}$)."
+          },
+          {
+            "en": "Compute $m = {{p.L}} - {{truth.d}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Clearance margin: $m = L - d$"
+          },
+          {
+            "en": "Substitute $L = {{p.L}}\\text{ m}$ and $d = {{truth.d}}\\text{ m}$"
+          },
+          {
+            "en": "Clearance margin: $m = {{p.L}} - {{truth.d}} = {{truth.margin}}\\text{ m}$ (safe before the signal post)"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "vKmh",
+        "param": "vKmh",
+        "values": [
+          36,
+          72,
+          108
+        ],
+        "unit": "km/h",
+        "label": {
+          "en": "Train speed"
+        }
+      },
+      {
+        "id": "t",
+        "param": "t",
+        "values": [
+          5,
+          10,
+          20
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Travel time"
+        }
+      },
+      {
+        "id": "L",
+        "param": "L",
+        "values": [
+          150,
+          250,
+          350
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Signal distance"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "mPerHour",
+      "overDist"
+    ],
+    "rows": [
+      "v",
+      "d",
+      "margin"
+    ]
+  },
+  "method": {
+    "en": "Convert the train's speed from $\\text{km/h}$ to $\\text{m/s}$ by multiplying by metres per kilometre and dividing by seconds per hour. Multiply the converted speed $v$ by the time $t$ in seconds to get the distance $d$ in metres. Subtract $d$ from the signal-post distance $L$ to get the clearance margin $m = L - d$."
+  },
+  "explanation": {
+    "en": "(a) Convert speed to SI by multiplying by metres per kilometre and dividing by seconds per hour: $v = v_{\\text{kmh}} \\times \\frac{{{p.mPerKm}}}{{{p.sPerHr}}}\\text{ m/s}$. (b) With matched SI units, $d = v \\times t\\text{ m}$. (c) The signed clearance margin before the signal post is $m = L - d\\text{ m}$ (safe while $d \\le L$, overshoot when $d > L$)."
+  },
+  "tags": [
+    "unit-conversion",
+    "compound-units",
+    "speed",
+    "SI-units",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

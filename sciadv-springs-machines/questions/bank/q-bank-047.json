@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-047",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "skills": [
+    "springs-machines.tension-along-string",
+    "springs-machines.unbalanced-pulley-motion"
+  ],
+  "stem": {
+    "en": "Two $2\\text{ kg}$ bobs hang still on one string over smooth pulleys ($g = 9.8\\text{ m/s}^2$). Find the middle balance reading in N."
+  },
+  "expectedValue": 19.6,
+  "tolerance": 0.1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 39.2,
+      "tol": 0.2,
+      "misconception": "tension-adds-both-ends",
+      "feedback": {
+        "en": "$39.2\\text{ N}$ adds both weights; one $2\\text{ kg}$ bob anchors the far hook like a wall, so tension is $19.6\\text{ N}$."
+      }
+    },
+    {
+      "value": 0,
+      "tol": 0.1,
+      "misconception": "equal-pulls-cancel-tension-to-zero",
+      "feedback": {
+        "en": "$0\\text{ N}$ is the net force on each stationary bob, not the tension reading ($19.6\\text{ N}$) in the balance."
+      }
+    },
+    {
+      "value": 9.8,
+      "tol": 0.1,
+      "feedback": {
+        "en": "$9.8\\text{ N}$ holds only $1\\text{ kg}$; the string carries the full $2\\text{ kg}$ weight, $19.6\\text{ N}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Replacing one $2\\text{ kg}$ ($19.6\\text{ N}$) bob with a wall hook leaves the spring balance reading $19.6\\text{ N}$. Both hanging weights pull equally to maintain that same $19.6\\text{ N}$ tension."
+  },
+  "hints": [
+    {
+      "en": "Think of the left $2\\text{ kg}$ bob as holding the left end of the balance steady like a wall hook."
+    }
+  ],
+  "tags": [
+    "tension",
+    "equilibrium",
+    "pulley"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "disruptsSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "claim": {
+        "en": "If an athlete's net displacement is zero over a time interval, the total distance covered and average speed must also be zero."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean",
+      "disruptsSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "claim": {
+        "en": "Driving from A to B at 20 km h⁻¹ and returning from B to A along the same route at 30 km h⁻¹ gives an average speed of (20 + 30)/2 = 25 km h⁻¹."
+      },
+      "rootedIn": {
+        "prerequisiteSkillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "Out-and-back equal-distance journey average speed",
+          "contextNote": "Averaging two leg speeds directly without weighting by unequal leg durations L/v₁ and L/v₂ violates d_total / t_total."
+        }
+      }
+    },
+    {
+      "id": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "disruptsSkill": "phys.c09.meas.units-and-scale-invariance",
+      "claim": {
+        "en": "A numerical reading alone defines a measurement, or using a larger measuring stick gives a smaller count because the object itself got shorter."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+      "disruptsSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "claim": {
+        "en": "Converting squared units like km² to m² uses the same 1000× linear factor as km to m, or a multi-step conversion only needs one prefix jump."
+      },
+      "rootedIn": {
+        "prerequisiteSkillId": "phys.c09.meas.units-and-scale-invariance",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "topic": "SI unit conversion"
+        }
+      }
+    }
+  ]
+}

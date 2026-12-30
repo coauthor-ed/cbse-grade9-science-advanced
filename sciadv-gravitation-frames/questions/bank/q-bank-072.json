@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-072",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia"
+  ],
+  "stem": {
+    "en": "A standing passenger leans back as a city bus accelerates forward. From the steady pavement, what real horizontal force pushes her back?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Backward air push inside cabin"
+      },
+      "isCorrect": false,
+      "misconception": "backward-push-in-accelerating-frame",
+      "feedback": {
+        "en": "Air inside the cabin does not push her backward; her feet speed up with the floor while her upper body lags."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "None; upper body lags by inertia"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — from the pavement, no backward horizontal force acts on her; only her feet are pulled forward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gravity tilted back by bus speed"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-tilts-with-motion",
+      "feedback": {
+        "en": "Earth pulls straight down regardless of bus speed or acceleration."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Zero net force; she stays still"
+      },
+      "isCorrect": false,
+      "misconception": "still-in-bus-means-zero-net-force",
+      "feedback": {
+        "en": "From the pavement she accelerates forward with the bus, so her net horizontal force is forward, not zero."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A real backward push from the cabin tilts every passenger backward when starting."
+      },
+      "feedback": {
+        "en": "No object pushes backward from the pavement; only floor friction and the strap pull her forward."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "No real backward force acts in the road frame; her upper body simply lags behind by inertia as the bus pulls ahead."
+      },
+      "feedback": {
+        "en": "Yes — inertia explains the backward lean without any real backward force."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Forces cancel out to zero in the road frame whenever a rider leans steadily."
+      },
+      "feedback": {
+        "en": "Because the rider speeds up forward with the bus, the road frame requires a forward net force."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "From the steady pavement, no real object pushes the passenger backward. The floor and strap pull her forward to accelerate with the bus, while her upper body briefly lags behind by inertia."
+  },
+  "hints": [
+    {
+      "en": "Check whether any real object touches the passenger to push backward."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "inertia",
+    "inertial-frame"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

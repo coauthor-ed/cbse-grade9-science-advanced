@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.tangent-inertia-cut"
+  ],
+  "stem": {
+    "en": "A marble rolls clockwise inside a circular rim on a smooth desk. Leaving a bottom gap while heading west, where does it roll?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Straight south away from centre"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "South is straight outward along the radius; nothing pushes the marble outward once the rim ends."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Curving onward up toward north"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Once the marble leaves the curved rim, no inward wall push remains to bend its path anymore."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight west along the desk"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — it was heading west at the gap, so inertia keeps it rolling straight west."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stops at the gap once free"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "On a smooth desk, the moving marble keeps coasting west rather than stopping when the wall ends."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Circular motion carries its own curved impetus for a short distance after leaving the rim."
+      },
+      "feedback": {
+        "en": "Without an inward wall push to turn its velocity, straight-line inertia takes over immediately."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Going round a rim pushes the marble straight outward through any opening."
+      },
+      "feedback": {
+        "en": "The rim only pushed inward toward the centre; no outward push ever existed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "With no inward wall push left to bend its path, inertia keeps the marble rolling straight west along the tangent."
+      },
+      "feedback": {
+        "en": "Yes — at 90° to the radius at the gap, straight tangential motion continues unchanged."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Inside the rim, the wall pushed the marble inward to bend its path. At the bottom gap, the marble is moving west along the tangent; with the inward push gone, inertia carries it straight west across the smooth desk."
+  },
+  "hints": [
+    {
+      "en": "Check which way the marble is moving at the exact instant it passes the gap."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "tangent",
+    "inertia"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

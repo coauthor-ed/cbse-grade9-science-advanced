@@ -1,6 +1,6 @@
 ## Magnification is not resolution
 
-You picked {{recall:blk-l04-s01|your prediction}}. Turning the <!-- CUE:focus.mag-dial -->dial raises **magnification**, stretching the <!-- CUE:focus.virus-view -->smudge, while <!-- CUE:focus.res-readout -->**resolution** — the smallest gap seen as two — never budges. A smaller resolution length means higher **resolving power**.
+Turning the <!-- CUE:focus.mag-dial -->dial raises **magnification**, stretching the <!-- CUE:focus.virus-view -->smudge, while <!-- CUE:focus.res-readout -->**resolution** — the smallest gap seen as two — never budges. A smaller resolution length means higher **resolving power**.
 
 <!-- STEP -->
 ## Four rungs in descending order

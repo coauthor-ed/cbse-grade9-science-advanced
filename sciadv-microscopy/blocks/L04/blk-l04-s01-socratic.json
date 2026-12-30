@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s01-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L04/light-barrier.json",
+  "simulation": {
+    "src": "simulations/L04/LightBarrierLabScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

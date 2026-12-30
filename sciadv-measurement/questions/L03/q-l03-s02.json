@@ -52,8 +52,24 @@
     "kelvin"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-measurement/pack.json",
+    "targetSkillId": "phys.c09.meas.units-and-scale-invariance",
+    "optionMisconceptions": {
+      "b": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "c": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "d": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+    "returnCheckCellId": "phys.c09.meas.units-scale.check.ms4",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js"
+    }
   }
 }

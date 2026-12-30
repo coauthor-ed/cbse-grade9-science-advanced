@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-078",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 65,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.distance-from-earth-centre"
+  ],
+  "stem": {
+    "en": "An orbiting research station circles Earth 400 km above the surface, well above almost all of Earth's air. What is Earth's gravitational acceleration g at the station?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Slightly less than 9.80 m/s² (about 8.7 m/s²), because 400 km is small next to Earth's 6400 km radius"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — distance from Earth's centre grows only from 6400 km to 6800 km, so gravity weakens only slightly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero m/s², because above Earth's atmosphere gravity stops acting"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Gravity does not need air — Earth's strong pull at 400 km is what holds the station in orbit."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Exactly 9.80 m/s², because Earth's gravity does not change with height"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-constant-with-height",
+      "feedback": {
+        "en": "Moving farther from Earth's centre weakens gravity — at 400 km it drops from 9.80 to about 8.7 m/s²."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Half of 9.80 m/s² (4.90 m/s²), because 400 km is far above the ground"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-proportional-to-distance-from-surface",
+      "feedback": {
+        "en": "Distance is measured from Earth's centre (6400 km), so 400 km is a small fractional increase, not enough to halve g."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Distance is measured from Earth's centre (6400 + 400 = 6800 km), so g weakens only slightly."
+      },
+      "feedback": {
+        "en": "Right — 6800 km is only about 6% larger than 6400 km, keeping g close to 8.7 m/s²."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without air around the station, Earth's gravity cannot reach it."
+      },
+      "feedback": {
+        "en": "Gravity acts across empty space; it holds the station and even the Moon in orbit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Earth's gravity is a fixed constant of 9.80 m/s² everywhere around Earth."
+      },
+      "feedback": {
+        "en": "9.80 m/s² is only the surface value; g gets smaller as centre distance R + h increases."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At 400 km altitude, the station's distance from Earth's centre is 6400 + 400 = 6800 km. Since that is only slightly larger than 6400 km, Earth's gravity is still about 8.7 m/s² — slightly weaker than 9.80 m/s², yet far above zero."
+  },
+  "hints": [
+    {
+      "en": "Measure distance from Earth's centre (R = 6400 km), not from the ground."
+    }
+  ],
+  "tags": [
+    "altitude",
+    "earth-centre",
+    "space-station"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

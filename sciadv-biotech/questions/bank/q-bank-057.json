@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-057",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.enzyme-heat-denaturation"
+  ],
+  "stem": {
+    "en": "A bio-enzyme detergent box warns: 'Wash at 30–40 °C; do not boil.' What happens to the enzymes if you boil the wash at 95 °C?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Their folded protein pockets unfold, so they can no longer grip and cut stains"
+      },
+      "feedback": {
+        "en": "Correct. Boiling heat permanently unfolds the enzyme's active pocket."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They speed up and remove protein and oil stains twice as fast"
+      },
+      "misconception": "hotter-water-always-cleans-enzymes",
+      "feedback": {
+        "en": "Above their working temperature, boiling heat unfolds enzymes and stops them cleaning."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The living detergent bacteria die from heat before they can eat the stains"
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Laundry enzymes are non-living proteins, not living bacteria; they unfold rather than die."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They get used up faster on the very first stain strand"
+      },
+      "misconception": "catalyst-is-consumed",
+      "feedback": {
+        "en": "Enzymes are reusable catalysts; boiling stops them by unfolding their shape, not consuming them."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-077",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.vacuum-free-fall",
+    "gravitation-frames.air-resistance-vs-gravity"
+  ],
+  "stem": {
+    "en": "On the airless Moon, an astronaut drops a heavy rock hammer and a thin dry leaf from shoulder height at the exact same instant. What is observed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both fall downward together and hit the lunar soil at the same instant"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — Moon gravity pulls both down, and with zero air resistance neither lags behind."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The heavy hammer hits first while the light leaf flutters slowly behind"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "Fluttering requires air pushing upward — on the airless Moon, heavy and light objects land together."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both hover beside the astronaut's glove because there is no air"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "No air does not mean zero gravity — the Moon still pulls both objects downward."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The compact hammer wins because wide shapes always fall slower"
+      },
+      "isCorrect": false,
+      "misconception": "compact-shape-falls-faster",
+      "feedback": {
+        "en": "Wide shapes only fall slower in air; in airless space, shape gives zero delay."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The Moon's gravity pulls both downward while zero atmosphere means zero air resistance on the leaf."
+      },
+      "feedback": {
+        "en": "Right — with no air to push back on the leaf, both fall side by side."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without air on the Moon, gravity cannot act so released objects float in place."
+      },
+      "feedback": {
+        "en": "Gravity acts through empty space — astronauts and dropped tools still fall on the Moon."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A heavy metal hammer always falls faster than a light leaf even with no air."
+      },
+      "feedback": {
+        "en": "The Apollo 15 Moon drop showed a hammer and feather hitting the lunar ground at the exact same instant."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The Moon has gravity pulling objects toward its surface, yet no atmosphere to create upward air resistance. Therefore the heavy hammer and thin leaf fall side by side and touch the lunar ground at the exact same instant."
+  },
+  "hints": [
+    {
+      "en": "Does the Moon have gravity? Does it have air?"
+    }
+  ],
+  "tags": [
+    "moon-drop",
+    "vacuum",
+    "free-fall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

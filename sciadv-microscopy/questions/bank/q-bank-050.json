@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-050",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.magnification-vs-resolution",
+    "science.wavelength-sets-resolution"
+  ],
+  "stem": {
+    "en": "A lab stains a 110 nm virus sample with methylene blue and raises the light microscope's lamp power and magnification to 4,000×. What will the eyepiece show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A larger, brighter, blue-tinted smudge with no newly separated 110 nm detail"
+      },
+      "feedback": {
+        "en": "Right — zoom, lamp brightness, and stain leave visible light's ~550 nm wavelength unchanged, so sub-0.2 µm detail stays blurred."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sharp blue virus spikes revealed because methylene blue binds to the edges"
+      },
+      "misconception": "stain-breaks-resolution",
+      "feedback": {
+        "en": "Staining tints the specimen for contrast, but cannot separate structures smaller than visible light's 0.2 µm limit."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Crisp separated viruses because 4,000× magnification is strong enough"
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "4,000× under visible light is empty magnification: it stretches the blur without improving resolution."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Clear virus outlines because the brighter lamp overcomes diffraction blur"
+      },
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "Increasing lamp brightness brightens the blur and background alike without reducing light's wavelength."
+      }
+    }
+  ],
+  "correct": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

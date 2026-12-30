@@ -37,7 +37,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-30",
   "features": {
     "story": false,
     "games": true,
@@ -76,9 +76,9 @@
     "lessonCount": 5,
     "narrated": false,
     "chapterIds": [
-      null
+      "sciadv-microscopy-ch1"
     ]
   },
-  "sizeMB": 1.1,
+  "sizeMB": 1.6,
   "estHours": 2
 }

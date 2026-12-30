@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-081",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.inverse-square-altitude-drop",
+    "gravitation-frames.distance-from-earth-centre"
+  ],
+  "stem": {
+    "en": "A deep-space probe rises to height h = 12800 km above Earth's surface (two full Earth radii above the ground, so its distance from Earth's centre is 3R). How does g there compare with surface gravity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One ninth of surface gravity (about 1.09 m/s²)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — tripling centre distance from R to 3R divides g by 3² = 9, giving 9.80 / 9 ≈ 1.09 m/s²."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One third of surface gravity (about 3.27 m/s²)"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-proportional-to-distance-from-surface",
+      "feedback": {
+        "en": "Because distance is squared in the inverse-square rule, 3R gives 1/3² = 1/9, not 1/3."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero m/s², because 12800 km is deep in airless space"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Earth's gravity reaches far past 3R (all the way to the Moon at 60R) — at 3R it is still 1.09 m/s²."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Still 9.80 m/s², because Earth's mass has not changed"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-constant-with-height",
+      "feedback": {
+        "en": "Earth's mass stays the same, yet greater distance from Earth's centre weakens g by 1/3² = 1/9."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Total distance from Earth's centre is R + 2R = 3R, so g drops by 3² = 9."
+      },
+      "feedback": {
+        "en": "Right — 9.80 / 9 ≈ 1.09 m/s²."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Tripling distance from Earth's centre divides gravity by 3."
+      },
+      "feedback": {
+        "en": "Gravity weakens as 1/r², not 1/r, so 3R cuts g by 9."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Once a probe leaves the atmosphere, Earth's gravity drops to zero."
+      },
+      "feedback": {
+        "en": "Gravity acts across empty space and never becomes zero at any finite distance."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At h = 2R = 12800 km above the surface, distance from Earth's centre is R + 2R = 3R. By the inverse-square law, g becomes 9.80 / 3² = 9.80 / 9 ≈ 1.09 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Add Earth's radius R to h = 2R to get the centre distance, then square the factor."
+    }
+  ],
+  "tags": [
+    "inverse-square",
+    "three-radii",
+    "probe"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

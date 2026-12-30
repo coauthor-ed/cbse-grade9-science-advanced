@@ -1,0 +1,906 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which statement about the magnitude of displacement compared to distance travelled is always true?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Its magnitude is always less than or equal to the total distance travelled (|s| <= d)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "If displacement is zero, the distance travelled must also be zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-gt",
+                "label": {
+                  "en": "Its magnitude can be greater than the distance travelled."
+                }
+              },
+              {
+                "id": "opt-never0",
+                "label": {
+                  "en": "Displacement can never be zero once an object moves."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the full path an odometer records with the straight-line shift from start to finish."
+            },
+            "concreteScaffold": {
+              "en": "Walking 250 m to a shop and 250 m back gives distance = 500 m, but displacement = 0 m."
+            },
+            "conciseExplanation": {
+              "en": "Distance adds every step taken, while displacement is the shortest directed shift from start to finish, so |s| <= d and s can be 0 even when d > 0."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you walk 100 m east and 100 m west back to the start, what are distance and displacement?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Distance = 200 m, displacement = 0 m"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Both distance and displacement = 0 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A bus drives 20 km from the depot to the station and 20 km back to the depot. Its net displacement is 0 km. What does its odometer record?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "0 km, because net displacement is zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "40 km, because the odometer measures total path distance regardless of direction."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-20",
+                "label": {
+                  "en": "20 km, because only the outward leg counts."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Does a vehicle burn fuel on the return trip, or does returning erase the distance covered?"
+            },
+            "concreteScaffold": {
+              "en": "Outward 20 km + return 20 km = 40 km total path length, even though final position = start position."
+            },
+            "conciseExplanation": {
+              "en": "An odometer accumulates total path distance (40 km), which never cancels out on a return trip even when displacement is 0."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Fuel used on a round trip depends on:"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Total distance travelled (40 km)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Net displacement (0 km)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Bus Round Trip: 20 km Out + 20 km Back",
+          "unit": "km",
+          "outDist": 20,
+          "vehicleKind": "bus"
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "An athlete runs one complete lap of a 400 m track in 50 s and stops at the starting line. Explain why their displacement and average velocity are zero while their distance and average speed are NOT zero."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "phys.c09.ch07.distance-displacement.v3",
+              "prompt": "Explain why displacement is zero on a full lap while distance and average speed are nonzero.",
+              "rubric": [
+                {
+                  "id": "zero-displacement-same-start-end",
+                  "accepted": [
+                    "displacement is zero because the athlete returns to the starting position so initial and final positions are the same",
+                    "net displacement equals zero when final position matches starting point so average velocity is zero"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "start*",
+                        "return*",
+                        "initial*",
+                        "same position*"
+                      ],
+                      "forbidUnlessNegated": [
+                        "never moved",
+                        "distance is zero",
+                        "must also be zero",
+                        "average speed is zero",
+                        "speed must also be zero"
+                      ]
+                    }
+                  },
+                  "onGuardFailMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+                  "probe": "Why is the athlete's net displacement zero after one full lap?"
+                },
+                {
+                  "id": "nonzero-path-distance-speed",
+                  "accepted": [
+                    "total path distance is 400 m so average speed is 8 m/s and not zero",
+                    "distance measures the full 400 m path travelled so average speed is positive"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "400*",
+                        "path*",
+                        "total distance*",
+                        "8 m/s",
+                        "not zero",
+                        "nonzero"
+                      ],
+                      "forbidUnlessNegated": [
+                        "average speed is zero",
+                        "distance is zero"
+                      ]
+                    }
+                  },
+                  "probe": "What is the total path distance covered, and what does that mean for average speed?"
+                }
+              ],
+              "misconceptionRubric": [
+                {
+                  "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+                  "competesWith": [
+                    "nonzero-path-distance-speed",
+                    "zero-displacement-same-start-end"
+                  ],
+                  "anchors": [
+                    "if displacement is zero then distance and average speed must also be zero",
+                    "zero displacement means the athlete did not move and covered zero distance"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "distance* zero",
+                        "speed* zero",
+                        "never moved",
+                        "did not move"
+                      ],
+                      "forbidUnlessNegated": [
+                        "400*",
+                        "path*"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Returning to the start makes displacement (and average velocity) 0, while the 400 m path gives distance = 400 m and average speed = 8 m/s."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Zero displacement means both distance and average speed must also be zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I'm not sure"
+                },
+                "isDontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Separate start-to-finish change in position (displacement) from total path length (distance)."
+            },
+            "concreteScaffold": {
+              "en": "Start = finish -> displacement = 0 m, average velocity = 0; path length = 400 m -> average speed = 400/50 = 8 m/s."
+            },
+            "conciseExplanation": {
+              "en": "Returning to the starting point makes displacement and average velocity zero, while the 400 m path gives nonzero distance and average speed (8 m/s)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "After one full 400 m lap, what is the athlete's average speed?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "8 m/s (400 m / 50 s)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0 m/s because displacement is 0"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Athlete Full Lap: 400 m Track Back to Start",
+          "unit": "m",
+          "outDist": 200
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "When is the average speed of an object equal to the magnitude of its average velocity?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "When it moves along a straight line in one direction without turning back."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Always, because distance and displacement are always equal."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-rt",
+                "label": {
+                  "en": "When it returns to its starting point."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Average speed = distance/time and |average velocity| = |displacement|/time. When is distance = |displacement|?"
+            },
+            "concreteScaffold": {
+              "en": "Only a straight one-way path has path length equal to straight-line separation."
+            },
+            "conciseExplanation": {
+              "en": "Average speed equals |average velocity| only when the object moves in one straight direction without reversing."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a car reverses halfway, how does distance compare to |displacement|?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Distance is strictly greater than |displacement|"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "They stay equal"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: was that a slip, or do you think zero displacement means zero distance travelled?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know a round trip has zero displacement but positive distance."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought zero displacement means the object covered zero distance."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply the distance-vs-displacement rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the number line, a walker moves from 0 to +5 and back to 0. Predict the total distance and net displacement:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-both0",
+                "label": {
+                  "en": "Both distance and displacement are 0"
+                }
+              },
+              {
+                "id": "pred-10-0",
+                "label": {
+                  "en": "Distance is 10 units, displacement is 0 units"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Inspect the interval ray on the number line to compare total path length against start-to-end signed shift."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "NumberLineBench",
+            "presetId": "road-odometer",
+            "requiredObservations": [
+              {
+                "controlId": "probeMode",
+                "value": "interval-ray"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the corrected relationship between distance and displacement."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Distance adds all path segments (always >= 0); displacement is final minus initial position, so |s| <= d and s can be 0 when d > 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "When displacement is 0, distance must also be 0."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Outward +5 and return -5 cancel in displacement, not in distance."
+            },
+            "concreteScaffold": {
+              "en": "Distance = |+5| + |-5| = 10; displacement = (+5) + (-5) = 0."
+            },
+            "conciseExplanation": {
+              "en": "Distance accumulates every step taken, whereas displacement depends only on final minus initial position."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Can displacement be zero while distance is positive?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes, on any round trip"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No, never"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "An athlete runs halfway around a circular track of radius r = 70 m (from A to the diametrically opposite point B). What are the distance and displacement magnitude?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "ec-ok",
+                "label": {
+                  "en": "Distance = pi*r (~220 m), displacement = 2r (140 m) along the diameter."
+                },
+                "correct": true
+              },
+              {
+                "id": "ec-bad1",
+                "label": {
+                  "en": "Both distance and displacement equal 220 m."
+                }
+              },
+              {
+                "id": "ec-bad2",
+                "label": {
+                  "en": "Distance = 140 m, displacement = 0 m."
+                }
+              }
+            ],
+            "correctOptionId": "ec-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distance follows the curved semicircle; displacement cuts straight across the circle."
+            },
+            "concreteScaffold": {
+              "en": "Half circumference = pi*r = 220 m; straight diameter = 2r = 140 m."
+            },
+            "conciseExplanation": {
+              "en": "On a semicircular arc, path distance is pi*r (220 m) while shortest displacement is the diameter 2r (140 m)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which is shorter between opposite points of a circle: the arc or the diameter?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The straight diameter (displacement = 2r)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The curved arc (distance = pi*r)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.gf1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "gf1",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Can the magnitude of an object's displacement ever be longer than the distance it travelled?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — displacement is the shortest straight line, so |s| <= distance always"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes, whenever a walker follows a long curved path"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "No, displacement is always strictly shorter and can never equal distance"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare total path length (odometer) with the straight-line gap from start to finish."
+            },
+            "concreteScaffold": {
+              "en": "Along a straight one-way path, |s| = d. On any turn or curve, |s| < d. Never |s| > d."
+            },
+            "conciseExplanation": {
+              "en": "Displacement is the shortest directed segment between start and finish, so |s| <= d always."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When does displacement magnitude equal distance travelled?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Straight-line motion without reversing direction"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A complete round trip"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "probeMode": "baseline",
+          "scenarioMode": "road-odometer",
+          "scenarioTitle": "Comparing Straight-Line Displacement vs Path Distance"
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.gf2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "gf2",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Sita travels 7 km along the road from house A to school D and returns along the same 7 km road back to house A. What are her total distance and net displacement?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Total distance 14 km; net displacement 0 km (returned to start A)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Total distance 0 km; net displacement 0 km"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Total distance 14 km; net displacement 10 km"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Add both road legs for distance, and compare start position A with final position A for displacement."
+            },
+            "concreteScaffold": {
+              "en": "Distance = 7 km + 7 km = 14 km. Start = A and Finish = A -> displacement = 0 km."
+            },
+            "conciseExplanation": {
+              "en": "A round trip accumulates all path length (14 km) while net displacement cancels to 0 km."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does returning to your starting point erase the distance walked?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — distance adds up (14 km), only displacement is 0 km"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — both become 0 km"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "probeMode": "baseline",
+          "scenarioMode": "road-odometer",
+          "scenarioTitle": "Sita's Round Trip: 7 km Out + 7 km Back"
+        },
+        "revealAction": "interval-ray"
+      }
+    }
+  ]
+}

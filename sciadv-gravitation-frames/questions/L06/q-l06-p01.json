@@ -1,0 +1,479 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "gravitation-frames",
+  "topicId": "air-resistance-free-fall",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Vacuum drop tower: heavy ball vs light sphere"
+  },
+  "stem": {
+    "en": "Inside an evacuated vacuum drop tower (zero air resistance), a heavy iron ball and a light hollow sphere are released together from rest.\n\n- Heavy iron ball mass: ${{p.M}}\\text{ kg}$\n- Light hollow sphere mass: ${{p.m}}\\text{ kg}$\n- Gravitational acceleration: $g = {{p.g}}\\text{ m/s}^2$\n- Release height above floor: ${{p.H}}\\text{ m}$\n- Fall time: ${{p.t}}\\text{ s}$\n\n> **Definitions:**\n> - **Final speed:** downward speed reached after falling from rest ($\\text{m/s}$)\n> - **Distance fallen:** vertical drop covered from the release bar ($\\text{m}$)\n> - **Height above floor:** remaining gap between the sphere and the floor ($\\text{m}$)"
+  },
+  "hero": {
+    "en": "vacuum drop tower"
+  },
+  "params": {
+    "M": 4,
+    "m": 1,
+    "g": 10,
+    "t": 3,
+    "H": 100
+  },
+  "simulation": {
+    "src": "simulations/L06/VacuumDropTowerScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The ${{p.M}}\\text{ kg}$ iron ball and the ${{p.m}}\\text{ kg}$ hollow sphere are released from rest in the airless tower where $g = {{p.g}}\\text{ m/s}^2$. You need the **final speed** of the heavy iron ball after ${{p.t}}\\text{ s}$."
+      },
+      "ask": {
+        "en": "How do you find the heavy ball's speed after ${{p.t}}\\text{ s}$?"
+      },
+      "options": [
+        {
+          "id": "massScalesSpeed",
+          "method": "massScalesSpeed",
+          "kind": "trap",
+          "misconception": "heavier-falls-faster",
+          "label": {
+            "en": "Multiply $g$ by the mass ratio and the fall time: $({{p.M}} \\div {{p.m}}) \\times {{p.g}} \\times {{p.t}}$"
+          },
+          "work": [
+            {
+              "en": "Find the mass ratio: ${{p.M}} \\div {{p.m}} = {{truth.massRatio}}$"
+            },
+            {
+              "en": "Scale gravitational acceleration and multiply by time: ${{truth.massRatio}} \\times {{p.g}} \\times {{p.t}}$"
+            },
+            {
+              "en": "Claimed speed: ${{claim.vFinal}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the heavy ball reaches ${{claim.vFinal}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "In a vacuum, mass cancels out — gravity pulls harder on a heavier ball, yet its greater mass resists speeding up by the exact same factor. Every freely falling object gains ${{p.g}}\\text{ m/s}$ each second, so really ${{p.g}} \\times {{p.t}} = {{truth.vFinal}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "mulGt",
+          "method": "mulGt",
+          "kind": "right",
+          "label": {
+            "en": "Multiply gravitational acceleration by the fall time: ${{p.g}} \\times {{p.t}}$"
+          },
+          "work": [
+            {
+              "en": "In vacuum, free-fall speed from rest depends only on $g$ and $t$: $v = g \\times t$"
+            },
+            {
+              "en": "Put in acceleration and time: $v = {{p.g}} \\times {{p.t}}$"
+            },
+            {
+              "en": "Final speed after ${{p.t}}\\text{ s}$: $v = {{truth.vFinal}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "Gaining ${{p.g}}\\text{ m/s}$ every second from rest gives ${{truth.vFinal}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "constSpeedG",
+          "method": "constSpeedG",
+          "kind": "trap",
+          "misconception": "freefall-speed-equals-g",
+          "label": {
+            "en": "Take gravitational acceleration directly as the falling speed: ${{p.g}}\\text{ m/s}$"
+          },
+          "work": [
+            {
+              "en": "Read $g = {{p.g}}\\text{ m/s}^2$ as a steady downward speed"
+            },
+            {
+              "en": "Keep the speed unchanged over ${{p.t}}\\text{ s}$"
+            },
+            {
+              "en": "Claimed speed: ${{claim.vFinal}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the ball falls at a steady ${{claim.vFinal}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "${{p.g}}\\text{ m/s}^2$ is an acceleration, not a constant speed — the ball adds ${{p.g}}\\text{ m/s}$ to its speed every second. After ${{p.t}}\\text{ s}$, its speed is really ${{p.g}} \\times {{p.t}} = {{truth.vFinal}}\\text{ m/s}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Starting from rest, the ball speeds up steadily over ${{p.t}}\\text{ s}$ to the final speed you just found. You need the **distance fallen** during those ${{p.t}}\\text{ s}$."
+      },
+      "ask": {
+        "en": "How do you find the distance fallen from rest in ${{p.t}}\\text{ s}$?"
+      },
+      "options": [
+        {
+          "id": "fullVt",
+          "method": "fullVt",
+          "kind": "trap",
+          "misconception": "freefall-distance-uses-final-speed",
+          "label": {
+            "en": "Multiply the final speed by the fall time ${{p.t}}\\text{ s}$"
+          },
+          "work": [
+            {
+              "en": "Set up final speed times fall time: $v \\times t$"
+            },
+            {
+              "en": "Put in speed and time: ${{truth.vFinal}} \\times {{p.t}}$"
+            },
+            {
+              "en": "Claimed distance fallen: ${{claim.distFall}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the ball fell ${{claim.distFall}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "The ball was not moving at ${{truth.vFinal}}\\text{ m/s}$ for the whole drop — it started from rest and averaged only half its final speed (${{truth.vAvg}}\\text{ m/s}$). On the speed-time graph, distance is the triangle area: $\\frac{1}{2} \\times {{truth.vFinal}} \\times {{p.t}} = {{truth.distFall}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "halfVNoT",
+          "method": "halfVNoT",
+          "kind": "trap",
+          "misconception": "freefall-distance-uses-average-speed-only",
+          "label": {
+            "en": "Take half the final speed as the distance fallen"
+          },
+          "work": [
+            {
+              "en": "Halve the final speed: $\\frac{1}{2} \\times {{truth.vFinal}}$"
+            },
+            {
+              "en": "Report that value directly as metres fallen"
+            },
+            {
+              "en": "Claimed distance fallen: ${{claim.distFall}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the ball fell only ${{claim.distFall}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "${{truth.vAvg}}\\text{ m/s}$ is the average speed covered *each second*, not the total distance over ${{p.t}}\\text{ s}$. Multiply the average speed by the fall time: ${{truth.vAvg}} \\times {{p.t}} = {{truth.distFall}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "halfVt",
+          "method": "halfVt",
+          "kind": "right",
+          "label": {
+            "en": "Multiply half the final speed by the fall time ${{p.t}}\\text{ s}$"
+          },
+          "work": [
+            {
+              "en": "Average speed from rest: $\\frac{1}{2} \\times {{truth.vFinal}} = {{truth.vAvg}}\\text{ m/s}$"
+            },
+            {
+              "en": "Multiply average speed by fall time: ${{truth.vAvg}} \\times {{p.t}}$"
+            },
+            {
+              "en": "Distance fallen: ${{truth.distFall}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The triangle area under the speed-time ramp gives ${{truth.distFall}}\\text{ m}$ fallen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Both the ${{p.M}}\\text{ kg}$ iron ball and the ${{p.m}}\\text{ kg}$ hollow sphere were released together from ${{p.H}}\\text{ m}$ above the floor inside the airless tower. You need the **height of the light sphere above the floor** after ${{p.t}}\\text{ s}$."
+      },
+      "ask": {
+        "en": "How do you find the light sphere's height above the floor after ${{p.t}}\\text{ s}$?"
+      },
+      "options": [
+        {
+          "id": "subFromHeight",
+          "method": "subFromHeight",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the distance fallen from the release height ${{p.H}}\\text{ m}$"
+          },
+          "work": [
+            {
+              "en": "With zero air, the light sphere falls the exact same ${{truth.distFall}}\\text{ m}$ as the heavy ball"
+            },
+            {
+              "en": "Subtract distance fallen from release height: ${{p.H}} - {{truth.distFall}}$"
+            },
+            {
+              "en": "Height above floor: ${{truth.hRem}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Both spheres sit side by side at ${{truth.hRem}}\\text{ m}$ above the floor."
+          }
+        },
+        {
+          "id": "lightFallsLess",
+          "method": "lightFallsLess",
+          "kind": "trap",
+          "misconception": "heavier-falls-faster",
+          "label": {
+            "en": "Divide the heavy ball's distance fallen by the mass ratio (${{p.M}} \\div {{p.m}}$) before subtracting from ${{p.H}}\\text{ m}$"
+          },
+          "work": [
+            {
+              "en": "Divide distance fallen by mass ratio: ${{truth.distFall}} \\div {{truth.massRatio}}$"
+            },
+            {
+              "en": "Subtract that smaller drop from ${{p.H}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed height above floor: ${{claim.hRem}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the light sphere lags high up at ${{claim.hRem}}\\text{ m}$ above the floor."
+          },
+          "contradiction": {
+            "en": "Only air resistance separates a light object from a heavy one. Inside an evacuated tower, both experience the exact same downward acceleration ${{p.g}}\\text{ m/s}^2$ and fall the same ${{truth.distFall}}\\text{ m}$, leaving ${{p.H}} - {{truth.distFall}} = {{truth.hRem}}\\text{ m}$ above the floor."
+          }
+        },
+        {
+          "id": "reportDistFall",
+          "method": "reportDistFall",
+          "kind": "trap",
+          "misconception": "height-above-floor-uses-distance-fallen",
+          "label": {
+            "en": "Report the distance fallen directly as the height above the floor"
+          },
+          "work": [
+            {
+              "en": "Take the distance fallen from the top bar: ${{truth.distFall}}\\text{ m}$"
+            },
+            {
+              "en": "Use it directly without subtracting from ${{p.H}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed height above floor: ${{claim.hRem}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It reports ${{claim.hRem}}\\text{ m}$ above the floor."
+          },
+          "contradiction": {
+            "en": "${{truth.distFall}}\\text{ m}$ is measured downward from the top release bar, not upward from the floor. Subtract from the starting height: ${{p.H}} - {{truth.distFall}} = {{truth.hRem}}\\text{ m}$ above the floor."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "M": 6,
+      "m": 1,
+      "g": 10,
+      "t": 4,
+      "H": 100
+    },
+    "stem": {
+      "en": "In a second evacuated drop test, a heavier iron ball and a light hollow sphere are released together from rest.\n\n- Heavy iron ball mass: ${{p.M}}\\text{ kg}$\n- Light hollow sphere mass: ${{p.m}}\\text{ kg}$\n- Gravitational acceleration: $g = {{p.g}}\\text{ m/s}^2$\n- Release height above floor: ${{p.H}}\\text{ m}$\n- Fall time: ${{p.t}}\\text{ s}$\n\n> **Definitions:**\n> - **Final speed:** downward speed reached after falling from rest ($\\text{m/s}$)\n> - **Distance fallen:** vertical drop covered from the release bar ($\\text{m}$)\n> - **Height above floor:** remaining gap between the sphere and the floor ($\\text{m}$)"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "vFinal",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) final speed of the heavy iron ball, in m/s"
+        },
+        "hints": [
+          {
+            "en": "In a vacuum, mass does not change gravitational acceleration."
+          },
+          {
+            "en": "Multiply gravitational acceleration by the fall time: ${{p.g}} \\times {{p.t}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "In vacuum, free-fall speed from rest depends only on $g$ and $t$: $v = g \\times t$"
+          },
+          {
+            "en": "Put in acceleration and time: $v = {{p.g}} \\times {{p.t}}$"
+          },
+          {
+            "en": "Final speed: $v = {{truth.vFinal}}\\text{ m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "distFall",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) distance fallen from rest, in m"
+        },
+        "hints": [
+          {
+            "en": "Because the ball starts from rest, its average speed is half its final speed."
+          },
+          {
+            "en": "Multiply average speed by fall time: $\\frac{1}{2} \\times {{truth.vFinal}} \\times {{p.t}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Average speed from rest: $\\frac{1}{2} \\times {{truth.vFinal}} = {{truth.vAvg}}\\text{ m/s}$"
+          },
+          {
+            "en": "Multiply average speed by fall time: ${{truth.vAvg}} \\times {{p.t}}$"
+          },
+          {
+            "en": "Distance fallen: ${{truth.distFall}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "hRem",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) height of the light sphere above the floor, in m"
+        },
+        "hints": [
+          {
+            "en": "In a vacuum, the light sphere falls the exact same distance as the heavy iron ball."
+          },
+          {
+            "en": "Subtract the distance fallen from the release height ${{p.H}}\\text{ m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "In vacuum, both spheres fall the same distance: ${{truth.distFall}}\\text{ m}$"
+          },
+          {
+            "en": "Subtract from release height: ${{p.H}} - {{truth.distFall}}$"
+          },
+          {
+            "en": "Height above floor: ${{truth.hRem}}\\text{ m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m",
+      "m/s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "M",
+        "param": "M",
+        "values": [
+          2,
+          4,
+          8
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Heavy ball mass"
+        }
+      },
+      {
+        "id": "t",
+        "param": "t",
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Fall time"
+        }
+      },
+      {
+        "id": "g",
+        "param": "g",
+        "values": [
+          4,
+          10,
+          12
+        ],
+        "unit": "m/s²",
+        "label": {
+          "en": "Gravity"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "vFinal",
+      "distFall"
+    ],
+    "rows": [
+      "vFinal",
+      "distFall",
+      "hRem"
+    ]
+  },
+  "method": {
+    "en": "In a vacuum, gravitational acceleration does not depend on mass. Multiply $g$ by fall time $t$ to get final speed. Take half that final speed as the average speed from rest and multiply by $t$ to get the distance fallen. Finally, subtract the same distance fallen from the release height to get the height of either sphere above the floor."
+  },
+  "explanation": {
+    "en": "(a) Multiply $g = {{p.g}}\\text{ m/s}^2$ by ${{p.t}}\\text{ s}$ to get the final speed (mass cancels out in vacuum). (b) Multiply half the final speed by ${{p.t}}\\text{ s}$ to get the distance fallen from rest. (c) Because both spheres fall together in vacuum, subtract the distance fallen from the release height ${{p.H}}\\text{ m}$ to get the light sphere's height above the floor."
+  },
+  "tags": [
+    "free-fall",
+    "vacuum",
+    "mass-independence",
+    "gravity",
+    "speed-time-graph",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

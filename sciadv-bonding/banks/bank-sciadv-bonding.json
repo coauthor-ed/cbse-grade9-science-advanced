@@ -205,7 +205,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.metallic-bonding-model"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-021.json",
@@ -225,7 +228,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.metallic-bonding-model"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-023.json",
@@ -245,7 +251,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.metal-layer-sliding"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-025.json",
@@ -296,6 +305,34 @@
       "estimatedTimeSec": 90,
       "practice": "test",
       "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-030.json",
+      "type": "mcq-single@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.metallic-bonding-model",
+        "science.metal-layer-sliding"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-031.json",
+      "type": "mcq-single@2",
+      "topicId": "metallic-bonding-electron-sea",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.metallic-bonding-model",
+        "science.metal-layer-sliding"
+      ]
     }
   ],
   "authoring": {

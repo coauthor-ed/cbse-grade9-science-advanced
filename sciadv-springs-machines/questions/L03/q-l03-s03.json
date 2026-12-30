@@ -51,8 +51,24 @@
     "friction"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-springs-machines/pack.json",
+    "targetSkillId": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "b": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "c": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+    "returnCheckCellId": "phys.c09.ch10.potential-path.check.sm1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

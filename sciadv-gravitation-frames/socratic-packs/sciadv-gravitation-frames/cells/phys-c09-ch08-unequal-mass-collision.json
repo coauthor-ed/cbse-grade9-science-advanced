@@ -1,0 +1,566 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A heavily loaded vegetable cart collides with an identical empty cart. During the collision, how do the contact forces compare?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "The loaded cart exerts a much larger force on the empty cart."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Both carts exert equal and opposite forces on each other; the empty cart accelerates more because its mass is smaller."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-empty",
+                "label": {
+                  "en": "The empty cart exerts the larger force."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Separate the FORCE magnitude (Third Law) from the resulting ACCELERATION a = F/m (Second Law)."
+            },
+            "concreteScaffold": {
+              "en": "F_loaded-on-empty = F_empty-on-loaded, but a = F/m is much larger for the lighter empty cart."
+            },
+            "conciseExplanation": {
+              "en": "Newton's Third Law guarantees equal force magnitudes on both carts; the lighter cart undergoes a larger acceleration because a = F/m."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Why does the empty cart fly back faster even though the forces are equal?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because its smaller mass gives a larger acceleration a = F/m"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because the loaded cart pushes it with a larger force"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Loaded Cart vs Empty Cart Collision",
+          "labelA": "Loaded",
+          "labelB": "Empty",
+          "m1": 5,
+          "m2": 1,
+          "force": 20,
+          "visualKind": "carts"
+        },
+        "revealAction": "apply-impulse-or-torque"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A heavy bar magnet is brought near a tiny compass needle. The needle swings wildly while the bar magnet barely moves. Why?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "They exert equal and opposite forces on each other, but the needle has tiny mass and is free to pivot."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "The bar magnet is much larger, so it pulls the needle with a far larger force."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+              },
+              {
+                "id": "opt-none",
+                "label": {
+                  "en": "The compass needle is too small to exert any force back on the bar magnet."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether Newton's Third Law depends on the size or mass of the two objects."
+            },
+            "concreteScaffold": {
+              "en": "Equal force F acts on both; tiny mass m_needle gives huge acceleration F/m_needle."
+            },
+            "conciseExplanation": {
+              "en": "Mutual forces are always equal in magnitude; the visible motion differs because the needle has far smaller mass and less friction."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How does the pull of the needle on the bar magnet compare to the pull of the bar magnet on the needle?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Equal in magnitude and opposite in direction"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Much smaller"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Bar Magnet vs Compass Needle",
+          "labelA": "Magnet",
+          "labelB": "Needle",
+          "m1": 6,
+          "m2": 1,
+          "force": 15,
+          "visualKind": "magnet-compass"
+        },
+        "revealAction": "apply-impulse-or-torque"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 10,000 kg truck hits a 1 g insect head-on at highway speed. Compare the impact force on the insect and the impact force on the truck:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "The truck exerts a vastly larger force on the insect because the truck is 10 million times heavier."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Both experience the exact same force magnitude; the insect suffers huge acceleration because its mass is tiny."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-zero",
+                "label": {
+                  "en": "The insect exerts zero force on the truck."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distinguish the interaction force F from the acceleration a = F/m."
+            },
+            "concreteScaffold": {
+              "en": "Same F on 1 g produces 10 million times the acceleration as the same F on 10,000 kg."
+            },
+            "conciseExplanation": {
+              "en": "During impact, F_truck-on-insect = F_insect-on-truck; only the accelerations differ by the mass ratio."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In a truck-insect collision, which quantity is MUCH larger for the insect?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Its acceleration (a = F/m)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The force acting on it"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Heavy Truck vs Flying Insect Collision",
+          "labelA": "Truck",
+          "labelB": "Insect",
+          "m1": 8,
+          "m2": 1,
+          "force": 25,
+          "visualKind": "truck-insect"
+        },
+        "revealAction": "apply-impulse-or-torque"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 60 kg skater pushes a 30 kg skater on frictionless ice. If the 30 kg skater accelerates at 4 m/s², what is the acceleration of the 60 kg skater?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "2 m/s² in the opposite direction (same force 120 N divided by twice the mass)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "0 m/s², because the heavier skater exerts a larger force and stays put."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+              },
+              {
+                "id": "opt-4",
+                "label": {
+                  "en": "4 m/s² in the opposite direction."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "First find the mutual force F = m1 * a1 = 30 * 4 = 120 N, then divide by 60 kg."
+            },
+            "concreteScaffold": {
+              "en": "a2 = 120 N / 60 kg = 2 m/s²."
+            },
+            "conciseExplanation": {
+              "en": "Equal mutual force (120 N) gives the twice-as-heavy skater half the acceleration (2 m/s²) in the opposite direction."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the mutual force between the two skaters?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "120 N on each skater"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "120 N on the light skater and 60 N on the heavy skater"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "60 kg Skater vs 30 kg Skater Push",
+          "labelA": "60kg",
+          "labelB": "30kg",
+          "m1": 6,
+          "m2": 3,
+          "force": 24
+        },
+        "revealAction": "apply-impulse-or-torque"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: did you mix up force with acceleration, or do you think a heavier body exerts a larger collision force?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — the forces are equal, only acceleration a = F/m is larger for the lighter body."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought the heavier body exerts a bigger force during a collision."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "forMisconception": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+      "skills": [
+        "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply equal-force/unequal-acceleration back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "When a heavy cart and light cart collide in the mechanics sandbox, predict how the impulse/force on each compares:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-big",
+                "label": {
+                  "en": "Heavier cart delivers a much bigger force"
+                }
+              },
+              {
+                "id": "pred-eq",
+                "label": {
+                  "en": "Both feel equal and opposite force; lighter cart accelerates more"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Trigger the impulse step in the mechanics sandbox and compare force magnitude versus velocity change for both masses."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "unequal-mass-collision",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "apply-impulse-or-torque"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the rule for unequal-mass collisions."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Interaction forces are ALWAYS equal in magnitude; the lighter body has a larger acceleration because a = F/m."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "The heavier body always exerts a larger force than the lighter body."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Equal F, different m -> different a = F/m."
+            },
+            "concreteScaffold": {
+              "en": "Third Law sets F_12 = -F_21 regardless of mass."
+            },
+            "conciseExplanation": {
+              "en": "During any interaction, both bodies exert equal and opposite forces, while the smaller mass accelerates more."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If F is the same on a 1 kg cart and a 5 kg cart, which accelerates 5 times more?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The 1 kg cart"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The 5 kg cart"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

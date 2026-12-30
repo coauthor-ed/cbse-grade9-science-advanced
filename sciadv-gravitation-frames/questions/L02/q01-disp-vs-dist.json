@@ -25,7 +25,7 @@
         "en": "Compare a curved road between two towns with the straight line joining them. Which one is shorter?"
       },
       "feedback": {
-        "en": "A curve adds extra length to the path, so distance grows longer than the straight displacement — never shorter."
+        "en": "A curve adds extra length to the path, so distance grows longer than the straight displacement \u2014 never shorter."
       }
     },
     {
@@ -51,7 +51,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Correct — displacement equals distance on a straight one-way path, and is shorter whenever the path bends or turns back."
+        "en": "Correct \u2014 displacement equals distance on a straight one-way path, and is shorter whenever the path bends or turns back."
       }
     },
     {
@@ -61,7 +61,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Almost — what happens if you walk straight east without turning? Then distance and displacement are equal."
+        "en": "Almost \u2014 what happens if you walk straight east without turning? Then distance and displacement are equal."
       }
     }
   ],
@@ -82,7 +82,7 @@
         "en": "A straight line is the shortest join between any start and finish."
       },
       "feedback": {
-        "en": "Yes — because no path between two points can be shorter than the straight line joining them, displacement can never exceed distance."
+        "en": "Yes \u2014 because no path between two points can be shorter than the straight line joining them, displacement can never exceed distance."
       }
     },
     {
@@ -97,7 +97,7 @@
   ],
   "correctReasonId": "r2",
   "explanation": {
-    "en": "Displacement is the straight-line shift from start to finish, and a straight line is the shortest possible path between any two points. Therefore displacement equals distance along a straight one-way walk, and is shorter than distance whenever the path bends, curves, or turns back — it can never be longer."
+    "en": "Displacement is the straight-line shift from start to finish, and a straight line is the shortest possible path between any two points. Therefore displacement equals distance along a straight one-way walk, and is shorter than distance whenever the path bends, curves, or turns back \u2014 it can never be longer."
   },
   "hints": [],
   "tags": [
@@ -109,5 +109,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "b": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "d": "phys.mc.c09-zero-displacement-means-body-never-moved"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+    "returnCheckCellId": "phys.c09.ch07.distance-displacement.check.gf1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

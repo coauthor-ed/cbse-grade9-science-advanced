@@ -1,0 +1,782 @@
+{
+  "id": "ep-l05-orbit-cut",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "When Gravity Switches Off"
+  },
+  "description": {
+    "en": "Guides learners from predicting what happens when the Sun's pull ends, through live gravity-cut and strobe experiments, causal orbit ordering, real-vs-invented force selection, and a Moon transfer check."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "gravitation-frames.tangent-inertia-cut",
+    "gravitation-frames.centripetal-gravity-orbit"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "24 learner-facing nodes cover reason-priority entry probes, live gravity-cut observation, distinct simulation coaching labs for radial-outward, curved-impetus, and force-needed-to-move misconceptions, plus an Earth-Moon transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred-path",
+      "promptRef": "episodes/L05/predict.md",
+      "simulationState": "setup-orbit",
+      "options": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "Straight along the tangent, in the direction it was heading."
+          }
+        },
+        {
+          "id": "outward",
+          "text": {
+            "en": "Straight away from the Sun, along the outward radial line."
+          }
+        },
+        {
+          "id": "keeps-curving",
+          "text": {
+            "en": "Still curving around the Sun along the circular orbit."
+          }
+        },
+        {
+          "id": "stops",
+          "text": {
+            "en": "It slows down and stops in place once the pull ends."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-path": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "reason-path",
+      "promptRef": "episodes/L05/reason.md",
+      "simulationState": "setup-orbit",
+      "options": [
+        {
+          "id": "inertia-tangent",
+          "text": {
+            "en": "Earth already moves sideways at every instant, so with no inward pull left, inertia keeps it straight along the tangent."
+          }
+        },
+        {
+          "id": "outward-push-flings",
+          "text": {
+            "en": "A circling planet feels an outward push from spinning, so cutting gravity flings it straight outward."
+          },
+          "misconception": "radial-outward-escape"
+        },
+        {
+          "id": "circle-habit",
+          "text": {
+            "en": "Circular motion stays curved on its own for a while even after the pull switches off."
+          },
+          "misconception": "curved-impetus-continues"
+        },
+        {
+          "id": "force-to-move",
+          "text": {
+            "en": "A moving object needs a pull to keep going, so without gravity Earth slows down and stops."
+          },
+          "misconception": "force-needed-to-keep-moving"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-path": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf-path",
+      "promptRef": "episodes/L05/confidence.md",
+      "simulationState": "setup-orbit",
+      "appliesTo": [
+        "pred-path",
+        "reason-path"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-path": "outward-push-flings",
+            "conf-path": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-outward"
+        },
+        {
+          "when": {
+            "reason-path": "outward-push-flings"
+          },
+          "next": "narrow-outward"
+        },
+        {
+          "when": {
+            "reason-path": "circle-habit"
+          },
+          "next": "narrow-curve"
+        },
+        {
+          "when": {
+            "reason-path": "force-to-move"
+          },
+          "next": "narrow-speed"
+        },
+        {
+          "when": {
+            "reason-path": "inertia-tangent",
+            "pred-path": "tangent"
+          },
+          "next": "observe-cut"
+        }
+      ],
+      "default": "narrow-outward"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/setup-minimal.md",
+      "simulationState": "setup-orbit",
+      "scaffold": "direct-explanation",
+      "next": "observe-cut"
+    },
+    "refute-outward": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/refute-outward.md",
+      "simulationState": "setup-orbit",
+      "scaffold": "refutation",
+      "next": "observe-cut"
+    },
+    "narrow-outward": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/narrow-outward.md",
+      "simulationState": "setup-orbit",
+      "scaffold": "narrowing",
+      "next": "observe-cut"
+    },
+    "narrow-curve": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/narrow-curve.md",
+      "simulationState": "setup-orbit",
+      "scaffold": "narrowing",
+      "next": "observe-cut"
+    },
+    "narrow-speed": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/narrow-speed.md",
+      "simulationState": "setup-orbit",
+      "scaffold": "narrowing",
+      "next": "observe-cut"
+    },
+    "observe-cut": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/observe-cut.md",
+      "simulationState": "observe-cut-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Cut gravity"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-path": "inertia-tangent",
+            "@first.pred-path": "tangent",
+            "@scaffoldCount": 0
+          },
+          "next": "order-orbit-chain"
+        }
+      ],
+      "default": "revise-cut"
+    },
+    "revise-cut": {
+      "kind": "choice",
+      "storeAs": "revise-cut",
+      "promptRef": "episodes/L05/revise-cut.md",
+      "simulationState": "summary-cut",
+      "correctOptionId": "tangent",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "radial-outward-escape",
+        "curved-impetus-continues",
+        "force-needed-to-keep-moving"
+      ],
+      "confirmFeedback": {
+        "en": "Right — once gravity ends, nothing pushes outward or bends the path, so Earth glides straight along its tangent at steady speed."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the solid blue track with the dashed circle and the dashed outward line."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the straight tangential path together."
+      },
+      "options": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "Straight along the tangent at constant speed, at 90° to the outward line."
+          }
+        },
+        {
+          "id": "outward",
+          "text": {
+            "en": "Straight outward along the dashed radial line away from the Sun."
+          },
+          "misconception": "radial-outward-escape",
+          "feedback": {
+            "en": "Earth does not follow the dashed outward line — it travels sideways along the tangent at 90° to that line."
+          }
+        },
+        {
+          "id": "curves-still",
+          "text": {
+            "en": "Along a wide curved arc that keeps bending around the Sun."
+          },
+          "misconception": "curved-impetus-continues",
+          "feedback": {
+            "en": "Look at the blue line: the instant gravity ends, all bending stops and the path is ruler-straight."
+          }
+        },
+        {
+          "id": "slows-stops",
+          "text": {
+            "en": "It slows down and stops because no force pulls it onward."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "In empty space nothing opposes motion, so Earth keeps its exact velocity arrow without slowing."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-cut": "correct"
+          },
+          "next": "order-orbit-chain"
+        },
+        {
+          "when": {
+            "revise-cut": "outward"
+          },
+          "next": "coach-outward-lab"
+        },
+        {
+          "when": {
+            "revise-cut": "curves-still"
+          },
+          "next": "coach-curve-lab"
+        },
+        {
+          "when": {
+            "revise-cut": "slows-stops"
+          },
+          "next": "coach-inertia-lab"
+        }
+      ],
+      "default": "coach-outward-lab"
+    },
+    "coach-outward-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-outward-lab.md",
+      "simulationState": "coach-outward-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Cut gravity"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-cut"
+    },
+    "coach-curve-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-curve-lab.md",
+      "simulationState": "coach-curve-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Cut gravity"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-cut"
+    },
+    "coach-inertia-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-inertia-lab.md",
+      "simulationState": "coach-inertia-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Strobe dots"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-cut"
+    },
+    "order-orbit-chain": {
+      "kind": "order",
+      "storeAs": "order-orbit",
+      "promptRef": "episodes/L05/order-orbit-chain.md",
+      "simulationState": "summary-orbit-on",
+      "items": [
+        {
+          "id": "sideways-vel",
+          "text": {
+            "en": "Earth already moves sideways at high speed along the tangent."
+          }
+        },
+        {
+          "id": "inward-pull",
+          "text": {
+            "en": "The Sun pulls Earth continuously inward at 90° to that motion."
+          }
+        },
+        {
+          "id": "bends-path",
+          "text": {
+            "en": "That inward pull steadily turns Earth's direction instead of letting it go straight."
+          }
+        },
+        {
+          "id": "closed-circle",
+          "text": {
+            "en": "Earth stays on a closed round orbit lap after lap."
+          }
+        }
+      ],
+      "correctOrder": [
+        "sideways-vel",
+        "inward-pull",
+        "bends-path",
+        "closed-circle"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Exactly — sideways inertia plus continuous inward gravity keeps Earth curving around a closed orbit."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in order yet — start with Earth's sideways motion and the Sun's inward pull, then see how they close the orbit."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how sideways motion and inward pull build a closed orbit."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-orbit-chain": "correct"
+          },
+          "next": "multi-orbit-forces"
+        }
+      ],
+      "default": "coach-order-orbit"
+    },
+    "coach-order-orbit": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-order-orbit.md",
+      "simulationState": "summary-orbit-on",
+      "scaffold": "narrowing",
+      "next": "order-orbit-chain"
+    },
+    "multi-orbit-forces": {
+      "kind": "multi",
+      "storeAs": "multi-orbit",
+      "promptRef": "episodes/L05/multi-orbit-forces.md",
+      "simulationState": "summary-cut",
+      "correctOptionIds": [
+        "inward-real",
+        "tangent-inertia"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "radial-outward-escape",
+        "force-needed-to-keep-moving"
+      ],
+      "confirmFeedback": {
+        "en": "Right — only the Sun's inward gravity bends the orbit, and inertia keeps steady tangent motion when gravity ends."
+      },
+      "incorrectFeedback": {
+        "en": "Check which forces actually exist from the Sun's view and whether moving in empty space needs an ongoing push."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the real inward pull and tangential inertia together."
+      },
+      "options": [
+        {
+          "id": "inward-real",
+          "component": "inward",
+          "text": {
+            "en": "The Sun's inward gravity is the real pull bending Earth's path into an orbit."
+          }
+        },
+        {
+          "id": "tangent-inertia",
+          "component": "inertia",
+          "text": {
+            "en": "Without an inward pull, inertia keeps Earth moving straight along the tangent at steady speed."
+          }
+        },
+        {
+          "id": "outward-real",
+          "component": "outward",
+          "misconception": "centrifugal-is-real-outward-force",
+          "text": {
+            "en": "From the Sun's view, a real outward centrifugal force pushes Earth away to balance gravity."
+          },
+          "feedback": {
+            "en": "Nothing pushes Earth outward — when gravity ends, Earth travels along the tangent at 90°, never outward."
+          }
+        },
+        {
+          "id": "needs-forward-push",
+          "component": "forward",
+          "misconception": "force-needed-to-keep-moving",
+          "text": {
+            "en": "A steady forward push is needed along the orbit to stop Earth from slowing down."
+          },
+          "feedback": {
+            "en": "In empty space with no friction, Earth needs zero forward force to keep moving."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-orbit-forces": "correct"
+          },
+          "next": "transfer-moon"
+        },
+        {
+          "when": {
+            "@component.multi-orbit.outward": "extra"
+          },
+          "next": "coach-multi-centrifugal"
+        },
+        {
+          "when": {
+            "@component.multi-orbit.forward": "extra"
+          },
+          "next": "coach-multi-inertia"
+        },
+        {
+          "when": {
+            "@component.multi-orbit.inward": "missing"
+          },
+          "next": "coach-multi-inward"
+        },
+        {
+          "when": {
+            "@component.multi-orbit.inertia": "missing"
+          },
+          "next": "coach-multi-tangent"
+        }
+      ],
+      "default": "coach-multi-centrifugal"
+    },
+    "coach-multi-centrifugal": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-multi-centrifugal.md",
+      "simulationState": "coach-outward-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Cut gravity"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-orbit-forces"
+    },
+    "coach-multi-inertia": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-multi-inertia.md",
+      "simulationState": "coach-inertia-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Strobe dots"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-orbit-forces"
+    },
+    "coach-multi-inward": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-multi-inward.md",
+      "simulationState": "summary-orbit-on",
+      "scaffold": "narrowing",
+      "next": "multi-orbit-forces"
+    },
+    "coach-multi-tangent": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-multi-tangent.md",
+      "simulationState": "summary-cut",
+      "scaffold": "narrowing",
+      "next": "multi-orbit-forces"
+    },
+    "transfer-moon": {
+      "kind": "choice",
+      "storeAs": "transfer-moon",
+      "promptRef": "episodes/L05/transfer-moon.md",
+      "simulationState": "setup-moon-transfer",
+      "correctOptionId": "moon-tangent",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "centrifugal-is-real-outward-force",
+        "curved-impetus-continues",
+        "force-needed-to-keep-moving"
+      ],
+      "confirmFeedback": {
+        "en": "Correct — east of Earth while heading north, the Moon keeps flying straight north along its tangent at steady speed."
+      },
+      "incorrectFeedback": {
+        "en": "Look at which way the Moon is heading at that instant: north along the tangent, or east away from Earth?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the Moon's tangential path together."
+      },
+      "options": [
+        {
+          "id": "moon-tangent",
+          "text": {
+            "en": "Straight north along the tangent at constant speed."
+          }
+        },
+        {
+          "id": "moon-east",
+          "text": {
+            "en": "Straight east away from Earth, flung by an outward force."
+          },
+          "misconception": "centrifugal-is-real-outward-force",
+          "feedback": {
+            "en": "Nothing pushes the Moon east — Earth pulled it west, so removing that pull leaves its northward motion."
+          }
+        },
+        {
+          "id": "moon-curves",
+          "text": {
+            "en": "In a wide curved arc bending around Earth."
+          },
+          "misconception": "curved-impetus-continues",
+          "feedback": {
+            "en": "Once Earth's inward gravity switches off, nothing bends the Moon's path anymore."
+          }
+        },
+        {
+          "id": "moon-stops",
+          "text": {
+            "en": "It slows down and stops in space right east of Earth."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "In empty space nothing opposes the Moon's motion — by inertia it keeps flying straight north."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-moon": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer-moon": "moon-east"
+          },
+          "next": "coach-moon-outward"
+        },
+        {
+          "when": {
+            "transfer-moon": "moon-curves"
+          },
+          "next": "coach-moon-curve"
+        },
+        {
+          "when": {
+            "transfer-moon": "moon-stops"
+          },
+          "next": "coach-moon-inertia"
+        }
+      ],
+      "default": "coach-moon-outward"
+    },
+    "coach-moon-outward": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-moon-outward.md",
+      "simulationState": "coach-moon-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Cut gravity"
+      },
+      "scaffold": "simulation-observation",
+      "next": "transfer-moon"
+    },
+    "coach-moon-curve": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-moon-curve.md",
+      "simulationState": "coach-moon-lab",
+      "scaffold": "refutation",
+      "next": "transfer-moon"
+    },
+    "coach-moon-inertia": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-moon-inertia.md",
+      "simulationState": "coach-moon-lab",
+      "scaffold": "refutation",
+      "next": "transfer-moon"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "summaryRef": "episodes/L05/exit-summary.md",
+      "simulationState": "summary-cut",
+      "evidence": [
+        {
+          "from": "order-orbit-chain",
+          "skillId": "gravitation-frames.centripetal-gravity-orbit"
+        },
+        {
+          "from": "multi-orbit-forces",
+          "skillId": "gravitation-frames.centripetal-gravity-orbit"
+        },
+        {
+          "from": "transfer-moon",
+          "skillId": "gravitation-frames.tangent-inertia-cut"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "summaryRef": "episodes/L05/exit-summary.md",
+      "simulationState": "summary-cut",
+      "evidence": [
+        {
+          "from": "revise-cut",
+          "skillId": "gravitation-frames.tangent-inertia-cut"
+        },
+        {
+          "from": "order-orbit-chain",
+          "skillId": "gravitation-frames.centripetal-gravity-orbit"
+        },
+        {
+          "from": "multi-orbit-forces",
+          "skillId": "gravitation-frames.centripetal-gravity-orbit"
+        },
+        {
+          "from": "transfer-moon",
+          "skillId": "gravitation-frames.tangent-inertia-cut"
+        }
+      ]
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/fallback-summary.md",
+      "simulationState": "summary-cut",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "summaryRef": "episodes/L05/fallback-summary.md",
+      "simulationState": "summary-cut",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "summaryRef": "episodes/L05/exit-skipped.md",
+      "simulationState": "setup-orbit",
+      "evidence": []
+    }
+  }
+}

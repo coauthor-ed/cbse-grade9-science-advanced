@@ -36,7 +36,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-30",
   "features": {
     "story": false,
     "games": true,
@@ -71,9 +71,9 @@
     "lessonCount": 4,
     "narrated": false,
     "chapterIds": [
-      null
+      "sciadv-measurement-ch1"
     ]
   },
-  "sizeMB": 0.5,
+  "sizeMB": 0.8,
   "estHours": 1.5
 }

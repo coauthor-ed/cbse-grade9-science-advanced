@@ -1,0 +1,105 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "skills": [
+    "science.metallic-bonding-model",
+    "science.metal-layer-sliding"
+  ],
+  "stem": {
+    "en": "A blacksmith hammers a warm strip of iron into a flat blade without cracking it. Why does the iron flatten instead of snapping apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Fixed covalent pairs between neighbour iron atoms stretch like rubber bands."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "Fixed covalent pairs link two specific neighbours and snap when layers shift sideways instead of stretching."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Layers of positive iron ions slide while the shared electron sea flows around them and holds the solid together."
+      },
+      "feedback": {
+        "en": "Correct. Non-directional attraction from the shared electron sea keeps holding positive ion layers together even after they slide."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Iron atoms stay locked in place because solid lattice layers can never slide sideways."
+      },
+      "misconception": "metal-layers-cannot-slide",
+      "feedback": {
+        "en": "If layers could not slide, the iron strip could never flatten into a thinner blade."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Each iron atom keeps its outer electrons trapped on itself so no electrons move during hammering."
+      },
+      "misconception": "metal-electrons-stay-on-own-atoms",
+      "feedback": {
+        "en": "In a metal, outer electrons are delocalised into a shared sea across the whole lattice rather than trapped on individual atoms."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Covalent pairs between iron neighbours lengthen elastically under a hammer blow."
+      },
+      "feedback": {
+        "en": "Covalent pairs are directional and break when pulled apart; metals are held by a shared electron sea."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The delocalised electron sea attracts positive ions in every direction as layers shift."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each iron atom holds its own outer electrons tightly while the atoms stay frozen."
+      },
+      "feedback": {
+        "en": "Iron atoms share delocalised outer electrons across the lattice, allowing positive ion layers to slide."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Metals flatten without cracking because layers of positive ions can slide sideways while the surrounding sea of delocalised electrons continues attracting them from every direction."
+  },
+  "hints": [
+    {
+      "en": "Compare fixed directional pairs between two neighbours with a shared sea of electrons surrounding every positive ion."
+    }
+  ],
+  "tags": [
+    "metallic-bonding",
+    "malleability",
+    "layer-sliding",
+    "electron-sea"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

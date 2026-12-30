@@ -1,0 +1,52 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "disruptsSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "claim": {
+        "en": "If an athlete's net displacement is zero over a time interval, the total distance covered and average speed must also be zero."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "disruptsSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "claim": {
+        "en": "An object moving at constant velocity in the absence of friction must still have a net forward force acting on it."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+      "disruptsSkill": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "claim": {
+        "en": "During a head-on collision between a heavy fast truck and a flying insect, the truck exerts a much larger force magnitude on the insect than the insect exerts on the truck."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "disruptsSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "claim": {
+        "en": "Earth exerts a huge gravitational force on a falling apple while the tiny apple exerts virtually zero gravitational force back on Earth."
+      },
+      "rootedIn": {
+        "misconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "Earth\u2013apple and Earth\u2013Moon mutual gravitational attraction",
+          "contextNote": "Equating observable acceleration with force magnitude ignores Earth's 6 \u00d7 10\u00b2\u2074 kg mass denominator in a = F/M."
+        }
+      }
+    },
+    {
+      "id": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+      "disruptsSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "claim": {
+        "en": "Even inside an evacuated vacuum chamber, a 10 kg iron ball falls faster than a 1 g feather because gravity pulls harder on the 10 kg ball."
+      },
+      "rootedIn": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s02-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L05/orbit-gravity-cut.json",
+  "simulation": {
+    "src": "simulations/L05/OrbitCutLabScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

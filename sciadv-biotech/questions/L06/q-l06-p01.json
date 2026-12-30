@@ -1,0 +1,468 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-biotech/les-06",
+  "topicId": "fermenter-growth-and-yield",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Scaling up a fermenter: doubling, purification, and continuous harvest"
+  },
+  "stem": {
+    "en": "A biotech plant inoculates a sterile steel fermenter with engineered insulin-producing bacteria and runs the culture through its log phase before extracting and purifying the insulin.\n\n- Starter inoculum count: {{p.N0}} million cells\n- Log-phase doubling time: {{p.dt}} minutes\n- Log-phase duration: {{p.T}} minutes\n- Raw insulin per million cells: {{p.y}} mg\n- Purification recovery: {{p.rec}}% (the rest is lost in filtration)\n- Continuous-culture shift output: {{p.H}} full purified harvests\n\n> **Definitions:** During the log phase, the cell population doubles once every doubling time. Downstream extraction and purification recovers the stated percentage of raw insulin. Switching to continuous culture holds the tank in the log band to deliver multiple equal purified harvests over the shift."
+  },
+  "hero": {
+    "en": "bioreactor growth and harvest stage"
+  },
+  "params": {
+    "N0": 5,
+    "dt": 20,
+    "T": 80,
+    "y": 4,
+    "rec": 80,
+    "H": 3
+  },
+  "simulation": {
+    "src": "simulations/L06/FermenterYieldProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The fermenter starts its log phase with {{p.N0}} million cells and doubles every {{p.dt}} minutes for {{p.T}} minutes."
+      },
+      "ask": {
+        "en": "How do you find the cell count at the end of the {{p.T}}-minute log phase?"
+      },
+      "options": [
+        {
+          "id": "multiplyByCycles",
+          "method": "multiplyByCycles",
+          "kind": "trap",
+          "misconception": "doubling-grows-linearly",
+          "label": {
+            "en": "Find how many {{p.dt}}-minute doubling cycles fit in {{p.T}} minutes, then multiply {{p.N0}} million cells by that number of cycles"
+          },
+          "work": [
+            {
+              "en": "Number of doubling cycles: ${{p.T}} \\div {{p.dt}} = {{truth.cycles}}$"
+            },
+            {
+              "en": "Multiply starting count by the number of cycles: ${{p.N0}} \\times {{truth.cycles}}$"
+            },
+            {
+              "en": "Claimed log-phase cell count $= {{claim.N}}\\,\\text{million cells}$"
+            }
+          ],
+          "result": {
+            "en": "Multiplying by {{truth.cycles}} cycles gives ${{claim.N}}\\,\\text{million cells}$."
+          },
+          "contradiction": {
+            "en": "Each doubling cycle doubles the entire population rather than multiplying the starting count by the cycle count. Doubling ${{p.N0}}$ million cells ${{truth.cycles}}$ times multiplies it by ${{truth.factor}}$, reaching ${{truth.N}}\\,\\text{million cells}$."
+          }
+        },
+        {
+          "id": "doubleEachCycle",
+          "method": "doubleEachCycle",
+          "kind": "right",
+          "label": {
+            "en": "Find how many {{p.dt}}-minute doubling cycles fit in {{p.T}} minutes, then double {{p.N0}} million cells for each cycle"
+          },
+          "work": [
+            {
+              "en": "Number of doubling cycles: ${{p.T}} \\div {{p.dt}} = {{truth.cycles}}$"
+            },
+            {
+              "en": "Growth factor from doubling ${{truth.cycles}}$ times $= {{truth.factor}}$"
+            },
+            {
+              "en": "Log-phase cell count $= {{p.N0}} \\times {{truth.factor}} = {{truth.N}}\\,\\text{million cells}$"
+            }
+          ],
+          "result": {
+            "en": "After ${{truth.cycles}}$ doubling cycles, the fermenter reaches ${{truth.N}}\\,\\text{million cells}$."
+          }
+        },
+        {
+          "id": "addStarterEachCycle",
+          "method": "addStarterEachCycle",
+          "kind": "trap",
+          "misconception": "doubling-grows-linearly",
+          "label": {
+            "en": "Find how many {{p.dt}}-minute doubling cycles fit in {{p.T}} minutes, then add {{p.N0}} million cells for each cycle"
+          },
+          "work": [
+            {
+              "en": "Number of doubling cycles: ${{p.T}} \\div {{p.dt}} = {{truth.cycles}}$"
+            },
+            {
+              "en": "Add the starting count once per cycle: ${{p.N0}} + {{truth.cycles}} \\times {{p.N0}}$"
+            },
+            {
+              "en": "Claimed log-phase cell count $= {{claim.N}}\\,\\text{million cells}$"
+            }
+          ],
+          "result": {
+            "en": "Adding ${{p.N0}}$ million cells each cycle gives ${{claim.N}}\\,\\text{million cells}$."
+          },
+          "contradiction": {
+            "en": "Adding the same ${{p.N0}}$ million cells each cycle assumes only the original starter cells divide. In the log phase, every new cell also divides, so the whole population doubles each cycle to reach ${{truth.N}}\\,\\text{million cells}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "At the end of the log phase, each million cells holds {{p.y}} mg of raw insulin, and purification recovers {{p.rec}}% while the rest is lost in filtration."
+      },
+      "ask": {
+        "en": "How do you find the purified insulin collected from one batch harvest?"
+      },
+      "options": [
+        {
+          "id": "skipPurificationLoss",
+          "method": "skipPurificationLoss",
+          "kind": "trap",
+          "misconception": "purification-yield-is-total",
+          "label": {
+            "en": "Multiply the log-phase cell count from (a) by {{p.y}} mg per million cells and report that raw mass as the purified batch yield"
+          },
+          "work": [
+            {
+              "en": "Log-phase cell count from (a): ${{truth.N}}\\,\\text{million cells}$"
+            },
+            {
+              "en": "Raw insulin mass: ${{truth.N}} \\times {{p.y}} = {{truth.rawBatch}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Claimed purified batch yield $= {{claim.batchYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "It reports the full raw insulin mass of ${{claim.batchYield}}\\,\\text{mg}$ as the purified yield."
+          },
+          "contradiction": {
+            "en": "${{truth.rawBatch}}\\,\\text{mg}$ is the raw insulin before downstream filtration. Because purification recovers ${{p.rec}}\\%$ (losing ${{truth.purifLoss}}\\,\\text{mg}$), the purified batch yield is ${{p.rec}}\\% \\times {{truth.rawBatch}} = {{truth.batchYield}}\\,\\text{mg}$."
+          }
+        },
+        {
+          "id": "lossInsteadOfYield",
+          "method": "lossInsteadOfYield",
+          "kind": "trap",
+          "misconception": "loss-reported-as-yield",
+          "label": {
+            "en": "Multiply the log-phase cell count from (a) by {{p.y}} mg per million cells, then take the filtration loss percentage of that raw mass"
+          },
+          "work": [
+            {
+              "en": "Raw insulin mass: ${{truth.N}} \\times {{p.y}} = {{truth.rawBatch}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Take the filtration loss share: ${{truth.lossPct}}\\% \\times {{truth.rawBatch}}$"
+            },
+            {
+              "en": "Claimed purified batch yield $= {{claim.batchYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "Taking ${{truth.lossPct}}\\%$ of the raw mass gives ${{claim.batchYield}}\\,\\text{mg}$."
+          },
+          "contradiction": {
+            "en": "${{truth.lossPct}}\\%$ of ${{truth.rawBatch}}\\,\\text{mg}$ (${{claim.batchYield}}\\,\\text{mg}$) is the insulin lost during filtration, not the product collected. The purified batch yield is the recovered ${{p.rec}}\\%$: ${{p.rec}}\\% \\times {{truth.rawBatch}} = {{truth.batchYield}}\\,\\text{mg}$."
+          }
+        },
+        {
+          "id": "purifiedBatchYield",
+          "method": "purifiedBatchYield",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the log-phase cell count from (a) by {{p.y}} mg per million cells, then take {{p.rec}}% of that raw mass"
+          },
+          "work": [
+            {
+              "en": "Log-phase cell count from (a): ${{truth.N}}\\,\\text{million cells}$"
+            },
+            {
+              "en": "Raw insulin mass: ${{truth.N}} \\times {{p.y}} = {{truth.rawBatch}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Purified batch yield at ${{p.rec}}\\%$ recovery: ${{p.rec}}\\% \\times {{truth.rawBatch}} = {{truth.batchYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "One purified batch harvest delivers ${{truth.batchYield}}\\,\\text{mg}$ of insulin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Switching to continuous culture feeds fresh broth and removes spent broth to hold the log band, delivering {{p.H}} full purified harvests (each equal to the single-batch yield from (b)) over the shift."
+      },
+      "ask": {
+        "en": "How do you find the extra purified insulin produced by the {{p.H}}-harvest continuous run compared to a single batch harvest?"
+      },
+      "options": [
+        {
+          "id": "continuousMinusBatch",
+          "method": "continuousMinusBatch",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the purified batch yield from (b) by {{p.H}} for the continuous-run total, then subtract one batch yield"
+          },
+          "work": [
+            {
+              "en": "Purified batch yield from (b): ${{truth.batchYield}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Total from ${{p.H}}$ continuous harvests: ${{p.H}} \\times {{truth.batchYield}} = {{truth.contTotal}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Extra purified insulin over one batch $= {{truth.contTotal}} - {{truth.batchYield}} = {{truth.extraYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "Continuous culture yields ${{truth.extraYield}}\\,\\text{mg}$ more purified insulin than a single batch."
+          }
+        },
+        {
+          "id": "totalContinuousAsExtra",
+          "method": "totalContinuousAsExtra",
+          "kind": "trap",
+          "misconception": "total-continuous-equals-extra",
+          "label": {
+            "en": "Multiply the purified batch yield from (b) by {{p.H}} and report that full continuous-run total as the extra insulin"
+          },
+          "work": [
+            {
+              "en": "Purified batch yield from (b): ${{truth.batchYield}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Total from ${{p.H}}$ continuous harvests: ${{p.H}} \\times {{truth.batchYield}} = {{truth.contTotal}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Claimed extra purified insulin $= {{claim.extraYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "It reports the full continuous-run total of ${{claim.extraYield}}\\,\\text{mg}$ as the extra gain."
+          },
+          "contradiction": {
+            "en": "${{claim.extraYield}}\\,\\text{mg}$ is all ${{p.H}}$ harvests combined, including the ${{truth.batchYield}}\\,\\text{mg}$ that a single batch already produces. Subtracting one batch yield leaves ${{truth.extraYield}}\\,\\text{mg}$ of extra insulin."
+          }
+        },
+        {
+          "id": "zeroExtraFlatCount",
+          "method": "zeroExtraFlatCount",
+          "kind": "trap",
+          "misconception": "stationary-means-no-division",
+          "label": {
+            "en": "Report zero extra insulin because holding the cell count flat in continuous culture means cells stop dividing after the first harvest"
+          },
+          "work": [
+            {
+              "en": "Purified batch yield from (b): ${{truth.batchYield}}\\,\\text{mg}$"
+            },
+            {
+              "en": "Assumed additional harvests when flat count stops division: zero"
+            },
+            {
+              "en": "Claimed extra purified insulin $= {{claim.extraYield}}\\,\\text{mg}$"
+            }
+          ],
+          "result": {
+            "en": "It claims continuous culture adds ${{claim.extraYield}}\\,\\text{mg}$ beyond one batch."
+          },
+          "contradiction": {
+            "en": "A flat cell count in continuous culture does not mean division has stopped: fresh broth keeps cells dividing rapidly while outflow harvests them, giving ${{p.H}}$ full purified harvests (${{truth.contTotal}}\\,\\text{mg}$) and ${{truth.extraYield}}\\,\\text{mg}$ of extra insulin over one batch."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "N0": 6,
+      "dt": 30,
+      "T": 90,
+      "y": 5,
+      "rec": 80,
+      "H": 4
+    },
+    "stem": {
+      "en": "A second fermenter run uses a different engineered strain, growth window, and shift length.\n\n- Starter inoculum count: {{p.N0}} million cells\n- Log-phase doubling time: {{p.dt}} minutes\n- Log-phase duration: {{p.T}} minutes\n- Raw insulin per million cells: {{p.y}} mg\n- Purification recovery: {{p.rec}}% (the rest is lost in filtration)\n- Continuous-culture shift output: {{p.H}} full purified harvests\n\n> **Definitions:** Cells double once every doubling time during the log phase; downstream purification recovers the stated percentage of raw insulin; continuous culture holds the log band to deliver the stated number of full purified harvests over the shift."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "N",
+        "unit": "million cells",
+        "units": [
+          "million cells"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(a) cell count at the end of the log phase, in million cells"
+        },
+        "hints": [
+          {
+            "en": "First divide the log-phase duration ({{p.T}} min) by the doubling time ({{p.dt}} min) to find the number of doubling cycles."
+          },
+          {
+            "en": "Double the starting count of {{p.N0}} million cells once for each doubling cycle."
+          }
+        ],
+        "work": [
+          {
+            "en": "Number of doubling cycles: ${{p.T}} \\div {{p.dt}} = {{truth.cycles}}$"
+          },
+          {
+            "en": "Growth factor from doubling ${{truth.cycles}}$ times $= {{truth.factor}}$"
+          },
+          {
+            "en": "Log-phase cell count $= {{p.N0}} \\times {{truth.factor}} = {{truth.N}}\\,\\text{million cells}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "batchYield",
+        "unit": "mg",
+        "units": [
+          "mg"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(b) purified insulin collected from one batch harvest, in mg"
+        },
+        "hints": [
+          {
+            "en": "Multiply your log-phase cell count from (a) by {{p.y}} mg per million cells to find the raw insulin mass."
+          },
+          {
+            "en": "Take {{p.rec}}% of that raw insulin mass to account for the filtration loss."
+          }
+        ],
+        "work": [
+          {
+            "en": "Log-phase cell count from (a): ${{truth.N}}\\,\\text{million cells}$"
+          },
+          {
+            "en": "Raw insulin mass: ${{truth.N}} \\times {{p.y}} = {{truth.rawBatch}}\\,\\text{mg}$"
+          },
+          {
+            "en": "Purified batch yield at ${{p.rec}}\\%$ recovery: ${{p.rec}}\\% \\times {{truth.rawBatch}} = {{truth.batchYield}}\\,\\text{mg}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "extraYield",
+        "unit": "mg",
+        "units": [
+          "mg"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(c) extra purified insulin from the continuous run compared to one batch harvest, in mg"
+        },
+        "hints": [
+          {
+            "en": "Multiply your purified batch yield from (b) by {{p.H}} to find the total insulin from the continuous shift."
+          },
+          {
+            "en": "Subtract one single-batch purified yield from that continuous total."
+          }
+        ],
+        "work": [
+          {
+            "en": "Purified batch yield from (b): ${{truth.batchYield}}\\,\\text{mg}$"
+          },
+          {
+            "en": "Continuous-run total: ${{p.H}} \\times {{truth.batchYield}} = {{truth.contTotal}}\\,\\text{mg}$"
+          },
+          {
+            "en": "Extra purified insulin $= {{truth.contTotal}} - {{truth.batchYield}} = {{truth.extraYield}}\\,\\text{mg}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "million cells",
+      "mg"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "T",
+        "param": "T",
+        "values": [
+          60,
+          80,
+          100
+        ],
+        "unit": "min",
+        "label": {
+          "en": "Log-phase duration"
+        }
+      },
+      {
+        "id": "N0",
+        "param": "N0",
+        "values": [
+          5,
+          10,
+          15
+        ],
+        "unit": "million cells",
+        "label": {
+          "en": "Starter inoculum count"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "N",
+      "batchYield"
+    ],
+    "rows": [
+      "N",
+      "batchYield",
+      "extraYield"
+    ]
+  },
+  "method": {
+    "en": "Divide the log-phase duration $T$ by the doubling time $dt$ to get the cycle count $k$, then double the starter count $N_0$ once for each of those $k$ cycles. Multiply the resulting cell count $N$ by the raw insulin yield per million cells $y$ and apply the purification recovery percentage to get one purified batch harvest. Multiply that batch yield by the number of continuous harvests $H$ and subtract one batch yield to isolate the extra insulin."
+  },
+  "explanation": {
+    "en": "(a) Count the doubling cycles by dividing total log-phase time by doubling time, then double the starting population once per cycle. (b) Multiply the final cell count by the raw insulin per million cells and take the purification recovery percentage. (c) A continuous culture keeps cells dividing rapidly in the log band to deliver multiple purified harvests; subtracting one single-batch yield gives the extra insulin gained."
+  },
+  "tags": [
+    "fermenters",
+    "log-phase-doubling",
+    "continuous-culture",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "dp-rollout"
+    ],
+    "model": "antigravity",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

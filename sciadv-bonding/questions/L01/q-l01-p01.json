@@ -1,0 +1,460 @@
+{
+  "id": "q-l01-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-bonding-ch1",
+  "topicId": "lewis-dot-octet-budget",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Valence electron budget for a covalent molecule"
+  },
+  "stem": {
+    "en": "A single-bonded covalent molecule has one central atom joined to identical outer fluorine-like atoms by single covalent bonds.\n\n- Central atom: {{p.vc}} outer (valence) electrons\n- Outer atoms: {{p.n}} atoms, each bringing {{p.vo}} outer electrons\n- Bonds: {{p.n}} single covalent bonds (one between the central atom and each outer atom)\n\nEach outer atom contributes one electron to its single bond and keeps its remaining outer electrons as lone pairs.\n\n> **Definitions:** Outer (valence) electrons are the electrons in an atom's outermost shell. A single covalent bond is one shared bonding pair of electrons counted by both bonded atoms. Unshared outer electrons are lone-pair electrons."
+  },
+  "hero": {
+    "en": "valence bench"
+  },
+  "params": {
+    "vc": 5,
+    "n": 3,
+    "vo": 7
+  },
+  "simulation": {
+    "src": "simulations/L01/OctetShareScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The central atom brings ${{p.vc}}$ outer electrons, and each of the ${{p.n}}$ outer atoms brings ${{p.vo}}$ outer electrons."
+      },
+      "ask": {
+        "en": "How do you find the total number of outer electrons in the whole molecule?"
+      },
+      "options": [
+        {
+          "id": "addOnceOnly",
+          "method": "addOnceOnly",
+          "kind": "trap",
+          "misconception": "count-one-outer-atom-only",
+          "label": {
+            "en": "Add the central atom's outer electrons to one outer atom's outer electrons"
+          },
+          "work": [
+            {
+              "en": "Central atom outer electrons: ${{p.vc}}\\text{ e}^-$"
+            },
+            {
+              "en": "Take only one outer atom: ${{p.vo}}\\text{ e}^-$"
+            },
+            {
+              "en": "Sum: ${{p.vc}} + {{p.vo}} = {{claim.totalV}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.totalV}}$ outer electrons for the whole molecule."
+          },
+          "contradiction": {
+            "en": "There are ${{p.n}}$ outer atoms in the molecule, not just one. Each of the ${{p.n}}$ outer atoms brings ${{p.vo}}$ electrons, giving ${{p.n}} \\times {{p.vo}} = {{truth.outerTotal}}$ outer-atom electrons. Adding the central atom's ${{p.vc}}$ electrons gives ${{p.vc}} + {{truth.outerTotal}} = {{truth.totalV}}$ outer electrons, not ${{claim.totalV}}$."
+          }
+        },
+        {
+          "id": "multiplyCentralToo",
+          "method": "multiplyCentralToo",
+          "kind": "trap",
+          "misconception": "multiply-central-by-outer-count",
+          "label": {
+            "en": "Add one central atom and one outer atom's outer electrons, then multiply by ${{p.n}}$"
+          },
+          "work": [
+            {
+              "en": "One central plus one outer atom: ${{p.vc}} + {{p.vo}} = {{truth.onePairSum}}\\text{ e}^-$"
+            },
+            {
+              "en": "Multiply that sum by ${{p.n}}$: ${{p.n}} \\times {{truth.onePairSum}}$"
+            },
+            {
+              "en": "Result: ${{claim.totalV}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.totalV}}$ outer electrons for the whole molecule."
+          },
+          "contradiction": {
+            "en": "Multiplying $({{p.vc}} + {{p.vo}})$ by ${{p.n}}$ counts ${{p.n}}$ central atoms instead of one. Only the ${{p.n}}$ outer atoms are multiplied: ${{p.n}} \\times {{p.vo}} = {{truth.outerTotal}}$. Adding the single central atom gives ${{p.vc}} + {{truth.outerTotal}} = {{truth.totalV}}$ outer electrons, not ${{claim.totalV}}$."
+          }
+        },
+        {
+          "id": "sumAllValence",
+          "method": "sumAllValence",
+          "kind": "right",
+          "label": {
+            "en": "Multiply ${{p.n}}$ by ${{p.vo}}$ for all outer atoms, then add the central atom's ${{p.vc}}$ outer electrons"
+          },
+          "work": [
+            {
+              "en": "All outer atoms: ${{p.n}} \\times {{p.vo}} = {{truth.outerTotal}}\\text{ e}^-$"
+            },
+            {
+              "en": "Add the single central atom: ${{p.vc}} + {{truth.outerTotal}}$"
+            },
+            {
+              "en": "Total outer electrons: ${{truth.totalV}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "Counting every outer atom once and the single central atom once gives ${{truth.totalV}}$ outer electrons in total."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The molecule forms ${{p.n}}$ single covalent bonds between the central atom and the ${{p.n}}$ outer atoms."
+      },
+      "ask": {
+        "en": "How do you find the total number of unshared (lone-pair) electrons in the whole molecule?"
+      },
+      "options": [
+        {
+          "id": "subBondPairs",
+          "method": "subBondPairs",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the ${{p.n}}$ single bonds by two electrons per shared pair, then subtract from the total outer electrons"
+          },
+          "work": [
+            {
+              "en": "Shared bonding electrons: ${{p.n}} \\times {{truth.ePerBond}} = {{truth.bondE}}\\text{ e}^-$"
+            },
+            {
+              "en": "Subtract from the valence pool: ${{truth.totalV}} - {{truth.bondE}}$"
+            },
+            {
+              "en": "Unshared lone-pair electrons: ${{truth.loneTotal}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "Each single bond uses one shared pair of two electrons, leaving ${{truth.loneTotal}}$ unshared lone-pair electrons."
+          }
+        },
+        {
+          "id": "onePerBond",
+          "method": "onePerBond",
+          "kind": "trap",
+          "misconception": "single-bond-as-one-electron",
+          "label": {
+            "en": "Subtract one electron for each of the ${{p.n}}$ single bonds from the total outer electrons"
+          },
+          "work": [
+            {
+              "en": "Bonding electrons counted as one per bond: ${{p.n}} \\times {{truth.oneE}} = {{p.n}}\\text{ e}^-$"
+            },
+            {
+              "en": "Subtract from the valence pool: ${{truth.totalV}} - {{p.n}}$"
+            },
+            {
+              "en": "Claimed lone-pair electrons: ${{claim.loneTotal}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It leaves ${{claim.loneTotal}}$ unshared electrons."
+          },
+          "contradiction": {
+            "en": "A single covalent bond is a shared pair of two electrons, not one electron. The ${{p.n}}$ single bonds hold ${{p.n}} \\times {{truth.ePerBond}} = {{truth.bondE}}$ shared electrons, so ${{truth.totalV}} - {{truth.bondE}} = {{truth.loneTotal}}$ lone-pair electrons remain, not ${{claim.loneTotal}}$."
+          }
+        },
+        {
+          "id": "addBondPairs",
+          "method": "addBondPairs",
+          "kind": "trap",
+          "misconception": "double-count-shared-electrons",
+          "label": {
+            "en": "Multiply the ${{p.n}}$ single bonds by two electrons per shared pair, then add to the total outer electrons"
+          },
+          "work": [
+            {
+              "en": "Shared bonding electrons: ${{p.n}} \\times {{truth.ePerBond}} = {{truth.bondE}}\\text{ e}^-$"
+            },
+            {
+              "en": "Add to the valence pool: ${{truth.totalV}} + {{truth.bondE}}$"
+            },
+            {
+              "en": "Claimed lone-pair electrons: ${{claim.loneTotal}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.loneTotal}}$ unshared electrons — more than the molecule's whole valence pool."
+          },
+          "contradiction": {
+            "en": "Bonding pairs come out of the ${{truth.totalV}}$ outer electrons already brought by the atoms; forming bonds does not create extra electrons. Subtracting ${{truth.bondE}}$ shared electrons gives ${{truth.totalV}} - {{truth.bondE}} = {{truth.loneTotal}}$ lone-pair electrons, not ${{claim.loneTotal}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Each of the ${{p.n}}$ outer atoms puts one of its ${{p.vo}}$ outer electrons into its single bond and keeps the rest as lone pairs, while the central atom shares all ${{p.n}}$ bonding pairs."
+      },
+      "ask": {
+        "en": "How do you find the total number of electrons counted around the central atom?"
+      },
+      "options": [
+        {
+          "id": "countOnePerBond",
+          "method": "countOnePerBond",
+          "kind": "trap",
+          "misconception": "shared-pair-belongs-to-one",
+          "label": {
+            "en": "Subtract the outer atoms' lone-pair electrons from the lone-pair total, then add one electron for each single bond"
+          },
+          "work": [
+            {
+              "en": "Outer atoms' lone-pair electrons: ${{p.n}} \\times {{truth.outerLonePer}} = {{truth.outerLone}}\\text{ e}^-$"
+            },
+            {
+              "en": "Central atom's lone-pair electrons: ${{truth.loneTotal}} - {{truth.outerLone}} = {{truth.centralLone}}\\text{ e}^-$"
+            },
+            {
+              "en": "Add one electron per bond: ${{truth.centralLone}} + {{p.n}} = {{claim.centralCount}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It counts only ${{claim.centralCount}}$ electrons around the central atom."
+          },
+          "contradiction": {
+            "en": "A shared bonding pair sits between the two atoms and counts toward both shells. Counting only one electron per bond ignores the ${{p.n}}$ electrons shared by the outer atoms. Adding all ${{truth.bondE}}$ shared electrons to the central atom's ${{truth.centralLone}}$ lone-pair electrons gives ${{truth.centralLone}} + {{truth.bondE}} = {{truth.centralCount}}$ electrons, not ${{claim.centralCount}}$."
+          }
+        },
+        {
+          "id": "lonePlusShared",
+          "method": "lonePlusShared",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the outer atoms' lone-pair electrons from the lone-pair total, then add two electrons for each single bond"
+          },
+          "work": [
+            {
+              "en": "Outer atoms' lone-pair electrons: ${{p.n}} \\times {{truth.outerLonePer}} = {{truth.outerLone}}\\text{ e}^-$"
+            },
+            {
+              "en": "Central atom's lone-pair electrons: ${{truth.loneTotal}} - {{truth.outerLone}} = {{truth.centralLone}}\\text{ e}^-$"
+            },
+            {
+              "en": "Add all shared bonding electrons: ${{truth.centralLone}} + {{truth.bondE}} = {{truth.centralCount}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "The central atom keeps ${{truth.centralLone}}$ lone-pair electrons and counts all ${{truth.bondE}}$ electrons in its ${{p.n}}$ shared pairs, reaching ${{truth.centralCount}}$ electrons."
+          }
+        },
+        {
+          "id": "allLonePlusShared",
+          "method": "allLonePlusShared",
+          "kind": "trap",
+          "misconception": "count-outer-lone-pairs-on-central",
+          "label": {
+            "en": "Add all unshared lone-pair electrons in the molecule to all shared bonding electrons"
+          },
+          "work": [
+            {
+              "en": "Take all lone-pair electrons in the molecule: ${{truth.loneTotal}}\\text{ e}^-$"
+            },
+            {
+              "en": "Add all shared bonding electrons: ${{truth.loneTotal}} + {{truth.bondE}}$"
+            },
+            {
+              "en": "Claimed count around central atom: ${{claim.centralCount}}\\text{ e}^-$"
+            }
+          ],
+          "result": {
+            "en": "It counts ${{claim.centralCount}}$ electrons around the central atom."
+          },
+          "contradiction": {
+            "en": "The ${{truth.outerLone}}$ lone-pair electrons sitting on the outer atoms belong only to those outer atoms, not to the central atom. Subtracting them leaves ${{truth.centralLone}}$ lone-pair electrons on the central atom, so the central atom counts ${{truth.centralLone}} + {{truth.bondE}} = {{truth.centralCount}}$ electrons, not ${{claim.centralCount}}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "vc": 6,
+      "n": 2,
+      "vo": 7
+    },
+    "stem": {
+      "en": "Now analyse a different single-bonded covalent molecule with one central atom joined to identical outer fluorine-like atoms by single covalent bonds.\n\n- Central atom: {{p.vc}} outer (valence) electrons\n- Outer atoms: {{p.n}} atoms, each bringing {{p.vo}} outer electrons\n- Bonds: {{p.n}} single covalent bonds (one between the central atom and each outer atom)\n\nEach outer atom contributes one electron to its single bond and keeps its remaining outer electrons as lone pairs.\n\n> **Definitions:** Outer (valence) electrons are the electrons in an atom's outermost shell. A single covalent bond is one shared bonding pair of electrons counted by both bonded atoms. Unshared outer electrons are lone-pair electrons."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "totalV",
+        "unit": "electrons",
+        "units": [
+          "electrons"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) total outer (valence) electrons in the molecule"
+        },
+        "hints": [
+          {
+            "en": "Multiply the ${{p.n}}$ outer atoms by ${{p.vo}}$ outer electrons each."
+          },
+          {
+            "en": "Add the central atom's ${{p.vc}}$ outer electrons to ${{p.n}} \\times {{p.vo}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "All outer atoms: ${{p.n}} \\times {{p.vo}} = {{truth.outerTotal}}\\text{ e}^-$"
+          },
+          {
+            "en": "Add the central atom: ${{p.vc}} + {{truth.outerTotal}}$"
+          },
+          {
+            "en": "Total outer electrons: ${{truth.totalV}}\\text{ e}^-$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "loneTotal",
+        "unit": "electrons",
+        "units": [
+          "electrons"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) total unshared (lone-pair) electrons in the molecule"
+        },
+        "hints": [
+          {
+            "en": "Each single covalent bond is a shared pair of two electrons."
+          },
+          {
+            "en": "Multiply the ${{p.n}}$ single bonds by two and subtract from your total outer electrons in part (a)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Shared bonding electrons: ${{p.n}} \\times {{truth.ePerBond}} = {{truth.bondE}}\\text{ e}^-$"
+          },
+          {
+            "en": "Subtract from total outer electrons: ${{truth.totalV}} - {{truth.bondE}}$"
+          },
+          {
+            "en": "Unshared lone-pair electrons: ${{truth.loneTotal}}\\text{ e}^-$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "centralCount",
+        "unit": "electrons",
+        "units": [
+          "electrons"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) total electrons counted around the central atom"
+        },
+        "hints": [
+          {
+            "en": "Each outer atom keeps ${{truth.outerLonePer}}$ lone-pair electrons; subtract ${{p.n}} \\times {{truth.outerLonePer}}$ from your lone-pair total to find the central atom's own lone-pair electrons."
+          },
+          {
+            "en": "Add all ${{truth.bondE}}$ shared bonding electrons to the central atom's lone-pair electrons."
+          }
+        ],
+        "work": [
+          {
+            "en": "Outer atoms' lone-pair electrons: ${{p.n}} \\times {{truth.outerLonePer}} = {{truth.outerLone}}\\text{ e}^-$"
+          },
+          {
+            "en": "Central atom's lone-pair electrons: ${{truth.loneTotal}} - {{truth.outerLone}} = {{truth.centralLone}}\\text{ e}^-$"
+          },
+          {
+            "en": "Electrons around central atom: ${{truth.centralLone}} + {{truth.bondE}} = {{truth.centralCount}}\\text{ e}^-$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "electrons"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "vc",
+        "param": "vc",
+        "values": [
+          3,
+          4,
+          5
+        ],
+        "unit": "electrons",
+        "label": {
+          "en": "Central atom outer electrons"
+        }
+      },
+      {
+        "id": "n",
+        "param": "n",
+        "values": [
+          2,
+          3
+        ],
+        "unit": "atoms",
+        "label": {
+          "en": "Bonded outer atoms"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "bondE",
+      "centralLone"
+    ],
+    "rows": [
+      "totalV",
+      "loneTotal",
+      "centralCount"
+    ]
+  },
+  "method": {
+    "en": "Multiply the number of outer atoms $n$ by their outer electrons $v_o$ and add the central atom's outer electrons $v_c$ to get the valence pool. Subtract two shared bonding electrons per single bond to get the total lone-pair electrons. Subtract the outer atoms' lone-pair electrons to find the central atom's own lone-pair electrons, then add all shared bonding electrons to count the central shell."
+  },
+  "explanation": {
+    "en": "(a) Multiply the ${{p.n}}$ outer atoms by ${{p.vo}}$ and add the central atom's ${{p.vc}}$ outer electrons. (b) Subtract two shared electrons for each of the ${{p.n}}$ single bonds from the total outer electrons to find the lone-pair electrons. (c) Subtract the lone-pair electrons held on the ${{p.n}}$ outer atoms to leave the central atom's own lone-pair electrons, then add both electrons of every shared bond."
+  },
+  "tags": [
+    "octet-rule",
+    "lewis-formula",
+    "bonding-pair",
+    "lone-pairs",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

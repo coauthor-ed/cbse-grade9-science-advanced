@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-070",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.tangent-inertia-cut",
+    "gravitation-frames.centripetal-gravity-orbit"
+  ],
+  "stem": {
+    "en": "A satellite orbits north of a planet and heads west when gravity suddenly switches off. What does the satellite do next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Flies straight west steadily"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — with inward gravity gone, inertia keeps the satellite travelling straight west at constant speed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Flies north by outward push"
+      },
+      "isCorrect": false,
+      "misconception": "centrifugal-is-real-outward-force",
+      "feedback": {
+        "en": "No real outward force acts on the satellite; only inward gravity had been acting before the cut."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Curves on in a wider arc"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Without an inward pull to bend its path, a coasting body cannot curve on its own."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Slows down and halts there"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "In empty space nothing slows the satellite down — it needs zero pull to keep coasting west."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Gravity was the only real pull bending its westward motion into an orbit; once gone, inertia keeps it straight west."
+      },
+      "feedback": {
+        "en": "Correct — sideways tangential motion continues in a straight line at constant speed."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A real outward centrifugal force was balancing gravity, so switching gravity off lets it push the satellite north."
+      },
+      "feedback": {
+        "en": "From the planet's frame there is no real outward centrifugal force — only the inward pull existed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "An orbiting satellite slows down and stops as soon as the planet's pull disappears."
+      },
+      "feedback": {
+        "en": "Without friction or a backward pull, a moving satellite keeps its exact speed by inertia."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "While orbiting, the planet's inward gravity continuously bent the satellite's westward velocity around the circle. With gravity switched off, no real outward or backward force acts, so by inertia the satellite travels straight west at steady speed."
+  },
+  "hints": [
+    {
+      "en": "Check whether any real force pushed the satellite outward before gravity switched off."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "centripetal-force",
+    "tangent"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "MechanicsApparatusBench",
+      "title": {
+        "en": "Forces, Work, Springs & Simple Machines Lab"
+      },
+      "kitModule": "SimApparatus.js",
+      "modelBoundaries": {
+        "en": "Models rigid bodies, balanced and unbalanced forces, hanging threads, wheel-and-axle machines, Hooke's law springs, and work-energy conservation."
+      },
+      "controls": {
+        "experimentAction": {
+          "type": "enum",
+          "values": [
+            "at-rest",
+            "isolate-fbd",
+            "apply-impulse-or-torque"
+          ],
+          "default": "at-rest"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "experimentAction": "at-rest"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Apparatus ready at rest with zero net unbalanced force."
+              },
+              "isolate-fbd": {
+                "en": "Force arrows isolated on each body show balanced vs unbalanced forces."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Motion and energy bars update as forces act over distance."
+              }
+            }
+          }
+        },
+        "potential-path": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "potential-path",
+            "pathCase": "lift-stairs",
+            "heightM": 20,
+            "massKg": 60,
+            "climbFrac": 0.65
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Drag the climb slider to raise both objects from the ground to the same top height h."
+              },
+              "isolate-fbd": {
+                "en": "Straight lift and zig-zag stairs reach the exact same vertical height h and identical potential energy Ep = mgh!"
+              },
+              "apply-impulse-or-torque": {
+                "en": "Horizontal steps add zero gravitational work, so Ep depends only on vertical height h."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/WorkLedgerScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "single-body-motion": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "single-body-motion",
+            "propKind": "car",
+            "pushForce": 10,
+            "frictionForce": 10,
+            "scenarioTitle": "Balanced vs Unbalanced Forces on a Gliding Body"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Gliding body with forward push and backward friction forces."
+              },
+              "isolate-fbd": {
+                "en": "When push equals friction, net force is 0 N and velocity stays constant (no acceleration)."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Unbalanced net force changes velocity in the direction of the net force."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L05/ReleaseSpeedScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "spring-energy": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "spring-energy",
+            "energyCase": "avg-pull",
+            "springK": 100,
+            "stretchCm": 4,
+            "targetJ": 0.25
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Stretched coil spring paired with its force-extension graph."
+              },
+              "isolate-fbd": {
+                "en": "Because the force grows linearly from 0 to kx, the work done is the triangle area W = 1/2 k x^2."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Doubling stretch x quadruples stored energy (4x) and doubles launch speed (2x)."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/SpringHookeLabScene.js"
+        },
+        "spring-hooke": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "spring-hooke",
+            "loadG": 50,
+            "cmPer50g": 1.5
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Coil spring hanging beside a centimetre ruler with 50 g load."
+              },
+              "isolate-fbd": {
+                "en": "Within the elastic limit, adding equal loads produces equal extension steps (F = kx)."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Tripling the load from 50 g to 150 g triples the extension from 1.5 cm to 4.5 cm."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/SpringHookeLabScene.js"
+        },
+        "string-tension": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "string-tension",
+            "tensionCase": "single-bob",
+            "bobMassKg": 0.2,
+            "threadIdx": 1
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Bob hanging still from a taut thread on the iron stand."
+              },
+              "isolate-fbd": {
+                "en": "Upward thread tension balances the total downward weight hanging below that thread."
+              },
+              "apply-impulse-or-torque": {
+                "en": "In a vertical chain of bobs, the top thread supports all bobs below it and carries the largest tension."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/PulleyTensionLabScene.js"
+        },
+        "wheel-axle": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "wheel-axle",
+            "wheelCase": "steering",
+            "wheelR": 30,
+            "axleR": 3,
+            "effortN": 50,
+            "turnDeg": 20
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Wheel of radius R fixed to inner axle of radius r ready to turn."
+              },
+              "isolate-fbd": {
+                "en": "Pushing at the outer rim acts R/r times farther from the centre, multiplying the turning effect by R/r."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Work stays conserved: smaller effort over a longer rim arc lifts a larger load over a shorter axle distance."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/SteeringWheelScene.js"
+        },
+        "work-perpendicular": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "work-perpendicular",
+            "perpCase": "carry-tray",
+            "walkFrac": 0.45
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Watch the upward force arrow F and horizontal displacement arrow s as the tray moves across the floor."
+              },
+              "isolate-fbd": {
+                "en": "Force F acts at 90 degrees to displacement s, so displacement along the force line is zero and W = 0 J."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Both a level-walking tray carrier and a circular-orbit satellite have F perpendicular to s, giving zero mechanical work."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/MachineBillScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "work-sign": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "work-sign",
+            "workCase": "hold-barbell",
+            "dispM": 0,
+            "forceN": 40
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Hold the barbell stationary (s = 0 m) or drag the displacement slider."
+              },
+              "isolate-fbd": {
+                "en": "When displacement s = 0 m, W = F x 0 = 0 J even when holding a heavy load; aligned motion gives +Fs and opposing friction gives -Fs."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Comparing s = 0 m, upward lift, and friction shows work needs displacement along the force line."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/WorkLedgerScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        }
+      }
+    }
+  ]
+}

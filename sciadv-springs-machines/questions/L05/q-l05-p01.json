@@ -1,0 +1,473 @@
+{
+  "id": "q-l05-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-springs-machines-ch1",
+  "topicId": "elastic-potential-energy",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Cocking a spring launcher in two pulls"
+  },
+  "stem": {
+    "en": "A horizontal spring launcher on a lab bench obeys Hooke's law $F = kx$ throughout its pull.\n\n- Spring constant: $k = {{p.k}}\\text{ N/m}$\n- First notch: you pull the launcher back from natural rest to $x_1 = {{p.x1}}\\text{ m}$\n- Full-cock notch: you pull it further back to $x_2 = {{p.x2}}\\text{ m}$\n\n> **Symbols:** Let $F_2$ be the peak pulling force at $x_2$ (in $\\text{N}$), $U_2$ be the total elastic potential energy stored at $x_2$ (in $\\text{J}$), and $\\Delta U$ be the extra work needed to pull the launcher from $x_1$ to $x_2$ (in $\\text{J}$)."
+  },
+  "hero": {
+    "en": "spring launcher and F-x area plot"
+  },
+  "params": {
+    "k": 200,
+    "x1": 0.2,
+    "x2": 0.6
+  },
+  "simulation": {
+    "src": "simulations/L05/SpringEnergyProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The spring has constant $k = {{p.k}}\\text{ N/m}$. After passing the first notch at $x_1 = {{p.x1}}\\text{ m}$, you hold the launcher at the full-cock notch $x_2 = {{p.x2}}\\text{ m}$."
+      },
+      "ask": {
+        "en": "How do you find the peak pulling force $F_2$ at full stretch $x_2$?"
+      },
+      "options": [
+        {
+          "id": "useDeltaXForce",
+          "method": "useDeltaXForce",
+          "kind": "trap",
+          "misconception": "force-from-delta-x",
+          "label": {
+            "en": "Multiply the spring constant $k$ by the extra stretch $(x_2 - x_1)$"
+          },
+          "work": [
+            {
+              "en": "Extra stretch: $x_2 - x_1 = {{p.x2}} - {{p.x1}} = {{truth.dx}}\\text{ m}$"
+            },
+            {
+              "en": "Compute $F_2 = k(x_2 - x_1) = {{p.k}} \\times {{truth.dx}}$"
+            },
+            {
+              "en": "Claimed peak force: ${{claim.F2}}\\text{ N}$"
+            }
+          ],
+          "result": {
+            "en": "It gives a force of ${{claim.F2}}\\text{ N}$."
+          },
+          "contradiction": {
+            "en": "$k(x_2 - x_1) = {{claim.F2}}\\text{ N}$ is only the extra force added between $x_1$ and $x_2$, not the total force holding the spring at $x_2$. At $x_1$, the spring was already pulling back with $F_1 = {{truth.F1}}\\text{ N}$. The full force at $x_2$ uses the full extension from rest: $F_2 = k x_2$, giving ${{p.k}} \\times {{p.x2}} = {{truth.F2}}\\text{ N}$."
+          }
+        },
+        {
+          "id": "useAverageForce",
+          "method": "useAverageForce",
+          "kind": "trap",
+          "misconception": "peak-force-confused-with-average-force",
+          "label": {
+            "en": "Take half of the spring constant $k$ multiplied by the full extension $x_2$"
+          },
+          "work": [
+            {
+              "en": "Use $\\frac{1}{2} k x_2$"
+            },
+            {
+              "en": "Substitute $k = {{p.k}}\\text{ N/m}$ and $x_2 = {{p.x2}}\\text{ m}$"
+            },
+            {
+              "en": "$\\frac{1}{2} \\times {{p.k}} \\times {{p.x2}} = {{claim.F2}}\\text{ N}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.F2}}\\text{ N}$."
+          },
+          "contradiction": {
+            "en": "$\\frac{1}{2} k x_2 = {{claim.F2}}\\text{ N}$ is the average force during a pull from rest to $x_2$, not the peak force at $x_2$. By Hooke's law, the peak force at full stretch is $F_2 = k x_2$, giving ${{p.k}} \\times {{p.x2}} = {{truth.F2}}\\text{ N}$."
+          }
+        },
+        {
+          "id": "useFullStretch",
+          "method": "useFullStretch",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the spring constant $k$ by the full extension $x_2$"
+          },
+          "work": [
+            {
+              "en": "Use Hooke's law with the full extension from rest: $F_2 = k x_2$"
+            },
+            {
+              "en": "Substitute $k = {{p.k}}\\text{ N/m}$ and $x_2 = {{p.x2}}\\text{ m}$"
+            },
+            {
+              "en": "Peak force: $F_2 = {{p.k}} \\times {{p.x2}} = {{truth.F2}}\\text{ N}$"
+            }
+          ],
+          "result": {
+            "en": "At full stretch $x_2 = {{p.x2}}\\text{ m}$, the spring pulls back with peak force $F_2 = {{truth.F2}}\\text{ N}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "As you pull the launcher from rest to full stretch $x_2 = {{p.x2}}\\text{ m}$, the spring force grows evenly from zero up to the peak force $F_2$ along a straight line on the $F$-$x$ graph."
+      },
+      "ask": {
+        "en": "How do you find the total elastic potential energy $U_2$ stored in the spring at $x_2$?"
+      },
+      "options": [
+        {
+          "id": "useHalfFx",
+          "method": "useHalfFx",
+          "kind": "right",
+          "label": {
+            "en": "Take half of the peak force $F_2$ multiplied by the full extension $x_2$"
+          },
+          "work": [
+            {
+              "en": "Energy stored equals the triangle area under the $F$-$x$ line: $U_2 = \\frac{1}{2} F_2 x_2 = \\frac{1}{2} k x_2^2$"
+            },
+            {
+              "en": "Substitute $F_2 = {{truth.F2}}\\text{ N}$ and $x_2 = {{p.x2}}\\text{ m}$"
+            },
+            {
+              "en": "Total stored energy: $U_2 = \\frac{1}{2} \\times {{truth.F2}} \\times {{p.x2}}$, giving ${{truth.U2}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "The triangle under the $F$-$x$ line has area $U_2 = {{truth.U2}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "useFullRect",
+          "method": "useFullRect",
+          "kind": "trap",
+          "misconception": "spring-work-as-full-rectangle",
+          "label": {
+            "en": "Multiply the peak force $F_2$ by the full extension $x_2$"
+          },
+          "work": [
+            {
+              "en": "Compute the full rectangle area $F_2 \\times x_2$"
+            },
+            {
+              "en": "Substitute $F_2 = {{truth.F2}}\\text{ N}$ and $x_2 = {{p.x2}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed energy: ${{truth.F2}} \\times {{p.x2}} = {{claim.U2}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.U2}}\\text{ J}$."
+          },
+          "contradiction": {
+            "en": "Multiplying $F_2 \\times x_2$ treats the spring pull as ${{truth.F2}}\\text{ N}$ from the very first millimetre, which gives the full rectangle of area ${{claim.U2}}\\text{ J}$. Because the pull grows evenly from zero to ${{truth.F2}}\\text{ N}$, the work is only the triangle under the line: $U_2 = \\frac{1}{2} F_2 x_2 = {{truth.U2}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "forgetSquareX",
+          "method": "forgetSquareX",
+          "kind": "trap",
+          "misconception": "elastic-energy-linear-in-x",
+          "label": {
+            "en": "Take half of the spring constant $k$ multiplied by the extension $x_2$"
+          },
+          "work": [
+            {
+              "en": "Use $\\frac{1}{2} k x_2$ with $k = {{p.k}}\\text{ N/m}$ and $x_2 = {{p.x2}}\\text{ m}$"
+            },
+            {
+              "en": "$\\frac{1}{2} \\times {{p.k}} \\times {{p.x2}} = {{claim.U2}}$"
+            },
+            {
+              "en": "Claimed energy: ${{claim.U2}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.U2}}$ (which has units of newtons, not joules)."
+          },
+          "contradiction": {
+            "en": "In $U_2 = \\frac{1}{2} F_2 x_2 = \\frac{1}{2}(k x_2) x_2$, which equals $\\frac{1}{2} k x_2^2$, the extension enters twice — once for the height $F_2$ and once for the base $x_2$. Using $x_2$ only once gives ${{claim.U2}}\\text{ N}$ (the average force), not energy. Multiplying by $x_2 = {{p.x2}}\\text{ m}$ again gives $U_2 = {{truth.U2}}\\text{ J}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The launcher is already resting at the first notch $x_1 = {{p.x1}}\\text{ m}$, and you now pull it the rest of the way to $x_2 = {{p.x2}}\\text{ m}$."
+      },
+      "ask": {
+        "en": "How do you find the extra work $\\Delta U$ needed to pull the launcher from $x_1$ to $x_2$?"
+      },
+      "options": [
+        {
+          "id": "useDeltaXSquare",
+          "method": "useDeltaXSquare",
+          "kind": "trap",
+          "misconception": "spring-work-from-delta-x-squared",
+          "label": {
+            "en": "Compute $\\frac{1}{2} k (x_2 - x_1)^2$ using the extra stretch $(x_2 - x_1)$"
+          },
+          "work": [
+            {
+              "en": "Extra stretch: $x_2 - x_1 = {{p.x2}} - {{p.x1}} = {{truth.dx}}\\text{ m}$"
+            },
+            {
+              "en": "Substitute into $\\frac{1}{2} k (x_2 - x_1)^2$ gives $\\frac{1}{2} \\times {{p.k}} \\times {{truth.dx}}^2$"
+            },
+            {
+              "en": "Claimed extra work: ${{claim.dU}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts ${{claim.dU}}\\text{ J}$ of extra work."
+          },
+          "contradiction": {
+            "en": "$\\frac{1}{2} k (x_2 - x_1)^2 = {{claim.dU}}\\text{ J}$ is only the small top triangle above $F_1 = {{truth.F1}}\\text{ N}$ — it leaves out the base rectangle of height $F_1 = {{truth.F1}}\\text{ N}$ and width ${{truth.dx}}\\text{ m}$ (area ${{truth.missingRect}}\\text{ J}$). Subtracting the stored energies gives the full trapezoid: $\\Delta U = U_2 - U_1$, giving ${{truth.U2}} - {{truth.U1}} = {{truth.dU}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "subtractEnergies",
+          "method": "subtractEnergies",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the energy $\\frac{1}{2} k x_1^2$ stored at $x_1$ from the total energy $U_2$ at $x_2$"
+          },
+          "work": [
+            {
+              "en": "Energy already stored at $x_1$: $U_1 = \\frac{1}{2} k x_1^2$, giving $\\frac{1}{2} \\times {{p.k}} \\times {{p.x1}}^2 = {{truth.U1}}\\text{ J}$"
+            },
+            {
+              "en": "Extra work equals the trapezoid area between $x_1$ and $x_2$: $\\Delta U = U_2 - U_1$"
+            },
+            {
+              "en": "$\\Delta U = {{truth.U2}} - {{truth.U1}} = {{truth.dU}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "Subtracting the small triangle $U_1 = {{truth.U1}}\\text{ J}$ from $U_2 = {{truth.U2}}\\text{ J}$ gives the trapezoid work $\\Delta U = {{truth.dU}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "usePeakRectDelta",
+          "method": "usePeakRectDelta",
+          "kind": "trap",
+          "misconception": "spring-work-as-peak-force-rectangle",
+          "label": {
+            "en": "Multiply the peak force $F_2$ by the extra stretch $(x_2 - x_1)$"
+          },
+          "work": [
+            {
+              "en": "Extra stretch: $x_2 - x_1 = {{p.x2}} - {{p.x1}} = {{truth.dx}}\\text{ m}$"
+            },
+            {
+              "en": "Compute the tall rectangle area $F_2 (x_2 - x_1) = {{truth.F2}} \\times {{truth.dx}}$"
+            },
+            {
+              "en": "Claimed extra work: ${{claim.dU}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts ${{claim.dU}}\\text{ J}$ of extra work."
+          },
+          "contradiction": {
+            "en": "Multiplying $F_2 (x_2 - x_1) = {{claim.dU}}\\text{ J}$ assumes the pull stayed at its peak ${{truth.F2}}\\text{ N}$ across the whole interval, adding an extra ${{truth.overTrap}}\\text{ J}$ above the $F$-$x$ line. Because the force climbs evenly from ${{truth.F1}}\\text{ N}$ to ${{truth.F2}}\\text{ N}$ (average ${{truth.Favg}}\\text{ N}$), the true work is $\\Delta U = U_2 - U_1 = {{truth.dU}}\\text{ J}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "k": 250,
+      "x1": 0.2,
+      "x2": 0.6
+    },
+    "stem": {
+      "en": "You fit a stiffer spring into the same bench launcher and cock it in two pulls.\n\n- Spring constant: $k = {{p.k}}\\text{ N/m}$\n- First notch: pulled from natural rest to $x_1 = {{p.x1}}\\text{ m}$\n- Full-cock notch: pulled further back to $x_2 = {{p.x2}}\\text{ m}$\n\n> **Symbols:** Let $F_2$ be the peak pulling force at $x_2$ (in $\\text{N}$), $U_2$ be the total elastic potential energy stored at $x_2$ (in $\\text{J}$), and $\\Delta U$ be the extra work needed to pull from $x_1$ to $x_2$ (in $\\text{J}$)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "F2",
+        "unit": "N",
+        "units": [
+          "N"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) peak force $F_2$ at full stretch $x_2$, in N"
+        },
+        "hints": [
+          {
+            "en": "Use Hooke's law $F_2 = k x_2$ with the full extension $x_2$ from rest."
+          },
+          {
+            "en": "Multiply $k = {{p.k}}\\text{ N/m}$ by $x_2 = {{p.x2}}\\text{ m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Hooke's law at full stretch: $F_2 = k x_2$"
+          },
+          {
+            "en": "Substitute $k = {{p.k}}\\text{ N/m}$ and $x_2 = {{p.x2}}\\text{ m}$"
+          },
+          {
+            "en": "Peak force: $F_2 = {{p.k}} \\times {{p.x2}} = {{truth.F2}}\\text{ N}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "U2",
+        "unit": "J",
+        "units": [
+          "J"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) total elastic energy $U_2$ stored at $x_2$, in J"
+        },
+        "hints": [
+          {
+            "en": "Stored elastic energy is the area of the triangle under the $F$-$x$ line: $U_2 = \\frac{1}{2} F_2 x_2 = \\frac{1}{2} k x_2^2$."
+          },
+          {
+            "en": "Take half of your peak force $F_2$ multiplied by $x_2 = {{p.x2}}\\text{ m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Triangle area under the $F$-$x$ line: $U_2 = \\frac{1}{2} F_2 x_2$"
+          },
+          {
+            "en": "Substitute $F_2 = {{truth.F2}}\\text{ N}$ and $x_2 = {{p.x2}}\\text{ m}$"
+          },
+          {
+            "en": "Total stored energy: $U_2 = \\frac{1}{2} \\times {{truth.F2}} \\times {{p.x2}}$, giving ${{truth.U2}}\\text{ J}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "dU",
+        "unit": "J",
+        "units": [
+          "J"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) extra work $\\Delta U$ to pull from $x_1$ to $x_2$, in J"
+        },
+        "hints": [
+          {
+            "en": "First find the energy already stored at the first notch: $U_1 = \\frac{1}{2} k x_1^2$."
+          },
+          {
+            "en": "Subtract $U_1$ from the total energy $U_2$: $\\Delta U = U_2 - U_1$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Energy at first notch: $U_1 = \\frac{1}{2} k x_1^2$, giving $\\frac{1}{2} \\times {{p.k}} \\times {{p.x1}}^2 = {{truth.U1}}\\text{ J}$"
+          },
+          {
+            "en": "Subtract the two energies: $\\Delta U = U_2 - U_1$"
+          },
+          {
+            "en": "Extra work: $\\Delta U = {{truth.U2}} - {{truth.U1}} = {{truth.dU}}\\text{ J}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "N",
+      "J"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "x2",
+        "param": "x2",
+        "values": [
+          0.3,
+          0.6,
+          0.9
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Full-cock stretch"
+        }
+      },
+      {
+        "id": "x1",
+        "param": "x1",
+        "values": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "unit": "m",
+        "label": {
+          "en": "First-notch stretch"
+        }
+      },
+      {
+        "id": "k",
+        "param": "k",
+        "values": [
+          100,
+          200,
+          400
+        ],
+        "unit": "N/m",
+        "label": {
+          "en": "Spring constant"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "F1",
+      "U1"
+    ],
+    "rows": [
+      "F2",
+      "U2",
+      "dU"
+    ]
+  },
+  "method": {
+    "en": "Find the peak force at full stretch using Hooke's law $F_2 = k x_2$. Compute the total elastic energy stored at $x_2$ as the triangle area $U_2 = \\frac{1}{2} F_2 x_2 = \\frac{1}{2} k x_2^2$. Subtract the energy already stored at $x_1$ ($U_1 = \\frac{1}{2} k x_1^2$) from $U_2$ to get the extra work $\\Delta U$ between $x_1$ and $x_2$."
+  },
+  "explanation": {
+    "en": "(a) Peak force at full stretch is $F_2 = k x_2$. (b) Total elastic potential energy is the triangle area $U_2 = \\frac{1}{2} F_2 x_2 = \\frac{1}{2} k x_2^2$. (c) Extra work from $x_1$ to $x_2$ is the trapezoid area $\\Delta U = U_2 - U_1$, or $\\frac{1}{2} k (x_2^2 - x_1^2)$."
+  },
+  "tags": [
+    "elastic potential energy",
+    "Hooke's law",
+    "work done",
+    "force-extension graph",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

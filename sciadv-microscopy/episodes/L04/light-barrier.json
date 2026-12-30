@@ -1,0 +1,854 @@
+{
+  "id": "ep-l04-light-barrier",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why 5,000× light still blurs a 100 nm virus"
+  },
+  "start": "predict-fix",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "Pre-rule discovery episode before blk-l04-s02 (magnification vs resolution) and blk-l04-s03 (wavelength limit); includes dedicated per-misconception interactive bench coaching labs for zoom, lamp, and stain.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-fix": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/predict-fix.md",
+      "storeAs": "pred",
+      "options": [
+        {
+          "id": "zoom",
+          "text": {
+            "en": "Switch to a 5,000× glass lens to split the smudge into two viruses"
+          },
+          "misconception": "more-mag-more-detail"
+        },
+        {
+          "id": "lamp",
+          "text": {
+            "en": "Turn up the microscope lamp to sharpen the tiny edges"
+          },
+          "misconception": "more-light-reveals-ghost-cell"
+        },
+        {
+          "id": "stain",
+          "text": {
+            "en": "Add blue dye stain so the clear virus edges stand out sharply"
+          },
+          "misconception": "stain-breaks-resolution"
+        },
+        {
+          "id": "short-wave",
+          "text": {
+            "en": "Switch from visible light to a much shorter-wavelength beam"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict",
+      "simulationState": "setup-initial"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason-why",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason-why": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/reason-why.md",
+      "storeAs": "why",
+      "options": [
+        {
+          "id": "r-zoom",
+          "text": {
+            "en": "Stronger glass lenses always reveal smaller detail if you magnify enough"
+          },
+          "misconception": "more-mag-more-detail"
+        },
+        {
+          "id": "r-lamp",
+          "text": {
+            "en": "Tiny objects blur mainly because too little light reaches the eyepiece"
+          },
+          "misconception": "more-light-reveals-ghost-cell"
+        },
+        {
+          "id": "r-stain",
+          "text": {
+            "en": "Viruses are transparent, so adding dye creates sharp separated edges"
+          },
+          "misconception": "stain-breaks-resolution"
+        },
+        {
+          "id": "r-wave",
+          "text": {
+            "en": "Visible light waves are too wide for a 100 nm gap, so only shorter waves can separate it"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know why yet"
+          }
+        }
+      ],
+      "next": "route-after-reason",
+      "simulationState": "setup-initial"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence-check",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence-check": {
+      "kind": "confidence",
+      "promptRef": "episodes/L04/confidence-check.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry",
+      "simulationState": "setup-initial"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "setup-minimal",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-zoom"
+              }
+            ]
+          },
+          "next": "refute-zoom"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-lamp"
+              }
+            ]
+          },
+          "next": "refute-lamp"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-stain"
+              }
+            ]
+          },
+          "next": "refute-stain"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": {
+                  "in": [
+                    "low",
+                    "medium"
+                  ]
+                }
+              },
+              {
+                "why": {
+                  "in": [
+                    "r-zoom",
+                    "r-lamp",
+                    "r-stain"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "short-wave"
+              },
+              {
+                "why": "r-wave"
+              }
+            ]
+          },
+          "next": "observe-bench"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "scaffold": "minimal-framing",
+      "next": "observe-bench",
+      "simulationState": "setup-initial"
+    },
+    "refute-zoom": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-zoom.md",
+      "scaffold": "refutation",
+      "next": "observe-bench",
+      "simulationState": "setup-initial"
+    },
+    "refute-lamp": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-lamp.md",
+      "scaffold": "refutation",
+      "next": "observe-bench",
+      "simulationState": "setup-initial"
+    },
+    "refute-stain": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-stain.md",
+      "scaffold": "refutation",
+      "next": "observe-bench",
+      "simulationState": "setup-initial"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-probe.md",
+      "scaffold": "narrowing-probe",
+      "next": "observe-bench",
+      "simulationState": "setup-initial"
+    },
+    "observe-bench": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-bench.md",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "5,000x zoom"
+        },
+        {
+          "control": "setting",
+          "value": "Electron beam"
+        }
+      ],
+      "next": "route-after-observe",
+      "simulationState": "observe-bench"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "default": "revise-model",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "short-wave"
+              },
+              {
+                "why": "r-wave"
+              }
+            ]
+          },
+          "next": "order-mechanism"
+        }
+      ]
+    },
+    "revise-model": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/revise-model.md",
+      "storeAs": "rev",
+      "correctOptionId": "short-wave",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "more-mag-more-detail",
+        "more-light-reveals-ghost-cell",
+        "stain-breaks-resolution"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly — only the shorter-wavelength electron beam splits the 100 nm viruses."
+      },
+      "incorrectFeedback": {
+        "en": "Check the bench again to see which test actually splits the smudge."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the key wave rule together."
+      },
+      "options": [
+        {
+          "id": "zoom",
+          "text": {
+            "en": "5,000× glass zoom, because a bigger image shows finer detail"
+          },
+          "misconception": "more-mag-more-detail",
+          "feedback": {
+            "en": "5,000× zoom only stretched the same grey smudge wider without splitting the two viruses."
+          }
+        },
+        {
+          "id": "lamp",
+          "text": {
+            "en": "A brighter lamp, because extra light sharpens the virus edges"
+          },
+          "misconception": "more-light-reveals-ghost-cell",
+          "feedback": {
+            "en": "Turning up the lamp brightened both background and smudge equally, leaving zero separated edges."
+          }
+        },
+        {
+          "id": "stain",
+          "text": {
+            "en": "Blue dye stain, because colouring the virus separates its edges"
+          },
+          "misconception": "stain-breaks-resolution",
+          "feedback": {
+            "en": "Dye stain only tinted the blur blue; colour contrast cannot overcome visible light's wavelength limit."
+          }
+        },
+        {
+          "id": "short-wave",
+          "text": {
+            "en": "The shorter-wavelength electron beam, while zoom, lamp, and stain all leave a blur"
+          },
+          "feedback": {
+            "en": "Right — shortening the probe wavelength below 100 nm snapped both viruses sharp."
+          }
+        }
+      ],
+      "next": "route-revise",
+      "simulationState": "observe-bench",
+      "onExhausted": "fallback-summary"
+    },
+    "route-revise": {
+      "kind": "route",
+      "default": "coach-rev-zoom",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-model": "correct"
+          },
+          "next": "order-mechanism"
+        },
+        {
+          "when": {
+            "rev": "zoom"
+          },
+          "next": "coach-rev-zoom"
+        },
+        {
+          "when": {
+            "rev": "lamp"
+          },
+          "next": "coach-rev-lamp"
+        },
+        {
+          "when": {
+            "rev": "stain"
+          },
+          "next": "coach-rev-stain"
+        }
+      ]
+    },
+    "coach-rev-zoom": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-rev-zoom.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "5,000x zoom"
+        }
+      ],
+      "next": "revise-model",
+      "simulationState": "coach-zoom"
+    },
+    "coach-rev-lamp": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-rev-lamp.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "Bright lamp"
+        }
+      ],
+      "next": "revise-model",
+      "simulationState": "coach-lamp"
+    },
+    "coach-rev-stain": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-rev-stain.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "Dye stain"
+        }
+      ],
+      "next": "revise-model",
+      "simulationState": "coach-stain"
+    },
+    "order-mechanism": {
+      "kind": "order",
+      "promptRef": "episodes/L04/order-mechanism.md",
+      "storeAs": "chain",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "more-mag-more-detail",
+        "more-light-reveals-ghost-cell",
+        "stain-breaks-resolution"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — wavelength sets the limit, and shortening it splits the 100 nm gap."
+      },
+      "incorrectFeedback": {
+        "en": "Check the order from the initial wave-size mismatch to the final electron-beam split."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's recap the full sequence together."
+      },
+      "items": [
+        {
+          "id": "s1",
+          "text": {
+            "en": "Two 100 nm viruses sit closer than visible light's ~550 nm wavelength."
+          }
+        },
+        {
+          "id": "s2",
+          "text": {
+            "en": "Visible light waves span across both viruses, merging them into one smudge."
+          }
+        },
+        {
+          "id": "s3",
+          "text": {
+            "en": "Zoom, brighter light, or stain keep ~550 nm waves, so the smudge stays fused."
+          }
+        },
+        {
+          "id": "s4",
+          "text": {
+            "en": "An electron beam shrinks the wavelength far below 100 nm, splitting both viruses."
+          }
+        }
+      ],
+      "correctOrder": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "next": "route-order",
+      "simulationState": "summary-resolved",
+      "onExhausted": "fallback-summary"
+    },
+    "route-order": {
+      "kind": "route",
+      "default": "coach-order",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-mechanism": "correct"
+          },
+          "next": "multi-rules"
+        }
+      ]
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-order.md",
+      "scaffold": "direct-explanation",
+      "next": "order-mechanism",
+      "simulationState": "summary-resolved"
+    },
+    "multi-rules": {
+      "kind": "multi",
+      "promptRef": "episodes/L04/multi-rules.md",
+      "storeAs": "rules",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "more-mag-more-detail",
+        "more-light-reveals-ghost-cell",
+        "stain-breaks-resolution"
+      ],
+      "confirmFeedback": {
+        "en": "Right — 5,000× zoom only enlarges blur, and splitting 120 nm needs a shorter-wavelength probe."
+      },
+      "incorrectFeedback": {
+        "en": "One or more selections conflict with what the bench showed. Let's check."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's summarize the resolution rules together."
+      },
+      "options": [
+        {
+          "id": "c-zoom-blur",
+          "component": "empty-mag",
+          "text": {
+            "en": "Zooming from 1,000× to 5,000× under visible light only enlarges the same blur"
+          },
+          "feedback": {
+            "en": "Correct — magnifying past light's limit produces empty magnification."
+          }
+        },
+        {
+          "id": "c-short-wave",
+          "component": "short-wave",
+          "text": {
+            "en": "Resolving a 120 nm gap requires a probe wave shorter than visible light"
+          },
+          "feedback": {
+            "en": "Correct — resolution improves when the probe wavelength shrinks below the gap."
+          }
+        },
+        {
+          "id": "t-lamp",
+          "component": "lamp-trap",
+          "misconception": "more-light-reveals-ghost-cell",
+          "text": {
+            "en": "Turning the light microscope's lamp to maximum brightness will split the 120 nm gap"
+          },
+          "feedback": {
+            "en": "A brighter lamp does not shorten visible light's wavelength, so the 120 nm gap stays blurred."
+          }
+        },
+        {
+          "id": "t-stain",
+          "component": "stain-trap",
+          "misconception": "stain-breaks-resolution",
+          "text": {
+            "en": "Adding dark dye stain lowers a light microscope's resolution limit below 120 nm"
+          },
+          "feedback": {
+            "en": "Stains improve contrast on larger cells, but cannot push visible light past its 0.2 µm limit."
+          }
+        }
+      ],
+      "next": "route-multi",
+      "simulationState": "observe-bench",
+      "correctOptionIds": [
+        "c-zoom-blur",
+        "c-short-wave"
+      ],
+      "onExhausted": "fallback-summary"
+    },
+    "route-multi": {
+      "kind": "route",
+      "default": "coach-multi-wave",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-rules": "correct"
+          },
+          "next": "transfer-pores"
+        },
+        {
+          "when": {
+            "@component.rules.lamp-trap": "extra"
+          },
+          "next": "coach-multi-lamp"
+        },
+        {
+          "when": {
+            "@component.rules.stain-trap": "extra"
+          },
+          "next": "coach-multi-stain"
+        },
+        {
+          "when": {
+            "@component.rules.empty-mag": "missing"
+          },
+          "next": "coach-multi-zoom"
+        }
+      ]
+    },
+    "coach-multi-lamp": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-multi-lamp.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "Bright lamp"
+        }
+      ],
+      "next": "multi-rules",
+      "simulationState": "coach-lamp"
+    },
+    "coach-multi-stain": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-multi-stain.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "Dye stain"
+        }
+      ],
+      "next": "multi-rules",
+      "simulationState": "coach-stain"
+    },
+    "coach-multi-zoom": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-multi-zoom.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "setting",
+          "value": "5,000x zoom"
+        }
+      ],
+      "next": "multi-rules",
+      "simulationState": "coach-zoom"
+    },
+    "coach-multi-wave": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-wave.md",
+      "scaffold": "direct-explanation",
+      "next": "multi-rules",
+      "simulationState": "summary-resolved"
+    },
+    "transfer-pores": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/transfer-pores.md",
+      "storeAs": "xfer",
+      "correctOptionId": "em",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "more-mag-more-detail",
+        "more-light-reveals-ghost-cell",
+        "stain-breaks-resolution"
+      ],
+      "confirmFeedback": {
+        "en": "Correct — an electron beam's short wavelength resolves 80 nm pores that visible light blurs."
+      },
+      "incorrectFeedback": {
+        "en": "Think about whether that change shortens the probe wavelength below 80 nm."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the key principle together."
+      },
+      "options": [
+        {
+          "id": "eyepiece",
+          "text": {
+            "en": "Swap to a stronger eyepiece for 4,000× magnification on the light microscope"
+          },
+          "misconception": "more-mag-more-detail",
+          "feedback": {
+            "en": "4,000× on a light microscope only enlarges the same blurred dot; it cannot split 80 nm pores."
+          }
+        },
+        {
+          "id": "lamp",
+          "text": {
+            "en": "Double the lamp intensity so more visible light passes through the pores"
+          },
+          "misconception": "more-light-reveals-ghost-cell",
+          "feedback": {
+            "en": "Brighter visible light still has a ~550 nm wavelength, far wider than an 80 nm gap."
+          }
+        },
+        {
+          "id": "stain",
+          "text": {
+            "en": "Stain the membrane with dark blue dye to sharpen the 80 nm pore borders"
+          },
+          "misconception": "stain-breaks-resolution",
+          "feedback": {
+            "en": "Dye stain changes colour contrast, not wavelength, so the 80 nm pores stay fused under light."
+          }
+        },
+        {
+          "id": "em",
+          "text": {
+            "en": "Use an electron microscope, whose much shorter wavelength can separate 80 nm pores"
+          },
+          "feedback": {
+            "en": "Right — electrons act as ultra-short waves that easily resolve an 80 nm gap."
+          }
+        }
+      ],
+      "next": "route-transfer",
+      "simulationState": "summary-resolved",
+      "onExhausted": "fallback-summary"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-zoom",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-pores": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "xfer": "eyepiece"
+          },
+          "next": "coach-xfer-zoom"
+        },
+        {
+          "when": {
+            "xfer": "lamp"
+          },
+          "next": "coach-xfer-lamp"
+        },
+        {
+          "when": {
+            "xfer": "stain"
+          },
+          "next": "coach-xfer-stain"
+        }
+      ]
+    },
+    "coach-xfer-zoom": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-xfer-zoom.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-pores",
+      "simulationState": "coach-zoom"
+    },
+    "coach-xfer-lamp": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-xfer-lamp.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-pores",
+      "simulationState": "coach-lamp"
+    },
+    "coach-xfer-stain": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-xfer-stain.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-pores",
+      "simulationState": "coach-stain"
+    },
+    "route-exit": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "order-mechanism",
+          "skillId": "science.magnification-vs-resolution"
+        },
+        {
+          "from": "multi-rules",
+          "skillId": "science.magnification-vs-resolution"
+        },
+        {
+          "from": "transfer-pores",
+          "skillId": "science.wavelength-sets-resolution"
+        }
+      ],
+      "simulationState": "summary-resolved",
+      "summaryRef": "episodes/L04/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "order-mechanism",
+          "skillId": "science.magnification-vs-resolution"
+        },
+        {
+          "from": "multi-rules",
+          "skillId": "science.magnification-vs-resolution"
+        },
+        {
+          "from": "transfer-pores",
+          "skillId": "science.wavelength-sets-resolution"
+        }
+      ],
+      "simulationState": "summary-resolved",
+      "summaryRef": "episodes/L04/exit-supported.md"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "next": "exit-unresolved",
+      "simulationState": "summary-resolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "evidence": [],
+      "simulationState": "summary-resolved",
+      "summaryRef": "episodes/L04/exit-unresolved.md"
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": [],
+      "simulationState": "summary-resolved",
+      "summaryRef": "episodes/L04/exit-skipped.md"
+    }
+  },
+  "description": {
+    "en": "Test stronger zoom, brighter light, dye stain, and an electron beam on a 100 nm virus pair to discover why wavelength sets the light barrier."
+  },
+  "estimatedMinutes": 5,
+  "skills": [
+    "science.magnification-vs-resolution",
+    "science.wavelength-sets-resolution"
+  ]
+}

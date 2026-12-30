@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-056",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.enzyme-specificity"
+  ],
+  "stem": {
+    "en": "Why does a protease-only detergent leave an oily curry stain almost untouched on cotton cloth?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Protease's folded pocket matches protein bonds, not fat and oil molecules"
+      },
+      "feedback": {
+        "en": "Correct. Removing oily curry requires lipase, whose pocket matches fats and oils."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Protease can clean oil, but only after the wash water reaches 95 °C"
+      },
+      "misconception": "hotter-water-always-cleans-enzymes",
+      "feedback": {
+        "en": "Boiling water unfolds protease and never makes it grip oil molecules."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Protease is used up on the cloth fibres before it reaches the curry oil"
+      },
+      "misconception": "catalyst-is-consumed",
+      "feedback": {
+        "en": "Protease is not used up; it simply has the wrong pocket shape for fat molecules."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Protease germs refuse to eat spicy curry oil"
+      },
+      "misconception": "enzymes-are-living-germs",
+      "feedback": {
+        "en": "Protease is a non-living protein molecule, not a living germ making choices."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

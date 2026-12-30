@@ -32,7 +32,7 @@
         "world": "gravity_off"
       },
       "feedback": {
-        "en": "Nothing pushes the Moon straight outward — without gravity, it keeps moving along the tangent direction it already had."
+        "en": "Nothing pushes the Moon straight outward \u2014 without gravity, it keeps moving along the tangent direction it already had."
       }
     },
     {
@@ -42,7 +42,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Correct — with Earth's inward pull gone, inertia keeps the Moon moving straight along its tangent at constant speed."
+        "en": "Correct \u2014 with Earth's inward pull gone, inertia keeps the Moon moving straight along its tangent at constant speed."
       }
     },
     {
@@ -66,7 +66,7 @@
         "en": "Does an object moving in empty space need a force to keep moving, or only to change its speed or direction?"
       },
       "feedback": {
-        "en": "By inertia, a moving object in empty space does not need a force to keep moving — it continues at constant speed along its tangent."
+        "en": "By inertia, a moving object in empty space does not need a force to keep moving \u2014 it continues at constant speed along its tangent."
       }
     }
   ],
@@ -78,7 +78,7 @@
         "en": "A moving body needs a steady push to keep going; take the pull away and it slows down and stops."
       },
       "feedback": {
-        "en": "In empty space nothing slows the Moon — by inertia it keeps its speed; a force is needed only to change motion, never to sustain it."
+        "en": "In empty space nothing slows the Moon \u2014 by inertia it keeps its speed; a force is needed only to change motion, never to sustain it."
       }
     },
     {
@@ -87,7 +87,7 @@
         "en": "With no force left acting on it, a moving body just coasts on in a straight line at its current speed."
       },
       "feedback": {
-        "en": "Yes — gravity was the only force on the Moon, the inward bend of its orbit; once it switches off, inertia keeps the Moon gliding straight ahead."
+        "en": "Yes \u2014 gravity was the only force on the Moon, the inward bend of its orbit; once it switches off, inertia keeps the Moon gliding straight ahead."
       }
     },
     {
@@ -96,7 +96,7 @@
         "en": "Whatever was holding you in a circle flings you straight outward the moment it lets go."
       },
       "feedback": {
-        "en": "Nothing ever pulled the Moon outward, so there is nothing to fling it — removing the inward pull simply leaves its straight-ahead motion."
+        "en": "Nothing ever pulled the Moon outward, so there is nothing to fling it \u2014 removing the inward pull simply leaves its straight-ahead motion."
       }
     }
   ],
@@ -115,5 +115,25 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "skills": [
+    "gravitation-frames.tangent-inertia-cut",
+    "gravitation-frames.centripetal-gravity-orbit"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "c": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "d": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+    "returnCheckCellId": "phys.c09.ch09.mutual-gravity.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

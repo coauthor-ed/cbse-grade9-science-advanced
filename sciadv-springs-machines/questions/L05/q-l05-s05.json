@@ -54,8 +54,24 @@
     "energy conversion"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-springs-machines/pack.json",
+    "targetSkillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-holding-load-does-mechanical-work",
+      "c": "phys.mc.c09-holding-load-does-mechanical-work",
+      "d": "phys.mc.c09-holding-load-does-mechanical-work"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-holding-load-does-mechanical-work",
+    "returnCheckCellId": "phys.c09.ch10.work-sign.check.sm5",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

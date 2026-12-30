@@ -568,5 +568,9 @@
     "status": "human-approved",
     "model": "GLM-5.4",
     "reviewedAt": "2026-11-29T07:07:30.798Z"
-  }
+  },
+  "skills": [
+    "gravitation-frames.distance-from-earth-centre",
+    "gravitation-frames.inverse-square-altitude-drop"
+  ]
 }

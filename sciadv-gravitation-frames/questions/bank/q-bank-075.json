@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.vacuum-free-fall"
+  ],
+  "stem": {
+    "en": "A heavy steel marble and a light cotton tuft are released at the same instant from the top of a tall airless vacuum tube on Earth. Which one reaches the bottom first?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both reach the bottom at the exact same instant"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — with zero air resistance, heavy and light objects fall side by side and land together."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The steel marble lands first because it is much heavier"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "In airless space, greater mass does not make an object fall faster than a lighter one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The steel marble lands first because its compact shape falls faster"
+      },
+      "isCorrect": false,
+      "misconception": "compact-shape-falls-faster",
+      "feedback": {
+        "en": "Compact shape only reduces air resistance; inside a vacuum there is no air to push back."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither reaches the bottom because both float in a vacuum"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Earth's gravity still pulls both objects downward inside an evacuated tube."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Without air resistance, gravity makes all freely falling objects fall together regardless of mass or shape."
+      },
+      "feedback": {
+        "en": "Yes — air resistance was the only reason the cotton tuft lagged in ordinary classroom air."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Heavier objects always outrace lighter objects even when no air is present."
+      },
+      "feedback": {
+        "en": "Vacuum-tube and Moon drop tests show heavy and light objects touch down at the same instant."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pumping air out removes gravity so nothing falls inside the tube."
+      },
+      "feedback": {
+        "en": "Gravity does not depend on air — both objects still fall straight down."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Inside a vacuum tube, air resistance vanishes while Earth's pull still acts. Both the heavy steel marble and the light cotton tuft fall side by side and touch the bottom together."
+  },
+  "hints": [
+    {
+      "en": "Does mass or shape separate falling objects once all air is removed?"
+    }
+  ],
+  "tags": [
+    "vacuum",
+    "free-fall",
+    "heavier-falls-faster"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

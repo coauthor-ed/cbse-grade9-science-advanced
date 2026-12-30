@@ -1,0 +1,95 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "sciadv-gravitation-frames",
+  "skills": [
+    {
+      "id": "gravitation-frames.real-forces-vs-inertia",
+      "title": {
+        "en": "Distinguish real forces from inertia in an accelerating frame"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Count only real physical forces with source objects in a steady road frame instead of inventing a real backward or forward push."
+      }
+    },
+    {
+      "id": "gravitation-frames.bob-tilt-acceleration",
+      "title": {
+        "en": "Explain how a tilted string pull accelerates a hanging bob"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Explain how a tilted string balances downward weight vertically while supplying the horizontal net force that speeds up or slows down the bob."
+      }
+    },
+    {
+      "id": "gravitation-frames.tangent-inertia-cut",
+      "title": {
+        "en": "Predict straight tangential motion when an inward pull ends"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-05.json",
+      "description": {
+        "en": "Use inertia to predict that an orbiting or whirling object travels straight along its tangent at steady speed once the inward pull switches off."
+      }
+    },
+    {
+      "id": "gravitation-frames.centripetal-gravity-orbit",
+      "title": {
+        "en": "Explain circular orbits using inward gravity and inertia"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-05.json",
+      "description": {
+        "en": "Explain how continuous inward gravitational pull bends straight tangential motion into a closed orbit without any real outward force."
+      }
+    },
+    {
+      "id": "gravitation-frames.vacuum-free-fall",
+      "title": {
+        "en": "Predict equal fall in airless space regardless of shape or mass"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-06.json",
+      "description": {
+        "en": "Predict that objects of different shapes or masses fall side by side and land together when air resistance is removed."
+      }
+    },
+    {
+      "id": "gravitation-frames.air-resistance-vs-gravity",
+      "title": {
+        "en": "Separate air resistance from Earth's downward pull on falling objects"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-06.json",
+      "description": {
+        "en": "Explain why a wide flat shape lands later in air (stronger upward air resistance) while Earth's downward pull still acts unchanged in a vacuum."
+      }
+    },
+    {
+      "id": "gravitation-frames.distance-from-earth-centre",
+      "title": {
+        "en": "Measure gravitational distance from Earth's centre, not the surface"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-07.json",
+      "description": {
+        "en": "Explain why climbing 800 km above Earth's surface weakens gravity only slightly (9.80 to 7.74 m/s²) because distance is measured from Earth's centre (R + h = 7200 km vs R = 6400 km), and why gravity does not stop above the air."
+      }
+    },
+    {
+      "id": "gravitation-frames.inverse-square-altitude-drop",
+      "title": {
+        "en": "Predict how gravity weakens with distance squared above Earth"
+      },
+      "chapterId": "gravitation-frames",
+      "lessonRef": "lessons/les-07.json",
+      "description": {
+        "en": "Predict how acceleration due to gravity drops at large altitudes using the inverse-square rule from Earth's centre (e.g. doubling centre distance to 2R cuts g to one quarter, 2.45 m/s²)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "metallic-bonding-electron-sea",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "skills": [
+    "science.metallic-bonding-model",
+    "science.metal-layer-sliding"
+  ],
+  "stem": {
+    "en": "Suppose you replace the shared electron sea in a block of tin with fixed shared pairs between neighbouring tin atoms. What would happen when a hammer pushes the top layer sideways?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The fixed neighbour pairs along the shift plane would snap, cracking the tin block."
+      },
+      "feedback": {
+        "en": "Correct. Fixed directional pairs tie specific neighbours together, so pushing a layer sideways breaks those bonds and cracks the solid."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The fixed pairs would stretch and slide smoothly along with the moving tin atoms."
+      },
+      "misconception": "metal-bond-is-covalent-pairs",
+      "feedback": {
+        "en": "Fixed covalent pairs belong to two specific neighbours at a set distance; they snap rather than sliding to new atoms."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The tin atoms would stay frozen forever because no solid layer can ever move under force."
+      },
+      "misconception": "metal-layers-cannot-slide",
+      "feedback": {
+        "en": "A strong enough sideways push either slides layers (in a metallic sea) or snaps directional bonds and cracks the solid."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The tin would flatten normally because outer electrons stay locked on their own atoms in all metals anyway."
+      },
+      "misconception": "metal-electrons-stay-on-own-atoms",
+      "feedback": {
+        "en": "Real metals flatten precisely because outer electrons are delocalised in a shared sea, not locked on individual atoms."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Directional pairs link specific neighbours and break when those neighbours are forced apart."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Shared pairs stretch like elastic bands whenever atoms are pushed sideways."
+      },
+      "feedback": {
+        "en": "Covalent pairs do not act like elastic bands; forcing neighbours apart breaks the bond."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Real metals keep every outer electron locked on its own atom even when bent."
+      },
+      "feedback": {
+        "en": "Real metals have a shared sea of delocalised outer electrons, not atom-locked electrons."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Without a non-directional electron sea, fixed covalent pairs tie specific neighbours together. Pushing one layer sideways snaps those directional bonds and cracks the block."
+  },
+  "hints": [
+    {
+      "en": "Recall what happened when the hammer struck the fixed-pair model compared with the electron sea model."
+    }
+  ],
+  "tags": [
+    "fixed-pairs-model",
+    "metallic-bonding",
+    "layer-sliding"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

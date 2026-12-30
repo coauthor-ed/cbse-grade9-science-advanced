@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Both land together without air
 
-Looking back at {{recall:blk-l06-s02|your prediction}}: watch the <!-- CUE:focus.vac-tubes -->pumped-out tubes — a vacuum (airless space) with all air gone. The flat sheet and crumpled ball fall side by side and touch the bottom at the <!-- CUE:focus.same-instant -->exact same instant. Neither shape gets ahead when air is absent.
+Now watch the <!-- CUE:focus.vac-tubes -->pumped-out tubes — a vacuum (airless space) with all air gone. The flat sheet and crumpled ball fall side by side and touch the bottom at the <!-- CUE:focus.same-instant -->exact same instant. Neither shape gets ahead when air is absent.
 
 <!-- STEP -->
 ## Forces in air: area and air resistance

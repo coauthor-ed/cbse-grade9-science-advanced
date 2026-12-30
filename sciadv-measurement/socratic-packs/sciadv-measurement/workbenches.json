@@ -1,0 +1,205 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "NumberLineBench",
+      "title": {
+        "en": "Measurement Scales, Units & Road Odometer Lab"
+      },
+      "kitModule": "SimNumberLine.js",
+      "modelBoundaries": {
+        "en": "Models straight-line distance vs signed displacement, unit-stick rulers, SI base and derived units, and unit conversion chains."
+      },
+      "controls": {
+        "probeMode": {
+          "type": "enum",
+          "values": [
+            "baseline",
+            "decimal-zoom",
+            "interval-ray"
+          ],
+          "default": "baseline"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "road-odometer"
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Vehicle at the origin (0 m) on a straight marked road."
+              },
+              "decimal-zoom": {
+                "en": "Odometer distance sums every metre driven, while displacement measures signed position from start."
+              },
+              "interval-ray": {
+                "en": "Returning to the start gives zero displacement while odometer distance stays positive!"
+              }
+            }
+          }
+        },
+        "road-odometer": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "road-odometer",
+            "scenarioTitle": "Round-Trip Walk: Total Path vs Net Displacement",
+            "unit": "m",
+            "outDist": 5
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Position and odometer readout at the start of the round-trip walk."
+              },
+              "decimal-zoom": {
+                "en": "Zoomed number-line scale comparing signed coordinates and path distance."
+              },
+              "interval-ray": {
+                "en": "Net displacement returns to 0 m at the start, while total distance accumulates to 10 m."
+              }
+            }
+          }
+        },
+        "unit-convert": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "unit-convert",
+            "convCase": "km2-to-m2",
+            "sideKm": 1
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "SI unit builder and multi-step unit conversion chain."
+              },
+              "decimal-zoom": {
+                "en": "Derived units combine SI base units, and area conversions square the linear scale factor."
+              },
+              "interval-ray": {
+                "en": "Chaining unit conversion factors changes only the unit label, never the underlying physical quantity."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/ForceConvertScene.js",
+          "onInteractObserve": {
+            "control": "probeMode",
+            "value": "decimal-zoom"
+          }
+        },
+        "unit-ruler": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "unit-ruler",
+            "measCase": "wall-sticks",
+            "stickCm": 30
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Measurement scale showing sticks, rod units, or thermometer indicator."
+              },
+              "decimal-zoom": {
+                "en": "Every measurement pairs a number with a unit; changing the unit scales the count inversely for the same physical quantity."
+              },
+              "interval-ray": {
+                "en": "Different units produce different counts for the exact same classroom wall."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/StickWallScene.js",
+          "onInteractObserve": {
+            "control": "probeMode",
+            "value": "interval-ray"
+          }
+        }
+      }
+    },
+    {
+      "id": "FuncPlotBench",
+      "title": {
+        "en": "Motion Graph & Average Speed Lab"
+      },
+      "kitModule": "SimPlot.js",
+      "modelBoundaries": {
+        "en": "Models straight-line position-time, velocity-time, and multi-leg speed-time graphs for Class 9 motion."
+      },
+      "controls": {
+        "curveProbe": {
+          "type": "enum",
+          "values": [
+            "baseline-curve",
+            "secant-tangent",
+            "riemann-area"
+          ],
+          "default": "baseline-curve"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "curveProbe": "baseline-curve"
+          },
+          "interactiveControls": [
+            "curveProbe"
+          ],
+          "observations": {
+            "curveProbe": {
+              "baseline-curve": {
+                "en": "Motion graph plotted with speed and time axes."
+              },
+              "secant-tangent": {
+                "en": "Comparing graph slopes shows which moving object has greater speed."
+              },
+              "riemann-area": {
+                "en": "Shaded area under each speed-time leg equals the distance covered on that leg."
+              }
+            }
+          }
+        },
+        "speed-legs": {
+          "params": {
+            "curveProbe": "baseline-curve",
+            "viewMode": "speed-legs",
+            "scenarioTitle": "Equal-Distance Two-Leg Trip: Time Weighting"
+          },
+          "interactiveControls": [
+            "curveProbe"
+          ],
+          "observations": {
+            "curveProbe": {
+              "baseline-curve": {
+                "en": "Two equal-distance legs travelled at different constant speeds."
+              },
+              "secant-tangent": {
+                "en": "Compare the speed of each leg against the time spent on each leg."
+              },
+              "riemann-area": {
+                "en": "The slower leg takes more time (wider block), pulling average speed below the simple mean."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/BaseUnitBuilderScene.js",
+          "onInteractObserve": {
+            "control": "curveProbe",
+            "value": "riemann-area"
+          }
+        }
+      }
+    }
+  ]
+}

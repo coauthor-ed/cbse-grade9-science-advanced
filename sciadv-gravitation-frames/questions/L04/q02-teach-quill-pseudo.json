@@ -155,5 +155,9 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
-  }
+  },
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia",
+    "gravitation-frames.bob-tilt-acceleration"
+  ]
 }

@@ -90,6 +90,19 @@
       "en": "Think of the shaped pocket picture. Protease is a non-living folded protein — what does boiling heat do to a folded protein?"
     }
   ],
-  "tags": ["enzymes", "protease", "temperature"],
-  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+  "tags": [
+    "enzymes",
+    "protease",
+    "temperature"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "skills": [
+    "science.enzyme-heat-denaturation",
+    "science.enzyme-nonliving-catalyst"
+  ]
 }

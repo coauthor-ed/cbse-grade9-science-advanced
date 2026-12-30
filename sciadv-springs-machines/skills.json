@@ -1,0 +1,47 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "sciadv-springs-machines",
+  "skills": [
+    {
+      "id": "springs-machines.unbalanced-pulley-motion",
+      "title": {
+        "en": "Predict pulley acceleration from any weight imbalance"
+      },
+      "description": {
+        "en": "Explain how even a small extra mass breaks balance on a smooth pulley and accelerates both connected objects."
+      },
+      "lessonRef": "lessons/les-02.json"
+    },
+    {
+      "id": "springs-machines.tension-along-string",
+      "title": {
+        "en": "Determine tension inside a balanced string carrying weights"
+      },
+      "description": {
+        "en": "Recognize that tension acts all along a taut light string and equals one hanging weight when equal opposite weights hang at rest."
+      },
+      "lessonRef": "lessons/les-02.json"
+    },
+    {
+      "id": "springs-machines.hookes-law-proportionality",
+      "title": {
+        "en": "Scale spring extension proportionally with load"
+      },
+      "description": {
+        "en": "Predict spring extension past its empty length as directly proportional to load within the elastic limit."
+      },
+      "lessonRef": "lessons/les-04.json"
+    },
+    {
+      "id": "springs-machines.spring-stiffness-property",
+      "title": {
+        "en": "Distinguish spring stiffness from load and total length"
+      },
+      "description": {
+        "en": "Recognize that stretch per unit force depends on the spring itself rather than the added load or empty length."
+      },
+      "lessonRef": "lessons/les-04.json"
+    }
+  ]
+}

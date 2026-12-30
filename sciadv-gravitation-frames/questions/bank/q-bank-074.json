@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 65,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.vacuum-free-fall",
+    "gravitation-frames.air-resistance-vs-gravity"
+  ],
+  "stem": {
+    "en": "Two identical 5-gram paper sheets are placed in pumped-out glass tubes with zero air: one is flat and one is crumpled into a tight ball. Both are released together from the same height. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both fall side by side and land together"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — with no air to slow the flat sheet, Earth's equal pull brings both down at the same instant."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The crumpled ball still lands first"
+      },
+      "isCorrect": false,
+      "misconception": "compact-shape-falls-faster",
+      "feedback": {
+        "en": "Compact shape only helps when air pushes back — with zero air, shape gives no head start."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both float at the top with no air"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Removing air does not remove gravity — Earth still pulls both pieces straight down."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The ball lands first because it is heavier"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "Crumpling does not add mass, and even unequal masses fall together in a vacuum."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Earth still pulls both pieces down in a vacuum, and with zero air resistance neither shape lags behind."
+      },
+      "feedback": {
+        "en": "Correct — air resistance, not shape, caused the flat sheet to land later in air."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Compact objects naturally fall faster than flat objects even when no air is present."
+      },
+      "feedback": {
+        "en": "Without air molecules pushing upward, shape does not affect how fast an object falls."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pumping air out of the tubes switches off Earth's gravity inside them."
+      },
+      "feedback": {
+        "en": "Gravity acts across empty space without needing air."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a pumped-out tube, air resistance is zero while Earth's downward pull still acts. Without air slowing the wide flat sheet, both pieces fall side by side and land at the exact same instant."
+  },
+  "hints": [
+    {
+      "en": "Think about what force disappeared when the air was pumped out, and what force stayed."
+    }
+  ],
+  "tags": [
+    "vacuum",
+    "free-fall",
+    "air-resistance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

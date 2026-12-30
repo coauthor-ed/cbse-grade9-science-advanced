@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-050",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "practice": "daily",
+  "skills": [
+    "springs-machines.hookes-law-proportionality",
+    "springs-machines.spring-stiffness-property"
+  ],
+  "stem": {
+    "en": "An empty spring is $10\\text{ cm}$ long. Under $150\\text{ g}$ its length is $14.5\\text{ cm}$. Find extension in cm under $350\\text{ g}$."
+  },
+  "expectedValue": 10.5,
+  "tolerance": 0.1,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 20.5,
+      "tol": 0.2,
+      "misconception": "total-length-confused-with-extension",
+      "feedback": {
+        "en": "$20.5\\text{ cm}$ is the total hanging length ($10\\text{ cm}$ empty + $10.5\\text{ cm}$ extension). Enter only the extension past empty."
+      }
+    },
+    {
+      "value": 33.8,
+      "tol": 0.5,
+      "misconception": "total-length-confused-with-extension",
+      "feedback": {
+        "en": "You scaled the $14.5\\text{ cm}$ total length instead of the $4.5\\text{ cm}$ extension past empty ($14.5 - 10 = 4.5\\text{ cm}$)."
+      }
+    },
+    {
+      "value": 6.5,
+      "tol": 0.2,
+      "misconception": "spring-hardens-as-it-stretches",
+      "feedback": {
+        "en": "Do not shrink the stretch per $50\\text{ g}$; $4.5\\text{ cm}$ for $150\\text{ g}$ is $1.5\\text{ cm}$ per $50\\text{ g}$, so $350\\text{ g}$ gives $7 \\times 1.5 = 10.5\\text{ cm}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First find extension under $150\\text{ g}$: $14.5 - 10 = 4.5\\text{ cm}$, which is $3\\text{ cm}$ per $100\\text{ g}$ ($1.5\\text{ cm}$ per $50\\text{ g}$). Under $350\\text{ g}$, extension is $3.5 \\times 3 = 10.5\\text{ cm}$."
+  },
+  "hints": [
+    {
+      "en": "Subtract the $10\\text{ cm}$ empty length from $14.5\\text{ cm}$ first, then scale that extension to $350\\text{ g}$."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "proportionality",
+    "spring-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

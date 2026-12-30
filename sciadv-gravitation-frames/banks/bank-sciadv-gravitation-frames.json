@@ -657,6 +657,222 @@
       "estimatedTimeSec": 120,
       "practice": "test",
       "afterLesson": "lessons/les-08.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-066.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "gravitation-frames.real-forces-vs-inertia",
+        "gravitation-frames.bob-tilt-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-067.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "gravitation-frames.bob-tilt-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-068.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "gravitation-frames.real-forces-vs-inertia",
+        "gravitation-frames.bob-tilt-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-069.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json",
+      "skills": [
+        "gravitation-frames.tangent-inertia-cut"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-070.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json",
+      "skills": [
+        "gravitation-frames.tangent-inertia-cut",
+        "gravitation-frames.centripetal-gravity-orbit"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-071.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json",
+      "skills": [
+        "gravitation-frames.centripetal-gravity-orbit"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-072.json",
+      "type": "mcq-single@2",
+      "topicId": "pseudo-forces",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "gravitation-frames.real-forces-vs-inertia"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-073.json",
+      "type": "mcq-single@2",
+      "topicId": "orbital-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json",
+      "skills": [
+        "gravitation-frames.tangent-inertia-cut",
+        "gravitation-frames.centripetal-gravity-orbit"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-074.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json",
+      "skills": [
+        "gravitation-frames.vacuum-free-fall",
+        "gravitation-frames.air-resistance-vs-gravity"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-075.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json",
+      "skills": [
+        "gravitation-frames.vacuum-free-fall"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-076.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json",
+      "skills": [
+        "gravitation-frames.air-resistance-vs-gravity"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-077.json",
+      "type": "mcq-single@2",
+      "topicId": "air-resistance-free-fall",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json",
+      "skills": [
+        "gravitation-frames.vacuum-free-fall",
+        "gravitation-frames.air-resistance-vs-gravity"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-078.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json",
+      "skills": [
+        "gravitation-frames.distance-from-earth-centre"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-079.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json",
+      "skills": [
+        "gravitation-frames.inverse-square-altitude-drop"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-080.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 80,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json",
+      "skills": [
+        "gravitation-frames.distance-from-earth-centre",
+        "gravitation-frames.inverse-square-altitude-drop"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-081.json",
+      "type": "mcq-single@2",
+      "topicId": "gravity-altitude-depth",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json",
+      "skills": [
+        "gravitation-frames.inverse-square-altitude-drop",
+        "gravitation-frames.distance-from-earth-centre"
+      ]
     }
   ],
   "authoring": {

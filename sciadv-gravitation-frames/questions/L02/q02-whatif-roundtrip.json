@@ -19,7 +19,7 @@
         "en": "Where does Sita start the round trip, and where does she finish? How far apart are those two points?"
       },
       "feedback": {
-        "en": "Displacement does not double on a return trip — returning to house A cancels the outbound shift back to 0 km."
+        "en": "Displacement does not double on a return trip \u2014 returning to house A cancels the outbound shift back to 0 km."
       }
     },
     {
@@ -54,7 +54,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes — Sita covers 7 km + 7 km = 14 km of road, and because she ends back at house A, her total displacement is 0 km."
+        "en": "Yes \u2014 Sita covers 7 km + 7 km = 14 km of road, and because she ends back at house A, her total displacement is 0 km."
       }
     }
   ],
@@ -66,7 +66,7 @@
         "en": "Distance adds up every leg walked, while displacement is only the straight-line shift from the start point to the finish point."
       },
       "feedback": {
-        "en": "Yes — the road length keeps piling up leg after leg, but displacement is measured only from where she starts to where she ends, and the return trip carries her back to her start."
+        "en": "Yes \u2014 the road length keeps piling up leg after leg, but displacement is measured only from where she starts to where she ends, and the return trip carries her back to her start."
       }
     },
     {
@@ -75,7 +75,7 @@
         "en": "Going somewhere and coming back repeats the same kilometres, so every quantity of the trip doubles."
       },
       "feedback": {
-        "en": "The road length does double, but displacement never adds leg by leg — walking back to her start cancels the outbound shift instead of doubling it."
+        "en": "The road length does double, but displacement never adds leg by leg \u2014 walking back to her start cancels the outbound shift instead of doubling it."
       }
     },
     {
@@ -84,7 +84,7 @@
         "en": "A round trip that ends at its start means nothing really happened, so nothing should be counted at all."
       },
       "feedback": {
-        "en": "She still walked every kilometre of road, and distance counts each one — only the straight-line shift drops back when she reaches her start again."
+        "en": "She still walked every kilometre of road, and distance counts each one \u2014 only the straight-line shift drops back when she reaches her start again."
       }
     }
   ],
@@ -102,5 +102,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "b": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "c": "phys.mc.c09-zero-displacement-means-body-never-moved"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+    "returnCheckCellId": "phys.c09.ch07.distance-displacement.check.gf2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

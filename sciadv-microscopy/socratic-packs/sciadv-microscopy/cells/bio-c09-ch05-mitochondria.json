@@ -1,0 +1,619 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch05.mitochondria.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How do plant cells get usable ATP energy day and night?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I mixed up making glucose (chloroplasts) with releasing ATP (mitochondria)."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Plant cells have chloroplasts so they do not need mitochondria."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Chloroplasts capture sunlight to build glucose, while mitochondria release usable ATP energy from glucose 24/7 (including at night and in roots)."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "At midnight in total darkness, how does a green leaf cell obtain ATP to stay alive?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "From chloroplasts running photosynthesis in the dark."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "From mitochondria breaking down stored glucose via cellular respiration to make ATP."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the night-to-day slider to compare chloroplast activity with 24/7 mitochondrial ATP production."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "PathwayMetabolismBench",
+            "presetId": "plant-mitochondria",
+            "requiredObservations": [
+              {
+                "controlId": "pathwayAction",
+                "value": "couple-or-perturb"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why do plant cells need BOTH chloroplasts and mitochondria?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Chloroplasts capture sunlight to build glucose, while mitochondria release usable ATP energy from glucose 24/7 (including at night and in roots)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Chloroplasts replace mitochondria completely."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.check.cl1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.mitochondria",
+      "variantId": "cl1",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "If all mitochondria are removed from a eukaryotic cell, what happens?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "ATP production drops sharply and the cell cannot power essential life processes."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Chloroplasts take over all ATP supply in every cell."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "plant-mitochondria",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "lightFrac": 0.15,
+          "scenarioTitle": "Mitochondria: Essential ATP Powerhouse"
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.check.mc1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.mitochondria",
+      "variantId": "mc1",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Why does a TEM (transmission electron microscope) reveal fine inner folds (cristae) of mitochondria that a light microscope blurs?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Electron beams have far shorter wavelength than visible light, giving much higher resolution."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "TEM simply zooms a blurry light photo larger."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.mitochondria",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Nothing changes."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "plant-mitochondria",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch05.mitochondria",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Mitochondria (Cristae ATP Currency) & Plastids (Chloroplasts/Leucoplasts) Coexistence in Plants."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch05-mitochondria",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Mitochondria (Cristae ATP Currency) & Plastids (Chloroplasts/Leucoplasts) Coexistence in Plants"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Mitochondria (Cristae ATP Currency) & Plastids (Chloroplasts/Leucoplasts) Coexistence in Plants"
+                  },
+                  "accepted": [
+                    "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles.",
+                    "Both chloroplasts and mitochondria are semi-autonomous, performing complementary roles.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Plant cells have chloroplasts so they do not need mitochondria."
+                },
+                "misconceptionId": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "plant-mitochondria",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Do root cells of a plant contain mitochondria?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — root cells lack chloroplasts and rely on mitochondria for ATP."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what happens to chloroplasts at night (darkness) and in underground root cells."
+            },
+            "concreteScaffold": {
+              "en": "Roots have no chloroplasts yet need continuous ATP from mitochondria."
+            },
+            "conciseExplanation": {
+              "en": "Both chloroplasts and mitochondria are semi-autonomous (with their own DNA and ribosomes), performing complementary roles."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What happens if all mitochondria are removed from a eukaryotic cell?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The cell loses its main ATP powerhouse and cannot sustain energy-requiring work."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Nothing changes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

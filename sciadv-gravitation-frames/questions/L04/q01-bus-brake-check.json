@@ -38,7 +38,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right — from the road, nothing pushes the passenger forward. Inertia keeps her moving while the bus slows down."
+        "en": "Right \u2014 from the road, nothing pushes the passenger forward. Inertia keeps her moving while the bus slows down."
       }
     },
     {
@@ -73,7 +73,7 @@
         "en": "Whatever lurches forward must be pushed forward by something in contact with it."
       },
       "feedback": {
-        "en": "The only thing touching the passenger is the bus, and the braking floor slows down under her feet — from the road, nothing pushes her forward."
+        "en": "The only thing touching the passenger is the bus, and the braking floor slows down under her feet \u2014 from the road, nothing pushes her forward."
       }
     },
     {
@@ -88,10 +88,10 @@
     {
       "id": "r3",
       "text": {
-        "en": "Pseudo forces appear only inside an accelerating frame, and the steady road frame is not one — inertia alone carries the passenger ahead there."
+        "en": "Pseudo forces appear only inside an accelerating frame, and the steady road frame is not one \u2014 inertia alone carries the passenger ahead there."
       },
       "feedback": {
-        "en": "Yes — from the road her body simply keeps the steady speed it had while the bus slows down beneath her; the forward pseudo force lives only in the braking bus frame."
+        "en": "Yes \u2014 from the road her body simply keeps the steady speed it had while the bus slows down beneath her; the forward pseudo force lives only in the braking bus frame."
       }
     }
   ],
@@ -109,5 +109,24 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "c": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "d": "phys.mc.c09-constant-velocity-needs-forward-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+    "returnCheckCellId": "phys.c09.laws.net-force.check.gf1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

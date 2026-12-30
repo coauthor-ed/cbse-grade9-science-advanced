@@ -1,0 +1,536 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.meas.units-scale.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Before we jump to the answer: was that a quick slip, or did it feel like a bare number or smaller stick count means a different physical length?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know a measurement needs both number and unit, and the wall itself does not change."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought different counts (30 vs 15 vs 10) or missing units meant one measurement was wrong or changed the length."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.meas.units-scale.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "prompt": {
+            "en": "Predict: One 900 cm classroom wall is measured with a 30 cm stick (count = 30) and a 90 cm stick (count = 10). Did the wall become shorter for the second group?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — the wall is the exact same length; a 3× longer stick simply fits 1/3 as many times."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — a count of 10 is smaller than 30, so the wall must be shorter."
+                }
+              }
+            ]
+          },
+          "commitOnly": true
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Test the Measurement Scale Lab on the number line: compare how different unit sticks and prefixes represent the exact same physical quantity."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "NumberLineBench",
+            "presetId": "unit-ruler",
+            "requiredObservations": [
+              {
+                "controlId": "probeMode",
+                "value": "interval-ray"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Based on what you observed, which rule correctly describes physical measurements and units?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Every measurement needs a number AND a unit; a larger unit gives a proportionally smaller count for the same physical quantity."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Only the numerical count matters, so different counts always mean different physical lengths."
+                },
+                "correct": false
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the product (count × unit size) for all three sticks."
+            },
+            "concreteScaffold": {
+              "en": "30 × 30 cm = 900 cm, 15 × 60 cm = 900 cm, and 10 × 90 cm = 900 cm — same wall, different unit sizes."
+            },
+            "conciseExplanation": {
+              "en": "A measurement always pairs a number with its unit; larger units give smaller counts for the exact same physical quantity."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a 60 cm stick fits 15 times along a wall, how many times does a 30 cm stick fit along the SAME wall?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "30 times (half the stick length fits twice as many times)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "15 times (the count stays fixed)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.meas.units-scale.check.ms1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.units-and-scale-invariance.check",
+      "variantId": "ms1",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Three groups measure the same 900 cm classroom wall with sticks 30 cm, 60 cm, and 90 cm long, recording 30, 15, and 10 units. Which group measured wrongly?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "None of them: each count is right for its own stick (30×30 = 15×60 = 10×90 = 900 cm)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "All three groups, because one wall can have only one number."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The group that wrote 10, because 10 is too small for a wall."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Multiply each group's count by the length of the stick it used."
+            },
+            "concreteScaffold": {
+              "en": "30 × 30 cm = 900 cm, 15 × 60 cm = 900 cm, and 10 × 90 cm = 900 cm — all three describe the exact same wall."
+            },
+            "conciseExplanation": {
+              "en": "A measurement is always a number paired with a unit; a larger unit produces a smaller number for the same physical length."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: when you switch to a stick twice as long, the count along the same wall becomes..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "half as large"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "twice as large"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "wall-sticks",
+          "stickCm": 30,
+          "hideObsText": true,
+          "scenarioTitle": "One Classroom Wall: 30 cm vs 60 cm vs 90 cm Sticks",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.units-scale.check.ms2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.units-and-scale-invariance.check",
+      "variantId": "ms2",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Lab 1 measures a rod as 2 m and messages only the bare number '2'. Lab 2 reads lengths in feet and cuts a 2 ft rod. What went wrong?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The message dropped its unit, so Lab 2 counted 2 in a different unit (feet instead of metres)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Lab 1 measured carelessly so the number 2 is wrong."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Nothing went wrong: 2 means the same length in every unit."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the visual bars for 2 m (200 cm) and 2 ft (~61 cm)."
+            },
+            "concreteScaffold": {
+              "en": "A bare number has no physical size until its unit is stated; 2 m is more than three times longer than 2 ft."
+            },
+            "conciseExplanation": {
+              "en": "Every physical measurement must include BOTH its numerical value and its unit."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: why is sending '2' without 'm' incomplete?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because different units (like m and ft) have different sizes"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because 2 is too small a number to measure"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "rod-unit-loss",
+          "rodVal": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Dropped Unit: Lab 1 (2 m) vs Lab 2 (2 ft)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.units-scale.check.ms3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.units-and-scale-invariance.check",
+      "variantId": "ms3",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "The prefix 'centi-' means one hundredth (1/100), and the metre is the base unit of length. Which unit is one hundredth of a metre?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Centimetre (cm) — centi (1/100) + metre (length unit)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Kilogram (kg) — because kilo- is also a metric prefix."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Second (s) — because time is shared by CGS and MKS."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Combine the prefix meaning 'hundredth' (centi-) with the length unit (metre)."
+            },
+            "concreteScaffold": {
+              "en": "1 centimetre = 1/100 of a metre, so 100 cm = 1 m."
+            },
+            "conciseExplanation": {
+              "en": "Metric prefixes attach directly to a base unit name to scale it by a power of 10."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: how many centimetres make 1 metre?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "100 cm"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "10 cm"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "centi-scale",
+          "cmMark": 1,
+          "hideObsText": true,
+          "scenarioTitle": "Metric Prefix: 1/100 of 1 Metre",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.units-scale.check.ms4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.units-and-scale-invariance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.units-and-scale-invariance.check",
+      "variantId": "ms4",
+      "skills": [
+        "phys.c09.meas.units-and-scale-invariance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A friend argues that because a thermometer's mercury column has a length, temperature must be a length with unit metre. Why is the friend mistaken?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The mercury column only points at the scale reading; temperature is its own SI base quantity measured in kelvin (K)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Mercury has mass, so temperature is actually a mass in kilograms."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Temperature cannot be measured so it has no unit."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distinguish the instrument's indicator (column height) from the physical quantity being measured (how hot or cold something is)."
+            },
+            "concreteScaffold": {
+              "en": "A thermometer uses thermal expansion of mercury as a pointer to display temperature, which is an independent base quantity (unit: kelvin, K)."
+            },
+            "conciseExplanation": {
+              "en": "An instrument's moving pointer does not turn the measured quantity into a length."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: what is the SI base unit of temperature?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "kelvin (K)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "metre (m)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "temp-vs-length",
+          "tempK": 300,
+          "hideObsText": true,
+          "scenarioTitle": "Thermometer Column (Indicator) vs Temperature (kelvin)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

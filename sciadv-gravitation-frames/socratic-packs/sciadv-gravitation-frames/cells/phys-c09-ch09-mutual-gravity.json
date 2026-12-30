@@ -1,0 +1,570 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch09.mutual-gravity.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Earth and the Moon pull on each other with equal and opposite gravitational force F. What happens to the Moon's path if Earth's inward gravitational pull suddenly switched off?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The Moon moves in a straight line along its tangent at its current speed"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The Moon flies straight outward away from Earth along the radius"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The Moon falls straight inward into Earth"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Without an inward pull to bend its path, recall Newton's First Law for a moving object."
+            },
+            "concreteScaffold": {
+              "en": "Earth's inward gravitational pull continuously bends the Moon into orbit; remove it and the Moon coasts straight along its tangent."
+            },
+            "conciseExplanation": {
+              "en": "Earth and Moon exert equal mutual inward pulls; if that pull vanishes, inertia carries the Moon tangentially."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What force bends the Moon's path into a circle around Earth?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Earth's inward gravitational pull"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "An outward centrifugal push"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "mutual-gravity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Earth & Moon: Mutual Pull and Tangential Motion",
+          "gravCase": "earth-moon",
+          "sepFrac": 0.55,
+          "gravityOn": 1
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.mutual-gravity.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A space station circles Earth at 400 km altitude and astronauts float inside. If Earth's gravity truly dropped to zero there, what would happen to the station?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "It would leave orbit and travel straight along its tangent (real gravity at 400 km is what holds the orbit)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Nothing would change because there is already zero gravity at 400 km"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "It would drop straight down toward Earth"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask why astronauts float in orbit: is gravity zero at 400 km, or are station and crew falling together around Earth?"
+            },
+            "concreteScaffold": {
+              "en": "Earth still pulls strongly on the station at 400 km (bending its path into a circle); without that pull it flies off tangentially."
+            },
+            "conciseExplanation": {
+              "en": "Floating in orbit is continuous free fall under real gravity, not absence of gravity."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is Earth's gravitational pull zero at a 400 km space-station orbit?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — strong inward gravity keeps the station in orbit"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — gravity stops above the atmosphere"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "mutual-gravity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Space Station at 400 km: Real Gravity Holds the Orbit",
+          "gravCase": "space-station",
+          "sepFrac": 0.45,
+          "gravityOn": 1
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.mutual-gravity.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 0.2 kg apple falls from a tree toward Earth. How does the magnitude of the apple's gravitational pull on Earth compare with Earth's gravitational pull on the apple?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "They are strictly equal in magnitude (about 2 N each) and opposite in direction"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Earth pulls with 2 N while the apple pulls with virtually 0 N"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Earth pulls millions of times harder because Earth is much more massive"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Recall F = G M m / d^2: does swapping Earth and apple change the product M m?"
+            },
+            "concreteScaffold": {
+              "en": "Both experience the same mutual force F = G M m / d^2; Earth barely accelerates only because a_Earth = F / M is tiny."
+            },
+            "conciseExplanation": {
+              "en": "Gravitational attraction is always an equal-and-opposite Newton's Third Law pair."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Why does the apple accelerate visibly while Earth does not?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Earth's mass M is enormous, so a = F / M is virtually zero"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Earth feels zero force"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "mutual-gravity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Falling Apple (0.2 kg) & Earth: Equal Mutual Pull",
+          "gravCase": "earth-apple",
+          "sepFrac": 0.45
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.mutual-gravity.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Earth has about 81 times the mass of the Moon. How does Earth's gravitational pull on the Moon compare with the Moon's gravitational pull on Earth?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "They are equal in magnitude (ratio 1 : 1) and opposite in direction"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Earth pulls 81 times harder on the Moon than the Moon pulls on Earth"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The Moon does not pull on Earth at all"
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the Universal Law of Gravitation F = G M m / d^2 gives two different forces or one mutual force."
+            },
+            "concreteScaffold": {
+              "en": "One single value F = G M_E M_M / d^2 acts on Earth toward the Moon AND on the Moon toward Earth (which raises ocean tides!)."
+            },
+            "conciseExplanation": {
+              "en": "Mutual gravitational forces between any two bodies are always equal and opposite (1 : 1 ratio)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What observable phenomenon on Earth shows the Moon pulls back on Earth?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ocean tides"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The Moon does not pull on Earth"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "mutual-gravity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Earth & Moon (81:1 Mass Ratio): Equal Mutual Pull",
+          "gravCase": "earth-moon",
+          "sepFrac": 0.6
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.mutual-gravity.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check the snag on mutual gravitational attraction:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know Earth and apple/Moon pull equally on each other, and gravity bends orbits."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought huge Earth pulls much harder on a tiny apple or station than they pull back (or that gravity vanishes in orbit)."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I also get confused why two unequal masses feel equal force yet accelerate differently."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+                  "targetSkillId": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Earth-apple and Earth-Moon mutual gravitational attraction",
+                    "contextNote": "separating equal mutual force F from unequal acceleration a = F / m"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch09.mutual-gravity.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "forMisconception": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth",
+      "skills": [
+        "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply equal mutual gravitational pull back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the mechanics sandbox, compare the gravitational force arrow on Earth with the gravitational force arrow on the 0.2 kg apple:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-earth",
+                "label": {
+                  "en": "Earth's pull on the apple is millions of times larger than the apple's pull on Earth"
+                }
+              },
+              {
+                "id": "p-equal",
+                "label": {
+                  "en": "Both force arrows have the exact same magnitude F; only their accelerations a = F/m differ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Separation Distance slider in the mechanics sandbox and compare the two mutual force arrows."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "mutual-gravity",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why do we see the apple fall toward Earth without seeing Earth move noticeably toward the apple?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Both feel the exact same gravitational force F, but Earth's enormous mass (6 x 10^24 kg) makes its acceleration a = F/M virtually zero."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Earth pulls much harder on the apple while the apple exerts zero pull on Earth."
+                },
+                "misconceptionId": "phys.mc.c09-earth-pulls-apple-harder-than-apple-pulls-earth"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the lengths and labels of both force arrows as you drag Separation."
+            },
+            "concreteScaffold": {
+              "en": "F_Earth-on-apple = F_apple-on-Earth = F, while a_apple = F/0.2 kg and a_Earth = F/(6 x 10^24 kg)."
+            },
+            "conciseExplanation": {
+              "en": "Universal gravitation is mutual: equal forces act on both bodies, and only mass differs."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which pulls harder: Earth on a 1 kg stone, or the stone on Earth?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Both pull with the exact same force F"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Earth pulls much harder"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

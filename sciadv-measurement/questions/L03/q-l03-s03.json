@@ -52,8 +52,24 @@
     "prefixes"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-measurement/pack.json",
+    "targetSkillId": "phys.c09.meas.si-derived-and-unit-conversion",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+      "b": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+      "d": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+    "returnCheckCellId": "phys.c09.meas.unit-convert.check.ms5",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js"
+    }
   }
 }

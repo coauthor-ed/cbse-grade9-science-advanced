@@ -1,0 +1,844 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.laws.net-force.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force-and-action-reaction.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A horizontal push F moves a heavy table across a rough floor at a CONSTANT velocity. How large is the friction force from the floor?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Less than F, because a net forward force is needed to keep the table moving."
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Equal to F, so the horizontal forces balance (net force = 0) and velocity stays constant."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-gt",
+                "label": {
+                  "en": "Greater than F."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Constant velocity means acceleration a = 0. What must F_net = ma be?"
+            },
+            "concreteScaffold": {
+              "en": "If push F were larger than friction f, F_net > 0 would make the table speed up continuously."
+            },
+            "conciseExplanation": {
+              "en": "At constant velocity, acceleration is zero, so net force is zero — the forward push F exactly balances backward friction f."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a sliding table moves at steady velocity, what is the net force on it?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Zero (push equals friction)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Forward (push exceeds friction)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "single-body-motion",
+          "propKind": "crate",
+          "pushForce": 15,
+          "frictionForce": 15,
+          "scenarioTitle": "Table Moving at Constant Velocity (Push = Friction)"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force-and-action-reaction.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A crate is already sliding across a floor. You push it forward with a force EQUAL to the friction acting on it. What happens next?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "It keeps sliding at the same constant velocity."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "It stops immediately because the forces are equal."
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              },
+              {
+                "id": "opt-acc",
+                "label": {
+                  "en": "It speeds up because you are pushing it."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Zero net force means zero CHANGE in velocity — not zero velocity."
+            },
+            "concreteScaffold": {
+              "en": "The crate was already moving; with balanced forces (F_net = 0), inertia keeps its velocity unchanged."
+            },
+            "conciseExplanation": {
+              "en": "Balanced forces give zero acceleration, so an already-moving crate maintains its constant velocity."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does zero net force mean an object must be at rest?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it can also move at constant velocity"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — zero net force always means rest"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "single-body-motion",
+          "propKind": "crate",
+          "pushForce": 15,
+          "frictionForce": 15,
+          "scenarioTitle": "Sliding Crate: Forward Push Equals Friction"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force-and-action-reaction.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A toy car of mass 100 g glides at a constant velocity of 0.5 m/s along a straight track. What is the net force acting on it?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "0 N, because its velocity is not changing."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "0.5 N forward, to maintain 0.5 m/s."
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              },
+              {
+                "id": "opt-005",
+                "label": {
+                  "en": "0.05 N forward (m × v)."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Force equals mass times acceleration (F = ma), NOT mass times velocity."
+            },
+            "concreteScaffold": {
+              "en": "Constant velocity -> a = 0 -> F_net = m × 0 = 0 N."
+            },
+            "conciseExplanation": {
+              "en": "By Newton's First and Second Laws, constant velocity requires zero net force regardless of how fast the object moves."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is F_net when velocity is steady at 0.5 m/s?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 N"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0.05 N"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "single-body-motion",
+          "propKind": "car",
+          "pushForce": 0,
+          "frictionForce": 0,
+          "scenarioTitle": "Toy Car Gliding at Steady 0.5 m/s"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force-and-action-reaction.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "No net force acts on a spacecraft drifting in deep space. Which motions are possible?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Only staying at rest; moving requires a net force."
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Either staying at rest OR moving in a straight line at constant speed."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-curve",
+                "label": {
+                  "en": "Speeding up steadily in a curved orbit."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Recall Newton's First Law of Motion."
+            },
+            "concreteScaffold": {
+              "en": "Zero net force leaves the state of motion unchanged: rest stays rest, and uniform straight-line motion stays uniform straight-line motion."
+            },
+            "conciseExplanation": {
+              "en": "Without a net force, an object either remains at rest or continues at constant velocity in a straight line."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In frictionless space, does a moving probe need its engine on to keep moving at constant velocity?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — inertia keeps it moving at constant velocity"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — without thrust it immediately stops"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "single-body-motion",
+          "propKind": "rocket",
+          "pushForce": 0,
+          "frictionForce": 0,
+          "scenarioTitle": "Spacecraft Drifting in Deep Space"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: was that a slip, or do you feel a moving object must have a net forward force to keep its velocity steady?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know constant velocity means zero net force."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought keeping constant velocity requires a net forward force."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.laws.net-force.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply Newton's First Law back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the mechanics sandbox, if you isolate the FBD of a block gliding at constant velocity, predict the net horizontal force:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-fwd",
+                "label": {
+                  "en": "Net force points forward in the direction of motion"
+                }
+              },
+              {
+                "id": "pred-zero",
+                "label": {
+                  "en": "Net force is zero (forward push = backward friction, or both zero)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Isolate the free-body diagram in the mechanics sandbox to inspect the net force on a body in uniform motion."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "single-body-motion",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the corrected relationship between net force and velocity."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "A net force CHANGES velocity (causes acceleration); zero net force maintains constant velocity (or rest)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "A net forward force is required just to sustain constant velocity."
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Why do we have to pedal a bicycle on a road? To cancel air drag and friction — not because motion itself needs net force."
+            },
+            "concreteScaffold": {
+              "en": "Push = friction -> net force = 0 -> constant velocity."
+            },
+            "conciseExplanation": {
+              "en": "Net force causes acceleration; constant velocity occurs precisely when net force is zero."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What does a nonzero net force do to velocity?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Changes velocity (accelerates or slows the object)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Keeps velocity constant"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.gf1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force-and-action-reaction.check",
+      "variantId": "gf1",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A steady-speed bus brakes hard and a standing passenger lurches forward. In the road's frame, what horizontal force pushed the passenger's upper body forward?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No forward force — inertia kept the upper body moving forward while the bus slowed"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A forward push coming from the braking bus floor"
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "A forward force acting inside the road frame"
+                },
+                "misconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask whether a moving body needs any forward force to keep moving forward."
+            },
+            "concreteScaffold": {
+              "en": "Brakes push the bus backward; with zero forward force on the passenger's torso, inertia keeps it moving ahead."
+            },
+            "conciseExplanation": {
+              "en": "Newton's First Law: constant forward motion requires NO forward force — the passenger simply continues forward as the bus slows."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When a bus brakes, which way does the net force on the bus act?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Backward (opposing motion)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Forward"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "experimentAction": "at-rest",
+          "visualKind": "single-body-motion",
+          "propKind": "car",
+          "pushForce": 15,
+          "frictionForce": 15,
+          "scenarioTitle": "Steady Motion & Braking Inertia (Road Frame)"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.sm1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force.check",
+      "variantId": "sm1",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 200 g bob hangs still from a taut thread attached to a stand. Which statement accurately describes the tension in the thread?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "It pulls the bob upward along the thread and balances the bob's downward weight."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "It acts only at the top end of the thread where the stand holds it."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "It adds an extra downward pull on top of the bob's weight."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "The bob hangs completely still (zero acceleration). What must the net force on the bob be?"
+            },
+            "concreteScaffold": {
+              "en": "Gravity pulls the bob downward with weight mg, so the thread must pull the bob upward with an equal tension T = mg."
+            },
+            "conciseExplanation": {
+              "en": "At rest, upward thread tension balances downward weight so net force on the bob is zero."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: when a bob hangs still on a thread, upward tension T equals..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "the bob's downward weight mg"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "zero"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "string-tension",
+        "params": {
+          "scenarioMode": "string-tension",
+          "tensionCase": "single-bob",
+          "bobMassKg": 0.2,
+          "hideObsText": true,
+          "scenarioTitle": "200 g Bob Hanging Still on a Thread",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force.check.sm2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.laws.net-force.check",
+      "variantId": "sm2",
+      "skills": [
+        "phys.c09.laws.net-force-and-action-reaction"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Three bobs hang on one vertical string: 2 kg on top, 1 kg in the middle, and 3 kg at the bottom. Which thread carries the largest tension?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The top thread, because it supports all three bobs below it (6 kg total)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The bottom thread, because it is tied directly to the heaviest 3 kg bob."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "All three threads carry the exact same tension."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Imagine cutting each thread: which bobs would fall if you cut the top thread vs the bottom thread?"
+            },
+            "concreteScaffold": {
+              "en": "Bottom thread holds 3 kg; middle thread holds 1 + 3 = 4 kg; top thread holds 2 + 1 + 3 = 6 kg."
+            },
+            "conciseExplanation": {
+              "en": "Each vertical thread in a hanging chain must balance the combined weight of every bob hanging below it."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: how much total mass hangs below the middle thread?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "4 kg (1 kg + 3 kg)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "1 kg (only the middle bob)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "string-tension",
+        "params": {
+          "scenarioMode": "string-tension",
+          "tensionCase": "chain-3bobs",
+          "threadIdx": 1,
+          "hideObsText": true,
+          "scenarioTitle": "Three Hanging Bobs (2 kg, 1 kg, 3 kg): Compare Thread Tensions",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

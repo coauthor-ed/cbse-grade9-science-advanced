@@ -108,5 +108,8 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
-  }
+  },
+  "skills": [
+    "science.metallic-bonding-model"
+  ]
 }

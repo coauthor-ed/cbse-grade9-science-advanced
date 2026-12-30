@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-071",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.centripetal-gravity-orbit"
+  ],
+  "stem": {
+    "en": "Why does Earth keep circling the Sun instead of crashing inward or flying off straight into deep space?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Real outward push balances pull"
+      },
+      "isCorrect": false,
+      "misconception": "centrifugal-is-real-outward-force",
+      "feedback": {
+        "en": "If net force were zero in the Sun's frame, Earth would travel in a straight line — not curve in a closed orbit."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Inward pull bends fast motion"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — sideways tangential inertia plus steady inward gravity turns the path continuously around the Sun."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Spin flings Earth straight out"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "Nothing flings Earth radially outward; its fast sideways motion along the tangent keeps it missing the Sun."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Forward push keeps it moving"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "In empty space Earth needs zero forward push to keep moving — gravity pulls inward at 90° to velocity."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal inward and outward real forces cancel out so Earth stays at a fixed distance."
+      },
+      "feedback": {
+        "en": "A body with zero net force moves straight ahead; curving in an orbit requires an unbalanced inward pull."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Earth already has high sideways speed along the tangent, and the Sun's inward pull bends that path every instant."
+      },
+      "feedback": {
+        "en": "Yes — that continuous 90° inward turn closes the path into a steady orbit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without a forward force pushing along the orbit, Earth would stop and drop straight into the Sun."
+      },
+      "feedback": {
+        "en": "By inertia Earth keeps its sideways speed in empty space without needing any forward push."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Earth already moves sideways at high speed along the tangent by inertia. The Sun's continuous inward gravitational pull acts at 90° to that motion, bending Earth's path into a closed orbit instead of letting it fly straight out or fall straight in."
+  },
+  "hints": [
+    {
+      "en": "Think about what two ingredients an orbit needs: sideways motion and which direction of real force?"
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "centripetal-force",
+    "gravitation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "bio.mc.c09-water-moves-toward-lower-solute",
+      "disruptsSkill": "bio.c09.cell.osmosis-tonicity-compartments",
+      "claim": {
+        "en": "Across a semi-permeable membrane, net water movement is from hypertonic (high solute) to hypotonic (low solute) solution."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "bio.mc.c09-plant-cells-burst-in-pure-water",
+      "disruptsSkill": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "claim": {
+        "en": "Placing living plant cells or onion peel in pure distilled water causes them to swell until they burst just like red blood cells."
+      },
+      "rootedIn": {
+        "misconceptionId": "bio.mc.c09-water-moves-toward-lower-solute",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "sciadv-microscopy",
+          "contextNote": "Detour prerequisite"
+        }
+      }
+    },
+    {
+      "id": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+      "disruptsSkill": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "claim": {
+        "en": "Plant cells contain chloroplasts instead of mitochondria, whereas only animal cells possess mitochondria to make ATP."
+      },
+      "rootedIn": null
+    }
+  ]
+}

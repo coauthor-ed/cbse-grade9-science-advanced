@@ -1,0 +1,172 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "ChemLabBench",
+      "title": {
+        "en": "Stoichiometry, Titration, Equilibrium & Colligative Wet-Lab Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models chemical purity, mass percentage, Tyndall scattering, closed-system mass conservation, constant proportions, and polyatomic brackets."
+      },
+      "controls": {
+        "labAction": {
+          "type": "enum",
+          "values": [
+            "initial-mix",
+            "add-reagent-or-stress",
+            "equilibrium-readout"
+          ],
+          "default": "initial-mix"
+        }
+      },
+      "presets": {
+        "cell-wall-turgor": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "cell-wall-turgor",
+            "waterIn": 0.75
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Animal and plant cells placed in pure water."
+              },
+              "add-reagent-or-stress": {
+                "en": "The animal cell bursts, while the plant cell's rigid cellulose cell wall builds equal turgor pressure and prevents bursting."
+              },
+              "equilibrium-readout": {
+                "en": "Turgor pressure keeps plant cells firm in hypotonic water."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/GhostCellScene-highmag.js",
+          "onInteractObserve": {
+            "control": "labAction",
+            "value": "add-reagent-or-stress"
+          }
+        },
+        "explore": {
+          "params": {
+            "labAction": "initial-mix"
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Measured reagents, indicators, or solution compartments before perturbation."
+              },
+              "add-reagent-or-stress": {
+                "en": "Adding limiting/excess reagent, acid/base titrant, inert gas, or concentration/temperature stress updates Q, K, pH, or osmotic flow."
+              },
+              "equilibrium-readout": {
+                "en": "Final mole table, pH/equivalence point, or colligative van 't Hoff i factor readout displayed."
+              }
+            }
+          }
+        },
+        "osmosis-tonicity": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "osmosis-tonicity",
+            "extSolute": 0.78
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Cell placed in salt solution."
+              },
+              "add-reagent-or-stress": {
+                "en": "Water moves across the semi-permeable membrane from lower solute (higher water) toward higher solute (lower water)."
+              },
+              "equilibrium-readout": {
+                "en": "In hypertonic salt water, cells lose water and shrink."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "PathwayMetabolismBench",
+      "title": {
+        "en": "Metabolic Pathway, Membrane Transport, Physiological Loop & Ecosystem Flow Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models plant cell ATP respiration, xylem/phloem transport, tendon/ligament joints, humus soil fertility, composite fish niches, and orchard pollination."
+      },
+      "controls": {
+        "pathwayAction": {
+          "type": "enum",
+          "values": [
+            "basal-state",
+            "couple-or-perturb",
+            "steady-balance"
+          ],
+          "default": "basal-state"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "pathwayAction": "basal-state"
+          },
+          "interactiveControls": [
+            "pathwayAction"
+          ],
+          "observations": {
+            "pathwayAction": {
+              "basal-state": {
+                "en": "Compartments, concentrations/partial pressures, and baseline fluxes displayed."
+              },
+              "couple-or-perturb": {
+                "en": "Coupling ATP/gradient or perturbing O2/CO2/hormone/trophic input propagates through rate-limiting steps and negative-feedback gates."
+              },
+              "steady-balance": {
+                "en": "Net ATP/NADH stoichiometry, partial-pressure gradient direction, or 10% trophic energy loss vs closed matter cycle compared."
+              }
+            }
+          }
+        },
+        "plant-mitochondria": {
+          "params": {
+            "pathwayAction": "basal-state",
+            "scenarioMode": "plant-mitochondria",
+            "lightFrac": 0.15
+          },
+          "interactiveControls": [
+            "pathwayAction"
+          ],
+          "observations": {
+            "pathwayAction": {
+              "basal-state": {
+                "en": "Plant cell with both chloroplasts and mitochondria."
+              },
+              "couple-or-perturb": {
+                "en": "Chloroplasts pause at night, while mitochondria continuously oxidise glucose to supply ATP 24/7."
+              },
+              "steady-balance": {
+                "en": "Plant cells require BOTH chloroplasts and mitochondria."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/GhostCellScene.js",
+          "onInteractObserve": {
+            "control": "pathwayAction",
+            "value": "couple-or-perturb"
+          }
+        }
+      }
+    }
+  ]
+}

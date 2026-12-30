@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-s02-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L06/sheet-ball-no-air.json",
+  "simulation": {
+    "src": "simulations/L06/VacuumDropLabScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

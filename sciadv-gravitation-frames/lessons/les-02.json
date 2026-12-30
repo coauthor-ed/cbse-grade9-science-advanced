@@ -50,6 +50,9 @@
       "blockRef": "blocks/L02/blk-l02-s06.json"
     },
     {
+      "blockRef": "questions/L02/q-l02-p01.json"
+    },
+    {
       "blockRef": "blocks/L02/blk-l02-s07.json"
     },
     {
@@ -61,5 +64,6 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
-  }
+  },
+  "socraticRepairMode": "socratic"
 }

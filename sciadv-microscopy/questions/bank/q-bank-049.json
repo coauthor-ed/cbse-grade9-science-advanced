@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-049",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "resolution-and-electron-microscopy",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.magnification-vs-resolution",
+    "science.wavelength-sets-resolution"
+  ],
+  "stem": {
+    "en": "A student sees two 90 nm protein complexes as one grey blur under a 1,000× light microscope. Which change can actually separate them into two distinct shapes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Switch to a 5,000× eyepiece on the same light microscope"
+      },
+      "misconception": "more-mag-more-detail",
+      "feedback": {
+        "en": "Raising magnification past visible light's 0.2 µm limit only enlarges the same blur."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Turn the microscope lamp to maximum brightness"
+      },
+      "misconception": "more-light-reveals-ghost-cell",
+      "feedback": {
+        "en": "A brighter lamp does not shorten visible light's wavelength, so a 90 nm gap remains blurred."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Add dark blue dye stain to sharpen the 90 nm edges"
+      },
+      "misconception": "stain-breaks-resolution",
+      "feedback": {
+        "en": "Dye stain adds colour contrast on larger cells, but cannot push visible light below its 0.2 µm limit."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Use an electron microscope, whose shorter wavelength resolves 90 nm gaps"
+      },
+      "feedback": {
+        "en": "Right — electrons have a wavelength far shorter than 90 nm, so they resolve the two complexes cleanly."
+      }
+    }
+  ],
+  "correct": "d",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

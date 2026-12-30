@@ -103,6 +103,66 @@
         "title": "Frozen-culture idea",
         "killedBy": "In stationary phase division equals death; in continuous culture cells divide fast while harvest balances the count."
       }
+    },
+    {
+      "id": "catalyst-is-consumed",
+      "topic": "chemistry-reactions",
+      "en": "A catalyst gets used up like a reactant as it speeds up a reaction",
+      "example": "Each enzyme molecule is used up after cutting one stain strand",
+      "card": {
+        "title": "Used-up catalyst",
+        "killedBy": "A catalyst speeds the reaction and detaches unchanged, ready to act on the next molecule."
+      }
+    },
+    {
+      "id": "hotter-water-always-cleans-enzymes",
+      "topic": "biotechnology",
+      "en": "Boiling water makes laundry enzymes clean stubborn stains faster",
+      "example": "Wash protease detergent at 95 C to lift egg white faster",
+      "card": {
+        "title": "Hotter-always-better wash",
+        "killedBy": "Boiling water unfolds the enzyme's pocket so it can no longer grip the stain; warm water works best."
+      }
+    },
+    {
+      "id": "one-enzyme-cleans-all-stains",
+      "topic": "biotechnology",
+      "en": "Any laundry enzyme can break down any food stain once the water is warm",
+      "example": "Amylase removes dried egg-white protein stains",
+      "card": {
+        "title": "All-purpose enzyme",
+        "killedBy": "Each enzyme pocket matches one substrate shape: protease cuts protein, amylase cuts starch, and lipase cuts fat."
+      }
+    },
+    {
+      "id": "purification-yield-is-total",
+      "topic": "biotechnology",
+      "en": "All raw product made inside the fermenter cells is recovered without any loss during extraction and purification",
+      "example": "Reporting 100% of raw insulin as the purified batch yield when filtration recovers 80%",
+      "card": {
+        "title": "Zero-loss purification",
+        "killedBy": "Downstream extraction and filtration always lose a fraction of raw product; only the recovered percentage is usable purified yield."
+      }
+    },
+    {
+      "id": "loss-reported-as-yield",
+      "topic": "biotechnology",
+      "en": "The percentage lost during purification is the amount of purified product collected",
+      "example": "Taking 20% filtration loss as the purified yield instead of the 80% recovered",
+      "card": {
+        "title": "Loss-as-yield mix-up",
+        "killedBy": "If 20% is lost in filtration, the remaining 80% is the purified product collected."
+      }
+    },
+    {
+      "id": "total-continuous-equals-extra",
+      "topic": "biotechnology",
+      "en": "The total output of a continuous-culture shift is the extra product gained over a single batch run",
+      "example": "Reporting all 3 continuous harvests as the extra yield instead of subtracting the 1 batch harvest",
+      "card": {
+        "title": "Total-as-extra mix-up",
+        "killedBy": "A single batch already produces one harvest; the extra gain from continuous culture is the continuous total minus that one batch harvest."
+      }
     }
   ]
 }

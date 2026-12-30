@@ -66,5 +66,7 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
-  }
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-bonding-ch1"
 }

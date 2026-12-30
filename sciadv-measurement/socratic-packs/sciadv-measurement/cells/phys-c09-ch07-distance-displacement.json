@@ -1,0 +1,1650 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which statement about the magnitude of displacement compared to distance travelled is always true?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Its magnitude is always less than or equal to the total distance travelled (|s| <= d)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "If displacement is zero, the distance travelled must also be zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-gt",
+                "label": {
+                  "en": "Its magnitude can be greater than the distance travelled."
+                }
+              },
+              {
+                "id": "opt-never0",
+                "label": {
+                  "en": "Displacement can never be zero once an object moves."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the full path an odometer records with the straight-line shift from start to finish."
+            },
+            "concreteScaffold": {
+              "en": "Walking 250 m to a shop and 250 m back gives distance = 500 m, but displacement = 0 m."
+            },
+            "conciseExplanation": {
+              "en": "Distance adds every step taken, while displacement is the shortest directed shift from start to finish, so |s| <= d and s can be 0 even when d > 0."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you walk 100 m east and 100 m west back to the start, what are distance and displacement?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Distance = 200 m, displacement = 0 m"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Both distance and displacement = 0 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A bus drives 20 km from the depot to the station and 20 km back to the depot. Its net displacement is 0 km. What does its odometer record?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "0 km, because net displacement is zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "40 km, because the odometer measures total path distance regardless of direction."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-20",
+                "label": {
+                  "en": "20 km, because only the outward leg counts."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Does a vehicle burn fuel on the return trip, or does returning erase the distance covered?"
+            },
+            "concreteScaffold": {
+              "en": "Outward 20 km + return 20 km = 40 km total path length, even though final position = start position."
+            },
+            "conciseExplanation": {
+              "en": "An odometer accumulates total path distance (40 km), which never cancels out on a return trip even when displacement is 0."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Fuel used on a round trip depends on:"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Total distance travelled (40 km)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Net displacement (0 km)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Bus Round Trip: 20 km Out + 20 km Back",
+          "unit": "km",
+          "outDist": 20,
+          "vehicleKind": "bus"
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "An athlete runs one complete lap of a 400 m track in 50 s and stops at the starting line. Explain why their displacement and average velocity are zero while their distance and average speed are NOT zero."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "phys.c09.ch07.distance-displacement.v3",
+              "prompt": "Explain why displacement is zero on a full lap while distance and average speed are nonzero.",
+              "rubric": [
+                {
+                  "id": "zero-displacement-same-start-end",
+                  "accepted": [
+                    "displacement is zero because the athlete returns to the starting position so initial and final positions are the same",
+                    "net displacement equals zero when final position matches starting point so average velocity is zero"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "start*",
+                        "return*",
+                        "initial*",
+                        "same position*"
+                      ],
+                      "forbidUnlessNegated": [
+                        "never moved",
+                        "distance is zero",
+                        "must also be zero",
+                        "average speed is zero",
+                        "speed must also be zero"
+                      ]
+                    }
+                  },
+                  "onGuardFailMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+                  "probe": "Why is the athlete's net displacement zero after one full lap?"
+                },
+                {
+                  "id": "nonzero-path-distance-speed",
+                  "accepted": [
+                    "total path distance is 400 m so average speed is 8 m/s and not zero",
+                    "distance measures the full 400 m path travelled so average speed is positive"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "400*",
+                        "path*",
+                        "total distance*",
+                        "8 m/s",
+                        "not zero",
+                        "nonzero"
+                      ],
+                      "forbidUnlessNegated": [
+                        "average speed is zero",
+                        "distance is zero"
+                      ]
+                    }
+                  },
+                  "probe": "What is the total path distance covered, and what does that mean for average speed?"
+                }
+              ],
+              "misconceptionRubric": [
+                {
+                  "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+                  "competesWith": [
+                    "nonzero-path-distance-speed",
+                    "zero-displacement-same-start-end"
+                  ],
+                  "anchors": [
+                    "if displacement is zero then distance and average speed must also be zero",
+                    "zero displacement means the athlete did not move and covered zero distance"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "distance* zero",
+                        "speed* zero",
+                        "never moved",
+                        "did not move"
+                      ],
+                      "forbidUnlessNegated": [
+                        "400*",
+                        "path*"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Returning to the start makes displacement (and average velocity) 0, while the 400 m path gives distance = 400 m and average speed = 8 m/s."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Zero displacement means both distance and average speed must also be zero."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I'm not sure"
+                },
+                "isDontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Separate start-to-finish change in position (displacement) from total path length (distance)."
+            },
+            "concreteScaffold": {
+              "en": "Start = finish -> displacement = 0 m, average velocity = 0; path length = 400 m -> average speed = 400/50 = 8 m/s."
+            },
+            "conciseExplanation": {
+              "en": "Returning to the starting point makes displacement and average velocity zero, while the 400 m path gives nonzero distance and average speed (8 m/s)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "After one full 400 m lap, what is the athlete's average speed?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "8 m/s (400 m / 50 s)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0 m/s because displacement is 0"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Athlete Full Lap: 400 m Track Back to Start",
+          "unit": "m",
+          "outDist": 200
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "When is the average speed of an object equal to the magnitude of its average velocity?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "When it moves along a straight line in one direction without turning back."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Always, because distance and displacement are always equal."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "opt-rt",
+                "label": {
+                  "en": "When it returns to its starting point."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Average speed = distance/time and |average velocity| = |displacement|/time. When is distance = |displacement|?"
+            },
+            "concreteScaffold": {
+              "en": "Only a straight one-way path has path length equal to straight-line separation."
+            },
+            "conciseExplanation": {
+              "en": "Average speed equals |average velocity| only when the object moves in one straight direction without reversing."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a car reverses halfway, how does distance compare to |displacement|?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Distance is strictly greater than |displacement|"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "They stay equal"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "probeMode": "baseline",
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: was that a slip, or do you think zero displacement means zero distance travelled?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know a round trip has zero displacement but positive distance."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought zero displacement means the object covered zero distance."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply the distance-vs-displacement rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the number line, a walker moves from 0 to +5 and back to 0. Predict the total distance and net displacement:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-both0",
+                "label": {
+                  "en": "Both distance and displacement are 0"
+                }
+              },
+              {
+                "id": "pred-10-0",
+                "label": {
+                  "en": "Distance is 10 units, displacement is 0 units"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Inspect the interval ray on the number line to compare total path length against start-to-end signed shift."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "NumberLineBench",
+            "presetId": "road-odometer",
+            "requiredObservations": [
+              {
+                "controlId": "probeMode",
+                "value": "interval-ray"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the corrected relationship between distance and displacement."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Distance adds all path segments (always >= 0); displacement is final minus initial position, so |s| <= d and s can be 0 when d > 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "When displacement is 0, distance must also be 0."
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Outward +5 and return -5 cancel in displacement, not in distance."
+            },
+            "concreteScaffold": {
+              "en": "Distance = |+5| + |-5| = 10; displacement = (+5) + (-5) = 0."
+            },
+            "conciseExplanation": {
+              "en": "Distance accumulates every step taken, whereas displacement depends only on final minus initial position."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Can displacement be zero while distance is positive?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes, on any round trip"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No, never"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "An athlete runs halfway around a circular track of radius r = 70 m (from A to the diametrically opposite point B). What are the distance and displacement magnitude?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "ec-ok",
+                "label": {
+                  "en": "Distance = pi*r (~220 m), displacement = 2r (140 m) along the diameter."
+                },
+                "correct": true
+              },
+              {
+                "id": "ec-bad1",
+                "label": {
+                  "en": "Both distance and displacement equal 220 m."
+                }
+              },
+              {
+                "id": "ec-bad2",
+                "label": {
+                  "en": "Distance = 140 m, displacement = 0 m."
+                }
+              }
+            ],
+            "correctOptionId": "ec-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distance follows the curved semicircle; displacement cuts straight across the circle."
+            },
+            "concreteScaffold": {
+              "en": "Half circumference = pi*r = 220 m; straight diameter = 2r = 140 m."
+            },
+            "conciseExplanation": {
+              "en": "On a semicircular arc, path distance is pi*r (220 m) while shortest displacement is the diameter 2r (140 m)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which is shorter between opposite points of a circle: the arc or the diameter?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The straight diameter (displacement = 2r)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The curved arc (distance = pi*r)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.gf1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "gf1",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Can the magnitude of an object's displacement ever be longer than the distance it travelled?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — displacement is the shortest straight line, so |s| <= distance always"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes, whenever a walker follows a long curved path"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "No, displacement is always strictly shorter and can never equal distance"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare total path length (odometer) with the straight-line gap from start to finish."
+            },
+            "concreteScaffold": {
+              "en": "Along a straight one-way path, |s| = d. On any turn or curve, |s| < d. Never |s| > d."
+            },
+            "conciseExplanation": {
+              "en": "Displacement is the shortest directed segment between start and finish, so |s| <= d always."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When does displacement magnitude equal distance travelled?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Straight-line motion without reversing direction"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A complete round trip"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "probeMode": "baseline",
+          "scenarioMode": "road-odometer",
+          "scenarioTitle": "Comparing Straight-Line Displacement vs Path Distance"
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.gf2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip.check",
+      "variantId": "gf2",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Sita travels 7 km along the road from house A to school D and returns along the same 7 km road back to house A. What are her total distance and net displacement?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Total distance 14 km; net displacement 0 km (returned to start A)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Total distance 0 km; net displacement 0 km"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Total distance 14 km; net displacement 10 km"
+                },
+                "misconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Add both road legs for distance, and compare start position A with final position A for displacement."
+            },
+            "concreteScaffold": {
+              "en": "Distance = 7 km + 7 km = 14 km. Start = A and Finish = A -> displacement = 0 km."
+            },
+            "conciseExplanation": {
+              "en": "A round trip accumulates all path length (14 km) while net displacement cancels to 0 km."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does returning to your starting point erase the distance walked?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — distance adds up (14 km), only displacement is 0 km"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — both become 0 km"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "probeMode": "baseline",
+          "scenarioMode": "road-odometer",
+          "scenarioTitle": "Sita's Round Trip: 7 km Out + 7 km Back"
+        },
+        "revealAction": "interval-ray"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms1",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Three groups measure the same 900 cm classroom wall with sticks 30 cm, 60 cm, and 90 cm long, recording 30, 15, and 10 units. Which group measured wrongly?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "None of them: each count is right for its own stick (30×30 = 15×60 = 10×90 = 900 cm)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "All three groups, because one wall can have only one number."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The group that wrote 10, because 10 is too small for a wall."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Multiply each group's count by the length of the stick it used."
+            },
+            "concreteScaffold": {
+              "en": "30 × 30 cm = 900 cm, 15 × 60 cm = 900 cm, and 10 × 90 cm = 900 cm — all three describe the exact same wall."
+            },
+            "conciseExplanation": {
+              "en": "A measurement is always a number paired with a unit; a larger unit produces a smaller number for the same physical length."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: when you switch to a stick twice as long, the count along the same wall becomes..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "half as large"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "twice as large"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "wall-sticks",
+          "stickCm": 30,
+          "hideObsText": true,
+          "scenarioTitle": "One Classroom Wall: 30 cm vs 60 cm vs 90 cm Sticks",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms2",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Lab 1 measures a rod as 2 m and messages only the bare number '2'. Lab 2 reads lengths in feet and cuts a 2 ft rod. What went wrong?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The message dropped its unit, so Lab 2 counted 2 in a different unit (feet instead of metres)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Lab 1 measured carelessly so the number 2 is wrong."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Nothing went wrong: 2 means the same length in every unit."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the visual bars for 2 m (200 cm) and 2 ft (~61 cm)."
+            },
+            "concreteScaffold": {
+              "en": "A bare number has no physical size until its unit is stated; 2 m is more than three times longer than 2 ft."
+            },
+            "conciseExplanation": {
+              "en": "Every physical measurement must include BOTH its numerical value and its unit."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: why is sending '2' without 'm' incomplete?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because different units (like m and ft) have different sizes"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because 2 is too small a number to measure"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "rod-unit-loss",
+          "rodVal": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Dropped Unit: Lab 1 (2 m) vs Lab 2 (2 ft)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms3",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "The prefix 'centi-' means one hundredth (1/100), and the metre is the base unit of length. Which unit is one hundredth of a metre?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Centimetre (cm) — centi (1/100) + metre (length unit)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Kilogram (kg) — because kilo- is also a metric prefix."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Second (s) — because time is shared by CGS and MKS."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Combine the prefix meaning 'hundredth' (centi-) with the length unit (metre)."
+            },
+            "concreteScaffold": {
+              "en": "1 centimetre = 1/100 of a metre, so 100 cm = 1 m."
+            },
+            "conciseExplanation": {
+              "en": "Metric prefixes attach directly to a base unit name to scale it by a power of 10."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: how many centimetres make 1 metre?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "100 cm"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "10 cm"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "centi-scale",
+          "cmMark": 1,
+          "hideObsText": true,
+          "scenarioTitle": "Metric Prefix: 1/100 of 1 Metre",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms4",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A friend argues that because a thermometer's mercury column has a length, temperature must be a length with unit metre. Why is the friend mistaken?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The mercury column only points at the scale reading; temperature is its own SI base quantity measured in kelvin (K)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Mercury has mass, so temperature is actually a mass in kilograms."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Temperature cannot be measured so it has no unit."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distinguish the instrument's indicator (column height) from the physical quantity being measured (how hot or cold something is)."
+            },
+            "concreteScaffold": {
+              "en": "A thermometer uses thermal expansion of mercury as a pointer to display temperature, which is an independent base quantity (unit: kelvin, K)."
+            },
+            "conciseExplanation": {
+              "en": "An instrument's moving pointer does not turn the measured quantity into a length."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: what is the SI base unit of temperature?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "kelvin (K)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "metre (m)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-ruler",
+        "params": {
+          "scenarioMode": "unit-ruler",
+          "measCase": "temp-vs-length",
+          "tempK": 300,
+          "hideObsText": true,
+          "scenarioTitle": "Thermometer Column (Indicator) vs Temperature (kelvin)",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms5",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Consider the three units m/s, mg, and N. Which statement about SI base vs derived units is correct?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "N (newton) is a derived unit built from the base units kg, m, and s."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "m/s is one of the seven SI base units."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "mg is a new SI base unit created by the milli- prefix."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check each card on the SI Unit Lab: which ones combine multiple base units?"
+            },
+            "concreteScaffold": {
+              "en": "1 N = 1 kg·m/s² combines mass (kg), length (m), and time (s), making N a derived unit (m/s is also derived, and mg is a prefixed mass unit)."
+            },
+            "conciseExplanation": {
+              "en": "Derived SI units are formed by multiplying or dividing the seven base units."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: 1 newton (1 N) is built from which SI base units?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "kg, m, and s (1 kg·m/s²)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Only m (length)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "derived-newton",
+          "unitPick": 0,
+          "hideObsText": true,
+          "scenarioTitle": "SI Base vs Derived Units: Inspect m/s, mg, and N",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms6",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms6",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A square plot of land measures 1 km on each side, so its area is 1 km². How many square metres (m²) is 1 km²?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "1,000,000 m² (1000 m × 1000 m)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "1,000 m², because 1 km = 1,000 m."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "10,000 m²."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Convert BOTH the length and the width of the 1 km × 1 km square into metres."
+            },
+            "concreteScaffold": {
+              "en": "1 km = 1,000 m along the top AND 1,000 m along the side, so area = 1,000 m × 1,000 m = 1,000,000 m²."
+            },
+            "conciseExplanation": {
+              "en": "When converting an area unit (km² -> m²), you square the linear factor: (1,000)² = 1,000,000."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: why is 1 km² NOT equal to 1,000 m²?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because BOTH length and width convert by 1,000 (1,000 × 1,000)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because 1 km is 10,000 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "km2-to-m2",
+          "sideKm": 1,
+          "hideObsText": true,
+          "scenarioTitle": "Area Conversion: 1 km × 1 km Square in m²",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms7",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms7",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Given 1 N = 10⁵ dyne, how is a push of 2 N written in dynes?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "2 × 10⁵ dyne."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "2 × 10⁶ dyne."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "10⁵ dyne."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "If 1 N equals 10⁵ dyne, how many dynes equal 2 N?"
+            },
+            "concreteScaffold": {
+              "en": "Multiply the 2 N push by the unit factor (10⁵ dyne / 1 N): 2 × 10⁵ dyne."
+            },
+            "conciseExplanation": {
+              "en": "Converting a linear force unit scales the value directly by the conversion factor without changing the exponent of 10."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if 1 N = 10⁵ dyne, then 3 N equals..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "3 × 10⁵ dyne"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "10⁵ dyne"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "newton-dyne",
+          "forceN": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Force Conversion: Express 2 N in dynes",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch07.distance-displacement.check.ms8",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.distance-displacement.check",
+      "variantId": "ms8",
+      "skills": [
+        "phys.c09.ch07.distance-vs-signed-displacement-roundtrip"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Your school is 2 km from the bus stop. What is that distance in centimetres (cm)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "200,000 cm (2 km -> 2,000 m -> 200,000 cm)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "2,000 cm."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "200 cm."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Convert in two clean hops: first km to m (× 1,000), then m to cm (× 100)."
+            },
+            "concreteScaffold": {
+              "en": "2 km = 2 × 1,000 m = 2,000 m; then 2,000 m × 100 cm/m = 200,000 cm."
+            },
+            "conciseExplanation": {
+              "en": "Chaining unit factors multiplies them: 1 km = 1,000 × 100 cm = 100,000 cm, so 2 km = 200,000 cm."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: how many metres are in 2 km before converting to cm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2,000 m"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "200 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "km-to-cm",
+          "distKm": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Two-Hop Conversion: 2 km -> m -> cm",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,817 @@
+{
+  "id": "ep-l03-enzyme-stain-lab",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why did boiling water ruin the stain wash?"
+  },
+  "description": {
+    "en": "Test boiling water, warm amylase, and warm protease on a dried egg-white stain to discover enzyme shape specificity, heat unfolding, and non-living catalytic reuse."
+  },
+  "estimatedMinutes": 5,
+  "skills": [
+    "science.enzyme-specificity",
+    "science.enzyme-heat-denaturation",
+    "science.enzyme-nonliving-catalyst"
+  ],
+  "start": "predict-wash",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "Pre-rule discovery episode at L03 Slide 0 before blk-l03-s02 introduces enzyme specificity, catalytic reuse, and irreversible heat unfolding; includes dedicated per-misconception coaching labs.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-wash": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/predict-wash.md",
+      "storeAs": "pred",
+      "options": [
+        {
+          "id": "boiling",
+          "text": {
+            "en": "Wash with protease in boiling water (95 °C)"
+          },
+          "misconception": "hotter-water-always-cleans-enzymes"
+        },
+        {
+          "id": "amylase",
+          "text": {
+            "en": "Wash with amylase in warm water (35 °C)"
+          },
+          "misconception": "one-enzyme-cleans-all-stains"
+        },
+        {
+          "id": "protease-warm",
+          "text": {
+            "en": "Wash with protease in warm water (35 °C)"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict",
+      "simulationState": "setup-initial"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason-why",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason-why": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/reason-why.md",
+      "storeAs": "why",
+      "options": [
+        {
+          "id": "r-hotter",
+          "text": {
+            "en": "Hotter water always makes enzymes break tough stains faster"
+          },
+          "misconception": "hotter-water-always-cleans-enzymes"
+        },
+        {
+          "id": "r-any-enzyme",
+          "text": {
+            "en": "Any laundry enzyme can cut any food stain once the water is warm"
+          },
+          "misconception": "one-enzyme-cleans-all-stains"
+        },
+        {
+          "id": "r-living-germs",
+          "text": {
+            "en": "Enzymes are living germs that eat egg white in warm water and die in boiling water"
+          },
+          "misconception": "enzymes-are-living-germs"
+        },
+        {
+          "id": "r-shape-warm",
+          "text": {
+            "en": "Protease has a folded pocket shaped for protein, and warm water keeps that pocket intact"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know why yet"
+          }
+        }
+      ],
+      "next": "route-after-reason",
+      "simulationState": "setup-initial"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence-check",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence-check": {
+      "kind": "confidence",
+      "promptRef": "episodes/L03/confidence-check.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry",
+      "simulationState": "setup-initial"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "setup-minimal",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-hotter"
+              }
+            ]
+          },
+          "next": "refute-hotter"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-any-enzyme"
+              }
+            ]
+          },
+          "next": "refute-any-enzyme"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-living-germs"
+              }
+            ]
+          },
+          "next": "refute-living-germs"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": {
+                  "in": [
+                    "low",
+                    "medium"
+                  ]
+                }
+              },
+              {
+                "why": {
+                  "in": [
+                    "r-hotter",
+                    "r-any-enzyme",
+                    "r-living-germs"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "protease-warm"
+              },
+              {
+                "why": "r-shape-warm"
+              }
+            ]
+          },
+          "next": "observe-wash"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "scaffold": "minimal-framing",
+      "next": "observe-wash",
+      "simulationState": "setup-initial"
+    },
+    "refute-hotter": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-hotter.md",
+      "scaffold": "refutation",
+      "next": "observe-wash",
+      "simulationState": "setup-initial"
+    },
+    "refute-any-enzyme": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-any-enzyme.md",
+      "scaffold": "refutation",
+      "next": "observe-wash",
+      "simulationState": "setup-initial"
+    },
+    "refute-living-germs": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-living-germs.md",
+      "scaffold": "refutation",
+      "next": "observe-wash",
+      "simulationState": "setup-initial"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "scaffold": "narrowing-probe",
+      "next": "observe-wash",
+      "simulationState": "setup-initial"
+    },
+    "observe-wash": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe-wash.md",
+      "requiredObservations": [
+        {
+          "control": "wash",
+          "value": "Boiling 95 °C"
+        },
+        {
+          "control": "wash",
+          "value": "Protease 35 °C"
+        }
+      ],
+      "next": "route-after-observe",
+      "simulationState": "observe-wash"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "default": "revise-model",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "protease-warm"
+              },
+              {
+                "why": "r-shape-warm"
+              }
+            ]
+          },
+          "next": "order-mechanism"
+        }
+      ]
+    },
+    "revise-model": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/revise-model.md",
+      "storeAs": "rev",
+      "correctOptionId": "protease-warm",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "hotter-water-always-cleans-enzymes",
+        "one-enzyme-cleans-all-stains",
+        "enzymes-are-living-germs"
+      ],
+      "confirmFeedback": {
+        "en": "Right — warm water keeps protease folded so its pocket grips and cuts the egg-white protein."
+      },
+      "incorrectFeedback": {
+        "en": "Check the bench evidence again to see which wash actually lifted the stain."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the key enzyme rules together."
+      },
+      "options": [
+        {
+          "id": "boiling",
+          "text": {
+            "en": "Boiling 95 °C protease, because hotter water speeds up every enzyme"
+          },
+          "misconception": "hotter-water-always-cleans-enzymes",
+          "feedback": {
+            "en": "At 95 °C the protease unfolded into a loose ribbon and left the egg-white stain stuck."
+          }
+        },
+        {
+          "id": "amylase",
+          "text": {
+            "en": "Warm 35 °C amylase, because any warm enzyme breaks egg white"
+          },
+          "misconception": "one-enzyme-cleans-all-stains",
+          "feedback": {
+            "en": "Amylase is shaped for starch, so its pocket could not grip the egg-white protein."
+          }
+        },
+        {
+          "id": "germs",
+          "text": {
+            "en": "Warm 35 °C protease, because living detergent germs eat stains until boiling kills them"
+          },
+          "misconception": "enzymes-are-living-germs",
+          "feedback": {
+            "en": "Warm protease worked, yet an enzyme is a non-living folded protein molecule, not a living germ."
+          }
+        },
+        {
+          "id": "protease-warm",
+          "text": {
+            "en": "Warm 35 °C protease, because its folded protein pocket stays intact and matches egg white"
+          },
+          "feedback": {
+            "en": "Exactly — matching shape plus warm water lets the folded protein cut the stain cleanly."
+          }
+        }
+      ],
+      "next": "route-revise",
+      "simulationState": "observe-wash",
+      "onExhausted": "fallback-summary"
+    },
+    "route-revise": {
+      "kind": "route",
+      "default": "coach-rev-boiling",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-model": "correct"
+          },
+          "next": "order-mechanism"
+        },
+        {
+          "when": {
+            "rev": "boiling"
+          },
+          "next": "coach-rev-boiling"
+        },
+        {
+          "when": {
+            "rev": "amylase"
+          },
+          "next": "coach-rev-amylase"
+        },
+        {
+          "when": {
+            "rev": "germs"
+          },
+          "next": "coach-rev-germs"
+        }
+      ]
+    },
+    "coach-rev-boiling": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-rev-boiling.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "wash",
+          "value": "Boiling 95 °C"
+        }
+      ],
+      "next": "revise-model",
+      "simulationState": "coach-boiling"
+    },
+    "coach-rev-amylase": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-rev-amylase.md",
+      "scaffold": "guided-observation",
+      "requiredObservations": [
+        {
+          "control": "wash",
+          "value": "Amylase 35 °C"
+        }
+      ],
+      "next": "revise-model",
+      "simulationState": "coach-mismatch"
+    },
+    "coach-rev-germs": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-rev-germs.md",
+      "scaffold": "direct-explanation",
+      "next": "revise-model",
+      "simulationState": "coach-not-alive"
+    },
+    "order-mechanism": {
+      "kind": "order",
+      "promptRef": "episodes/L03/order-mechanism.md",
+      "storeAs": "seq",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "items": [
+        {
+          "id": "step-fit",
+          "text": {
+            "en": "Folded protease meets the egg-white stain in warm water"
+          }
+        },
+        {
+          "id": "step-cut",
+          "text": {
+            "en": "Protease grips the protein in its pocket and cuts it into small pieces"
+          }
+        },
+        {
+          "id": "step-rinse",
+          "text": {
+            "en": "The tiny broken protein pieces rinse cleanly off the cloth"
+          }
+        },
+        {
+          "id": "step-reuse",
+          "text": {
+            "en": "Protease detaches intact, ready to cut the next protein strand"
+          }
+        }
+      ],
+      "correctOrder": [
+        "step-fit",
+        "step-cut",
+        "step-rinse",
+        "step-reuse"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — grip, cut, rinse away, and detach intact for the next strand."
+      },
+      "incorrectFeedback": {
+        "en": "Trace the order on the bench: the enzyme must grip and cut before pieces rinse and the enzyme moves on."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the enzyme rules together."
+      },
+      "next": "route-order",
+      "simulationState": "summary-complete",
+      "onExhausted": "fallback-summary"
+    },
+    "route-order": {
+      "kind": "route",
+      "default": "coach-order",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-mechanism": "correct"
+          },
+          "next": "multi-properties"
+        }
+      ]
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-order.md",
+      "scaffold": "worked-example",
+      "next": "order-mechanism",
+      "simulationState": "coach-reusable"
+    },
+    "multi-properties": {
+      "kind": "multi",
+      "promptRef": "episodes/L03/multi-properties.md",
+      "storeAs": "props",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionIds": [
+        "p-shape",
+        "p-unfold",
+        "p-reuse"
+      ],
+      "resolvesMisconceptions": [
+        "enzymes-are-living-germs",
+        "catalyst-is-consumed"
+      ],
+      "confirmFeedback": {
+        "en": "All three right — specific pocket shape, heat unfolding, and non-living reuse."
+      },
+      "incorrectFeedback": {
+        "en": "Check which statements match the non-living protein bench."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the enzyme rules together."
+      },
+      "options": [
+        {
+          "id": "p-shape",
+          "component": "specific",
+          "text": {
+            "en": "Each enzyme has a folded pocket shaped for one kind of stain"
+          },
+          "feedback": {
+            "en": "True — protease fits protein, while amylase fits starch."
+          }
+        },
+        {
+          "id": "p-unfold",
+          "component": "unfolds",
+          "text": {
+            "en": "Boiling water unfolds the enzyme pocket so it stops gripping the stain"
+          },
+          "feedback": {
+            "en": "True — 95 °C heat unravels the folded pocket permanently."
+          }
+        },
+        {
+          "id": "p-reuse",
+          "component": "reusable",
+          "text": {
+            "en": "One enzyme molecule detaches intact and can cut many stain strands"
+          },
+          "feedback": {
+            "en": "True — enzymes act as reusable helpers rather than being used up."
+          }
+        },
+        {
+          "id": "p-alive",
+          "component": "living-trap",
+          "text": {
+            "en": "Enzymes are living bacteria that die when the wash water boils"
+          },
+          "misconception": "enzymes-are-living-germs",
+          "feedback": {
+            "en": "Not true — an enzyme is a non-living protein molecule with no cell or DNA."
+          }
+        },
+        {
+          "id": "p-used-up",
+          "component": "consumed-trap",
+          "text": {
+            "en": "Each enzyme molecule is used up after cutting a single stain strand"
+          },
+          "misconception": "catalyst-is-consumed",
+          "feedback": {
+            "en": "Not true — protease detaches unchanged after cutting and works again."
+          }
+        }
+      ],
+      "next": "route-multi",
+      "simulationState": "summary-complete",
+      "onExhausted": "fallback-summary"
+    },
+    "route-multi": {
+      "kind": "route",
+      "default": "coach-multi-missing",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-properties": "correct"
+          },
+          "next": "transfer-oil"
+        },
+        {
+          "when": {
+            "@component.props.living-trap": "extra"
+          },
+          "next": "coach-multi-living"
+        },
+        {
+          "when": {
+            "@component.props.consumed-trap": "extra"
+          },
+          "next": "coach-multi-consumed"
+        }
+      ]
+    },
+    "coach-multi-living": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-living.md",
+      "scaffold": "direct-explanation",
+      "next": "multi-properties",
+      "simulationState": "coach-not-alive"
+    },
+    "coach-multi-consumed": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-consumed.md",
+      "scaffold": "direct-explanation",
+      "next": "multi-properties",
+      "simulationState": "coach-reusable"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-missing.md",
+      "scaffold": "direct-explanation",
+      "next": "multi-properties",
+      "simulationState": "summary-complete"
+    },
+    "transfer-oil": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/transfer-oil.md",
+      "storeAs": "xfer",
+      "correctOptionId": "lipase-warm",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "hotter-water-always-cleans-enzymes",
+        "one-enzyme-cleans-all-stains",
+        "enzymes-are-living-germs",
+        "catalyst-is-consumed"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — warm water keeps lipase's fat-cutting pocket folded and reusable."
+      },
+      "incorrectFeedback": {
+        "en": "Think about both the stain type (oil) and what 95 °C did to the enzyme pocket."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core enzyme rules together."
+      },
+      "options": [
+        {
+          "id": "more-heat",
+          "text": {
+            "en": "Keep the water boiling at 100 °C longer so the lipase cuts the oil faster"
+          },
+          "misconception": "hotter-water-always-cleans-enzymes",
+          "feedback": {
+            "en": "Boiling heat already unfolded the lipase pocket; keeping it at 100 °C will never make it fit oil."
+          }
+        },
+        {
+          "id": "use-protease",
+          "text": {
+            "en": "Switch to protease in warm water (35 °C) since protease cleaned egg white"
+          },
+          "misconception": "one-enzyme-cleans-all-stains",
+          "feedback": {
+            "en": "Protease fits protein stains like egg white, whereas cooking oil is fat and needs lipase."
+          }
+        },
+        {
+          "id": "add-more-used-up",
+          "text": {
+            "en": "Pour double the lipase into boiling water because the first dose got used up"
+          },
+          "misconception": "catalyst-is-consumed",
+          "feedback": {
+            "en": "Lipase was not used up — boiling heat unfolded it. Adding more to 95 °C water only unfolds the new dose too."
+          }
+        },
+        {
+          "id": "lipase-warm",
+          "text": {
+            "en": "Use lipase in warm water (35 °C) so its fat-cutting pocket stays folded and reusable"
+          },
+          "feedback": {
+            "en": "Correct — lipase matches fat stains, and warm water keeps its pocket intact."
+          }
+        }
+      ],
+      "next": "route-transfer",
+      "simulationState": "summary-complete",
+      "onExhausted": "fallback-summary"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-heat",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-oil": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "xfer": "more-heat"
+          },
+          "next": "coach-xfer-heat"
+        },
+        {
+          "when": {
+            "xfer": "use-protease"
+          },
+          "next": "coach-xfer-shape"
+        },
+        {
+          "when": {
+            "xfer": "add-more-used-up"
+          },
+          "next": "coach-xfer-reuse"
+        }
+      ]
+    },
+    "coach-xfer-heat": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-heat.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-oil",
+      "simulationState": "summary-complete"
+    },
+    "coach-xfer-shape": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-shape.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-oil",
+      "simulationState": "summary-complete"
+    },
+    "coach-xfer-reuse": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-reuse.md",
+      "scaffold": "direct-explanation",
+      "next": "transfer-oil",
+      "simulationState": "coach-reusable"
+    },
+    "route-exit": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "order-mechanism",
+          "skillId": "science.enzyme-specificity"
+        },
+        {
+          "from": "multi-properties",
+          "skillId": "science.enzyme-nonliving-catalyst"
+        },
+        {
+          "from": "transfer-oil",
+          "skillId": "science.enzyme-heat-denaturation"
+        }
+      ],
+      "simulationState": "summary-complete",
+      "summaryRef": "episodes/L03/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "order-mechanism",
+          "skillId": "science.enzyme-specificity"
+        },
+        {
+          "from": "multi-properties",
+          "skillId": "science.enzyme-nonliving-catalyst"
+        },
+        {
+          "from": "transfer-oil",
+          "skillId": "science.enzyme-heat-denaturation"
+        }
+      ],
+      "simulationState": "summary-complete",
+      "summaryRef": "episodes/L03/exit-supported.md"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "next": "exit-unresolved",
+      "simulationState": "summary-complete"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "evidence": [],
+      "simulationState": "summary-complete",
+      "summaryRef": "episodes/L03/exit-unresolved.md"
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": [],
+      "simulationState": "summary-complete",
+      "summaryRef": "episodes/L03/exit-skipped.md"
+    }
+  }
+}

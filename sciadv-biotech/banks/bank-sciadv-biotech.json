@@ -546,6 +546,84 @@
       "estimatedTimeSec": 120,
       "practice": "test",
       "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-055.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-specificity"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-056.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-specificity"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-057.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-heat-denaturation"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-058.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-heat-denaturation"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-059.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-nonliving-catalyst"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-060.json",
+      "type": "mcq-single@2",
+      "topicId": "enzymes-food-environment",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "science.enzyme-nonliving-catalyst"
+      ]
     }
   ],
   "authoring": {

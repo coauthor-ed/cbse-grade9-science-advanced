@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-048",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "practice": "daily",
+  "confidence": true,
+  "skills": [
+    "springs-machines.tension-along-string",
+    "springs-machines.unbalanced-pulley-motion"
+  ],
+  "stem": {
+    "en": "Case 1 ties a $4.9\\text{ N}$ bob to a wall hook over a pulley. Case 2 hangs two $4.9\\text{ N}$ bobs at rest. Compare tension."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both cases carry $4.9\\text{ N}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — each $4.9\\text{ N}$ bob is balanced by $4.9\\text{ N}$ of tension, whether anchored by a wall hook or a second bob."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Case 2 carries $9.8\\text{ N}$ (doubled)"
+      },
+      "isCorrect": false,
+      "misconception": "tension-adds-both-ends",
+      "feedback": {
+        "en": "The wall hook already pulled with $4.9\\text{ N}$ in Case 1; swapping it for another $4.9\\text{ N}$ bob keeps tension at $4.9\\text{ N}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Case 2 carries $0\\text{ N}$ (cancelled)"
+      },
+      "isCorrect": false,
+      "misconception": "equal-pulls-cancel-tension-to-zero",
+      "feedback": {
+        "en": "Balanced bobs have zero net force, while the stretched string between them still carries $4.9\\text{ N}$ of tension."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Pull stays only near the hook"
+      },
+      "isCorrect": false,
+      "misconception": "tension-local-to-heavy-side",
+      "feedback": {
+        "en": "In a light string over a smooth pulley, the same $4.9\\text{ N}$ tension runs along the whole string."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A second $4.9\\text{ N}$ bob supplies the exact same $4.9\\text{ N}$ anchoring pull as the wall hook, keeping string tension at $4.9\\text{ N}$."
+      },
+      "feedback": {
+        "en": "Yes — the wall hook and the second bob play identical roles at the far end of the rope."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Two hanging weights always add together to double the tension inside one string."
+      },
+      "feedback": {
+        "en": "Each bob cancels the pull on one end; tension equals a single weight ($4.9\\text{ N}$), not $9.8\\text{ N}$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "When two equal weights hang still, no tension remains in the middle of the string."
+      },
+      "feedback": {
+        "en": "Each hanging weight still needs $4.9\\text{ N}$ upward from the rope, so the rope stays under $4.9\\text{ N}$ tension."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In setup 1, the wall hook pulls with $4.9\\text{ N}$ to balance the hanging $4.9\\text{ N}$ bob. In setup 2, the second $4.9\\text{ N}$ bob provides that exact same $4.9\\text{ N}$ anchoring pull, so tension is $4.9\\text{ N}$ in both."
+  },
+  "hints": [
+    {
+      "en": "Draw the pull of the wall hook on the rope in setup 1 and compare it with the second bob in setup 2."
+    }
+  ],
+  "tags": [
+    "tension",
+    "equilibrium",
+    "pulley"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

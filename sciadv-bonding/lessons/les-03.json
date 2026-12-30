@@ -10,7 +10,7 @@
       "blockRef": "blocks/L03/blk-l03-s01.json"
     },
     {
-      "blockRef": "blocks/L03/blk-l03-s02.json"
+      "blockRef": "blocks/L03/blk-l03-s02-socratic.json"
     },
     {
       "blockRef": "blocks/L03/blk-l03-s03.json"
@@ -73,6 +73,9 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-25T15:56:02.863Z"
-  }
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-bonding-ch1"
 }

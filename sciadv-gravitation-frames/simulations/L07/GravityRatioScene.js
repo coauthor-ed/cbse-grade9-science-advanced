@@ -229,7 +229,7 @@ export class GravityRatioScene extends SimScene {
     ctx.beginPath(); ctx.arc(ax, cy, 3.5, 0, Math.PI * 2); ctx.fillStyle = c.label; ctx.fill();
     ctx.font = font(c, 700, lab); ctx.textBaseline = 'middle';
     ctx.fillStyle = c.label; ctx.textAlign = 'right';
-    ctx.fillText('surface', Ly.narrow ? ax - 6 : ax - 32, Ly.narrow ? surfY - 13 : surfY - 1);
+    ctx.fillText('surface', Ly.narrow ? ax - 6 : ax - 32, Ly.narrow ? surfY + 2 : surfY - 1);
     ctx.fillText('centre', Ly.narrow ? ax - 10 : ax - 12, cy + 14);
     // step s1: the probe above the surface (setup of s1: at the given height, no reading yet)
     // the up probe with its given h is the setup of s1 (always); the down probe from s2 on; the twin probe only
@@ -243,12 +243,10 @@ export class GravityRatioScene extends SimScene {
       const yProbe = surfY - hPx * (v.mstep === 's1' ? ease : 1);
       this._grBracket(ctx, c, tickX, surfY, surfY - hPx, v.changed.h ? c.s5ink : c.s1ink);
       // narrow: a tall lever h puts the pill low and wide - right-align it clear of the gauge and keep it
-      // below the column's rows (they reach further left than the column at this width)
+      // above the surface label & sphere rim, yet below the column's rows
       const hLab = 'h = ' + fmt(P.h) + KM;
-      // narrow: right-align the (wide) given pill at 288 so it clears the gauge, and keep it below
-      // the column's rows (they reach further left than the column at this width)
       const hx = Ly.narrow ? 288 : pillX;
-      const hy = Ly.narrow ? Math.max(Math.min(surfY - hPx / 2, surfY - 24), 220) : Math.min(surfY - hPx / 2, surfY - 24);
+      const hy = Ly.narrow ? Math.max(Math.min(surfY - hPx / 2, surfY - 46), 210) : Math.min(surfY - hPx / 2, surfY - 24);
       pill(ctx, c, hLab, hx, hy, { bg: given('h', c.s1), size: lab, align: Ly.narrow ? 'right' : 'left' });
       this._grProbe(ctx, c, ax, yProbe, c.s7, 1);
       hero.s1 = { x: ax, y: yProbe };

@@ -13,9 +13,26 @@
     "en": "Turn the law around: x = F/k = 5/250 = 0.02 m. The question asks for centimetres, and 0.02 m is 2 cm. The units check out as you divide: newtons over newtons per metre leaves metres."
   },
   "hints": [
-    { "en": "First find the extension in metres by dividing the force by the spring constant." },
-    { "en": "Convert your metres to centimetres at the end: 1 m is 100 cm." }
+    {
+      "en": "First find the extension in metres by dividing the force by the spring constant."
+    },
+    {
+      "en": "Convert your metres to centimetres at the end: 1 m is 100 cm."
+    }
   ],
-  "tags": ["Hooke's law", "spring constant", "unit conversion"],
-  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+  "tags": [
+    "Hooke's law",
+    "spring constant",
+    "unit conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  },
+  "skills": [
+    "springs-machines.hookes-law-proportionality",
+    "springs-machines.spring-stiffness-property"
+  ]
 }

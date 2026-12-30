@@ -1,0 +1,554 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch09.vacuum-drop.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.free-fall-g-mass-independence-vacuum.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Inside an evacuated vacuum tube (zero air), a 10 kg iron ball and a 1 g feather (or flat sheet vs crumpled ball) are released together from the same height. Which reaches the bottom first?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Both hit the bottom at the exact same instant (g is independent of mass in vacuum)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The 10 kg iron ball hits first because gravity pulls harder on it"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Both float because removing air removes gravity"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "With air pumped out, only gravity acts: compare a = F / m = (m g) / m for both objects."
+            },
+            "concreteScaffold": {
+              "en": "The 10 kg ball has more gravitational pull AND proportionally more inertia (mass), so m cancels and a = g for both!"
+            },
+            "conciseExplanation": {
+              "en": "In vacuum (or on the airless Moon), air resistance vanishes and all objects fall with the same acceleration g."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Why does a feather fall slower than an iron ball in a classroom?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Upward air resistance slows the wide light feather"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Gravity pulls less acceleration on lighter mass"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "vacuum-drop",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Vacuum Drop Tubes: 10 kg Iron Ball vs 1 g Feather",
+          "dropCase": "vacuum-tubes",
+          "inVacuum": 1,
+          "fallFrac": 0.55
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.vacuum-drop.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.free-fall-g-mass-independence-vacuum.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 10 kg rock is lowered down a deep shaft all the way to Earth's centre (d = R = 6400 km) where g drops to 0 m/s^2. What happens to its mass and its weight?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Its mass stays 10 kg (invariant), while its weight W = mg drops to 0 N"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Both its mass and its weight drop to zero at Earth's centre"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Its mass stays 10 kg and its weight grows huge at the centre"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Distinguish invariant mass m (amount of matter in kg) from location-dependent weight W = m g (in N)."
+            },
+            "concreteScaffold": {
+              "en": "Mass stays 10 kg everywhere; at Earth's centre g = 0 m/s^2, so W = 10 x 0 = 0 N."
+            },
+            "conciseExplanation": {
+              "en": "Mass is a constant property of the object, while weight W = mg vanishes wherever local g = 0."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does moving a 10 kg rock to the Moon or Earth's centre change its mass?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — mass stays 10 kg"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — mass becomes 0 kg"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "vacuum-drop",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Lowering a 10 kg Rock to Earth's Centre (d = R)",
+          "dropCase": "mine-depth",
+          "depthFrac": 0.5
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.vacuum-drop.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.free-fall-g-mass-independence-vacuum.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "On the airless Moon, an astronaut drops a heavy metal hammer and a light bird feather from the same height at the same instant. Which lands first?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Both hit the lunar ground at the exact same instant (no air drag on the Moon)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The heavy hammer hits first because the Moon pulls harder on it"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Neither falls because there is no air on the Moon"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the Moon has air resistance AND whether the Moon has gravity."
+            },
+            "concreteScaffold": {
+              "en": "The Moon has real gravity (about 1/6 of Earth's) and zero air, so both fall together with the same acceleration g_Moon."
+            },
+            "conciseExplanation": {
+              "en": "Without air resistance, all objects share the same free-fall acceleration regardless of mass."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does removing air remove gravity?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — gravity still pulls both down together"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "vacuum-drop",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Airless Moon Drop: Heavy Hammer vs Light Feather",
+          "dropCase": "vacuum-tubes",
+          "inVacuum": 1,
+          "fallFrac": 0.65
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.vacuum-drop.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch09.free-fall-g-mass-independence-vacuum.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Two identical 5 g paper sheets — one flat and one crumpled into a tight ball — are dropped together inside an evacuated vacuum tube. What happens?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Both fall side by side and land at the same instant because air resistance is gone"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The crumpled ball still lands first because compact shapes always fall faster"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The flat sheet lands first because it has more surface area"
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask why the crumpled ball beats the flat sheet in classroom air, and what changes in vacuum."
+            },
+            "concreteScaffold": {
+              "en": "In air, upward drag slows the wide flat sheet; in vacuum, air drag is zero so shape does not affect fall rate."
+            },
+            "conciseExplanation": {
+              "en": "Free fall in vacuum is independent of both mass and shape."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In classroom air, what slows the flat paper sheet?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Upward air resistance"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Weaker gravity"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "vacuum-drop",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "5 g Flat Sheet vs 5 g Crumpled Ball in Vacuum",
+          "dropCase": "vacuum-tubes",
+          "inVacuum": 1,
+          "fallFrac": 0.45
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch09.vacuum-drop.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check the snag on free fall in vacuum:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know without air resistance, all masses fall together at the same acceleration g."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought a heavier iron ball must fall faster even in a vacuum because gravity pulls harder on it."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch09.vacuum-drop.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "forMisconception": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+      "skills": [
+        "phys.c09.ch09.free-fall-g-mass-independence-vacuum"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply mass-independent free fall g back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the mechanics sandbox, with all air pumped out (VACUUM), predict how the 10 kg iron ball and 1 g feather fall:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-heavy",
+                "label": {
+                  "en": "The 10 kg ball still reaches the bottom long before the feather"
+                }
+              },
+              {
+                "id": "p-tie",
+                "label": {
+                  "en": "Both fall side by side and touch the bottom at the exact same instant"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Toggle AIR vs VACUUM and drag Drop Time Progress in the mechanics sandbox to watch both tubes."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "vacuum-drop",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State why heavier and lighter objects fall at the exact same rate in vacuum."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Free-fall acceleration g = GM/R^2 is independent of the falling object's mass; only air drag separates them in air."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Heavier objects always accelerate faster under gravity even without air."
+                },
+                "misconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Switch the button to VACUUM and drag Drop Time Progress to 1.0."
+            },
+            "concreteScaffold": {
+              "en": "In air, upward drag slows the feather; in vacuum, drag is zero so both share a = g = 9.8 m/s^2."
+            },
+            "conciseExplanation": {
+              "en": "More mass means more gravitational pull AND proportionally more inertia, so acceleration g stays identical."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "On the airless Moon, which lands first: a heavy hammer or a light feather?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "They land at the exact same instant"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The heavy hammer"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

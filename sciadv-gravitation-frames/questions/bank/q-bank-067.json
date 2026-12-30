@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.bob-tilt-acceleration"
+  ],
+  "stem": {
+    "en": "After speeding up, a bus cruises at a steady 15 m/s on a straight road. How does a roof-hung bob hang now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Tilted back by air push"
+      },
+      "isCorrect": false,
+      "misconception": "backward-push-in-accelerating-frame",
+      "feedback": {
+        "en": "A tilt only happens during acceleration; steady straight motion has zero acceleration and no backward push."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Tilted forward to keep moving"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "By inertia, a bob already moving at 15 m/s needs zero horizontal force to stay at 15 m/s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight down at zero tilt"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — at steady velocity the acceleration is zero, so the string hangs straight up balancing weight alone."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Tilted back by gravity alone"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-tilts-with-motion",
+      "feedback": {
+        "en": "Gravity pulls straight down regardless of how fast the bus cruises."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At steady velocity acceleration is zero, so zero horizontal string pull is needed and the bob hangs straight down."
+      },
+      "feedback": {
+        "en": "Exactly — vertical string tension balances downward weight cleanly at 0°."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Moving at 15 m/s still requires a constant forward horizontal pull from the tilted string."
+      },
+      "feedback": {
+        "en": "An object moving at steady velocity needs zero net force to keep its speed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "As long as the bus is moving forward, the cabin air pushes the bob backward."
+      },
+      "feedback": {
+        "en": "The air inside the closed bus moves along at 15 m/s too, so nothing pushes the bob back."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When a bus cruises at a steady speed in a straight line, its acceleration is zero. By Newton's first law, the bob needs zero horizontal net force to keep moving at 15 m/s, so the string hangs straight vertically at 0°."
+  },
+  "hints": [
+    {
+      "en": "Check the bus's acceleration when its speed stays steady along a straight road."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "inertia",
+    "steady-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

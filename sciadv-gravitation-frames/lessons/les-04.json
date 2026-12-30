@@ -11,7 +11,7 @@
       "blockRef": "blocks/L04/blk-l04-s01.json"
     },
     {
-      "blockRef": "blocks/L04/blk-l04-s02.json",
+      "blockRef": "blocks/L04/blk-l04-s02-socratic.json",
       "core": true
     },
     {
@@ -60,6 +60,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-23T01:48:44.064Z"
-  }
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "socraticRepairMode": "socratic"
 }

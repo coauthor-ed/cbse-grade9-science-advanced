@@ -39,7 +39,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-30",
   "features": {
     "story": false,
     "games": true,
@@ -89,6 +89,6 @@
       null
     ]
   },
-  "sizeMB": 1.5,
+  "sizeMB": 1.6,
   "estHours": 2.5
 }

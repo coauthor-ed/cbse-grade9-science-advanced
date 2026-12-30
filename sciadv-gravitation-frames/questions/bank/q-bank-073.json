@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "topicId": "orbital-motion",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.tangent-inertia-cut",
+    "gravitation-frames.centripetal-gravity-orbit"
+  ],
+  "stem": {
+    "en": "An asteroid circles a star counterclockwise. Passing west of the star heading south, gravity vanishes. Which way does it travel?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Straight west away from star"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "West is straight outward along the radius; nothing pushes the asteroid outward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Curving onward toward the east"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Without the star's inward pull bending its path, all curving stops immediately."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Slows down and stops at once"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "In empty space, no friction opposes motion — the asteroid keeps its southward speed by inertia."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Straight south along the tangent"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — it was heading south along the tangent, so inertia keeps it going straight south."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A circling asteroid gets pushed straight outward along the radius when gravity stops."
+      },
+      "feedback": {
+        "en": "Only an inward pull acted toward the star; removing it leaves only the asteroid's southward velocity."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The star's inward gravity was the only force bending its southward velocity; once gone, inertia keeps it straight south."
+      },
+      "feedback": {
+        "en": "Yes — steady tangential velocity continues straight south at 90° to the radius."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without an ongoing pull from the star, the asteroid loses speed and stops."
+      },
+      "feedback": {
+        "en": "In empty space with no friction, a body needs zero pull to keep coasting at constant speed."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Passing west of the star, the asteroid's velocity points straight south along the tangent. With the star's inward gravity switched off, no force turns or slows it, so by inertia it flies straight south."
+  },
+  "hints": [
+    {
+      "en": "Look at which direction the asteroid was heading at the instant gravity vanished."
+    }
+  ],
+  "tags": [
+    "orbital-motion",
+    "tangent",
+    "centripetal-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

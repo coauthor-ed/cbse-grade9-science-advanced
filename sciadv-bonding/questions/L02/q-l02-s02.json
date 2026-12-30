@@ -12,7 +12,7 @@
     {
       "id": "a",
       "text": {
-        "en": "Eight — every bonded atom reaches a full octet as soon as it shares pairs with fluorine."
+        "en": "Eight \u2014 every bonded atom reaches a full octet as soon as it shares pairs with fluorine."
       },
       "feedback": {
         "en": "Not every atom reaches eight. Beryllium brings only two outer electrons, so forming two single bonds gives four around it."
@@ -25,7 +25,7 @@
     {
       "id": "b",
       "text": {
-        "en": "Two — only the two outer electrons beryllium started with count inside both bonds."
+        "en": "Two \u2014 only the two outer electrons beryllium started with count inside both bonds."
       },
       "feedback": {
         "en": "A shared pair counts toward both bonded atoms. Each bond adds one fluorine electron alongside beryllium's own electron."
@@ -39,7 +39,7 @@
     {
       "id": "c",
       "text": {
-        "en": "Four — two shared pairs join beryllium to fluorine, giving four electrons around Be."
+        "en": "Four \u2014 two shared pairs join beryllium to fluorine, giving four electrons around Be."
       },
       "feedback": {
         "en": "Correct. Beryllium shares its two outer electrons in two bonds, and each shared pair counts two electrons around beryllium."
@@ -48,7 +48,7 @@
     {
       "id": "d",
       "text": {
-        "en": "Six — the same valence count as boron, because both atoms sit side by side in row 2."
+        "en": "Six \u2014 the same valence count as boron, because both atoms sit side by side in row 2."
       },
       "feedback": {
         "en": "Boron reaches six because it brings three outer electrons and forms three bonds. Beryllium brings only two, so it stops at four."
@@ -69,7 +69,7 @@
         "en": "Every covalent bond adds four electrons to the central atom, bringing beryllium up to 8."
       },
       "feedback": {
-        "en": "One single bond is one shared pair — 2 electrons, not 4. Two single bonds give 4 electrons around beryllium."
+        "en": "One single bond is one shared pair \u2014 2 electrons, not 4. Two single bonds give 4 electrons around beryllium."
       }
     },
     {
@@ -84,7 +84,7 @@
   ],
   "correctReasonId": "r1",
   "explanation": {
-    "en": "Beryllium brings two outer electrons and shares one in each of its two single bonds with fluorine. Each shared pair counts two electrons toward both atoms, so the count around beryllium reads 2 x 2 = 4 — an incomplete octet."
+    "en": "Beryllium brings two outer electrons and shares one in each of its two single bonds with fluorine. Each shared pair counts two electrons toward both atoms, so the count around beryllium reads 2 x 2 = 4 \u2014 an incomplete octet."
   },
   "hints": [
     {
@@ -99,5 +99,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-bonding/pack.json",
+    "targetSkillId": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "b": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "d": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+    "returnCheckCellId": "chem.c09.ch03.brackets.check.bd1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
   }
 }

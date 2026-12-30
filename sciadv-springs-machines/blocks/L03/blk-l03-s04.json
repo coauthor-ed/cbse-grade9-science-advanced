@@ -4,11 +4,11 @@
   "markdownRef": "blocks/L03/blk-l03-s04.md",
   "simulation": {
     "src": "simulations/L03/WordRootsScene.js",
-    "position": "right",
-    "fullWidth": true
+    "position": "right"
   },
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
   }

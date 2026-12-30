@@ -26,6 +26,7 @@
     { "blockRef": "blocks/L06/blk-l06-s06.json" },
     { "blockRef": "questions/L06/q-l06-s06.json" },
     { "blockRef": "blocks/L06/blk-l06-s07.json" },
+    { "blockRef": "questions/L06/q-l06-p01.json" },
     { "blockRef": "blocks/L06/blk-l06-game.json" },
     { "blockRef": "questions/L06/q-l06-review.json" },
     { "blockRef": "blocks/L06/blk-l06-s08.json" }

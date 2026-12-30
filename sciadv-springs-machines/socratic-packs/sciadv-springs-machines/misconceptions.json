@@ -1,0 +1,51 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "disruptsSkill": "phys.c09.laws.net-force-and-action-reaction",
+      "claim": {
+        "en": "An object moving at constant velocity in the absence of friction must still have a net forward force acting on it."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-holding-load-does-mechanical-work",
+      "disruptsSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "claim": {
+        "en": "Holding a heavy suitcase stationary performs positive mechanical work on the suitcase."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+      "disruptsSkill": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+      "claim": {
+        "en": "Earth's gravitational pull performs large positive work on a satellite during each revolution around a circular orbit because the satellite moves a huge distance."
+      },
+      "rootedIn": {
+        "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "Circular satellite orbit and level-ground luggage porter",
+          "contextNote": "Multiplying force magnitude by distance travelled without checking alignment along the force line misses 90\u00b0 zero-work orthogonality."
+        }
+      }
+    },
+    {
+      "id": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "disruptsSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "claim": {
+        "en": "Carrying a box to the top floor via a long winding staircase stores more gravitational potential energy in the box than lifting it straight up to the same floor by elevator."
+      },
+      "rootedIn": {
+        "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "Vertical lift vs zig-zag staircase elevation to height h",
+          "contextNote": "Counting horizontal tread length toward work against vertical gravity ignores zero gravitational work on horizontal displacements."
+        }
+      }
+    }
+  ]
+}

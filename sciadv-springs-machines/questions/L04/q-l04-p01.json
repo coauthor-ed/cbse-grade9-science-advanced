@@ -1,0 +1,488 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-springs-machines-ch1",
+  "topicId": "hookes-law-calibration",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Calibrating a lab spring balance"
+  },
+  "stem": {
+    "en": "A physics lab bench has a hanging brass spring beside a vertical centimetre ruler. Before weighing a parcel, you calibrate the spring with a known brass weight.\n\n- Natural (unloaded) length: $L_0 = {{p.L0}}\\text{ cm}$\n- Calibration weight: $F_1 = {{p.F1}}\\text{ N}$, stretching the spring to total length $L_1 = {{p.L1}}\\text{ cm}$\n- Elastic limit: maximum extension $x_{\\max} = {{p.xMax}}\\text{ cm}$ past the natural length\n- Parcel weight to hang next: $F_2 = {{p.F2}}\\text{ N}$\n\nWithin the elastic limit, the spring obeys Hooke's law $F = kx$.\n\n> **Symbols:** Let $k$ be the spring constant (in $\\text{N/cm}$), $x_2$ be the extension under the parcel (in $\\text{cm}$), and $L_2$ be the total stretched length under the parcel (in $\\text{cm}$)."
+  },
+  "hero": {
+    "en": "spring rig and F-x plot"
+  },
+  "params": {
+    "L0": 20,
+    "L1": 25,
+    "F1": 10,
+    "F2": 16,
+    "xMax": 10
+  },
+  "simulation": {
+    "src": "simulations/L04/SpringBalanceProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Unloaded, the spring is $L_0 = {{p.L0}}\\text{ cm}$ long. Hanging the $F_1 = {{p.F1}}\\text{ N}$ calibration weight stretches it to $L_1 = {{p.L1}}\\text{ cm}$."
+      },
+      "ask": {
+        "en": "How do you find the spring constant $k$ (in $\\text{N/cm}$)?"
+      },
+      "options": [
+        {
+          "id": "useTotalLength",
+          "method": "useTotalLength",
+          "kind": "trap",
+          "misconception": "k-from-total-length",
+          "label": {
+            "en": "Divide the calibration load $F_1$ by the total stretched length $L_1$"
+          },
+          "work": [
+            {
+              "en": "Use the total stretched length in $k = F_1 \\div L_1$"
+            },
+            {
+              "en": "Substitute $F_1 = {{p.F1}}\\text{ N}$ and $L_1 = {{p.L1}}\\text{ cm}$"
+            },
+            {
+              "en": "$k = {{p.F1}} \\div {{p.L1}} = {{claim.k}}\\text{ N/cm}$"
+            }
+          ],
+          "result": {
+            "en": "It gives a spring constant of ${{claim.k}}\\text{ N/cm}$."
+          },
+          "contradiction": {
+            "en": "Hooke's law $F = kx$ uses only the extension past natural length, not the total length $L_1$. The first ${{p.L0}}\\text{ cm}$ is the unloaded spring and takes no force to hold. Only the extra ${{truth.x1}}\\text{ cm}$ of stretch was caused by ${{p.F1}}\\text{ N}$, so $k = {{p.F1}} \\div {{truth.x1}} = {{truth.k}}\\text{ N/cm}$, not ${{claim.k}}\\text{ N/cm}$."
+          }
+        },
+        {
+          "id": "useExtension",
+          "method": "useExtension",
+          "kind": "right",
+          "label": {
+            "en": "Subtract $L_0$ from $L_1$ to get the calibration extension, then divide $F_1$ by that extension"
+          },
+          "work": [
+            {
+              "en": "Calibration extension: $x_1 = L_1 - L_0 = {{p.L1}} - {{p.L0}} = {{truth.x1}}\\text{ cm}$"
+            },
+            {
+              "en": "Hooke's law gives $k = F_1 \\div x_1 = {{p.F1}} \\div {{truth.x1}}$"
+            },
+            {
+              "en": "Spring constant: $k = {{truth.k}}\\text{ N/cm}$"
+            }
+          ],
+          "result": {
+            "en": "Measuring the stretch from $L_0$ gives $x_1 = {{truth.x1}}\\text{ cm}$, so $k = {{truth.k}}\\text{ N/cm}$."
+          }
+        },
+        {
+          "id": "invertRatio",
+          "method": "invertRatio",
+          "kind": "trap",
+          "misconception": "invert-spring-constant",
+          "label": {
+            "en": "Subtract $L_0$ from $L_1$ to get the calibration extension, then divide that extension by $F_1$"
+          },
+          "work": [
+            {
+              "en": "Calibration extension: $x_1 = L_1 - L_0 = {{p.L1}} - {{p.L0}} = {{truth.x1}}\\text{ cm}$"
+            },
+            {
+              "en": "Divide extension by force: $x_1 \\div F_1 = {{truth.x1}} \\div {{p.F1}}$"
+            },
+            {
+              "en": "Claimed constant: ${{claim.k}}\\text{ cm/N}$"
+            }
+          ],
+          "result": {
+            "en": "It computes ${{claim.k}}$ (which is in $\\text{cm/N}$, not $\\text{N/cm}$)."
+          },
+          "contradiction": {
+            "en": "Dividing extension by force gives ${{claim.k}}\\text{ cm/N}$ — how far the spring stretches per newton — which is the reciprocal of $k$, not $k$. Rearranging $F = kx$ gives $k = F \\div x = {{p.F1}} \\div {{truth.x1}} = {{truth.k}}\\text{ N/cm}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "You remove the calibration weight and hang the $F_2 = {{p.F2}}\\text{ N}$ parcel on the same spring (elastic limit $x_{\\max} = {{p.xMax}}\\text{ cm}$)."
+      },
+      "ask": {
+        "en": "How do you find the spring's extension $x_2$ under the parcel?"
+      },
+      "options": [
+        {
+          "id": "multiplyByK",
+          "method": "multiplyByK",
+          "kind": "trap",
+          "misconception": "multiply-force-by-k",
+          "label": {
+            "en": "Multiply the parcel weight $F_2$ by the spring constant $k$"
+          },
+          "work": [
+            {
+              "en": "Use $x_2 = F_2 \\times k$"
+            },
+            {
+              "en": "Substitute $F_2 = {{p.F2}}\\text{ N}$ and $k = {{truth.k}}\\text{ N/cm}$"
+            },
+            {
+              "en": "$x_2 = {{p.F2}} \\times {{truth.k}} = {{claim.x2}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts an extension of ${{claim.x2}}\\text{ cm}$."
+          },
+          "contradiction": {
+            "en": "In $F = kx$, solving for $x$ divides both sides by $k$: $x_2 = F_2 \\div k$. Multiplying by $k$ would make a stiffer spring stretch farther and mixes up the units. Really $x_2 = {{p.F2}} \\div {{truth.k}} = {{truth.x2}}\\text{ cm}$, not ${{claim.x2}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "divideByK",
+          "method": "divideByK",
+          "kind": "right",
+          "label": {
+            "en": "Divide the parcel weight $F_2$ by the spring constant $k$, then check against the elastic limit $x_{\\max}$"
+          },
+          "work": [
+            {
+              "en": "Rearrange $F = kx$ to $x_2 = F_2 \\div k$"
+            },
+            {
+              "en": "Substitute $F_2 = {{p.F2}}\\text{ N}$ and $k = {{truth.k}}\\text{ N/cm}$: $x_2 = {{p.F2}} \\div {{truth.k}} = {{truth.x2}}\\text{ cm}$"
+            },
+            {
+              "when": "withinLimit",
+              "en": "Compare with elastic limit: ${{truth.x2}}\\text{ cm} \\le {{p.xMax}}\\text{ cm}$ (within limit, ${{truth.margin}}\\text{ cm}$ of headroom left)"
+            },
+            {
+              "when": "!withinLimit",
+              "en": "Compare with elastic limit: ${{truth.x2}}\\text{ cm} > {{p.xMax}}\\text{ cm}$ (exceeds elastic limit by ${{truth.overExt}}\\text{ cm}$; maximum linear load is $F_{\\max} = {{truth.fMax}}\\text{ N}$)"
+            }
+          ],
+          "result": {
+            "en": "Dividing $F_2$ by $k$ gives $x_2 = {{truth.x2}}\\text{ cm}$, which is checked against the ${{p.xMax}}\\text{ cm}$ elastic limit."
+          }
+        },
+        {
+          "id": "addForceDiff",
+          "method": "addForceDiff",
+          "kind": "trap",
+          "misconception": "add-force-difference-to-extension",
+          "label": {
+            "en": "Add the extra weight $F_2 - F_1$ directly to the calibration extension $x_1$"
+          },
+          "work": [
+            {
+              "en": "Extra weight: $F_2 - F_1 = {{p.F2}} - {{p.F1}} = {{truth.dF}}\\text{ N}$"
+            },
+            {
+              "en": "Add directly to calibration extension $x_1 = {{truth.x1}}\\text{ cm}$"
+            },
+            {
+              "en": "$x_2 = {{truth.x1}} + {{truth.dF}} = {{claim.x2}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "It adds newtons to centimetres and predicts an extension of ${{claim.x2}}\\text{ cm}$."
+          },
+          "contradiction": {
+            "en": "You cannot add ${{truth.dF}}\\text{ N}$ directly to ${{truth.x1}}\\text{ cm}$ — each extra newton adds only a fraction of a centimetre, not a full centimetre. Dividing the extra ${{truth.dF}}\\text{ N}$ by $k = {{truth.k}}\\text{ N/cm}$ adds ${{truth.dxFromCal}}\\text{ cm}$, giving $x_2 = {{truth.x1}} + {{truth.dxFromCal}} = {{truth.x2}}\\text{ cm}$, not ${{claim.x2}}\\text{ cm}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now you read the bottom pointer on the vertical centimetre ruler while the $F_2 = {{p.F2}}\\text{ N}$ parcel hangs on the spring."
+      },
+      "ask": {
+        "en": "How do you find the spring's total stretched length $L_2$ under the parcel?"
+      },
+      "options": [
+        {
+          "id": "addToNatural",
+          "method": "addToNatural",
+          "kind": "right",
+          "label": {
+            "en": "Add the parcel extension $x_2$ to the natural length $L_0$"
+          },
+          "work": [
+            {
+              "en": "Start from the unloaded natural length: $L_2 = L_0 + x_2$"
+            },
+            {
+              "en": "Substitute $L_0 = {{p.L0}}\\text{ cm}$ and $x_2 = {{truth.x2}}\\text{ cm}$: $L_2 = {{p.L0}} + {{truth.x2}} = {{truth.L2}}\\text{ cm}$"
+            },
+            {
+              "when": "withinLimit",
+              "en": "Since ${{truth.x2}}\\text{ cm} \\le {{p.xMax}}\\text{ cm}$, the spring stays elastic and the pointer stops at ${{truth.L2}}\\text{ cm}$"
+            },
+            {
+              "when": "!withinLimit",
+              "en": "Warning: ${{truth.x2}}\\text{ cm} > {{p.xMax}}\\text{ cm}$ exceeds the elastic limit, so a real spring stretches past the Hooke's-law prediction of ${{truth.L2}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "Starting from the unloaded length $L_0 = {{p.L0}}\\text{ cm}$ and adding $x_2 = {{truth.x2}}\\text{ cm}$ gives $L_2 = {{truth.L2}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "addToCalLength",
+          "method": "addToCalLength",
+          "kind": "trap",
+          "misconception": "add-extension-to-calibrated-length",
+          "label": {
+            "en": "Add the parcel extension $x_2$ to the calibration stretched length $L_1$"
+          },
+          "work": [
+            {
+              "en": "Start from the calibrated length $L_1 = {{p.L1}}\\text{ cm}$"
+            },
+            {
+              "en": "Add the parcel extension $x_2 = {{truth.x2}}\\text{ cm}$: $L_2 = L_1 + x_2$"
+            },
+            {
+              "en": "$L_2 = {{p.L1}} + {{truth.x2}} = {{claim.L2}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "It gives a total length of ${{claim.L2}}\\text{ cm}$."
+          },
+          "contradiction": {
+            "en": "The calibration weight was removed before hanging the parcel. Because $L_1 = {{p.L1}}\\text{ cm}$ already includes the ${{truth.x1}}\\text{ cm}$ calibration stretch, adding the full parcel extension $x_2 = {{truth.x2}}\\text{ cm}$ to $L_1$ double-counts ${{truth.x1}}\\text{ cm}$. Measure $x_2$ from the natural length $L_0 = {{p.L0}}\\text{ cm}$: $L_2 = {{p.L0}} + {{truth.x2}} = {{truth.L2}}\\text{ cm}$, not ${{claim.L2}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "scaleTotalLength",
+          "method": "scaleTotalLength",
+          "kind": "trap",
+          "misconception": "total-length-confused-with-extension",
+          "label": {
+            "en": "Multiply the calibration total length $L_1$ by the load ratio $F_2 \\div F_1$"
+          },
+          "work": [
+            {
+              "en": "Load ratio: $F_2 \\div F_1 = {{p.F2}} \\div {{p.F1}} = {{truth.loadRatio}}$"
+            },
+            {
+              "en": "Multiply the total calibrated length $L_1 = {{p.L1}}\\text{ cm}$ by ${{truth.loadRatio}}$"
+            },
+            {
+              "en": "$L_2 = {{p.L1}} \\times {{truth.loadRatio}} = {{claim.L2}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "It scales the entire ${{p.L1}}\\text{ cm}$ length by ${{truth.loadRatio}}$ and predicts ${{claim.L2}}\\text{ cm}$."
+          },
+          "contradiction": {
+            "en": "Only the extension scales with load — the ${{p.L0}}\\text{ cm}$ natural length does not grow when you hang a heavier weight. Scaling $L_1$ also scales $L_0$ by ${{truth.loadRatio}}$. Scaling only $x_1 = {{truth.x1}}\\text{ cm}$ gives $x_2 = {{truth.x2}}\\text{ cm}$ and $L_2 = {{p.L0}} + {{truth.x2}} = {{truth.L2}}\\text{ cm}$, not ${{claim.L2}}\\text{ cm}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "L0": 16,
+      "L1": 20,
+      "F1": 12,
+      "F2": 27,
+      "xMax": 14
+    },
+    "stem": {
+      "en": "You swap to a stiffer brass spring on the same lab rig and calibrate it with a new weight before hanging a heavier parcel.\n\n- Natural (unloaded) length: $L_0 = {{p.L0}}\\text{ cm}$\n- Calibration weight: $F_1 = {{p.F1}}\\text{ N}$, stretching the spring to total length $L_1 = {{p.L1}}\\text{ cm}$\n- Elastic limit: maximum extension $x_{\\max} = {{p.xMax}}\\text{ cm}$ past the natural length\n- Parcel weight to hang next: $F_2 = {{p.F2}}\\text{ N}$\n\nWithin the elastic limit, the spring obeys Hooke's law $F = kx$.\n\n> **Symbols:** Let $k$ be the spring constant (in $\\text{N/cm}$), $x_2$ be the extension under the parcel (in $\\text{cm}$), and $L_2$ be the total stretched length under the parcel (in $\\text{cm}$)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "k",
+        "unit": "N/cm",
+        "units": [
+          "N/cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) spring constant $k$, in N/cm"
+        },
+        "hints": [
+          {
+            "en": "First find the calibration extension by subtracting natural length from stretched length: $x_1 = L_1 - L_0$."
+          },
+          {
+            "en": "Divide the calibration force $F_1$ by the extension $x_1$: $k = F_1 \\div x_1$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Calibration extension: $x_1 = L_1 - L_0 = {{p.L1}} - {{p.L0}} = {{truth.x1}}\\text{ cm}$"
+          },
+          {
+            "en": "Use Hooke's law $k = F_1 \\div x_1 = {{p.F1}} \\div {{truth.x1}}$"
+          },
+          {
+            "en": "Spring constant: $k = {{truth.k}}\\text{ N/cm}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "x2",
+        "unit": "cm",
+        "units": [
+          "cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) extension $x_2$ under the parcel, in cm"
+        },
+        "hints": [
+          {
+            "en": "Turn $F = kx$ around to solve for extension: $x_2 = F_2 \\div k$."
+          },
+          {
+            "en": "Check that your extension does not exceed the elastic limit $x_{\\max} = {{p.xMax}}\\text{ cm}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Rearrange $F = kx$ to $x_2 = F_2 \\div k$"
+          },
+          {
+            "en": "Substitute $F_2 = {{p.F2}}\\text{ N}$ and $k = {{truth.k}}\\text{ N/cm}$: $x_2 = {{p.F2}} \\div {{truth.k}} = {{truth.x2}}\\text{ cm}$"
+          },
+          {
+            "en": "Check elastic limit: ${{truth.x2}}\\text{ cm} \\le {{p.xMax}}\\text{ cm}$ (within limit)"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "L2",
+        "unit": "cm",
+        "units": [
+          "cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) total stretched length $L_2$ under the parcel, in cm"
+        },
+        "hints": [
+          {
+            "en": "Add the parcel extension $x_2$ to the unloaded natural length $L_0$, not to $L_1$."
+          },
+          {
+            "en": "Compute $L_2 = L_0 + x_2$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Total stretched length: $L_2 = L_0 + x_2$"
+          },
+          {
+            "en": "Substitute $L_0 = {{p.L0}}\\text{ cm}$ and $x_2 = {{truth.x2}}\\text{ cm}$"
+          },
+          {
+            "en": "$L_2 = {{p.L0}} + {{truth.x2}} = {{truth.L2}}\\text{ cm}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "N/cm",
+      "cm"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "F2",
+        "param": "F2",
+        "values": [
+          12,
+          16,
+          20,
+          24
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Parcel weight"
+        }
+      },
+      {
+        "id": "F1",
+        "param": "F1",
+        "values": [
+          8,
+          10,
+          20
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Calibration weight"
+        }
+      },
+      {
+        "id": "xMax",
+        "param": "xMax",
+        "values": [
+          6,
+          10,
+          14
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Elastic limit"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "x1",
+      "fMax"
+    ],
+    "rows": [
+      "k",
+      "x2",
+      "L2"
+    ]
+  },
+  "method": {
+    "en": "Subtract the natural length $L_0$ from the calibrated length $L_1$ to get the calibration extension $x_1$, then divide $F_1$ by $x_1$ to get $k$. Divide the parcel weight $F_2$ by $k$ and check that the extension stays within $x_{\\max}$. Add the extension $x_2$ to the natural length $L_0$ to get the total length $L_2$."
+  },
+  "explanation": {
+    "en": "(a) Calibration extension is $x_1 = L_1 - L_0$, so $k = F_1 \\div x_1$. (b) From $F = kx$, the parcel extension is $x_2 = F_2 \\div k$, valid while $x_2 \\le x_{\\max}$. (c) Total stretched length is $L_2 = L_0 + x_2$."
+  },
+  "tags": [
+    "Hooke's law",
+    "spring constant",
+    "elastic limit",
+    "calibration",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "socratic-pack@1",
+  "packId": "sciadv-bonding-c09",
+  "title": {
+    "en": "Class 9 Adv Chemistry: Valence Shells & Chemical Bonding"
+  },
+  "fidelityTierLabels": {
+    "1": "Class 9\u201310 Secondary Intuition & Macroscopic Model",
+    "2": "Class 11\u201312 Core NCERT Operational & Mechanistic Model",
+    "3": "Class 11\u201312 Formal Calculus, Quantum & Thermodynamic Model"
+  },
+  "detourBudgetDefaults": {
+    "maxEdgeCost": 2.5,
+    "maxElapsedMs": 210000,
+    "maxFailedRepairAttempts": 2,
+    "enforceFidelityCeiling": true
+  },
+  "refs": {
+    "skills": "skills.json",
+    "misconceptions": "misconceptions.json",
+    "workbenches": "workbenches.json",
+    "cells": [
+      "cells/chem-c09-ch03-brackets.json",
+      "cells/chem-c09-ch04-isotopes.json",
+      "cells/chem-c09-ch04-octet-cap.json"
+    ]
+  }
+}

@@ -9,22 +9,30 @@
   "options": [
     {
       "id": "a",
-      "text": { "en": "The bottom thread, because it is tied directly to the heaviest bob." },
+      "text": {
+        "en": "The bottom thread, because it is tied directly to the heaviest bob."
+      },
       "isCorrect": false
     },
     {
       "id": "b",
-      "text": { "en": "The middle thread, because it is stretched between the other two threads." },
+      "text": {
+        "en": "The middle thread, because it is stretched between the other two threads."
+      },
       "isCorrect": false
     },
     {
       "id": "c",
-      "text": { "en": "All three threads carry the same tension, because it is one continuous string." },
+      "text": {
+        "en": "All three threads carry the same tension, because it is one continuous string."
+      },
       "isCorrect": false
     },
     {
       "id": "d",
-      "text": { "en": "The top thread, because it holds all three bobs below it, together 6 kg." },
+      "text": {
+        "en": "The top thread, because it holds all three bobs below it, together 6 kg."
+      },
       "isCorrect": true
     }
   ],
@@ -33,6 +41,32 @@
     "en": "Each thread carries whatever hangs below it: the bottom thread holds 3 kg (29.4 N), the middle holds the 1 kg and 3 kg bobs (39.2 N), and the top holds all 6 kg (58.8 N), so the top tension is the largest."
   },
   "hints": [],
-  "tags": ["tension", "weight"],
-  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+  "tags": [
+    "tension",
+    "weight"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  },
+  "skills": [
+    "springs-machines.tension-along-string"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-springs-machines/pack.json",
+    "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "b": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "c": "phys.mc.c09-constant-velocity-needs-forward-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+    "returnCheckCellId": "phys.c09.laws.net-force.check.sm2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
+  }
 }

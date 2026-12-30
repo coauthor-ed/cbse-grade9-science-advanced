@@ -1,0 +1,240 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "title": {
+        "en": "Total Path Distance vs Shortest Directed Displacement (s \u2264 d)"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "NumberLineBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that distance d sums every segment of path travelled (always positive for a moving body), whereas displacement s measures the shortest directed vector from initial to final position, satisfying |s| \u2264 d and vanishing to zero whenever a round trip returns to its start"
+        },
+        "validWhen": {
+          "en": "1D reversals, rectangular/perimeter walks, and circular-lap motions"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.reference-origin-odometer-path-length"
+        ],
+        "dependsOnSummary": {
+          "en": "Contrasts signed final-minus-initial coordinate change against cumulative unsigned path length."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force-and-action-reaction",
+      "title": {
+        "en": "Net Force for Acceleration and Two-Body Action-Reaction Pairs"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that constant velocity requires zero net force on the moving body (forward push merely equals opposing friction when cruising, and vanishes in frictionless space), whereas nonzero net force produces acceleration F_net = ma, and third-law action\u2013reaction forces act simultaneously on two different bodies"
+        },
+        "validWhen": {
+          "en": "Newtonian mechanics in inertial reference frames"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch08.balanced-vs-unbalanced-forces-shape-velocity",
+          "phys.c09.ch08.galileo-inclined-plane-frictionless-limit"
+        ],
+        "dependsOnSummary": {
+          "en": "Unifies zero-net-force constant velocity, single-body net-force acceleration, and two-body interaction symmetry."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "title": {
+        "en": "Equal Mutual Force Magnitude vs Unequal Accelerations in Truck\u2013Insect or Gun\u2013Bullet Pairs"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that when a massive truck collides with a tiny insect (or a heavy rifle fires a light bullet), both experience identical interaction force magnitude |F| and equal-and-opposite momentum change |\u0394p|, yet the smaller mass suffers a vastly larger acceleration a = F/m"
+        },
+        "validWhen": {
+          "en": "any two-body interaction between objects of very different masses"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+          "phys.c09.ch08.second-law-fma-momentum-rate-calculations"
+        ],
+        "dependsOnSummary": {
+          "en": "Pairs third-law |F\u2081\u2082| = |F\u2082\u2081| symmetry with second-law a = F/m mass inversion."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+      "title": {
+        "en": "Equal Gravitational Pull Between Earth and Falling Apple (or Earth and Moon)"
+      },
+      "ncertChapter": "c09-science-chapter-09",
+      "courseCrossLinks": [
+        "adv-grade9-science/sciadv-gravitation-frames"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that an apple attracts Earth with the exact same gravitational force magnitude F = G M_E m / R\u00b2 with which Earth attracts the apple, yet Earth's enormous mass M_E makes its upward acceleration F / M_E imperceptibly tiny compared with the apple's 9.8 m s\u207b\u00b2"
+        },
+        "validWhen": {
+          "en": "gravitational interaction between any unequal-mass pair (Earth\u2013apple, Earth\u2013Moon, Sun\u2013Earth)"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+          "phys.c09.ch09.universal-gravitation-formula-calculations"
+        ],
+        "dependsOnSummary": {
+          "en": "Applies symmetric M\u00b7m product and Newton's third/second laws to gravitational pairs."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+      "title": {
+        "en": "Mass-Independent Free-Fall Acceleration g = GM/R\u00b2 in Vacuum"
+      },
+      "ncertChapter": "c09-science-chapter-09",
+      "courseCrossLinks": [
+        "adv-grade9-science/sciadv-gravitation-frames"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that equating gravitational force mg = G M m / R\u00b2 cancels the falling object's mass m identically to give g = G M / R\u00b2 \u2248 9.8 m s\u207b\u00b2, so a feather, hollow sphere, and heavy stone dropped together in vacuum fall side-by-side at identical acceleration (air drag alone delays feathers in air)"
+        },
+        "validWhen": {
+          "en": "free fall near a planet's surface when air resistance is absent or negligible"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch09.universal-gravitation-formula-calculations",
+          "phys.c09.ch08.second-law-fma-momentum-rate-calculations"
+        ],
+        "dependsOnSummary": {
+          "en": "Cancels m between weight G M m / R\u00b2 and inertial response ma."
+        }
+      }
+    },
+    {
+      "id": "phys.c11.grav.orbital-energy-bound",
+      "title": {
+        "en": "Gravitational Potential Energy and Orbital Escape Speed (Class 11 Extension)"
+      },
+      "ncertChapter": "c09-science-chapter-09",
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.ch09.mutual-earth-apple-moon-equal-pull",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 universal gravitation pull F = G M m / d^2 and mass-independent g"
+        },
+        "validWhen": {
+          "en": "Class 9 planetary attraction and near-Earth free fall"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch09.mutual-earth-apple-moon-equal-pull"
+        ],
+        "dependsOnSummary": {
+          "en": "Uses mutual gravitational attraction before Class 11 bound-orbit energy."
+        }
+      }
+    }
+  ]
+}

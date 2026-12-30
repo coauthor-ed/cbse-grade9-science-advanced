@@ -5,7 +5,7 @@
   "difficulty": "medium",
   "bloomLevel": "analyze",
   "stem": {
-    "en": "A copper wire carries no electric current on its own, yet a current flows the moment a battery is connected. The free electrons were already moving beforehand — what did the battery actually change?"
+    "en": "A copper wire carries no electric current on its own, yet a current flows the moment a battery is connected. The free electrons were already moving beforehand \u2014 what did the battery actually change?"
   },
   "options": [
     {
@@ -83,7 +83,7 @@
   ],
   "correctReasonId": "r1",
   "explanation": {
-    "en": "Random motion in every direction cancels out: for every electron heading one way, another heads the opposite way. Connecting a battery adds a steady one-direction drift from the negative terminal toward the positive terminal, and this net electron drift — not faster random motion, not moving positive ions, and not newly created electrons — is electric current."
+    "en": "Random motion in every direction cancels out: for every electron heading one way, another heads the opposite way. Connecting a battery adds a steady one-direction drift from the negative terminal toward the positive terminal, and this net electron drift \u2014 not faster random motion, not moving positive ions, and not newly created electrons \u2014 is electric current."
   },
   "hints": [
     {
@@ -98,5 +98,24 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
+  },
+  "skills": [
+    "science.metallic-bonding-model"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-bonding/pack.json",
+    "targetSkillId": "chem.c09.atom.bohr-shells-isotopes",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "c": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "d": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+    "returnCheckCellId": "chem.c09.ch04.isotopes.check.bd1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
   }
 }

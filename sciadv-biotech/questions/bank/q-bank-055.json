@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "enzymes-food-environment",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "science.enzyme-specificity"
+  ],
+  "stem": {
+    "en": "A shirt has a cooked rice-starch mark and a dried egg-white mark. Which pair of laundry enzymes lifts both stains in warm water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Amylase for the rice starch and protease for the egg white"
+      },
+      "feedback": {
+        "en": "Correct. Amylase fits starch chains and protease fits protein stains like egg white."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Amylase alone, because one warm enzyme cleans every food stain"
+      },
+      "misconception": "one-enzyme-cleans-all-stains",
+      "feedback": {
+        "en": "Amylase only fits starch; its pocket cannot grip egg-white protein."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Lipase alone, because fat enzymes also break starch and protein"
+      },
+      "misconception": "one-enzyme-cleans-all-stains",
+      "feedback": {
+        "en": "Lipase is shaped for fats and oils, not starch or egg-white protein."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Protease in boiling water, because heat lets protease cut starch too"
+      },
+      "misconception": "hotter-water-always-cleans-enzymes",
+      "feedback": {
+        "en": "Boiling water unfolds protease instead of broadening its target shape."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

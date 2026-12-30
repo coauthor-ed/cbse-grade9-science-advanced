@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Cut both pulls at once
 
-You predicted {{recall:blk-l05-s02|your prediction}}. Watch the <!-- CUE:focus.ring-flight -->ring's thread snap and the <!-- CUE:focus.earth-flight -->Sun's pull switch off at the exact same instant. Neither object shoots straight outward from the centre. Each keeps its constant velocity, travelling straight ahead along its <!-- CUE:focus.vel-arrow -->tangent.
+Watch the <!-- CUE:focus.ring-flight -->ring's thread snap and the <!-- CUE:focus.earth-flight -->Sun's pull switch off at the exact same instant. Neither object shoots straight outward from the centre. Each keeps its constant velocity, travelling straight ahead along its <!-- CUE:focus.vel-arrow -->tangent.
 
 <!-- STEP -->
 ## The circles they leave behind

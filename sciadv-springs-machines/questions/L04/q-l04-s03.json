@@ -13,9 +13,25 @@
     "en": "The spring constant is force divided by extension: k = F/x = 60/0.60 = 100 N/m. Every row of the observation table gives the same ratio, which is why the plotted points sit on one straight line."
   },
   "hints": [
-    { "en": "The spring constant is force divided by extension, not the other way round." },
-    { "en": "Divide 60 by 0.60 and keep the unit N/m." }
+    {
+      "en": "The spring constant is force divided by extension, not the other way round."
+    },
+    {
+      "en": "Divide 60 by 0.60 and keep the unit N/m."
+    }
   ],
-  "tags": ["Hooke's law", "spring constant", "force-extension graph"],
-  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+  "tags": [
+    "Hooke's law",
+    "spring constant",
+    "force-extension graph"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  },
+  "skills": [
+    "springs-machines.spring-stiffness-property"
+  ]
 }

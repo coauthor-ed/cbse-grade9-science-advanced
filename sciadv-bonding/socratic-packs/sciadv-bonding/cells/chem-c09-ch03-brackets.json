@@ -1,0 +1,617 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch03.brackets.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How did you write the formula with a polyatomic ion?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped balancing the valencies."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Dropping brackets around a polyatomic ion like OH or SO4 still multiplies the whole ion."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch03.brackets.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Whenever the number of that polyatomic ion in the formula is 2 or more (e.g., Ca(OH)2, Al2(SO4)3)."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Calcium (Ca2+) combines with two hydroxide ions (OH-). Why must the formula be written Ca(OH)2 instead of CaOH2?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "They mean the exact same thing."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Without brackets, CaOH2 means 1 O and 2 H instead of 2 O and 2 H."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the bracket slider to compare atom counts in Ca(OH)2 versus CaOH2."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "ChemLabBench",
+            "presetId": "polyatomic-brackets",
+            "requiredObservations": [
+              {
+                "controlId": "labAction",
+                "value": "add-reagent-or-stress"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "When do you need brackets around a polyatomic ion in a chemical formula?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Whenever the number of that polyatomic ion in the formula is 2 or more (e.g., Ca(OH)2, Al2(SO4)3)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Never — subscripts automatically multiply everything before them."
+                },
+                "misconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch03.brackets.check.at1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.brackets",
+      "variantId": "at1",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Aluminium ions are Al3+ and sulfate ions are SO4 2-. What is the correct formula of aluminium sulfate?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Al2(SO4)3 — brackets around SO4 ensure 3 sulfate ions (3 S and 12 O)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Al2SO43 — no brackets needed."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "polyatomic-brackets",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "bracketOn": 0.85,
+          "scenarioTitle": "Polyatomic Brackets: Al2(SO4)3 & Ca(OH)2"
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.brackets.check.bd1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.brackets",
+      "variantId": "bd1",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Beryllium forms two single bonds in BeF2. How many electrons surround Be in its valence shell?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "4 electrons (2 shared pairs) — an exception below the octet."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "8 electrons automatically."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch03.brackets.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.brackets",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "12 (4 * 3)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "4."
+                },
+                "misconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "polyatomic-brackets",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.brackets.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.brackets",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Parentheses Rule Around Multi-Atom Polyatomic Ions When Subscript Exceeds One."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch03-brackets",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Parentheses Rule Around Multi-Atom Polyatomic Ions When Subscript Exceeds One"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Parentheses Rule Around Multi-Atom Polyatomic Ions When Subscript Exceeds One"
+                  },
+                  "accepted": [
+                    "Brackets apply the outer subscript to every element inside the polyatomic ion.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Dropping brackets around a polyatomic ion like OH or SO4 still multiplies the whole ion."
+                },
+                "misconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "polyatomic-brackets",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.brackets.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch03.polyatomic-bracket-subscript-rule"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Does NaOH need brackets around OH?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — there is only 1 OH- ion (subscript 1 is omitted)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes, Na(OH)1."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 1 O in CaOH2 with 2 O in Ca(OH)2."
+            },
+            "concreteScaffold": {
+              "en": "For Al3+ and SO4 2-, cross-valency gives 2 Al and 3 SO4: Al2(SO4)3."
+            },
+            "conciseExplanation": {
+              "en": "Brackets apply the outer subscript to every element inside the polyatomic ion."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In Al2(SO4)3, how many oxygen atoms are there?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "12 (4 * 3)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

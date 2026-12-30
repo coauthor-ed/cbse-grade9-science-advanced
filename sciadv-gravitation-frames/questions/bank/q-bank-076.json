@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-076",
+  "type": "mcq-single@2",
+  "topicId": "air-resistance-free-fall",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.air-resistance-vs-gravity"
+  ],
+  "stem": {
+    "en": "Two identical 10-gram aluminium foil squares are dropped in classroom air: one stays flat and one is squeezed into a small ball. Why does the flat square land later?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Its wide face meets stronger upward air resistance, shrinking its net downward force"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right — both share the same downward pull from Earth, but stronger upward air drag slows the flat square."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Squeezing the ball increased its mass so Earth pulls it harder"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "Squeezing changes shape, not mass — both pieces still have the exact same 10-gram mass."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Compact shapes fall faster even if all air were removed"
+      },
+      "isCorrect": false,
+      "misconception": "compact-shape-falls-faster",
+      "feedback": {
+        "en": "Pump out the air and both shapes land together — air resistance is what separates them."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Gravity only pulls strongly on compact objects in air"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Earth pulls equally on both 10-gram pieces; upward air resistance is what differs."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal 10-gram masses get equal downward pulls from Earth, while the flat square's wide face gets much larger upward air drag."
+      },
+      "feedback": {
+        "en": "Exactly — larger upward air resistance leaves a smaller net downward force on the flat square."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Folding foil into a ball makes it heavier so Earth pulls it down with a larger force."
+      },
+      "feedback": {
+        "en": "The mass stays 10 grams either way, so Earth's downward pull is unchanged."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Flat objects always fall slower than round balls whether air is present or not."
+      },
+      "feedback": {
+        "en": "In a vacuum with no air, flat and compact shapes fall side by side and land together."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both 10-gram pieces feel the same downward pull from Earth. In classroom air, the flat square's wide cross-sectional area catches much stronger upward air resistance, reducing its net downward force so it lands second."
+  },
+  "hints": [
+    {
+      "en": "Compare Earth's downward pull on both 10-gram pieces with the upward push from air."
+    }
+  ],
+  "tags": [
+    "air-resistance",
+    "cross-sectional-area",
+    "net-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

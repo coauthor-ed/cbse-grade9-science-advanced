@@ -1,0 +1,247 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "NumberLineBench",
+      "title": {
+        "en": "Straight-Line Path & Displacement Bench"
+      },
+      "kitModule": "SimNumberLine.js",
+      "modelBoundaries": {
+        "en": "Models straight-line motion along a 1D road with a chosen reference point O (0 m)."
+      },
+      "controls": {
+        "probeMode": {
+          "type": "enum",
+          "values": [
+            "baseline",
+            "decimal-zoom",
+            "interval-ray"
+          ],
+          "default": "baseline"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "road-odometer"
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Walker starts at O (0 m). Drag the walker out and back along the road."
+              },
+              "decimal-zoom": {
+                "en": "Zooming in shows finer subdivisions along the straight path."
+              },
+              "interval-ray": {
+                "en": "Out and back to O accumulates full odometer distance while net displacement returns to 0 m."
+              }
+            }
+          }
+        },
+        "road-odometer": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "road-odometer",
+            "scenarioTitle": "Round-Trip Walk: Total Path vs Net Displacement",
+            "unit": "m",
+            "outDist": 5
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Position and odometer readout at the start of the round-trip walk."
+              },
+              "decimal-zoom": {
+                "en": "Zoomed number-line scale comparing signed coordinates and path distance."
+              },
+              "interval-ray": {
+                "en": "Net displacement returns to 0 m at the start, while total distance accumulates to 10 m."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/TwoFramesDisplacementScene.js",
+          "onInteractObserve": {
+            "control": "probeMode",
+            "value": "interval-ray"
+          }
+        }
+      }
+    },
+    {
+      "id": "MechanicsApparatusBench",
+      "title": {
+        "en": "Force, Work, Energy & Gravitation Lab"
+      },
+      "kitModule": "SimApparatus.js",
+      "modelBoundaries": {
+        "en": "Models Class 9 NCERT forces, mechanical work, gravitational potential energy, mutual gravity, and free fall in air vs vacuum."
+      },
+      "controls": {
+        "experimentAction": {
+          "type": "enum",
+          "values": [
+            "at-rest",
+            "isolate-fbd",
+            "apply-impulse-or-torque"
+          ],
+          "default": "at-rest"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "experimentAction": "at-rest"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Apparatus set up and ready. Drag the sliders or toggle controls to test the physical rule."
+              },
+              "isolate-fbd": {
+                "en": "Each body is isolated with its own force arrows and live energy/acceleration readouts."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Running the test compares forces, displacements, and accelerations side by side."
+              }
+            }
+          }
+        },
+        "mutual-gravity": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "mutual-gravity",
+            "gravCase": "earth-apple",
+            "sepFrac": 0.5
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Drag the separation slider to compare Earth's pull on the apple with the apple's pull back on Earth."
+              },
+              "isolate-fbd": {
+                "en": "Both bodies feel the exact same gravitational force magnitude F; Earth barely accelerates only because its mass M is enormous (a = F/M)."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Equal mutual gravity F acts on Earth and apple (or Earth and Moon) at every separation."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L05/OrbitCutLabScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "single-body-motion": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "single-body-motion",
+            "propKind": "car",
+            "pushForce": 10,
+            "frictionForce": 10,
+            "scenarioTitle": "Balanced vs Unbalanced Forces on a Gliding Body"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Gliding body with forward push and backward friction forces."
+              },
+              "isolate-fbd": {
+                "en": "When push equals friction, net force is 0 N and velocity stays constant (no acceleration)."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Unbalanced net force changes velocity in the direction of the net force."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/BusFrameLabScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "unequal-mass-collision": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "truck-insect",
+            "m1": 8,
+            "m2": 1,
+            "force": 16,
+            "labelA": "Heavy Truck (8 kg)",
+            "labelB": "Light Cart (1 kg)",
+            "scenarioTitle": "Unequal-Mass Collision: Equal Force, Different Acceleration"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Heavy truck and light cart ready to interact on a smooth road."
+              },
+              "isolate-fbd": {
+                "en": "Both bodies experience equal and opposite interaction forces."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Equal force F produces a much larger acceleration a = F/m on the lighter body."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L06/ForcesOnFallScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "apply-impulse-or-torque"
+          }
+        },
+        "vacuum-drop": {
+          "params": {
+            "experimentAction": "at-rest",
+            "scenarioMode": "vacuum-drop",
+            "dropCase": "vacuum-tubes",
+            "inVacuum": 1,
+            "fallFrac": 0.55
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Toggle between AIR and VACUUM and drag the drop progress slider."
+              },
+              "isolate-fbd": {
+                "en": "In vacuum (no air drag), the 10 kg iron ball and 1 g feather fall side by side at identical g = 9.8 m/s^2!"
+              },
+              "apply-impulse-or-torque": {
+                "en": "Only air resistance slows the feather in classroom air; free-fall acceleration g is independent of mass."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L06/VacuumDropLabScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        }
+      }
+    }
+  ]
+}

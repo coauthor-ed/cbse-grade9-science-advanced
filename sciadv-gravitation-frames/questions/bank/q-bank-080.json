@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-080",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 80,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.distance-from-earth-centre",
+    "gravitation-frames.inverse-square-altitude-drop"
+  ],
+  "stem": {
+    "en": "Why does climbing 800 km above Earth's surface reduce g only from 9.80 m/s² to 7.74 m/s², even though 800 km is far above the atmosphere?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Gravity acts from Earth's centre (6400 km down), so 800 km raises total distance only from 6400 km to 7200 km"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — (6400 / 7200)² is about 0.79, so g stays at 7.74 m/s²."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Thin air still exists at 800 km and creates most of the 7.74 m/s² pull"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Air does not create gravity — Earth's mass pulls directly across empty space."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gravity actually stays 9.80 m/s² up to 1000 km and only drops above that"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-constant-with-height",
+      "feedback": {
+        "en": "Gravity weakens smoothly at every height above the surface, reaching 7.74 m/s² by 800 km."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Gravity decreases linearly with height from the surface, losing about 2 m/s² every 800 km until it hits zero"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-proportional-to-distance-from-surface",
+      "feedback": {
+        "en": "Above the surface, g follows an inverse-square curve from Earth's centre and never hits zero at any finite height."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Earth's centre is 6400 km away at the surface, so adding 800 km is only a 1/8 increase in centre distance."
+      },
+      "feedback": {
+        "en": "Right — squaring 8/9 gives 64/81, about 0.79 of 9.80 m/s²."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Air pressure is what pushes objects down toward Earth."
+      },
+      "feedback": {
+        "en": "Gravity acts even in a vacuum; air is held down by gravity, not the other way around."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Gravity falls in a straight line with height above the ground until it reaches zero."
+      },
+      "feedback": {
+        "en": "Only depth inside a uniform Earth gives a straight-line drop to zero; above Earth, g follows R²/(R+h)²."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Gravitational distance is measured from Earth's centre (R = 6400 km). Climbing h = 800 km increases centre distance to 7200 km (9/8 of R), so g becomes (8/9)² × 9.80 = 7.74 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Compare 800 km with Earth's radius of 6400 km."
+    }
+  ],
+  "tags": [
+    "earth-centre",
+    "tower-800",
+    "inverse-square"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

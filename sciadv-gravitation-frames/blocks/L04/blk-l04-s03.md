@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Two real forces from the road
 
-You picked {{recall:blk-l04-s02|your prediction}}. Step onto the pavement and count every object pulling the <!-- CUE:focus.bob -->bob. Earth pulls straight down with its <!-- CUE:focus.weight-arrow -->weight $W$, and the <!-- CUE:focus.pull-arrow -->string pulls up and forward along itself. No other object touches or pushes the bob.
+Step onto the pavement and count every object pulling the <!-- CUE:focus.bob -->bob. Earth pulls straight down with its <!-- CUE:focus.weight-arrow -->weight $W$, and the <!-- CUE:focus.pull-arrow -->string pulls up and forward along itself. No other object touches or pushes the bob.
 
 <!-- STEP -->
 ## Why the string must lean

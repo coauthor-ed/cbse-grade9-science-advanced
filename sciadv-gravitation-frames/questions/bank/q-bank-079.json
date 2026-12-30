@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "topicId": "gravity-altitude-depth",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.inverse-square-altitude-drop"
+  ],
+  "stem": {
+    "en": "A communication satellite orbits at height h = 6400 km above Earth's surface (one full Earth radius up, so its distance from Earth's centre is 2R). What is g at the satellite?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "2.45 m/s² — one quarter of 9.80 m/s²"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — doubling centre distance from R to 2R divides g by 2² = 4, giving 9.80 / 4 = 2.45 m/s²."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "4.90 m/s² — half of 9.80 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-proportional-to-distance-from-surface",
+      "feedback": {
+        "en": "Gravity weakens with distance squared, so doubling centre distance cuts g to one quarter (2.45 m/s²), not one half."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 m/s² — too far above the atmosphere for gravity to act"
+      },
+      "isCorrect": false,
+      "misconception": "no-air-means-no-gravity",
+      "feedback": {
+        "en": "Gravity never reaches zero at any finite altitude — at 2R it is still 2.45 m/s²."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "9.80 m/s² — unchanged by altitude"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-constant-with-height",
+      "feedback": {
+        "en": "At twice the distance from Earth's centre, g drops sharply to one quarter of its surface value."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Because gravity obeys an inverse-square rule from Earth's centre, doubling distance to 2R cuts g by 2² = 4."
+      },
+      "feedback": {
+        "en": "Right — 9.80 / 4 = 2.45 m/s²."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Doubling distance from Earth's centre cuts gravity in half."
+      },
+      "feedback": {
+        "en": "That ignores the square on distance: 1 / 2² = 1/4, not 1/2."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "One Earth radius above the surface is outside the atmosphere, so gravity is zero."
+      },
+      "feedback": {
+        "en": "Gravity does not stop at the top of the air; it still pulls the satellite inward at 2.45 m/s²."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At h = R = 6400 km above the surface, total distance from Earth's centre is R + h = 2R. Because g scales as R² / (R + h)², doubling centre distance cuts g by 2² = 4: 9.80 / 4 = 2.45 m/s²."
+  },
+  "hints": [
+    {
+      "en": "What is the total distance from Earth's centre when h = R? Square that factor."
+    }
+  ],
+  "tags": [
+    "inverse-square",
+    "satellite",
+    "two-radii"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

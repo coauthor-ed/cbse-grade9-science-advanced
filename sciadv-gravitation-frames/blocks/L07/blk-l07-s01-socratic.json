@@ -1,0 +1,15 @@
+{
+  "id": "blk-l07-s01-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L07/tower-gravity.json",
+  "simulation": {
+    "src": "simulations/L07/TowerGravityLabScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

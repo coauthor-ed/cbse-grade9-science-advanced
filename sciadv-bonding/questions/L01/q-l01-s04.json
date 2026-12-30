@@ -98,5 +98,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-bonding/pack.json",
+    "targetSkillId": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "b": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "d": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+    "returnCheckCellId": "chem.c09.ch04.octet-cap.check.bd1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
   }
 }

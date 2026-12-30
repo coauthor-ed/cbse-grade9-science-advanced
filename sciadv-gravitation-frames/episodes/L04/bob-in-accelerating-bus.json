@@ -1,0 +1,774 @@
+{
+  "id": "ep-l04-tilted-bob",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What Holds the Tilted Bob?"
+  },
+  "description": {
+    "en": "Guides learners from predicting the forces on a tilted hanging bob in an accelerating bus through road-frame testing, causal ordering, steady-speed comparison, and a braking-bus transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia",
+    "gravitation-frames.bob-tilt-acceleration"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "24 learner-facing nodes provide distinct reason-priority probes, interactive simulation labs for each misconception (no backward pusher, vertical gravity, steady-speed 0 deg, braking transfer), and strict mastery gating.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred-forces",
+      "promptRef": "episodes/L04/predict.md",
+      "simulationState": "setup-tilted-bob",
+      "options": [
+        {
+          "id": "two-real",
+          "text": {
+            "en": "Only gravity straight down and the tilted string pull."
+          }
+        },
+        {
+          "id": "three-with-push",
+          "text": {
+            "en": "Gravity, the string pull, and a real backward push."
+          }
+        },
+        {
+          "id": "gravity-tilts",
+          "text": {
+            "en": "Only gravity tilted backward; the string does not pull."
+          }
+        },
+        {
+          "id": "string-only",
+          "text": {
+            "en": "Only the string pull along the roof; forces add to zero from the road."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-forces": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "reason-forces",
+      "promptRef": "episodes/L04/reason.md",
+      "simulationState": "setup-tilted-bob",
+      "options": [
+        {
+          "id": "forward-pull-speeds-up",
+          "text": {
+            "en": "From the road, the bob speeds up forward with the bus, so the tilted string pulls up and forward while gravity pulls down."
+          }
+        },
+        {
+          "id": "needs-backward-pusher",
+          "text": {
+            "en": "Something real inside the bus must push the bob backward to hold it tilted away from vertical."
+          },
+          "misconception": "backward-push-in-accelerating-frame"
+        },
+        {
+          "id": "motion-tilts-gravity",
+          "text": {
+            "en": "When the bus speeds up forward, Earth's gravity tilts backward with the motion."
+          },
+          "misconception": "gravity-tilts-with-motion"
+        },
+        {
+          "id": "still-means-balanced",
+          "text": {
+            "en": "Because the bob stays still inside the bus, the real forces on it must add to zero from the road too."
+          },
+          "misconception": "still-in-bus-means-zero-net-force"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-forces": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf-forces",
+      "promptRef": "episodes/L04/confidence.md",
+      "simulationState": "setup-tilted-bob",
+      "appliesTo": [
+        "pred-forces",
+        "reason-forces"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-forces": "needs-backward-pusher",
+            "conf-forces": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-backward-push"
+        },
+        {
+          "when": {
+            "reason-forces": "needs-backward-pusher"
+          },
+          "next": "narrow-pusher"
+        },
+        {
+          "when": {
+            "reason-forces": "motion-tilts-gravity"
+          },
+          "next": "narrow-gravity"
+        },
+        {
+          "when": {
+            "reason-forces": "still-means-balanced"
+          },
+          "next": "narrow-stillness"
+        },
+        {
+          "when": {
+            "reason-forces": "forward-pull-speeds-up",
+            "pred-forces": "two-real"
+          },
+          "next": "observe-road"
+        }
+      ],
+      "default": "narrow-pusher"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "simulationState": "setup-tilted-bob",
+      "scaffold": "direct-explanation",
+      "next": "observe-road"
+    },
+    "refute-backward-push": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-backward-push.md",
+      "simulationState": "setup-tilted-bob",
+      "scaffold": "refutation",
+      "next": "observe-road"
+    },
+    "narrow-pusher": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-pusher.md",
+      "simulationState": "setup-tilted-bob",
+      "scaffold": "narrowing",
+      "next": "observe-road"
+    },
+    "narrow-gravity": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-gravity.md",
+      "simulationState": "setup-tilted-bob",
+      "scaffold": "narrowing",
+      "next": "observe-road"
+    },
+    "narrow-stillness": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-stillness.md",
+      "simulationState": "setup-tilted-bob",
+      "scaffold": "narrowing",
+      "next": "observe-road"
+    },
+    "observe-road": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-road.md",
+      "simulationState": "observe-road-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Road view"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-forces": "forward-pull-speeds-up",
+            "@first.pred-forces": "two-real",
+            "@scaffoldCount": 0
+          },
+          "next": "order-bob-chain"
+        }
+      ],
+      "default": "revise-forces"
+    },
+    "revise-forces": {
+      "kind": "choice",
+      "storeAs": "revise-forces",
+      "promptRef": "episodes/L04/revise-forces.md",
+      "simulationState": "summary-road-forces",
+      "correctOptionId": "two-real",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "backward-push-in-accelerating-frame",
+        "gravity-tilts-with-motion",
+        "still-in-bus-means-zero-net-force"
+      ],
+      "confirmFeedback": {
+        "en": "Right — from the road only Earth's straight-down weight and the tilted string pull act on the bob."
+      },
+      "incorrectFeedback": {
+        "en": "Check the arrows on the bob in the road view: only Earth and the string pull on it."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the two real forces on the hanging bob together."
+      },
+      "options": [
+        {
+          "id": "two-real",
+          "text": {
+            "en": "Only gravity straight down and the tilted string pull, leaving a forward net pull."
+          }
+        },
+        {
+          "id": "three-with-push",
+          "text": {
+            "en": "Gravity, the string pull, and a real backward push from the air or roof."
+          },
+          "misconception": "backward-push-in-accelerating-frame",
+          "feedback": {
+            "en": "No object touches or pushes the bob backward — only gravity and the string act from the road."
+          }
+        },
+        {
+          "id": "gravity-tilted",
+          "text": {
+            "en": "Gravity tilted backward with the bus, so the string does not pull forward."
+          },
+          "misconception": "gravity-tilts-with-motion",
+          "feedback": {
+            "en": "Earth's weight arrow points straight downward; only the string tilts forward."
+          }
+        },
+        {
+          "id": "balanced-everywhere",
+          "text": {
+            "en": "The two forces balance to zero from the road because the bob sits still in the bus."
+          },
+          "misconception": "still-in-bus-means-zero-net-force",
+          "feedback": {
+            "en": "From the road the bob speeds up forward with the bus, so its real forces do not add to zero."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-forces": "correct"
+          },
+          "next": "order-bob-chain"
+        },
+        {
+          "when": {
+            "revise-forces": "three-with-push"
+          },
+          "next": "coach-no-pusher-lab"
+        },
+        {
+          "when": {
+            "revise-forces": "gravity-tilted"
+          },
+          "next": "coach-gravity-vertical-lab"
+        },
+        {
+          "when": {
+            "revise-forces": "balanced-everywhere"
+          },
+          "next": "coach-bob-speeds-up"
+        }
+      ],
+      "default": "coach-no-pusher-lab"
+    },
+    "coach-no-pusher-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-no-pusher-lab.md",
+      "simulationState": "coach-no-pusher-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Road view"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-forces"
+    },
+    "coach-gravity-vertical-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-gravity-vertical-lab.md",
+      "simulationState": "coach-gravity-vertical-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Road view"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-forces"
+    },
+    "coach-bob-speeds-up": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-bob-speeds-up.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "direct-explanation",
+      "next": "revise-forces"
+    },
+    "order-bob-chain": {
+      "kind": "order",
+      "storeAs": "order-bob",
+      "promptRef": "episodes/L04/order-bob-chain.md",
+      "simulationState": "summary-road-forces",
+      "items": [
+        {
+          "id": "bus-starts",
+          "text": {
+            "en": "The bus accelerates forward along the road."
+          }
+        },
+        {
+          "id": "bob-lags",
+          "text": {
+            "en": "By inertia, the bob lags slightly behind until the string leans backward."
+          }
+        },
+        {
+          "id": "string-tilts",
+          "text": {
+            "en": "The tilted string pulls upward against gravity and forward on the bob."
+          }
+        },
+        {
+          "id": "bob-accelerates",
+          "text": {
+            "en": "That forward net pull speeds the bob up along with the bus."
+          }
+        }
+      ],
+      "correctOrder": [
+        "bus-starts",
+        "bob-lags",
+        "string-tilts",
+        "bob-accelerates"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Exactly — inertia lags the bob into a tilt so the string's forward pull can speed it up with the bus."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in order yet — start with the bus accelerating first and end with the bob speeding up."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the cause-and-effect steps together."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-bob-chain": "correct"
+          },
+          "next": "multi-bus-motion"
+        }
+      ],
+      "default": "coach-order-chain"
+    },
+    "coach-order-chain": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-order-chain.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "narrowing",
+      "next": "order-bob-chain"
+    },
+    "multi-bus-motion": {
+      "kind": "multi",
+      "storeAs": "multi-bus",
+      "promptRef": "episodes/L04/multi-bus-motion.md",
+      "simulationState": "summary-road-forces",
+      "correctOptionIds": [
+        "weight-down",
+        "forward-part"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "backward-push-in-accelerating-frame",
+        "gravity-tilts-with-motion"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — weight pulls straight down, the tilted string supplies the forward pull, and steady speed needs zero tilt."
+      },
+      "incorrectFeedback": {
+        "en": "Check which forces really act while accelerating versus cruising at steady speed."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the real forces during acceleration and steady cruising."
+      },
+      "options": [
+        {
+          "id": "weight-down",
+          "component": "weight",
+          "text": {
+            "en": "Earth's weight on the bob always pulls straight downward."
+          }
+        },
+        {
+          "id": "forward-part",
+          "component": "forward",
+          "text": {
+            "en": "While speeding up, the tilted string's forward part accelerates the bob."
+          }
+        },
+        {
+          "id": "real-backward",
+          "component": "pusher",
+          "misconception": "backward-push-in-accelerating-frame",
+          "text": {
+            "en": "Air or the bus cabin pushes the bob backward with a real force."
+          },
+          "feedback": {
+            "en": "No real object pushes the bob backward — only weight and the string pull act."
+          }
+        },
+        {
+          "id": "steady-tilted",
+          "component": "steady",
+          "misconception": "force-needed-to-keep-moving",
+          "text": {
+            "en": "Once the bus cruises at steady speed, the bob stays tilted back to keep moving."
+          },
+          "feedback": {
+            "en": "Cruising at steady speed needs zero net forward force, so the bob hangs straight at 0 degrees."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-bus-motion": "correct"
+          },
+          "next": "transfer-braking"
+        },
+        {
+          "when": {
+            "@component.multi-bus.pusher": "extra"
+          },
+          "next": "coach-multi-pusher"
+        },
+        {
+          "when": {
+            "@component.multi-bus.steady": "extra"
+          },
+          "next": "coach-steady-lab"
+        },
+        {
+          "when": {
+            "@component.multi-bus.weight": "missing"
+          },
+          "next": "coach-multi-weight"
+        },
+        {
+          "when": {
+            "@component.multi-bus.forward": "missing"
+          },
+          "next": "coach-multi-forward"
+        }
+      ],
+      "default": "coach-multi-pusher"
+    },
+    "coach-multi-pusher": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-pusher.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "refutation",
+      "next": "multi-bus-motion"
+    },
+    "coach-steady-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-steady-lab.md",
+      "simulationState": "coach-steady-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Steady speed"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-bus-motion"
+    },
+    "coach-multi-weight": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-weight.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "narrowing",
+      "next": "multi-bus-motion"
+    },
+    "coach-multi-forward": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-forward.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "narrowing",
+      "next": "multi-bus-motion"
+    },
+    "transfer-braking": {
+      "kind": "choice",
+      "storeAs": "transfer-brake",
+      "promptRef": "episodes/L04/transfer-braking.md",
+      "simulationState": "setup-braking",
+      "correctOptionId": "string-backward",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "backward-push-in-accelerating-frame",
+        "still-in-bus-means-zero-net-force",
+        "force-needed-to-keep-moving"
+      ],
+      "confirmFeedback": {
+        "en": "Correct — the tilted string pulls backward on the bob to slow it down along with the braking bus."
+      },
+      "incorrectFeedback": {
+        "en": "Watch from the road as the bus slows down: which real object pulls the bob backward?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how the tilted string slows the bob during braking."
+      },
+      "options": [
+        {
+          "id": "string-backward",
+          "text": {
+            "en": "The backward horizontal part of the tilted string pull slows the bob down."
+          }
+        },
+        {
+          "id": "real-forward-throw",
+          "text": {
+            "en": "A real forward push from the cabin air throws the bob toward the front."
+          },
+          "misconception": "backward-push-in-accelerating-frame",
+          "feedback": {
+            "en": "Nothing inside the cabin pushes the bob forward — the bob swings ahead by inertia while the bus slows."
+          }
+        },
+        {
+          "id": "keeps-moving-forward",
+          "text": {
+            "en": "A forward force pushes the bob ahead because the bus is still moving forward."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "Slowing a forward-moving bob requires a backward net pull, never a forward push."
+          }
+        },
+        {
+          "id": "zero-net-braking",
+          "text": {
+            "en": "Zero horizontal force acts because the bob sits still inside the braking bus."
+          },
+          "misconception": "still-in-bus-means-zero-net-force",
+          "feedback": {
+            "en": "From the road the bob is slowing down with the bus, so the string's backward pull is unbalanced."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-braking": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer-brake": "real-forward-throw"
+          },
+          "next": "coach-transfer-push"
+        },
+        {
+          "when": {
+            "transfer-brake": "keeps-moving-forward"
+          },
+          "next": "coach-transfer-inertia"
+        },
+        {
+          "when": {
+            "transfer-brake": "zero-net-braking"
+          },
+          "next": "coach-transfer-still"
+        }
+      ],
+      "default": "coach-transfer-push"
+    },
+    "coach-transfer-push": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-transfer-push.md",
+      "simulationState": "coach-braking-lab",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Road view"
+      },
+      "scaffold": "simulation-observation",
+      "next": "transfer-braking"
+    },
+    "coach-transfer-inertia": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-inertia.md",
+      "simulationState": "coach-braking-lab",
+      "scaffold": "refutation",
+      "next": "transfer-braking"
+    },
+    "coach-transfer-still": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-still.md",
+      "simulationState": "coach-braking-lab",
+      "scaffold": "refutation",
+      "next": "transfer-braking"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "summaryRef": "episodes/L04/exit-summary.md",
+      "simulationState": "summary-road-forces",
+      "evidence": [
+        {
+          "from": "order-bob-chain",
+          "skillId": "gravitation-frames.bob-tilt-acceleration"
+        },
+        {
+          "from": "multi-bus-motion",
+          "skillId": "gravitation-frames.real-forces-vs-inertia"
+        },
+        {
+          "from": "transfer-braking",
+          "skillId": "gravitation-frames.bob-tilt-acceleration"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "summaryRef": "episodes/L04/exit-summary.md",
+      "simulationState": "summary-road-forces",
+      "evidence": [
+        {
+          "from": "revise-forces",
+          "skillId": "gravitation-frames.real-forces-vs-inertia"
+        },
+        {
+          "from": "order-bob-chain",
+          "skillId": "gravitation-frames.bob-tilt-acceleration"
+        },
+        {
+          "from": "multi-bus-motion",
+          "skillId": "gravitation-frames.real-forces-vs-inertia"
+        },
+        {
+          "from": "transfer-braking",
+          "skillId": "gravitation-frames.bob-tilt-acceleration"
+        }
+      ]
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary-road-forces",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "summaryRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary-road-forces",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "summaryRef": "episodes/L04/exit-skipped.md",
+      "simulationState": "setup-tilted-bob",
+      "evidence": []
+    }
+  }
+}

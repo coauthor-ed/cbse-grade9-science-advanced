@@ -83,6 +83,66 @@
         "title": "Column-for-everything idea",
         "killedBy": "A lab column handles small samples; a litre of miscible liquids needs simple (>= 25 °C gap) or fractional (< 25 °C gap) distillation."
       }
+    },
+    {
+      "id": "measure-from-strip-edge",
+      "topic": "chromatography",
+      "en": "Distances on a chromatography strip are measured from the bottom edge of the paper rather than from the pencil baseline",
+      "example": "Reading the dye spot height straight from 0 cm at the paper edge without subtracting the baseline height",
+      "card": {
+        "title": "Bottom-edge ruler slip",
+        "killedBy": "The dye drop starts on the pencil baseline, not at the paper's wet edge, so both spot and solvent distances must be measured from the baseline."
+      }
+    },
+    {
+      "id": "measure-from-solvent-front",
+      "topic": "chromatography",
+      "en": "A pigment spot's travel distance is the gap left between the spot and the solvent front",
+      "example": "Subtracting the spot height from the solvent-front height to get the spot's travel distance",
+      "card": {
+        "title": "Gap-from-front mix-up",
+        "killedBy": "The gap above the spot is how far the dye lagged behind the solvent, not how far it travelled upward from the pencil baseline."
+      }
+    },
+    {
+      "id": "invert-rf-ratio",
+      "topic": "chromatography",
+      "en": "The retention factor is the solvent-front distance divided by the spot distance",
+      "example": "Computing solvent distance over spot distance and getting an Rf value greater than 1",
+      "card": {
+        "title": "Upside-down Rf ratio",
+        "killedBy": "A pigment spot can never outrun the solvent carrying it, so Rf = spot distance / solvent-front distance is always between 0 and 1."
+      }
+    },
+    {
+      "id": "baseline-omitted-on-front",
+      "topic": "chromatography",
+      "en": "Only the spot height needs the pencil baseline subtracted, while the solvent front can be taken directly from the bottom edge",
+      "example": "Dividing the baseline-adjusted spot distance by the raw solvent-front height from the strip edge",
+      "card": {
+        "title": "Half-adjusted baseline",
+        "killedBy": "Both the spot and the solvent front start racing from the pencil baseline, so the baseline height must be subtracted from both readings."
+      }
+    },
+    {
+      "id": "additive-strip-scaling",
+      "topic": "chromatography",
+      "en": "On a longer chromatography strip, the pigment spot moves forward by the same extra centimetres as the solvent front",
+      "example": "Adding the increase in solvent-front distance directly to the original spot distance",
+      "card": {
+        "title": "Same-extra-centimetres trap",
+        "killedBy": "The dye travels a fixed fraction (Rf) of the solvent's journey, so a longer solvent run scales the spot distance multiplicatively, not additively."
+      }
+    },
+    {
+      "id": "divide-by-rf-to-predict",
+      "topic": "chromatography",
+      "en": "To predict a dye spot's distance on a longer strip, divide the new solvent-front distance by Rf",
+      "example": "Dividing a 20 cm solvent run by Rf = 0.25 and predicting an 80 cm spot distance",
+      "card": {
+        "title": "Divide-instead-of-multiply slip",
+        "killedBy": "Dividing by a fraction less than 1 predicts a spot past the solvent front; multiply the solvent-front distance by Rf instead."
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 ## One Shape, One Job
 
-You chose {{recall:blk-l03-s01|your wash choice}}. Protease lifts the egg white; hot water sets egg harder, bleach harms cloth, and amylase cuts starch. An **enzyme** is a non-living protein helper that speeds one reaction without being used up. Watch the <!-- CUE:focus.enzyme -->enzyme grip the matching <!-- CUE:focus.stain -->stain, cut it to rinse away, and reset intact.
+Protease lifts the egg white; hot water sets egg harder, bleach harms cloth, and amylase cuts starch. An **enzyme** is a non-living protein helper that speeds one reaction without being used up. Watch the <!-- CUE:focus.enzyme -->enzyme grip the matching <!-- CUE:focus.stain -->stain, cut it to rinse away, and reset intact.
 
 <!-- STEP -->
 ## Three enzymes, three stain types

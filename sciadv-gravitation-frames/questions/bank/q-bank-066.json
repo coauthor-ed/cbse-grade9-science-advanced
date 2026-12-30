@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-066",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "easy",
+  "practice": "daily",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia",
+    "gravitation-frames.bob-tilt-acceleration"
+  ],
+  "stem": {
+    "en": "A toy van speeds up rightward along a bench; its roof bob tilts left. From the bench, which real forces act on the bob?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Weight, string pull, and air"
+      },
+      "isCorrect": false,
+      "misconception": "backward-push-in-accelerating-frame",
+      "feedback": {
+        "en": "From the steady bench, no air or object pushes the bob leftward; only gravity and the string act."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Weight and tilted string pull"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — only weight down and the string pull along the thread act, and the string's rightward part speeds the bob up."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Tilted gravity; string slack"
+      },
+      "isCorrect": false,
+      "misconception": "gravity-tilts-with-motion",
+      "feedback": {
+        "en": "Gravity always pulls straight down toward Earth; only the taut string tilts forward."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Zero net force; bob sits still"
+      },
+      "isCorrect": false,
+      "misconception": "still-in-bus-means-zero-net-force",
+      "feedback": {
+        "en": "From the bench, the bob accelerates rightward with the van, so its real forces cannot cancel to zero."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Staying still inside the van means the real forces on the bob add to zero in every frame."
+      },
+      "feedback": {
+        "en": "Inside the van it sits still, but from the bench it speeds up rightwards, requiring an unbalanced rightward pull."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only Earth pulls straight down and the tilted string pulls up and right, supplying the rightward net force."
+      },
+      "feedback": {
+        "en": "Yes — the upward part balances weight and the rightward part accelerates the bob along with the van."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A real leftward push from the moving van keeps the bob pushed back against the string."
+      },
+      "feedback": {
+        "en": "Nothing touches or pushes the bob leftward; its lag by inertia is what leans the string."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "From the steady lab bench, only Earth's straight-down weight and the tilted string pull act on the bob. The string's upward part balances weight, while its forward part accelerates the bob rightward with the van."
+  },
+  "hints": [
+    {
+      "en": "Count only physical objects pulling or touching the bob from the bench frame."
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "real-forces",
+    "tilted-bob"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

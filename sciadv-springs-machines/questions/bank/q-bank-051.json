@@ -1,0 +1,113 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "hookes-law-spring-constant",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "confidence": true,
+  "skills": [
+    "springs-machines.spring-stiffness-property",
+    "springs-machines.hookes-law-proportionality"
+  ],
+  "stem": {
+    "en": "A $100\\text{ g}$ load stretches a spring $3\\text{ cm}$. Now hang $300\\text{ g}$ inside its elastic limit. Compare stretch and $k$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Extension $9\\text{ cm}$; $k$ fixed"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — tripling the weight triples the extension to $9\\text{ cm}$, while $k$ belongs to the spring and stays unchanged."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Spring constant $k$ triples"
+      },
+      "isCorrect": false,
+      "misconception": "stiffness-changes-with-load",
+      "feedback": {
+        "en": "The spring constant belongs to the spring itself, not the load; both $F$ and $x$ triple so $k = F/x$ stays constant."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Under $9\\text{ cm}$; stiffness rises"
+      },
+      "isCorrect": false,
+      "misconception": "spring-hardens-as-it-stretches",
+      "feedback": {
+        "en": "Inside the elastic limit, every $100\\text{ g}$ adds $3\\text{ cm}$, giving $9\\text{ cm}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stays $3\\text{ cm}$; load capped"
+      },
+      "isCorrect": false,
+      "misconception": "spring-saturates-at-first-load",
+      "feedback": {
+        "en": "Within the elastic limit, adding three times the weight stretches the spring three times as far ($9\\text{ cm}$)."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The spring constant depends only on the spring's wire and coils, so $k = F/x$ stays fixed while $x$ grows $3\\times$ to $9\\text{ cm}$."
+      },
+      "feedback": {
+        "en": "Yes — changing the load changes $x$, never the spring constant $k$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Hanging a heavier weight makes the spring stiffer and increases its spring constant."
+      },
+      "feedback": {
+        "en": "Only switching to a stiffer spring changes $k$; adding load scales $x$ proportionally."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Once $100\\text{ g}$ stretches the spring $3\\text{ cm}$, extra weight cannot add a full $3\\text{ cm}$ per $100\\text{ g}$."
+      },
+      "feedback": {
+        "en": "Inside the elastic limit, each $100\\text{ g}$ adds the same $3\\text{ cm}$ step, reaching $9\\text{ cm}$ at $300\\text{ g}$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The spring constant $k = F/x$ is a property of the spring itself. Tripling the weight triples the extension from $3\\text{ cm}$ to $9\\text{ cm}$ so the ratio $k$ remains unchanged."
+  },
+  "hints": [
+    {
+      "en": "Check whether the spring constant depends on the spring or on the weight hung from it."
+    }
+  ],
+  "tags": [
+    "hookes-law",
+    "spring-constant",
+    "stiffness"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -89,7 +89,7 @@
       "c3"
     ],
     "feedback": {
-      "en": "Those air-free drop tests are what overturn the claim — without them, the classroom air drop alone would leave the claim standing."
+      "en": "Those air-free drop tests are what overturn the claim \u2014 without them, the classroom air drop alone would leave the claim standing."
     }
   },
   "explain": {
@@ -97,7 +97,7 @@
   },
   "feedback": {
     "correct": {
-      "en": "Strong case — you separated the air-filled observation from the air-free tests that overturn the claim."
+      "en": "Strong case \u2014 you separated the air-filled observation from the air-free tests that overturn the claim."
     },
     "incorrect": {
       "en": "Check which tests remove air (against the claim), which happens only in air (supports it at first glance), and which visual detail gives no force evidence."
@@ -115,5 +115,21 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T01:48:44.064Z"
+  },
+  "skills": [
+    "gravitation-frames.vacuum-free-fall",
+    "gravitation-frames.air-resistance-vs-gravity"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-gravitation-frames/pack.json",
+    "targetSkillId": "phys.c09.ch09.free-fall-g-mass-independence-vacuum",
+    "optionMisconceptions": {},
+    "defaultMisconceptionId": "phys.mc.c09-heavier-stone-falls-faster-in-vacuum",
+    "returnCheckCellId": "phys.c09.ch09.vacuum-drop.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

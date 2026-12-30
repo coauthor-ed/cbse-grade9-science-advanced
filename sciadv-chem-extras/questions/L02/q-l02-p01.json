@@ -1,0 +1,475 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-chem-extras",
+  "topicId": "chromatography",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Measuring retention factor on a chromatography strip"
+  },
+  "stem": {
+    "en": "A strip of chromatography paper stands upright in a beaker of clean solvent to separate a blue pigment. A pencil baseline is drawn above the bottom edge of the strip, where the dye drop is spotted. After the run, ruler readings from the bottom edge of the strip and a follow-up test on a longer strip give:\n\n- Pencil baseline height (from bottom edge): ${{p.base}}\\text{ cm}$\n- Blue pigment spot height (from bottom edge): ${{p.spotEdge}}\\text{ cm}$\n- Solvent front height (from bottom edge): ${{p.frontEdge}}\\text{ cm}$\n- Longer-strip solvent-front travel (above pencil baseline): ${{p.longFrontDist}}\\text{ cm}$\n\n> **Definitions:** The **spot distance** and **solvent-front distance** are each measured upward from the pencil baseline. The **retention factor** ($R_f$) is the fraction of the solvent-front travel distance covered by the pigment spot, and it stays constant for the same dye and solvent."
+  },
+  "hero": {
+    "en": "chromatography strip"
+  },
+  "params": {
+    "base": 3,
+    "spotEdge": 6,
+    "frontEdge": 15,
+    "longFrontDist": 20
+  },
+  "simulation": {
+    "src": "simulations/L02/ChromatoRfScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "On the ruler starting from the bottom edge of the paper, the pencil baseline sits at ${{p.base}}\\text{ cm}$, the blue pigment spot stops at ${{p.spotEdge}}\\text{ cm}$, and the solvent front reaches ${{p.frontEdge}}\\text{ cm}$."
+      },
+      "ask": {
+        "en": "How do you find the distance travelled by the blue pigment spot?"
+      },
+      "options": [
+        {
+          "id": "useBottomEdge",
+          "method": "useBottomEdge",
+          "kind": "trap",
+          "misconception": "measure-from-strip-edge",
+          "label": {
+            "en": "Take the spot reading ${{p.spotEdge}}\\text{ cm}$ directly from the bottom edge of the strip"
+          },
+          "work": [
+            {
+              "en": "Read the ruler straight from the bottom edge of the paper to the blue spot"
+            },
+            {
+              "en": "Claimed spot travel distance: $d_s = {{claim.dSpot}}\\text{ cm}$"
+            },
+            {
+              "en": "This wrongly includes the ${{p.base}}\\text{ cm}$ strip section below the pencil baseline"
+            }
+          ],
+          "result": {
+            "en": "It claims the spot travelled ${{claim.dSpot}}\\text{ cm}$, which overcounts by the baseline height."
+          },
+          "contradiction": {
+            "en": "The dye drop started on the pencil baseline at ${{p.base}}\\text{ cm}$, not at the bottom edge of the paper. Including the bottom ${{p.base}}\\text{ cm}$ inflates the distance to ${{claim.dSpot}}\\text{ cm}$. Subtract the baseline height instead: ${{p.spotEdge}} - {{p.base}} = {{truth.dSpot}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "subBaseline",
+          "method": "subBaseline",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the pencil baseline height (${{p.base}}\\text{ cm}$) from the spot height (${{p.spotEdge}}\\text{ cm}$)"
+          },
+          "work": [
+            {
+              "en": "Distance travelled by the spot equals spot height minus pencil baseline height"
+            },
+            {
+              "en": "Substitute the ruler readings: $d_s = {{p.spotEdge}} - {{p.base}}$"
+            },
+            {
+              "en": "Spot travel distance from the baseline: $d_s = {{truth.dSpot}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "Measuring upward from the pencil baseline gives a spot travel distance of ${{truth.dSpot}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "spotToFrontGap",
+          "method": "spotToFrontGap",
+          "kind": "trap",
+          "misconception": "measure-from-solvent-front",
+          "label": {
+            "en": "Subtract the spot height (${{p.spotEdge}}\\text{ cm}$) from the solvent-front height (${{p.frontEdge}}\\text{ cm}$)"
+          },
+          "work": [
+            {
+              "en": "Subtract the blue spot reading from the solvent-front reading: ${{p.frontEdge}} - {{p.spotEdge}}$"
+            },
+            {
+              "en": "Claimed spot travel distance: ${{claim.dSpot}}\\text{ cm}$"
+            },
+            {
+              "en": "This is the lag gap above the spot, not how far the pigment climbed from the baseline"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.dSpot}}\\text{ cm}$, which is the gap above the spot rather than its travel distance."
+          },
+          "contradiction": {
+            "en": "${{p.frontEdge}} - {{p.spotEdge}} = {{claim.dSpot}}\\text{ cm}$ is the distance the spot lagged behind the solvent front. The pigment started at the pencil baseline (${{p.base}}\\text{ cm}$) and climbed to ${{p.spotEdge}}\\text{ cm}$, so it travelled ${{p.spotEdge}} - {{p.base}} = {{truth.dSpot}}\\text{ cm}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "You now have the blue pigment's travel distance above the pencil baseline from part (a). On the same strip, the pencil baseline sits at ${{p.base}}\\text{ cm}$ and the solvent front reached ${{p.frontEdge}}\\text{ cm}$ from the bottom edge."
+      },
+      "ask": {
+        "en": "How do you calculate the retention factor $R_f$ of the blue pigment?"
+      },
+      "options": [
+        {
+          "id": "invertRf",
+          "method": "invertRf",
+          "kind": "trap",
+          "misconception": "invert-rf-ratio",
+          "label": {
+            "en": "Find the solvent-front travel distance from the baseline, then divide it by the spot travel distance from part (a)"
+          },
+          "work": [
+            {
+              "en": "Solvent-front distance from baseline: $d_f = {{p.frontEdge}} - {{p.base}} = {{truth.dFront}}\\text{ cm}$"
+            },
+            {
+              "en": "Divide solvent travel by spot travel: $R_f = {{truth.dFront}} \\div {{truth.dSpot}}$"
+            },
+            {
+              "en": "Claimed retention factor: $R_f = {{claim.rf}}$ (greater than one, which is impossible)"
+            }
+          ],
+          "result": {
+            "en": "It gives $R_f = {{claim.rf}}$, which is greater than one."
+          },
+          "contradiction": {
+            "en": "The retention factor is the fraction of the solvent's journey covered by the spot, so $R_f$ can never exceed one. Dividing ${{truth.dFront}}$ by ${{truth.dSpot}}$ flips the ratio upside down to ${{claim.rf}}$. Divide spot distance by solvent-front distance instead: ${{truth.dSpot}} \\div {{truth.dFront}} = {{truth.rf}}$."
+          }
+        },
+        {
+          "id": "divideByFrontEdge",
+          "method": "divideByFrontEdge",
+          "kind": "trap",
+          "misconception": "baseline-omitted-on-front",
+          "label": {
+            "en": "Divide the spot travel distance from part (a) by the raw solvent-front height (${{p.frontEdge}}\\text{ cm}$)"
+          },
+          "work": [
+            {
+              "en": "Keep the raw solvent-front height measured from the bottom edge: ${{p.frontEdge}}\\text{ cm}$"
+            },
+            {
+              "en": "Divide spot travel distance by the raw front height: $R_f = {{truth.dSpot}} \\div {{p.frontEdge}}$"
+            },
+            {
+              "en": "Claimed retention factor: $R_f = {{claim.rf}}$ (denominator is too large by ${{p.base}}\\text{ cm}$)"
+            }
+          ],
+          "result": {
+            "en": "It gives $R_f = {{claim.rf}}$, making the denominator too large by ${{p.base}}\\text{ cm}$."
+          },
+          "contradiction": {
+            "en": "Both the pigment spot and the solvent front must be measured from the same starting line: the pencil baseline at ${{p.base}}\\text{ cm}$. The solvent front travelled ${{p.frontEdge}} - {{p.base}} = {{truth.dFront}}\\text{ cm}$ above the baseline, not ${{p.frontEdge}}\\text{ cm}$, so $R_f = {{truth.dSpot}} \\div {{truth.dFront}} = {{truth.rf}}$."
+          }
+        },
+        {
+          "id": "ratioTrue",
+          "method": "ratioTrue",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the baseline (${{p.base}}\\text{ cm}$) from ${{p.frontEdge}}\\text{ cm}$ to get the solvent travel distance, then divide the spot travel distance by it"
+          },
+          "work": [
+            {
+              "en": "Solvent-front distance from baseline: $d_f = {{p.frontEdge}} - {{p.base}} = {{truth.dFront}}\\text{ cm}$"
+            },
+            {
+              "en": "Form the retention ratio: $R_f = d_s \\div d_f = {{truth.dSpot}} \\div {{truth.dFront}}$"
+            },
+            {
+              "en": "Retention factor of the blue pigment: $R_f = {{truth.rf}}$"
+            }
+          ],
+          "result": {
+            "en": "Using baseline-adjusted distances for both spot and solvent gives $R_f = {{truth.rf}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The same blue pigment and solvent are run on a longer chromatography strip where the solvent front travels ${{p.longFrontDist}}\\text{ cm}$ above the pencil baseline, keeping the retention factor $R_f$ from part (b) unchanged."
+      },
+      "ask": {
+        "en": "How do you predict how far above the pencil baseline the blue pigment spot will travel on the longer strip?"
+      },
+      "options": [
+        {
+          "id": "scaleByRf",
+          "method": "scaleByRf",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the longer strip's solvent-front travel distance (${{p.longFrontDist}}\\text{ cm}$) by $R_f$"
+          },
+          "work": [
+            {
+              "en": "For the same dye and solvent, $R_f$ stays constant at ${{truth.rf}}$"
+            },
+            {
+              "en": "Multiply $R_f$ by the longer strip's solvent travel: $d_{\\text{new}} = {{truth.rf}} \\times {{p.longFrontDist}}$"
+            },
+            {
+              "en": "Predicted spot distance above the baseline: $d_{\\text{new}} = {{truth.newSpotDist}}\\text{ cm}$"
+            }
+          ],
+          "result": {
+            "en": "Scaling by the constant retention factor predicts the spot travels ${{truth.newSpotDist}}\\text{ cm}$ above the baseline."
+          }
+        },
+        {
+          "id": "addFrontIncrease",
+          "method": "addFrontIncrease",
+          "kind": "trap",
+          "misconception": "additive-strip-scaling",
+          "label": {
+            "en": "Find how many extra centimetres the solvent front travelled on the longer strip and add that directly to the original spot distance"
+          },
+          "work": [
+            {
+              "en": "Extra solvent-front travel: ${{p.longFrontDist}} - {{truth.dFront}} = {{truth.frontExtra}}\\text{ cm}$"
+            },
+            {
+              "en": "Add that increase directly to the original spot distance: ${{truth.dSpot}} + {{truth.frontExtra}} = {{claim.newSpotDist}}\\text{ cm}$"
+            },
+            {
+              "en": "Check ratio: ${{claim.newSpotDist}} \\div {{p.longFrontDist}} \\neq {{truth.rf}}$, so the retention factor changed"
+            }
+          ],
+          "result": {
+            "en": "It predicts ${{claim.newSpotDist}}\\text{ cm}$, which changes the pigment's retention factor."
+          },
+          "contradiction": {
+            "en": "The dye does not move centimetre-for-centimetre with the solvent; it travels the fixed fraction $R_f = {{truth.rf}}$ of the solvent's journey. Adding ${{truth.frontExtra}}\\text{ cm}$ gives ${{claim.newSpotDist}} \\div {{p.longFrontDist}} \\neq {{truth.rf}}$. Multiply instead: ${{truth.rf}} \\times {{p.longFrontDist}} = {{truth.newSpotDist}}\\text{ cm}$."
+          }
+        },
+        {
+          "id": "divideByRf",
+          "method": "divideByRf",
+          "kind": "trap",
+          "misconception": "divide-by-rf-to-predict",
+          "label": {
+            "en": "Divide the longer strip's solvent-front travel distance (${{p.longFrontDist}}\\text{ cm}$) by $R_f$"
+          },
+          "work": [
+            {
+              "en": "Divide the new solvent-front distance by $R_f$: ${{p.longFrontDist}} \\div {{truth.rf}}$"
+            },
+            {
+              "en": "Claimed spot distance: ${{claim.newSpotDist}}\\text{ cm}$"
+            },
+            {
+              "en": "This places the spot past the ${{p.longFrontDist}}\\text{ cm}$ solvent front, which is physically impossible"
+            }
+          ],
+          "result": {
+            "en": "It predicts ${{claim.newSpotDist}}\\text{ cm}$, which is physically impossible because it overshoots the solvent front."
+          },
+          "contradiction": {
+            "en": "Dividing by $R_f = {{truth.rf}}$ (a fraction smaller than one) makes the answer ${{claim.newSpotDist}}\\text{ cm}$, which is farther than the ${{p.longFrontDist}}\\text{ cm}$ solvent front itself. Multiply by $R_f$ instead: ${{truth.rf}} \\times {{p.longFrontDist}} = {{truth.newSpotDist}}\\text{ cm}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "base": 2,
+      "spotEdge": 8,
+      "frontEdge": 12,
+      "longFrontDist": 15
+    },
+    "stem": {
+      "en": "Now test a second pigment run in the same beaker setup with fresh ruler readings from the bottom edge of the strip and a follow-up run on a longer strip:\n\n- Pencil baseline height (from bottom edge): ${{p.base}}\\text{ cm}$\n- Pigment spot height (from bottom edge): ${{p.spotEdge}}\\text{ cm}$\n- Solvent front height (from bottom edge): ${{p.frontEdge}}\\text{ cm}$\n- Longer-strip solvent-front travel (above pencil baseline): ${{p.longFrontDist}}\\text{ cm}$\n\n> **Definitions:** The **spot distance** and **solvent-front distance** are each measured upward from the pencil baseline. The **retention factor** ($R_f$) is the fraction of the solvent-front travel distance covered by the pigment spot, and it stays constant for the same dye and solvent."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "dSpot",
+        "unit": "cm",
+        "units": [
+          "cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) distance travelled by the pigment spot from the pencil baseline"
+        },
+        "hints": [
+          {
+            "en": "Both ruler readings start at the bottom edge of the strip, while the dye drop started on the pencil baseline."
+          },
+          {
+            "en": "Subtract the baseline height (${{p.base}}\\text{ cm}$) from the pigment spot height (${{p.spotEdge}}\\text{ cm}$)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Spot travel distance equals spot height minus pencil baseline height"
+          },
+          {
+            "en": "Substitute the ruler readings: $d_s = {{p.spotEdge}} - {{p.base}}$"
+          },
+          {
+            "en": "Spot distance from baseline: $d_s = {{truth.dSpot}}\\text{ cm}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "rf",
+        "unit": "none",
+        "units": [
+          "none"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) retention factor $R_f$ of the pigment"
+        },
+        "hints": [
+          {
+            "en": "First find how far the solvent front travelled above the pencil baseline: ${{p.frontEdge}} - {{p.base}}$."
+          },
+          {
+            "en": "Divide the spot travel distance by the solvent-front travel distance."
+          }
+        ],
+        "work": [
+          {
+            "en": "Solvent-front distance from baseline: $d_f = {{p.frontEdge}} - {{p.base}} = {{truth.dFront}}\\text{ cm}$"
+          },
+          {
+            "en": "Divide spot travel by solvent-front travel: $R_f = {{truth.dSpot}} \\div {{truth.dFront}}$"
+          },
+          {
+            "en": "Retention factor: $R_f = {{truth.rf}}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "newSpotDist",
+        "unit": "cm",
+        "units": [
+          "cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) predicted spot distance above the pencil baseline on the longer strip"
+        },
+        "hints": [
+          {
+            "en": "For the same pigment and solvent, $R_f$ stays the same on the longer strip."
+          },
+          {
+            "en": "Multiply $R_f$ by the longer strip's solvent-front travel distance (${{p.longFrontDist}}\\text{ cm}$)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Keep $R_f = {{truth.rf}}$ constant for the same pigment and solvent"
+          },
+          {
+            "en": "Multiply $R_f$ by the new solvent-front travel: $d_{\\text{new}} = {{truth.rf}} \\times {{p.longFrontDist}}$"
+          },
+          {
+            "en": "Predicted spot distance above the baseline: $d_{\\text{new}} = {{truth.newSpotDist}}\\text{ cm}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "cm",
+      "none"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "spotEdge",
+        "param": "spotEdge",
+        "values": [
+          4.5,
+          6,
+          12
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Spot height from bottom edge"
+        }
+      },
+      {
+        "id": "frontEdge",
+        "param": "frontEdge",
+        "values": [
+          11,
+          15,
+          18
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Solvent front height from bottom edge"
+        }
+      },
+      {
+        "id": "longFrontDist",
+        "param": "longFrontDist",
+        "values": [
+          16,
+          20,
+          24
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Longer-strip solvent travel"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "dFront"
+    ],
+    "rows": [
+      "dSpot",
+      "rf",
+      "newSpotDist"
+    ]
+  },
+  "method": {
+    "en": "Subtract the pencil baseline height from both the spot height and the solvent-front height to get baseline-adjusted travel distances. Divide spot distance by solvent-front distance to obtain $R_f$, then multiply $R_f$ by the longer strip's solvent-front travel distance to predict the new spot distance."
+  },
+  "explanation": {
+    "en": "(a) Subtract the pencil baseline height (${{p.base}}\\text{ cm}$) from the spot height (${{p.spotEdge}}\\text{ cm}$) to find the spot travel distance. (b) Subtract the baseline (${{p.base}}\\text{ cm}$) from the solvent-front height (${{p.frontEdge}}\\text{ cm}$) to get the solvent-front travel distance, then divide the spot travel distance by it to find $R_f$. (c) Because $R_f$ stays constant for the same dye and solvent, multiply $R_f$ by the longer strip's solvent-front travel (${{p.longFrontDist}}\\text{ cm}$) to predict the new spot distance."
+  },
+  "tags": [
+    "chromatography",
+    "retention-factor",
+    "rf-calculation",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

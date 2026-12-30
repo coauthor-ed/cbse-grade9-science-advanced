@@ -84,7 +84,7 @@
   ],
   "correctReasonId": "r1",
   "explanation": {
-    "en": "The ion layers really do slide past one another, but the electrons are not fixed in directional pairs between particular neighbours. The non-directional electron sea flows with the shifted layers and attracts every positive ion from all sides — explaining both malleability (sheets) and ductility (wires)."
+    "en": "The ion layers really do slide past one another, but the electrons are not fixed in directional pairs between particular neighbours. The non-directional electron sea flows with the shifted layers and attracts every positive ion from all sides \u2014 explaining both malleability (sheets) and ductility (wires)."
   },
   "hints": [
     {
@@ -100,5 +100,9 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-25T15:56:02.863Z"
-  }
+  },
+  "skills": [
+    "science.metal-layer-sliding",
+    "science.metallic-bonding-model"
+  ]
 }

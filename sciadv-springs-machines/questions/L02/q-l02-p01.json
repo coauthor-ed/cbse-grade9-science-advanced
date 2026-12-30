@@ -1,0 +1,486 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-springs-machines-ch1",
+  "topicId": "rope-tension-pulleys",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Hoisting a workshop crate with a pulley block"
+  },
+  "stem": {
+    "en": "A workshop crew uses an ideal (frictionless, massless-rope) pulley block-and-tackle rig to lift a heavy crate straight up at steady speed.\n\n- Crate weight: $W = {{p.W}}\\text{ N}$\n- Supporting vertical rope strands holding the lower pulley block: $n = {{p.n}}$\n- Vertical lift height of the crate: $h = {{p.h}}\\text{ m}$\n- Rope breaking tension (safe limit): $T_{\\max} = {{p.Tmax}}\\text{ N}$\n\nBecause one continuous rope passes smoothly over frictionless pulleys, the tension is the same throughout the rope.\n\n> **Symbols:** Let $F$ be the tension in each rope strand — equal to the worker's steady effort force (in $\\text{N}$), $d$ be the length of rope the worker pulls (in $\\text{m}$), and $E$ be the work done by the worker (in $\\text{J}$)."
+  },
+  "hero": {
+    "en": "pulley block rig and F-d work plot"
+  },
+  "params": {
+    "W": 240,
+    "n": 4,
+    "h": 3,
+    "Tmax": 100
+  },
+  "simulation": {
+    "src": "simulations/L02/PulleyRigProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The crate weighs $W = {{p.W}}\\text{ N}$ and hangs from a lower pulley block held up by $n = {{p.n}}$ vertical rope strands. Every strand carries the same tension $F$, and the rope is rated up to $T_{\\max} = {{p.Tmax}}\\text{ N}$."
+      },
+      "ask": {
+        "en": "How do you find the tension $F$ in each rope strand (the worker's steady effort force)?"
+      },
+      "options": [
+        {
+          "id": "sameAsWeight",
+          "method": "sameAsWeight",
+          "kind": "trap",
+          "misconception": "pulley-effort-equals-weight",
+          "label": {
+            "en": "Set the effort force $F$ equal to the crate's full weight $W$"
+          },
+          "work": [
+            {
+              "en": "Set rope tension equal to the crate weight: $F = W$"
+            },
+            {
+              "en": "Substitute $W = {{p.W}}\\text{ N}$"
+            },
+            {
+              "en": "Claimed tension: $F = {{claim.F}}\\text{ N}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts an effort force of ${{claim.F}}\\text{ N}$."
+          },
+          "contradiction": {
+            "en": "Setting $F = W = {{claim.F}}\\text{ N}$ treats the rig as if a single strand carried the whole crate. Here ${{p.n}}$ vertical strands share the crate's weight equally, so each strand carries $F = W \\div n = {{p.W}} \\div {{p.n}} = {{truth.F}}\\text{ N}$, not ${{claim.F}}\\text{ N}$."
+          }
+        },
+        {
+          "id": "divideByStrands",
+          "method": "divideByStrands",
+          "kind": "right",
+          "label": {
+            "en": "Divide the crate weight $W$ by the number of supporting strands $n$, then check against $T_{\\max}$"
+          },
+          "work": [
+            {
+              "en": "All ${{p.n}}$ supporting strands share the weight equally: $F = W \\div n$"
+            },
+            {
+              "en": "Substitute $W = {{p.W}}\\text{ N}$ and $n = {{p.n}}$: $F = {{p.W}} \\div {{p.n}} = {{truth.F}}\\text{ N}$"
+            },
+            {
+              "when": "safe",
+              "en": "Check rope rating: ${{truth.F}}\\text{ N} \\le {{p.Tmax}}\\text{ N}$ (safe, ${{truth.margin}}\\text{ N}$ below breaking tension)"
+            },
+            {
+              "when": "!safe",
+              "en": "Check rope rating: ${{truth.F}}\\text{ N} > {{p.Tmax}}\\text{ N}$ (exceeds breaking tension by ${{truth.overTension}}\\text{ N}$ — the rope snaps)"
+            }
+          ],
+          "result": {
+            "en": "Splitting ${{p.W}}\\text{ N}$ across ${{p.n}}$ strands gives $F = {{truth.F}}\\text{ N}$, which is checked against the ${{p.Tmax}}\\text{ N}$ rope rating."
+          }
+        },
+        {
+          "id": "multiplyByStrands",
+          "method": "multiplyByStrands",
+          "kind": "trap",
+          "misconception": "pulley-effort-multiplies-weight",
+          "label": {
+            "en": "Multiply the crate weight $W$ by the number of supporting strands $n$"
+          },
+          "work": [
+            {
+              "en": "Multiply crate weight by strand count: $F = W \\times n$"
+            },
+            {
+              "en": "Substitute $W = {{p.W}}\\text{ N}$ and $n = {{p.n}}$"
+            },
+            {
+              "en": "Claimed tension: $F = {{p.W}} \\times {{p.n}} = {{claim.F}}\\text{ N}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts an effort force of ${{claim.F}}\\text{ N}$."
+          },
+          "contradiction": {
+            "en": "Multiplying $W \\times n = {{claim.F}}\\text{ N}$ would mean adding more supporting strands makes the rope pull harder instead of lighter. The ${{p.n}}$ strands divide the weight rather than multiply it, so $F = W \\div n = {{p.W}} \\div {{p.n}} = {{truth.F}}\\text{ N}$, not ${{claim.F}}\\text{ N}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "To lift the crate vertically by $h = {{p.h}}\\text{ m}$, each of the $n = {{p.n}}$ vertical strands supporting the lower block must shorten by $h = {{p.h}}\\text{ m}$, and all of that rope passes through the worker's hands."
+      },
+      "ask": {
+        "en": "How do you find the length of rope $d$ the worker must pull?"
+      },
+      "options": [
+        {
+          "id": "pullEqualsHeight",
+          "method": "pullEqualsHeight",
+          "kind": "trap",
+          "misconception": "pulley-pull-equals-lift-height",
+          "label": {
+            "en": "Set the rope pull length $d$ equal to the crate's lift height $h$"
+          },
+          "work": [
+            {
+              "en": "Set pull length equal to lift height: $d = h$"
+            },
+            {
+              "en": "Substitute $h = {{p.h}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed pull length: $d = {{claim.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a pull length of ${{claim.d}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Pulling only ${{claim.d}}\\text{ m}$ of rope shortens each of the ${{p.n}}$ strands by only a fraction of ${{p.h}}\\text{ m}$. Because every one of the ${{p.n}}$ supporting strands must shorten by ${{p.h}}\\text{ m}$, the worker must pull $d = n \\times h = {{p.n}} \\times {{p.h}} = {{truth.d}}\\text{ m}$, not ${{claim.d}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "divideHeightByStrands",
+          "method": "divideHeightByStrands",
+          "kind": "trap",
+          "misconception": "pulley-pull-divides-height",
+          "label": {
+            "en": "Divide the crate's lift height $h$ by the number of supporting strands $n$"
+          },
+          "work": [
+            {
+              "en": "Divide lift height by strand count: $d = h \\div n$"
+            },
+            {
+              "en": "Substitute $h = {{p.h}}\\text{ m}$ and $n = {{p.n}}$"
+            },
+            {
+              "en": "Claimed pull length: $d = {{p.h}} \\div {{p.n}} = {{claim.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It predicts a pull length of ${{claim.d}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Dividing $h$ by $n$ gives ${{claim.d}}\\text{ m}$, which would cut both force and distance at once. Cutting the effort force by a factor of ${{p.n}}$ requires pulling ${{p.n}}$ times as much rope: $d = n \\times h = {{p.n}} \\times {{p.h}} = {{truth.d}}\\text{ m}$, not ${{claim.d}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "multiplyHeightByStrands",
+          "method": "multiplyHeightByStrands",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the crate's lift height $h$ by the number of supporting strands $n$"
+          },
+          "work": [
+            {
+              "en": "Each of the ${{p.n}}$ supporting strands shortens by $h = {{p.h}}\\text{ m}$: $d = n \\times h$"
+            },
+            {
+              "en": "Substitute $n = {{p.n}}$ and $h = {{p.h}}\\text{ m}$"
+            },
+            {
+              "en": "Rope pull length: $d = {{p.n}} \\times {{p.h}} = {{truth.d}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Shortening ${{p.n}}$ strands by ${{p.h}}\\text{ m}$ each means the worker pulls $d = {{truth.d}}\\text{ m}$ of rope."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now that you have the steady effort force $F$ and the rope pull length $d$ for lifting the $W = {{p.W}}\\text{ N}$ crate by $h = {{p.h}}\\text{ m}$ on the $n = {{p.n}}$-strand rig, you calculate the work $E$ done by the worker."
+      },
+      "ask": {
+        "en": "How do you find the work $E$ done by the worker?"
+      },
+      "options": [
+        {
+          "id": "effortTimesPull",
+          "method": "effortTimesPull",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the worker's effort force $F$ by the rope pull length $d$"
+          },
+          "work": [
+            {
+              "en": "Work done by the worker: $E = F \\times d$"
+            },
+            {
+              "en": "Substitute $F = {{truth.F}}\\text{ N}$ and $d = {{truth.d}}\\text{ m}$: $E = {{truth.F}} \\times {{truth.d}} = {{truth.E}}\\text{ J}$"
+            },
+            {
+              "when": "safe",
+              "en": "Compare with load work: $W \\times h = {{p.W}} \\times {{p.h}} = {{truth.loadWork}}\\text{ J}$ — changing $n$ trades force for distance while keeping work unchanged"
+            },
+            {
+              "when": "!safe",
+              "en": "Warning: $F \\times d = {{truth.E}}\\text{ J}$ matches $W \\times h$, but $F = {{truth.F}}\\text{ N} > T_{\\max} = {{p.Tmax}}\\text{ N}$ exceeds the rope rating, so the rope snaps before lifting the crate"
+            }
+          ],
+          "result": {
+            "en": "Multiplying $F = {{truth.F}}\\text{ N}$ by $d = {{truth.d}}\\text{ m}$ gives $E = {{truth.E}}\\text{ J}$, matching $W \\times h = {{truth.loadWork}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "weightTimesPull",
+          "method": "weightTimesPull",
+          "kind": "trap",
+          "misconception": "pulley-work-weight-times-pull",
+          "label": {
+            "en": "Multiply the crate's full weight $W$ by the rope pull length $d$"
+          },
+          "work": [
+            {
+              "en": "Compute $W \\times d$"
+            },
+            {
+              "en": "Substitute $W = {{p.W}}\\text{ N}$ and $d = {{truth.d}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed work: ${{p.W}} \\times {{truth.d}} = {{claim.E}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.E}}\\text{ J}$."
+          },
+          "contradiction": {
+            "en": "Multiplying $W \\times d = {{claim.E}}\\text{ J}$ pairs the crate's full weight with the worker's longer rope pull, overcounting the work by a factor of ${{p.n}}$. Pair the worker's effort force with the rope pull ($F \\times d = {{truth.F}} \\times {{truth.d}}$) or the crate's weight with the lift height ($W \\times h = {{p.W}} \\times {{p.h}}$): both give $E = {{truth.E}}\\text{ J}$."
+          }
+        },
+        {
+          "id": "effortTimesHeight",
+          "method": "effortTimesHeight",
+          "kind": "trap",
+          "misconception": "pulley-work-effort-times-height",
+          "label": {
+            "en": "Multiply the worker's effort force $F$ by the crate's lift height $h$"
+          },
+          "work": [
+            {
+              "en": "Compute $F \\times h$"
+            },
+            {
+              "en": "Substitute $F = {{truth.F}}\\text{ N}$ and $h = {{p.h}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed work: ${{truth.F}} \\times {{p.h}} = {{claim.E}}\\text{ J}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.E}}\\text{ J}$."
+          },
+          "contradiction": {
+            "en": "Multiplying $F \\times h = {{claim.E}}\\text{ J}$ pairs the reduced effort force with the crate's shorter lift height, undercounting the work by a factor of ${{p.n}}$. The worker pulls with ${{truth.F}}\\text{ N}$ over the full ${{truth.d}}\\text{ m}$ of rope, so $E = F \\times d = {{truth.F}} \\times {{truth.d}} = {{truth.E}}\\text{ J}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "W": 300,
+      "n": 6,
+      "h": 4,
+      "Tmax": 100
+    },
+    "stem": {
+      "en": "You re-rig the workshop hoist with a different pulley block to lift a heavier crate steadily.\n\n- Crate weight: $W = {{p.W}}\\text{ N}$\n- Supporting vertical rope strands holding the lower pulley block: $n = {{p.n}}$\n- Vertical lift height of the crate: $h = {{p.h}}\\text{ m}$\n- Rope breaking tension (safe limit): $T_{\\max} = {{p.Tmax}}\\text{ N}$\n\n> **Symbols:** Let $F$ be the tension in each rope strand — equal to the worker's steady effort force (in $\\text{N}$), $d$ be the length of rope the worker pulls (in $\\text{m}$), and $E$ be the work done by the worker (in $\\text{J}$)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "F",
+        "unit": "N",
+        "units": [
+          "N"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) rope tension / effort force $F$, in N"
+        },
+        "hints": [
+          {
+            "en": "All $n$ vertical supporting strands share the crate's weight equally: $F = W \\div n$."
+          },
+          {
+            "en": "Divide $W = {{p.W}}\\text{ N}$ by $n = {{p.n}}$ and check that $F \\le T_{\\max}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Share the crate weight across ${{p.n}}$ strands: $F = W \\div n$"
+          },
+          {
+            "en": "Substitute $W = {{p.W}}\\text{ N}$ and $n = {{p.n}}$: $F = {{p.W}} \\div {{p.n}} = {{truth.F}}\\text{ N}$"
+          },
+          {
+            "en": "Check rope rating: ${{truth.F}}\\text{ N} \\le {{p.Tmax}}\\text{ N}$ (safe)"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "d",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) length of rope pulled $d$, in m"
+        },
+        "hints": [
+          {
+            "en": "Every supporting strand must shorten by the crate's lift height $h$: $d = n \\times h$."
+          },
+          {
+            "en": "Multiply $n = {{p.n}}$ by $h = {{p.h}}\\text{ m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Each supporting strand shortens by $h$: $d = n \\times h$"
+          },
+          {
+            "en": "Substitute $n = {{p.n}}$ and $h = {{p.h}}\\text{ m}$"
+          },
+          {
+            "en": "Rope pull length: $d = {{p.n}} \\times {{p.h}} = {{truth.d}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "E",
+        "unit": "J",
+        "units": [
+          "J"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) work done by the worker $E$, in J"
+        },
+        "hints": [
+          {
+            "en": "Multiply the worker's effort force $F$ by the rope pull length $d$: $E = F \\times d$."
+          },
+          {
+            "en": "Check your result against the crate's gravitational work $W \\times h$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Work done by the worker: $E = F \\times d$"
+          },
+          {
+            "en": "Substitute $F = {{truth.F}}\\text{ N}$ and $d = {{truth.d}}\\text{ m}$"
+          },
+          {
+            "en": "Work done: $E = {{truth.F}} \\times {{truth.d}} = {{truth.E}}\\text{ J}$ (matching $W \\times h = {{truth.loadWork}}\\text{ J}$)"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "N",
+      "m",
+      "J"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "n",
+        "param": "n",
+        "values": [
+          2,
+          4,
+          6
+        ],
+        "unit": "strands",
+        "label": {
+          "en": "Supporting strands"
+        }
+      },
+      {
+        "id": "W",
+        "param": "W",
+        "values": [
+          120,
+          240,
+          480
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Crate weight"
+        }
+      },
+      {
+        "id": "h",
+        "param": "h",
+        "values": [
+          2,
+          3,
+          5
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Lift height"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "loadWork",
+      "margin"
+    ],
+    "rows": [
+      "F",
+      "d",
+      "E"
+    ]
+  },
+  "method": {
+    "en": "Divide the crate's weight $W$ by the number of supporting rope strands $n$ to find the tension / effort force $F$, and check that $F \\le T_{\\max}$. Multiply the lift height $h$ by $n$ to find the rope pull length $d$. Multiply $F$ by $d$ to find the work done $E$ (which equals $W \\times h$ for an ideal pulley)."
+  },
+  "explanation": {
+    "en": "(a) Equal tension across $n$ supporting strands gives $F = W \\div n$, safe while $F \\le T_{\\max}$. (b) Shortening all $n$ strands by $h$ requires pulling $d = n \\times h$ of rope. (c) The worker's work is $E = F \\times d = (W \\div n)(n h) = W h$."
+  },
+  "tags": [
+    "pulley",
+    "tension",
+    "mechanical advantage",
+    "work conservation",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

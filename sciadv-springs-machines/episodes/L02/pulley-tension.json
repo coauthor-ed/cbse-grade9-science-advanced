@@ -1,0 +1,806 @@
+{
+  "id": "ep-l02-pulley-tension",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What Does the Thread Feel?"
+  },
+  "description": {
+    "en": "Guides learners from predicting a 1 g pulley imbalance to testing motion and resolving why a middle scale between equal weights reads W rather than 2W or 0."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict-washer",
+  "skills": [
+    "springs-machines.unbalanced-pulley-motion",
+    "springs-machines.tension-along-string"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "model": "neon",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes cover pre-observation prediction/reason/confidence, live 1 g pulley test, middle spring-scale check (W vs 2W vs 0), causal ordering, multi-select truths, and 12 N transfer with distinct coaching per misconception.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-washer": {
+      "kind": "choice",
+      "storeAs": "pred-washer",
+      "promptRef": "episodes/L02/predict-washer.md",
+      "simulationState": "setup-balanced",
+      "options": [
+        {
+          "id": "move-left-accel",
+          "text": {
+            "en": "It moves left, slowly at first and faster as it goes."
+          }
+        },
+        {
+          "id": "too-small",
+          "text": {
+            "en": "Nothing happens — one gram is too small to matter."
+          }
+        },
+        {
+          "id": "tighter-still",
+          "text": {
+            "en": "It stays still, and only the left thread pulls tighter."
+          }
+        },
+        {
+          "id": "move-right",
+          "text": {
+            "en": "It moves right, because the right side is pulled up."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred-washer": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-pulley"
+    },
+    "reason-pulley": {
+      "kind": "choice",
+      "storeAs": "reason-pulley",
+      "promptRef": "episodes/L02/reason-pulley.md",
+      "simulationState": "setup-balanced",
+      "options": [
+        {
+          "id": "sound-balance",
+          "text": {
+            "en": "Equal weights balanced each other; adding 1 g leaves an unbalanced pull that speeds up both bobs."
+          }
+        },
+        {
+          "id": "small-threshold",
+          "text": {
+            "en": "A 1 g washer is too tiny next to 200 g to break the balance."
+          },
+          "misconception": "small-imbalance-too-weak"
+        },
+        {
+          "id": "one-side-only",
+          "text": {
+            "en": "The extra pull stays on the left strand and cannot travel over the pulley to lift the right bob."
+          },
+          "misconception": "tension-local-to-heavy-side"
+        },
+        {
+          "id": "equal-cancels-pull",
+          "text": {
+            "en": "Opposite equal weights cancel the pull inside the thread to zero until a big load is added."
+          },
+          "misconception": "equal-pulls-cancel-tension-to-zero"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it first."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-pulley": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence-pulley"
+    },
+    "confidence-pulley": {
+      "kind": "confidence",
+      "storeAs": "conf-pulley",
+      "promptRef": "episodes/L02/confidence-pulley.md",
+      "simulationState": "setup-balanced",
+      "appliesTo": [
+        "pred-washer",
+        "reason-pulley"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason-pulley": "small-threshold",
+            "conf-pulley": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-small-threshold"
+        },
+        {
+          "when": {
+            "reason-pulley": "small-threshold"
+          },
+          "next": "narrow-pulley"
+        },
+        {
+          "when": {
+            "reason-pulley": "one-side-only"
+          },
+          "next": "narrow-one-side"
+        },
+        {
+          "when": {
+            "reason-pulley": "equal-cancels-pull"
+          },
+          "next": "narrow-scale-pull"
+        },
+        {
+          "when": {
+            "reason-pulley": "sound-balance",
+            "pred-washer": "move-left-accel"
+          },
+          "next": "observe-washer"
+        }
+      ],
+      "default": "narrow-pulley"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/setup-minimal.md",
+      "simulationState": "setup-balanced",
+      "scaffold": "direct-explanation",
+      "next": "observe-washer"
+    },
+    "refute-small-threshold": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/refute-small-threshold.md",
+      "simulationState": "setup-balanced",
+      "scaffold": "refutation",
+      "next": "observe-washer"
+    },
+    "narrow-pulley": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/narrow-pulley.md",
+      "simulationState": "setup-balanced",
+      "scaffold": "narrowing",
+      "next": "observe-washer"
+    },
+    "narrow-one-side": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/narrow-one-side.md",
+      "simulationState": "setup-balanced",
+      "scaffold": "narrowing",
+      "next": "observe-washer"
+    },
+    "narrow-scale-pull": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/narrow-scale-pull.md",
+      "simulationState": "setup-balanced",
+      "scaffold": "narrowing",
+      "next": "observe-washer"
+    },
+    "observe-washer": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/observe-washer.md",
+      "simulationState": "observe-washer-lab",
+      "requiredObservation": {
+        "control": "pulley",
+        "value": "Add 1 g"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.reason-pulley": "sound-balance",
+            "@first.pred-washer": "move-left-accel",
+            "@scaffoldCount": 0
+          },
+          "next": "check-middle-scale"
+        }
+      ],
+      "default": "revise-pulley"
+    },
+    "revise-pulley": {
+      "kind": "choice",
+      "storeAs": "revise-pulley",
+      "promptRef": "episodes/L02/revise-pulley.md",
+      "simulationState": "observe-washer-lab",
+      "correctOptionId": "unbalanced-speeds-both",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Right — the 1 g imbalance travels along the string, speeding the left bob down and lifting the right bob up."
+      },
+      "incorrectFeedback": {
+        "en": "Watch the bobs and trail dots again after choosing Add 1 g."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the pulley motion together."
+      },
+      "options": [
+        {
+          "id": "unbalanced-speeds-both",
+          "text": {
+            "en": "The 1 g difference upsets the balance, speeding the left bob down and lifting the right bob up."
+          }
+        },
+        {
+          "id": "too-tiny",
+          "text": {
+            "en": "Both bobs stayed stationary because 1 g is too small to matter."
+          },
+          "misconception": "small-imbalance-too-weak",
+          "feedback": {
+            "en": "Look at the rig after dropping 1 g: the 201 g side moved all the way down with growing dot gaps."
+          }
+        },
+        {
+          "id": "left-only",
+          "text": {
+            "en": "Only the left side stretched tighter; the right 200 g bob never moved."
+          },
+          "misconception": "tension-local-to-heavy-side",
+          "feedback": {
+            "en": "Watch the right bob: because one string links both sides, the pull lifted the right bob up."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-pulley": "correct"
+          },
+          "next": "check-middle-scale"
+        },
+        {
+          "when": {
+            "revise-pulley": "too-tiny"
+          },
+          "next": "coach-threshold-lab"
+        },
+        {
+          "when": {
+            "revise-pulley": "left-only"
+          },
+          "next": "coach-local-pull-lab"
+        }
+      ],
+      "default": "coach-threshold-lab"
+    },
+    "coach-threshold-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/coach-threshold-lab.md",
+      "simulationState": "coach-threshold-lab",
+      "requiredObservation": {
+        "control": "pulley",
+        "value": "Add 1 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-pulley"
+    },
+    "coach-local-pull-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/coach-local-pull-lab.md",
+      "simulationState": "coach-local-pull-lab",
+      "requiredObservation": {
+        "control": "pulley",
+        "value": "Add 1 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-pulley"
+    },
+    "check-middle-scale": {
+      "kind": "choice",
+      "storeAs": "check-scale",
+      "promptRef": "episodes/L02/check-middle-scale.md",
+      "simulationState": "setup-scale-check",
+      "correctOptionId": "one-weight",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Exactly — the scale reads 1.96 N, the weight of one bob, because the left bob simply anchors the string like a wall hook."
+      },
+      "incorrectFeedback": {
+        "en": "Think about replacing one of the two 200 g bobs with a fixed hook on a wall."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what a middle scale reads between two equal weights."
+      },
+      "options": [
+        {
+          "id": "one-weight",
+          "text": {
+            "en": "1.96 N — equal to one bob's weight, since the other bob holds the far end like a wall hook."
+          }
+        },
+        {
+          "id": "two-weights",
+          "text": {
+            "en": "3.92 N — twice one bob's weight, because 1.96 N pulls from each end."
+          },
+          "misconception": "tension-adds-both-ends",
+          "feedback": {
+            "en": "Two 1.96 N weights do not double the pull to 3.92 N — let us compare against a wall hook in the lab."
+          }
+        },
+        {
+          "id": "zero-cancel",
+          "text": {
+            "en": "0 N — the two equal opposite weights cancel the pull in the string to zero."
+          },
+          "misconception": "equal-pulls-cancel-tension-to-zero",
+          "feedback": {
+            "en": "Balanced motion does not mean zero pull inside the string — let us uncover the scale and check."
+          }
+        }
+      ],
+      "next": "route-scale"
+    },
+    "route-scale": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-middle-scale": "correct"
+          },
+          "next": "order-pulley-chain"
+        },
+        {
+          "when": {
+            "check-scale": "two-weights"
+          },
+          "next": "coach-scale-2w-lab"
+        },
+        {
+          "when": {
+            "check-scale": "zero-cancel"
+          },
+          "next": "coach-scale-0-lab"
+        }
+      ],
+      "default": "coach-scale-2w-lab"
+    },
+    "coach-scale-2w-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/coach-scale-2w-lab.md",
+      "simulationState": "coach-scale-2w-lab",
+      "requiredObservation": {
+        "control": "scale",
+        "value": "200 g + 200 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "check-middle-scale"
+    },
+    "coach-scale-0-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/coach-scale-0-lab.md",
+      "simulationState": "coach-scale-0-lab",
+      "requiredObservation": {
+        "control": "scale",
+        "value": "200 g + 200 g"
+      },
+      "scaffold": "simulation-observation",
+      "next": "check-middle-scale"
+    },
+    "order-pulley-chain": {
+      "kind": "order",
+      "storeAs": "order-pulley",
+      "promptRef": "episodes/L02/order-pulley-chain.md",
+      "simulationState": "observe-washer-lab",
+      "items": [
+        {
+          "id": "equal-rest",
+          "text": {
+            "en": "Equal 200 g weights pull equally on the string, so both bobs hang still."
+          }
+        },
+        {
+          "id": "washer-lands",
+          "text": {
+            "en": "A 1 g washer lands on the left bob, leaving an unbalanced downward force."
+          }
+        },
+        {
+          "id": "pull-passes",
+          "text": {
+            "en": "The pull travels all along the string over the smooth pulley."
+          }
+        },
+        {
+          "id": "both-speed-up",
+          "text": {
+            "en": "The 201 g left bob speeds downward while the 200 g right bob speeds upward."
+          }
+        }
+      ],
+      "correctOrder": [
+        "equal-rest",
+        "washer-lands",
+        "pull-passes",
+        "both-speed-up"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "confirmFeedback": {
+        "en": "Well ordered — one tiny weight breaks the balance and sends the pull along the string to speed up both bobs."
+      },
+      "incorrectFeedback": {
+        "en": "Check the order from initial balance, to adding 1 g, to the pull moving both bobs."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steps together before continuing."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-pulley-chain": "correct"
+          },
+          "next": "multi-string-truths"
+        }
+      ],
+      "default": "coach-order-chain"
+    },
+    "coach-order-chain": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-order-chain.md",
+      "simulationState": "observe-washer-lab",
+      "scaffold": "narrowing",
+      "next": "order-pulley-chain"
+    },
+    "multi-string-truths": {
+      "kind": "multi",
+      "storeAs": "multi-string",
+      "promptRef": "episodes/L02/multi-string-truths.md",
+      "simulationState": "summary-tension",
+      "correctOptionIds": [
+        "pulls-each-196",
+        "same-as-wall"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "small-imbalance-too-weak",
+        "tension-local-to-heavy-side",
+        "tension-adds-both-ends",
+        "equal-pulls-cancel-tension-to-zero"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — the string pulls each bob upward with 1.96 N and matches a single wall-hook pull inside."
+      },
+      "incorrectFeedback": {
+        "en": "Compare each claim against the 1.96 N reading you saw on the middle spring scale."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us summarize how the pull inside a balanced string behaves."
+      },
+      "options": [
+        {
+          "id": "pulls-each-196",
+          "component": "pulls-each",
+          "text": {
+            "en": "The string pulls upward on each 200 g bob with 1.96 N, balancing its weight."
+          }
+        },
+        {
+          "id": "same-as-wall",
+          "component": "wall-equiv",
+          "text": {
+            "en": "Replacing one 200 g bob with a wall hook keeps the middle scale at 1.96 N."
+          }
+        },
+        {
+          "id": "double-tension",
+          "component": "double-tension",
+          "misconception": "tension-adds-both-ends",
+          "text": {
+            "en": "The middle scale reads 3.92 N because both 1.96 N weights add together."
+          },
+          "feedback": {
+            "en": "Adding 1.96 N + 1.96 N = 3.92 N double-counts the anchoring bob; the middle scale reads 1.96 N."
+          }
+        },
+        {
+          "id": "zero-tension",
+          "component": "zero-tension",
+          "misconception": "equal-pulls-cancel-tension-to-zero",
+          "text": {
+            "en": "The middle scale reads 0 N because equal pulls on both ends cancel out."
+          },
+          "feedback": {
+            "en": "The two pulls hold the string stretched at 1.96 N rather than slack at 0 N."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-string-truths": "correct"
+          },
+          "next": "numeric-scale-transfer"
+        },
+        {
+          "when": {
+            "@component.multi-string.double-tension": "extra"
+          },
+          "next": "coach-multi-2w"
+        },
+        {
+          "when": {
+            "@component.multi-string.zero-tension": "extra"
+          },
+          "next": "coach-multi-zero"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-2w": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-multi-2w.md",
+      "simulationState": "summary-tension",
+      "scaffold": "refutation",
+      "next": "multi-string-truths"
+    },
+    "coach-multi-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-multi-zero.md",
+      "simulationState": "summary-tension",
+      "scaffold": "refutation",
+      "next": "multi-string-truths"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-multi-missing.md",
+      "simulationState": "summary-tension",
+      "scaffold": "narrowing",
+      "next": "multi-string-truths"
+    },
+    "numeric-scale-transfer": {
+      "kind": "numeric",
+      "storeAs": "num-scale",
+      "promptRef": "episodes/L02/numeric-scale-transfer.md",
+      "simulationState": "summary-tension",
+      "answer": 12,
+      "tolerance": 0.1,
+      "units": [
+        "N"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "tension-adds-both-ends",
+        "equal-pulls-cancel-tension-to-zero"
+      ],
+      "confirmFeedback": {
+        "en": "Correct! With 12 N hanging from each end at rest, the middle spring scale reads 12 N."
+      },
+      "incorrectFeedback": {
+        "en": "Remember the wall-hook check: one 12 N block pulls while the second 12 N block anchors the other end."
+      },
+      "exhaustedFeedback": {
+        "en": "With 12 N on each end, the middle scale reads 12 N. Let us wrap up."
+      },
+      "wrongValues": [
+        {
+          "value": 24,
+          "tolerance": 0.2,
+          "misconception": "tension-adds-both-ends",
+          "feedback": {
+            "en": "24 N doubles the two 12 N weights — the left block only holds the far hook like a wall, so the scale reads 12 N."
+          }
+        },
+        {
+          "value": 0,
+          "tolerance": 0.1,
+          "misconception": "equal-pulls-cancel-tension-to-zero",
+          "feedback": {
+            "en": "0 N is the net force on each stationary block, not the pull stretching the middle spring scale (12 N)."
+          }
+        },
+        {
+          "value": 6,
+          "tolerance": 0.1,
+          "feedback": {
+            "en": "6 N halves one block's weight; the single string must pull upward with the full 12 N to support each block."
+          }
+        }
+      ],
+      "next": "route-numeric"
+    },
+    "route-numeric": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-scale-transfer": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "num-scale": {
+              "gte": 23.5,
+              "lte": 24.5
+            }
+          },
+          "next": "coach-numeric-2w"
+        },
+        {
+          "when": {
+            "num-scale": {
+              "gte": -0.2,
+              "lte": 0.2
+            }
+          },
+          "next": "coach-numeric-zero"
+        }
+      ],
+      "default": "coach-numeric-general"
+    },
+    "coach-numeric-2w": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-numeric-2w.md",
+      "simulationState": "summary-tension",
+      "scaffold": "refutation",
+      "next": "numeric-scale-transfer"
+    },
+    "coach-numeric-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-numeric-zero.md",
+      "simulationState": "summary-tension",
+      "scaffold": "refutation",
+      "next": "numeric-scale-transfer"
+    },
+    "coach-numeric-general": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-numeric-general.md",
+      "simulationState": "summary-tension",
+      "scaffold": "direct-explanation",
+      "next": "numeric-scale-transfer"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/fallback-summary.md",
+      "simulationState": "summary-tension",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L02/exit-complete.md",
+      "simulationState": "summary-tension",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "check-middle-scale",
+          "skillId": "springs-machines.tension-along-string"
+        },
+        {
+          "from": "order-pulley-chain",
+          "skillId": "springs-machines.unbalanced-pulley-motion"
+        },
+        {
+          "from": "numeric-scale-transfer",
+          "skillId": "springs-machines.tension-along-string"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L02/exit-supported.md",
+      "simulationState": "summary-tension",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "revise-pulley",
+          "skillId": "springs-machines.unbalanced-pulley-motion"
+        },
+        {
+          "from": "check-middle-scale",
+          "skillId": "springs-machines.tension-along-string"
+        },
+        {
+          "from": "order-pulley-chain",
+          "skillId": "springs-machines.unbalanced-pulley-motion"
+        },
+        {
+          "from": "numeric-scale-transfer",
+          "skillId": "springs-machines.tension-along-string"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L02/fallback-summary.md",
+      "simulationState": "summary-tension",
+      "outcome": "unresolved",
+      "evidence": []
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L02/exit-skipped.md",
+      "simulationState": "setup-balanced",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

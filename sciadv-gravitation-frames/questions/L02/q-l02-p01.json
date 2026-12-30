@@ -1,0 +1,475 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "gravitation-frames",
+  "topicId": "vectors-and-displacement",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Campus walk: path vs straight shift"
+  },
+  "stem": {
+    "en": "A walker leaves the campus gate and follows two straight paths that meet at a right-angle corner.\n\n- East leg: ${{p.E}}\\text{ m}$\n- North leg: ${{p.N}}\\text{ m}$\n- Total time: ${{p.T}}\\text{ s}$\n\n> **Definitions:**\n> - **Distance:** total path length walked (scalar, $\\text{m}$)\n> - **Displacement:** straight-line shift from start to finish (vector, $\\text{m}$)\n> - **Average velocity:** rate of change of displacement ($\\text{m/s}$)"
+  },
+  "hero": {
+    "en": "campus map"
+  },
+  "params": {
+    "E": 60,
+    "N": 80,
+    "T": 20
+  },
+  "simulation": {
+    "src": "simulations/L02/CampusWalkScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The walker covers ${{p.E}}\\text{ m}$ east and then turns through a right angle to cover ${{p.N}}\\text{ m}$ north. You need the **total distance** walked."
+      },
+      "ask": {
+        "en": "How do you find the total distance walked?"
+      },
+      "options": [
+        {
+          "id": "subLegsDist",
+          "method": "subLegsDist",
+          "kind": "trap",
+          "misconception": "distance-subtracts-perpendicular-legs",
+          "label": {
+            "en": "Subtract the shorter leg from the longer leg: $|{{p.N}} - {{p.E}}|$"
+          },
+          "work": [
+            {
+              "en": "Set up the difference of the two legs: $|N - E|$"
+            },
+            {
+              "en": "Put in the leg lengths: $|{{p.N}} - {{p.E}}|$"
+            },
+            {
+              "en": "Claimed distance: ${{claim.dist}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the walker covered only ${{claim.dist}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Turning north does not erase the ${{p.E}}\\text{ m}$ already walked east — distance counts every metre covered along the path. Really ${{p.E}} + {{p.N}} = {{truth.dist}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "addLegsDist",
+          "method": "addLegsDist",
+          "kind": "right",
+          "label": {
+            "en": "Add the east and north leg lengths: ${{p.E}} + {{p.N}}$"
+          },
+          "work": [
+            {
+              "en": "Total distance along the path: $d = E + N$"
+            },
+            {
+              "en": "Put in the two leg lengths: $d = {{p.E}} + {{p.N}}$"
+            },
+            {
+              "en": "Total distance walked: $d = {{truth.dist}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Adding both legs along the path gives a total distance of ${{truth.dist}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "pythagForDist",
+          "method": "pythagForDist",
+          "kind": "trap",
+          "misconception": "distance-uses-straight-shortcut",
+          "label": {
+            "en": "Find the straight diagonal across the corner: $\\sqrt{{{p.E}}^2 + {{p.N}}^2}$"
+          },
+          "work": [
+            {
+              "en": "Use the straight-line formula: $\\sqrt{E^2 + N^2}$"
+            },
+            {
+              "en": "Square both legs and add: ${{p.E}}^2 + {{p.N}}^2$ gives ${{truth.e2}} + {{truth.n2}} = {{truth.sumSq}}$"
+            },
+            {
+              "en": "Take the square root: $\\sqrt{{{truth.sumSq}}} = {{claim.dist}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the total distance walked is ${{claim.dist}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "${{claim.dist}}\\text{ m}$ is the straight-line shortcut across the grass, not the bent path actually walked. Distance adds the full length of every leg: ${{p.E}} + {{p.N}} = {{truth.dist}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now you need the magnitude of the **displacement** — the straight-line length from the gate (start) to the finish corner."
+      },
+      "ask": {
+        "en": "How do you find the magnitude of the displacement?"
+      },
+      "options": [
+        {
+          "id": "sumForDisp",
+          "method": "sumForDisp",
+          "kind": "trap",
+          "misconception": "displacement-equals-distance-on-turn",
+          "label": {
+            "en": "Add the two leg lengths: ${{p.E}} + {{p.N}}$"
+          },
+          "work": [
+            {
+              "en": "Set up the sum of the legs: $E + N$"
+            },
+            {
+              "en": "Put in the leg lengths: ${{p.E}} + {{p.N}}$"
+            },
+            {
+              "en": "Claimed displacement: ${{claim.disp}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the displacement magnitude is ${{claim.disp}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "${{claim.disp}}\\text{ m}$ is the full bent path walked along two sides of a right triangle. The straight displacement is the hypotenuse, which is shorter than the sum of the legs: $\\sqrt{{{p.E}}^2 + {{p.N}}^2} = {{truth.disp}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "diffForDisp",
+          "method": "diffForDisp",
+          "kind": "trap",
+          "misconception": "displacement-subtracts-perpendicular-legs",
+          "label": {
+            "en": "Subtract the shorter leg from the longer leg: $|{{p.N}} - {{p.E}}|$"
+          },
+          "work": [
+            {
+              "en": "Set up the difference of the legs: $|N - E|$"
+            },
+            {
+              "en": "Put in the leg lengths: $|{{p.N}} - {{p.E}}|$"
+            },
+            {
+              "en": "Claimed displacement: ${{claim.disp}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the walker finished only ${{claim.disp}}\\text{ m}$ from the gate."
+          },
+          "contradiction": {
+            "en": "You subtract lengths only when two legs point in exact opposite directions along the same line. Here the east and north legs meet at a right angle, so Pythagoras gives the straight hypotenuse: $\\sqrt{{{p.E}}^2 + {{p.N}}^2} = {{truth.disp}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "pythagDisp",
+          "method": "pythagDisp",
+          "kind": "right",
+          "label": {
+            "en": "Apply the Pythagorean theorem to the perpendicular legs: $\\sqrt{{{p.E}}^2 + {{p.N}}^2}$"
+          },
+          "work": [
+            {
+              "en": "East and north meet at a right angle, forming a right triangle"
+            },
+            {
+              "en": "Sum of squares: ${{p.E}}^2 + {{p.N}}^2$ gives ${{truth.e2}} + {{truth.n2}} = {{truth.sumSq}}$"
+            },
+            {
+              "en": "Displacement magnitude: $\\sqrt{{{truth.sumSq}}} = {{truth.disp}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The straight-line displacement from start to finish has magnitude ${{truth.disp}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The entire walk takes ${{p.T}}\\text{ s}$. You now know both the total distance walked and the displacement magnitude. You need the magnitude of the **average velocity** in $\\text{m/s}$."
+      },
+      "ask": {
+        "en": "How do you find the magnitude of the average velocity?"
+      },
+      "options": [
+        {
+          "id": "dispDivTime",
+          "method": "dispDivTime",
+          "kind": "right",
+          "label": {
+            "en": "Divide the displacement magnitude by the total time ${{p.T}}\\text{ s}$"
+          },
+          "work": [
+            {
+              "en": "Average velocity magnitude $= \\text{displacement} \\div \\text{time}$"
+            },
+            {
+              "en": "Put in displacement and total time: ${{truth.disp}} \\div {{p.T}}$"
+            },
+            {
+              "en": "Average velocity magnitude: ${{truth.avgVel}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "Dividing the displacement magnitude by total time gives ${{truth.avgVel}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "distDivTime",
+          "method": "distDivTime",
+          "kind": "trap",
+          "misconception": "average-velocity-uses-distance",
+          "label": {
+            "en": "Divide the total distance walked by the total time ${{p.T}}\\text{ s}$"
+          },
+          "work": [
+            {
+              "en": "Set up total distance divided by total time: $d \\div T$"
+            },
+            {
+              "en": "Put in distance and time: ${{truth.dist}} \\div {{p.T}}$"
+            },
+            {
+              "en": "Claimed velocity: ${{claim.avgVel}}\\text{ m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.avgVel}}\\text{ m/s}$ instead of ${{truth.avgVel}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "Dividing total distance by total time gives the **average speed** (${{claim.avgVel}}\\text{ m/s}$), which is a scalar. Average velocity depends on the straight displacement: ${{truth.disp}} \\div {{p.T}} = {{truth.avgVel}}\\text{ m/s}$."
+          }
+        },
+        {
+          "id": "dispTimesTime",
+          "method": "dispTimesTime",
+          "kind": "trap",
+          "misconception": "velocity-multiplies-displacement-by-time",
+          "label": {
+            "en": "Multiply the displacement magnitude by the total time ${{p.T}}\\text{ s}$"
+          },
+          "work": [
+            {
+              "en": "Set up the product of displacement and time: $s \\times T$"
+            },
+            {
+              "en": "Put in displacement and time: ${{truth.disp}} \\times {{p.T}}$"
+            },
+            {
+              "en": "Claimed result: ${{claim.avgVel}}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.avgVel}}$ instead of ${{truth.avgVel}}\\text{ m/s}$."
+          },
+          "contradiction": {
+            "en": "Multiplying metres by seconds gives $\\text{m}\\cdot\\text{s}$ and makes a slower walk (more time) look larger. Velocity is displacement per second, so divide by time: ${{truth.disp}} \\div {{p.T}} = {{truth.avgVel}}\\text{ m/s}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "E": 50,
+      "N": 120,
+      "T": 20
+    },
+    "stem": {
+      "en": "On a second campus route, a walker again follows two straight paths meeting at a right-angle corner.\n\n- East leg: ${{p.E}}\\text{ m}$\n- North leg: ${{p.N}}\\text{ m}$\n- Total time: ${{p.T}}\\text{ s}$\n\n> **Definitions:**\n> - **Distance:** total path length walked (scalar, $\\text{m}$)\n> - **Displacement:** straight-line shift from start to finish (vector, $\\text{m}$)\n> - **Average velocity:** rate of change of displacement ($\\text{m/s}$)"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "dist",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) total distance walked, in m"
+        },
+        "hints": [
+          {
+            "en": "Distance counts the full length of every leg covered along the path."
+          },
+          {
+            "en": "Add the east leg and the north leg: ${{p.E}} + {{p.N}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Total distance along the path: $d = E + N$"
+          },
+          {
+            "en": "Put in the two leg lengths: $d = {{p.E}} + {{p.N}}$"
+          },
+          {
+            "en": "Total distance walked: $d = {{truth.dist}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "disp",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) magnitude of displacement from start to finish, in m"
+        },
+        "hints": [
+          {
+            "en": "The east and north legs meet at a right angle, so the straight displacement is the hypotenuse of a right triangle."
+          },
+          {
+            "en": "Use Pythagoras: $\\sqrt{{{p.E}}^2 + {{p.N}}^2}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "East and north meet at a right angle, forming a right triangle"
+          },
+          {
+            "en": "Sum of squares: ${{p.E}}^2 + {{p.N}}^2$ gives ${{truth.e2}} + {{truth.n2}} = {{truth.sumSq}}$"
+          },
+          {
+            "en": "Displacement magnitude: $\\sqrt{{{truth.sumSq}}} = {{truth.disp}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "avgVel",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) magnitude of average velocity for the walk, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Average velocity uses displacement, not total distance."
+          },
+          {
+            "en": "Divide your displacement magnitude (in $\\text{m}$) by the total time ${{p.T}}\\text{ s}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Average velocity magnitude $= \\text{displacement} \\div \\text{time}$"
+          },
+          {
+            "en": "Put in displacement and total time: ${{truth.disp}} \\div {{p.T}}$"
+          },
+          {
+            "en": "Average velocity magnitude: ${{truth.avgVel}}\\text{ m/s}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m",
+      "m/s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "E",
+        "param": "E",
+        "values": [
+          60,
+          84,
+          150
+        ],
+        "unit": "m",
+        "label": {
+          "en": "East leg"
+        }
+      },
+      {
+        "id": "N",
+        "param": "N",
+        "values": [
+          45,
+          80,
+          144
+        ],
+        "unit": "m",
+        "label": {
+          "en": "North leg"
+        }
+      },
+      {
+        "id": "T",
+        "param": "T",
+        "values": [
+          10,
+          20,
+          40
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Total time"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "dist",
+      "disp"
+    ],
+    "rows": [
+      "dist",
+      "disp",
+      "avgVel"
+    ]
+  },
+  "method": {
+    "en": "Add both leg lengths to get total distance. Because the east and north legs meet at a right angle, use the Pythagorean theorem $\\sqrt{E^2 + N^2}$ to get the magnitude of displacement. Finally, divide the displacement magnitude by the total time to get the magnitude of average velocity."
+  },
+  "explanation": {
+    "en": "(a) Add the east leg (${{p.E}}\\text{ m}$) and the north leg (${{p.N}}\\text{ m}$) to get the total distance walked. (b) Apply the Pythagorean theorem $\\sqrt{{{p.E}}^2 + {{p.N}}^2}$ to the perpendicular legs to get the straight-line displacement magnitude. (c) Divide the displacement magnitude by the total time ${{p.T}}\\text{ s}$ to get the magnitude of average velocity in $\\text{m/s}$."
+  },
+  "tags": [
+    "distance",
+    "displacement",
+    "vectors",
+    "average-velocity",
+    "pythagoras",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

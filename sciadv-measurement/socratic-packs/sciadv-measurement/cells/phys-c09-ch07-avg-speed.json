@@ -1,0 +1,638 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch07.avg-speed.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A postman cycles 3 km at 18 km/h (taking 10 min) and then walks 2 km uphill at 6 km/h (taking 20 min). What is his average speed for the whole trip?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "12 km/h, the arithmetic mean of 18 km/h and 6 km/h."
+                },
+                "misconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "10 km/h, because total distance is 5 km and total time is 30 min (0.5 h)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-15",
+                "label": {
+                  "en": "15 km/h, using only the faster part."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Always compute total distance divided by total time."
+            },
+            "concreteScaffold": {
+              "en": "Total distance = 3 + 2 = 5 km; total time = 10 + 20 = 30 min = 0.5 h; 5 / 0.5 = 10 km/h."
+            },
+            "conciseExplanation": {
+              "en": "Because he spent twice as much time at the slower speed (20 min vs 10 min), average speed = total distance / total time = 5 / 0.5 = 10 km/h, NOT (18+6)/2."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which formula ALWAYS gives average speed?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Total distance divided by total time"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "(v1 + v2) / 2"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "riemann-area",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "speed-legs",
+          "scenarioTitle": "Postman: 3 km @ 18 km/h + 2 km @ 6 km/h",
+          "legs": [
+            {
+              "label": "Cycle",
+              "speed": 18,
+              "time": 10,
+              "dist": 3
+            },
+            {
+              "label": "Walk",
+              "speed": 6,
+              "time": 20,
+              "dist": 2
+            }
+          ],
+          "timeUnit": "min",
+          "distUnit": "km",
+          "speedUnit": "km/h"
+        },
+        "revealAction": "riemann-area"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.avg-speed.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Riya rides 3 km in 10 min, waits 5 min at a railway crossing, and rides 2 km in 5 min. What is her average speed for the whole 20-minute trip?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "15 km/h (total distance 5 km divided by total time 20 min = 1/3 h)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "21 km/h, the arithmetic average of her two riding speeds (18 and 24 km/h)."
+                },
+                "misconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+              },
+              {
+                "id": "opt-20",
+                "label": {
+                  "en": "20 km/h, ignoring the 5-minute stop."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Include waiting time in total time, and divide total distance by total time."
+            },
+            "concreteScaffold": {
+              "en": "Total distance = 3 + 2 = 5 km; total time = 10 + 5 + 5 = 20 min = 1/3 h; 5 / (1/3) = 15 km/h."
+            },
+            "conciseExplanation": {
+              "en": "Average speed uses total distance (5 km) over total elapsed time including stops (1/3 h), giving 15 km/h."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Should the 5-minute stop at the crossing be included in total time?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — total elapsed time is 20 min"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — ignore stops"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "riemann-area",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "speed-legs",
+          "scenarioTitle": "Riya: 3 km (10m) + Wait (5m) + 2 km (5m)",
+          "legs": [
+            {
+              "label": "Ride 1",
+              "speed": 18,
+              "time": 10,
+              "dist": 3
+            },
+            {
+              "label": "Wait",
+              "speed": 0,
+              "time": 5,
+              "dist": 0
+            },
+            {
+              "label": "Ride 2",
+              "speed": 24,
+              "time": 5,
+              "dist": 2
+            }
+          ],
+          "timeUnit": "min",
+          "distUnit": "km",
+          "speedUnit": "km/h"
+        },
+        "revealAction": "riemann-area"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.avg-speed.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Abdul drives from home to school at 20 km/h and returns along the same route at 30 km/h. What is his average speed for the round trip?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "25 km/h, because (20 + 30)/2 = 25."
+                },
+                "misconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "24 km/h, because he spends more time driving at the slower 20 km/h speed."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-0",
+                "label": {
+                  "en": "0 km/h, because he returns home."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Pick a convenient one-way distance like 60 km and find the time for each leg."
+            },
+            "concreteScaffold": {
+              "en": "60 km at 20 km/h takes 3 h; 60 km at 30 km/h takes 2 h. Total = 120 km in 5 h = 24 km/h."
+            },
+            "conciseExplanation": {
+              "en": "For equal distances, the slower leg takes longer, pulling average speed below the midpoint: 2*v1*v2/(v1+v2) = 1200/50 = 24 km/h."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "On equal-distance legs at 20 km/h and 30 km/h, which leg takes more time?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The slower 20 km/h leg"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Both legs take the exact same time"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "riemann-area",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "speed-legs",
+          "scenarioTitle": "Abdul: 60 km @ 20 km/h + 60 km @ 30 km/h",
+          "legs": [
+            {
+              "label": "To School",
+              "speed": 20,
+              "time": 3,
+              "dist": 60
+            },
+            {
+              "label": "Return",
+              "speed": 30,
+              "time": 2,
+              "dist": 60
+            }
+          ],
+          "timeUnit": "h",
+          "distUnit": "km",
+          "speedUnit": "km/h"
+        },
+        "revealAction": "riemann-area"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.avg-speed.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "When IS the average speed of two legs equal to the simple arithmetic mean (v1 + v2)/2?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "When the object travels for EQUAL TIME intervals at v1 and v2."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "When the object travels EQUAL DISTANCES at v1 and v2."
+                },
+                "misconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+              },
+              {
+                "id": "opt-never",
+                "label": {
+                  "en": "Never under any circumstances."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Substitute t1 = t2 = T into (v1*t1 + v2*t2) / (t1 + t2)."
+            },
+            "concreteScaffold": {
+              "en": "When t1 = t2 = T, total distance is (v1 + v2)*T and total time is 2T, giving (v1 + v2)/2."
+            },
+            "conciseExplanation": {
+              "en": "Average speed is weighted by time, so (v1 + v2)/2 holds only for equal-time legs, NOT equal-distance legs."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Average speed is a time-weighted average or a distance-weighted average?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Time-weighted (total distance / total time)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Distance-weighted"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "riemann-area",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "speed-legs",
+          "scenarioTitle": "Equal Time: 2 h @ 20 km/h + 2 h @ 30 km/h",
+          "legs": [
+            {
+              "label": "Leg 1",
+              "speed": 20,
+              "time": 2,
+              "dist": 40
+            },
+            {
+              "label": "Leg 2",
+              "speed": 30,
+              "time": 2,
+              "dist": 60
+            }
+          ],
+          "timeUnit": "h",
+          "distUnit": "km",
+          "speedUnit": "km/h"
+        },
+        "revealAction": "riemann-area"
+      }
+    },
+    {
+      "id": "phys.c09.ch07.avg-speed.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check: did you average the two speeds directly, or are you unsure how total distance works on a round trip?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know average speed is total distance divided by total time."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "local-mc",
+                "label": {
+                  "en": "I thought equal-distance legs average to (v1 + v2)/2."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+                }
+              },
+              {
+                "id": "esc-dist",
+                "label": {
+                  "en": "I was not sure whether a round trip has positive total distance or zero."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+                  "targetSkillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Out-and-back equal-distance journey average speed",
+                    "contextNote": "adding both outward and return path lengths before dividing by total time"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch07.avg-speed.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "forMisconception": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean",
+      "skills": [
+        "phys.c09.ch07.average-speed-harmonic-mean-equal-distance"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply total-distance/total-time back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "For 60 km at 20 km/h and 60 km back at 30 km/h, predict whether the total time is 4.8 h (giving 25 km/h) or 5.0 h (giving 24 km/h):"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-25",
+                "label": {
+                  "en": "Average speed = 25 km/h"
+                }
+              },
+              {
+                "id": "pred-24",
+                "label": {
+                  "en": "Total time = 3 h + 2 h = 5 h -> 120/5 = 24 km/h"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Inspect the signed area (distance = speed × time) on the motion graph to see why the slower leg occupies a wider time block."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "FuncPlotBench",
+            "presetId": "speed-legs",
+            "requiredObservations": [
+              {
+                "controlId": "curveProbe",
+                "value": "riemann-area"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Choose the exact rule for average speed across legs with different speeds."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Average speed is ALWAYS total distance / total time; equal-distance legs spend more time at the slower speed, so v_avg < (v1+v2)/2."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Average speed is always (v1 + v2)/2 whenever distances are equal."
+                },
+                "misconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 3 h at 20 km/h with 2 h at 30 km/h."
+            },
+            "concreteScaffold": {
+              "en": "120 km / 5 h = 24 km/h."
+            },
+            "conciseExplanation": {
+              "en": "Because more time is spent at the slower speed, average speed = total distance / total time is strictly less than (v1+v2)/2."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "For 60 km at 20 km/h + 60 km at 30 km/h, what is total time?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "5 hours (3 h + 2 h)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4 hours"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

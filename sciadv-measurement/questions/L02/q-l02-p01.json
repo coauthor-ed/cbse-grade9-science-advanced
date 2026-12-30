@@ -1,0 +1,479 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "sciadv-measurement-ch1",
+  "topicId": "unit-systems",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Metal sheet: CGS to MKS"
+  },
+  "stem": {
+    "en": "A laboratory receives a uniform rectangular metal sheet whose supplier label is written in the **CGS** system, and must record its measurements in the **MKS** system.\n\n- Length: {{p.Lcm}} cm\n- Width: {{p.Wcm}} cm\n- Mass: {{p.mg}} g\n\n> **Definitions:**\n> - **CGS:** length in $\\text{cm}$, mass in $\\text{g}$\n> - **MKS:** length in $\\text{m}$, mass in $\\text{kg}$\n> - **Prefixes:** one metre $= {{p.cmPerM}}\\text{ cm}$, one kilogram $= {{p.gPerKg}}\\text{ g}$"
+  },
+  "hero": {
+    "en": "inspection bench"
+  },
+  "params": {
+    "Lcm": 250,
+    "Wcm": 80,
+    "mg": 8000,
+    "cmPerM": 100,
+    "gPerKg": 1000
+  },
+  "simulation": {
+    "src": "simulations/L02/MetalSheetUnitsScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The sheet measures ${{p.Lcm}}\\text{ cm}$ by ${{p.Wcm}}\\text{ cm}$ in CGS. You need its area in MKS ($\\text{m}^2$)."
+      },
+      "ask": {
+        "en": "How do you find the area of the metal sheet in $\\text{m}^2$?"
+      },
+      "options": [
+        {
+          "id": "div100Area",
+          "method": "div100Area",
+          "kind": "trap",
+          "misconception": "unit-conv-area-linear-factor",
+          "label": {
+            "en": "Multiply ${{p.Lcm}} \\times {{p.Wcm}}$ to get $\\text{cm}^2$, then divide by ${{p.cmPerM}}$"
+          },
+          "work": [
+            {
+              "en": "Area in CGS: $A_{\\text{CGS}} = L \\times W$"
+            },
+            {
+              "en": "$A_{\\text{CGS}} = {{p.Lcm}} \\times {{p.Wcm}} = {{truth.areaCm2}}\\text{ cm}^2$"
+            },
+            {
+              "en": "Divide by ${{p.cmPerM}}$: ${{truth.areaCm2}} \\div {{p.cmPerM}} = {{claim.area}}\\text{ m}^2$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sheet has an area of ${{claim.area}}\\text{ m}^2$."
+          },
+          "contradiction": {
+            "en": "A one-metre square is ${{p.cmPerM}}\\text{ cm} \\times {{p.cmPerM}}\\text{ cm} = {{truth.cm2PerM2}}\\text{ cm}^2$, not ${{p.cmPerM}}\\text{ cm}^2$. Dividing by ${{p.cmPerM}}$ converts only one side and makes the area ${{p.cmPerM}}$ times too large. Converting both sides gives ${{truth.Lm}}\\text{ m} \\times {{truth.Wm}}\\text{ m} = {{truth.area}}\\text{ m}^2$."
+          }
+        },
+        {
+          "id": "div1000Area",
+          "method": "div1000Area",
+          "kind": "trap",
+          "misconception": "unit-conv-area-uses-kilo-factor",
+          "label": {
+            "en": "Multiply ${{p.Lcm}} \\times {{p.Wcm}}$ to get $\\text{cm}^2$, then divide by ${{p.gPerKg}}$"
+          },
+          "work": [
+            {
+              "en": "Area in CGS: $A_{\\text{CGS}} = L \\times W$"
+            },
+            {
+              "en": "$A_{\\text{CGS}} = {{p.Lcm}} \\times {{p.Wcm}} = {{truth.areaCm2}}\\text{ cm}^2$"
+            },
+            {
+              "en": "Divide by ${{p.gPerKg}}$: ${{truth.areaCm2}} \\div {{p.gPerKg}} = {{claim.area}}\\text{ m}^2$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sheet has an area of ${{claim.area}}\\text{ m}^2$."
+          },
+          "contradiction": {
+            "en": "Because each metre holds ${{p.cmPerM}}\\text{ cm}$, one square metre holds ${{p.cmPerM}} \\times {{p.cmPerM}} = {{truth.cm2PerM2}}\\text{ cm}^2$, not ${{p.gPerKg}}\\text{ cm}^2$. Dividing by ${{p.gPerKg}}$ leaves the area ten times too large. Really ${{truth.areaCm2}} \\div {{truth.cm2PerM2}} = {{truth.area}}\\text{ m}^2$."
+          }
+        },
+        {
+          "id": "convertThenMul",
+          "method": "convertThenMul",
+          "kind": "right",
+          "label": {
+            "en": "Divide ${{p.Lcm}}\\text{ cm}$ and ${{p.Wcm}}\\text{ cm}$ each by ${{p.cmPerM}}$ to get metres, then multiply"
+          },
+          "work": [
+            {
+              "en": "Length in MKS: ${{p.Lcm}} \\div {{p.cmPerM}} = {{truth.Lm}}\\text{ m}$"
+            },
+            {
+              "en": "Width in MKS: ${{p.Wcm}} \\div {{p.cmPerM}} = {{truth.Wm}}\\text{ m}$"
+            },
+            {
+              "en": "Area in MKS: ${{truth.Lm}} \\times {{truth.Wm}} = {{truth.area}}\\text{ m}^2$"
+            }
+          ],
+          "result": {
+            "en": "Converting both dimensions to metres first gives ${{truth.Lm}}\\text{ m} \\times {{truth.Wm}}\\text{ m} = {{truth.area}}\\text{ m}^2$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The supplier lists the sheet's mass as ${{p.mg}}\\text{ g}$ in CGS. You need its mass in MKS ($\\text{kg}$)."
+      },
+      "ask": {
+        "en": "How do you convert the mass of the sheet to kilograms?"
+      },
+      "options": [
+        {
+          "id": "div1000Mass",
+          "method": "div1000Mass",
+          "kind": "right",
+          "label": {
+            "en": "Divide ${{p.mg}}\\text{ g}$ by ${{p.gPerKg}}$"
+          },
+          "work": [
+            {
+              "en": "Since kilo- means thousand, one kilogram equals ${{p.gPerKg}}\\text{ g}$"
+            },
+            {
+              "en": "Set up the conversion: $m = {{p.mg}} \\div {{p.gPerKg}}$"
+            },
+            {
+              "en": "Mass in MKS: $m = {{truth.mass}}\\text{ kg}$"
+            }
+          ],
+          "result": {
+            "en": "Grouping every ${{p.gPerKg}}\\text{ g}$ into one kilogram gives ${{truth.mass}}\\text{ kg}$."
+          }
+        },
+        {
+          "id": "div100Mass",
+          "method": "div100Mass",
+          "kind": "trap",
+          "misconception": "unit-conv-mass-uses-centi-factor",
+          "label": {
+            "en": "Divide ${{p.mg}}\\text{ g}$ by ${{p.cmPerM}}$"
+          },
+          "work": [
+            {
+              "en": "Use the factor ${{p.cmPerM}}$ to convert grams to kilograms"
+            },
+            {
+              "en": "Compute ${{p.mg}} \\div {{p.cmPerM}}$"
+            },
+            {
+              "en": "Claimed mass: ${{claim.mass}}\\text{ kg}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sheet has a mass of ${{claim.mass}}\\text{ kg}$."
+          },
+          "contradiction": {
+            "en": "${{p.cmPerM}}$ is the centi- factor (one metre $= {{p.cmPerM}}\\text{ cm}$), whereas kilo- means thousand (one kilogram $= {{p.gPerKg}}\\text{ g}$). Dividing by ${{p.cmPerM}}$ makes the mass ten times too heavy. Really ${{p.mg}} \\div {{p.gPerKg}} = {{truth.mass}}\\text{ kg}$."
+          }
+        },
+        {
+          "id": "mul1000Mass",
+          "method": "mul1000Mass",
+          "kind": "trap",
+          "misconception": "unit-conv-invert-g-to-kg",
+          "label": {
+            "en": "Multiply ${{p.mg}}\\text{ g}$ by ${{p.gPerKg}}$"
+          },
+          "work": [
+            {
+              "en": "Use the factor ${{p.gPerKg}}$ between grams and kilograms"
+            },
+            {
+              "en": "Multiply instead of dividing: ${{p.mg}} \\times {{p.gPerKg}}$"
+            },
+            {
+              "en": "Claimed mass: ${{claim.mass}}\\text{ kg}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sheet has a mass of ${{claim.mass}}\\text{ kg}$."
+          },
+          "contradiction": {
+            "en": "A kilogram is ${{p.gPerKg}}$ times larger than a gram, so counting the same mass in kilograms gives a smaller number, not a larger one. Really ${{p.mg}} \\div {{p.gPerKg}} = {{truth.mass}}\\text{ kg}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You now have the sheet's MKS area and MKS mass. The laboratory log asks for the mass of each square metre of the uniform sheet, in $\\text{kg/m}^2$."
+      },
+      "ask": {
+        "en": "How do you find the sheet's mass per square metre in $\\text{kg/m}^2$?"
+      },
+      "options": [
+        {
+          "id": "areaDivMass",
+          "method": "areaDivMass",
+          "kind": "trap",
+          "misconception": "areal-density-inverts-ratio",
+          "label": {
+            "en": "Divide the area in $\\text{m}^2$ by the mass in $\\text{kg}$"
+          },
+          "work": [
+            {
+              "en": "Set up the inverted ratio: $\\text{area} \\div \\text{mass}$"
+            },
+            {
+              "en": "Put in MKS values: ${{truth.area}} \\div {{truth.mass}}$"
+            },
+            {
+              "en": "Claimed result: ${{claim.density}}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.density}}$ instead of ${{truth.density}}\\text{ kg/m}^2$."
+          },
+          "contradiction": {
+            "en": "Dividing $\\text{m}^2$ by $\\text{kg}$ gives square metres per kilogram ($\\text{m}^2/\\text{kg}$), not kilograms per square metre ($\\text{kg/m}^2$). To find the mass of one square metre, divide mass by area: ${{truth.mass}} \\div {{truth.area}} = {{truth.density}}\\text{ kg/m}^2$."
+          }
+        },
+        {
+          "id": "massDivArea",
+          "method": "massDivArea",
+          "kind": "right",
+          "label": {
+            "en": "Divide the mass in $\\text{kg}$ by the area in $\\text{m}^2$"
+          },
+          "work": [
+            {
+              "en": "Mass per square metre $= \\text{mass} \\div \\text{area}$"
+            },
+            {
+              "en": "Share ${{truth.mass}}\\text{ kg}$ equally over ${{truth.area}}\\text{ m}^2$: ${{truth.mass}} \\div {{truth.area}}$"
+            },
+            {
+              "en": "Result: ${{truth.density}}\\text{ kg/m}^2$"
+            }
+          ],
+          "result": {
+            "en": "Dividing mass by area gives ${{truth.density}}\\text{ kg/m}^2$ for each square metre of the sheet."
+          }
+        },
+        {
+          "id": "massTimesArea",
+          "method": "massTimesArea",
+          "kind": "trap",
+          "misconception": "areal-density-multiplies-mass-area",
+          "label": {
+            "en": "Multiply the mass in $\\text{kg}$ by the area in $\\text{m}^2$"
+          },
+          "work": [
+            {
+              "en": "Set up the product: $\\text{mass} \\times \\text{area}$"
+            },
+            {
+              "en": "Put in MKS values: ${{truth.mass}} \\times {{truth.area}}$"
+            },
+            {
+              "en": "Claimed result: ${{claim.density}}$"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.density}}$ instead of ${{truth.density}}\\text{ kg/m}^2$."
+          },
+          "contradiction": {
+            "en": "Multiplying $\\text{kg}$ by $\\text{m}^2$ produces $\\text{kg}\\cdot\\text{m}^2$ and makes a single square metre heavier than the entire ${{truth.mass}}\\text{ kg}$ sheet. Really ${{truth.mass}} \\div {{truth.area}} = {{truth.density}}\\text{ kg/m}^2$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "Lcm": 300,
+      "Wcm": 80,
+      "mg": 12000,
+      "cmPerM": 100,
+      "gPerKg": 1000
+    },
+    "stem": {
+      "en": "A second uniform rectangular metal sheet arrives with its supplier label in the **CGS** system. Record its properties in the **MKS** system.\n\n- Length: {{p.Lcm}} cm\n- Width: {{p.Wcm}} cm\n- Mass: {{p.mg}} g\n\n> **Definitions:**\n> - **CGS:** length in $\\text{cm}$, mass in $\\text{g}$\n> - **MKS:** length in $\\text{m}$, mass in $\\text{kg}$\n> - **Prefixes:** one metre $= {{p.cmPerM}}\\text{ cm}$, one kilogram $= {{p.gPerKg}}\\text{ g}$"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "area",
+        "unit": "m²",
+        "units": [
+          "m²"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) area of the metal sheet in MKS, in m²"
+        },
+        "hints": [
+          {
+            "en": "Convert both length and width from centimetres to metres by dividing each by ${{p.cmPerM}}$."
+          },
+          {
+            "en": "Multiply the two lengths in metres: ${{truth.Lm}} \\times {{truth.Wm}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Length in MKS: ${{p.Lcm}} \\div {{p.cmPerM}} = {{truth.Lm}}\\text{ m}$"
+          },
+          {
+            "en": "Width in MKS: ${{p.Wcm}} \\div {{p.cmPerM}} = {{truth.Wm}}\\text{ m}$"
+          },
+          {
+            "en": "Area in MKS: ${{truth.Lm}} \\times {{truth.Wm}} = {{truth.area}}\\text{ m}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "mass",
+        "unit": "kg",
+        "units": [
+          "kg"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) mass of the metal sheet in MKS, in kg"
+        },
+        "hints": [
+          {
+            "en": "Use one kilogram $= {{p.gPerKg}}\\text{ g}$."
+          },
+          {
+            "en": "Divide ${{p.mg}}$ by ${{p.gPerKg}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Since one kilogram $= {{p.gPerKg}}\\text{ g}$, divide grams by ${{p.gPerKg}}$"
+          },
+          {
+            "en": "Set up the conversion: $m = {{p.mg}} \\div {{p.gPerKg}}$"
+          },
+          {
+            "en": "Mass in MKS: $m = {{truth.mass}}\\text{ kg}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "density",
+        "unit": "kg/m²",
+        "units": [
+          "kg/m²"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) mass per square metre of the sheet in MKS, in kg/m²"
+        },
+        "hints": [
+          {
+            "en": "Mass per square metre has kilograms in the numerator and square metres in the denominator."
+          },
+          {
+            "en": "Divide your MKS mass (in $\\text{kg}$) by your MKS area (in $\\text{m}^2$)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Mass per square metre $= \\text{mass} \\div \\text{area}$"
+          },
+          {
+            "en": "Put in MKS values: ${{truth.mass}} \\div {{truth.area}}$"
+          },
+          {
+            "en": "Result: ${{truth.density}}\\text{ kg/m}^2$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m²",
+      "kg",
+      "kg/m²"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "Lcm",
+        "param": "Lcm",
+        "values": [
+          200,
+          250,
+          400
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Sheet length"
+        }
+      },
+      {
+        "id": "Wcm",
+        "param": "Wcm",
+        "values": [
+          50,
+          80,
+          100
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Sheet width"
+        }
+      },
+      {
+        "id": "mg",
+        "param": "mg",
+        "values": [
+          4000,
+          8000,
+          10000
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Sheet mass"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "Lm",
+      "Wm"
+    ],
+    "rows": [
+      "area",
+      "mass",
+      "density"
+    ]
+  },
+  "method": {
+    "en": "Convert both length and width from centimetres to metres by dividing each by ${{p.cmPerM}}$ before multiplying for area. Convert mass from grams to kilograms by dividing by ${{p.gPerKg}}$. Finally, divide MKS mass by MKS area to get mass per square metre in $\\text{kg/m}^2$."
+  },
+  "explanation": {
+    "en": "(a) Divide both ${{p.Lcm}}\\text{ cm}$ and ${{p.Wcm}}\\text{ cm}$ by ${{p.cmPerM}}$ to get metres, then multiply for the area in $\\text{m}^2$. (b) Divide ${{p.mg}}\\text{ g}$ by ${{p.gPerKg}}$ to get the mass in $\\text{kg}$. (c) Divide the MKS mass by the MKS area to get the mass per square metre in $\\text{kg/m}^2$."
+  },
+  "tags": [
+    "unit-systems",
+    "CGS",
+    "MKS",
+    "conversion",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

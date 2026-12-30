@@ -46,8 +46,27 @@
     "equilibrium"
   ],
   "authoring": {
-    "status": "human-approved", "reviewedBy": "owner (auto-approve)",
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
     "flags": [],
     "reviewedAt": "2026-11-12"
+  },
+  "skills": [
+    "springs-machines.tension-along-string"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-springs-machines/pack.json",
+    "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "c": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "d": "phys.mc.c09-constant-velocity-needs-forward-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+    "returnCheckCellId": "phys.c09.laws.net-force.check.sm1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
 }

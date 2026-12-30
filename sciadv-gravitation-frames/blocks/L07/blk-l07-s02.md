@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## 7.74 m/s² at 800 km
 
-You picked {{recall:blk-l07-s01|your prediction}}. Watch the <!-- CUE:focus.probe -->probe climb to 800 km. Its <!-- CUE:focus.g-dial -->gauge drops from the ground value of <!-- CUE:focus.ground-tag -->9.80 to 7.74 m/s², weaker than at the surface but far above zero. That downward speed gain each second is the **acceleration due to gravity**, written **g**.
+You predicted a reading. Watch the <!-- CUE:focus.probe -->probe climb to 800 km. Its <!-- CUE:focus.g-dial -->gauge drops from the ground value of <!-- CUE:focus.ground-tag -->9.80 to 7.74 m/s², weaker than at the surface but far above zero. That downward speed gain each second is the **acceleration due to gravity**, written **g**.
 
 <!-- STEP -->
 ## Measure from Earth's centre

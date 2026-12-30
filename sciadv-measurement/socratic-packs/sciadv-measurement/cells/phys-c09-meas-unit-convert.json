@@ -1,0 +1,550 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.meas.unit-convert.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Before we jump to the answer: was that a quick slip, or did it feel like 1 km² converts by 1000 (the same as 1 km) or like one prefix step is enough?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know area conversions square the linear factor and multi-hop conversions multiply every step."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I multiplied by 1000 once (or skipped one step in the conversion chain / derived unit)."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop"
+                }
+              },
+              {
+                "id": "detour-scale",
+                "label": {
+                  "en": "I am also unsure why changing units changes the number without changing the physical quantity."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetSkillId": "phys.c09.meas.units-and-scale-invariance",
+                  "targetMisconceptionId": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+                  "callerContext": {
+                    "topic": "SI unit conversion"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.meas.unit-convert.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": "phys.mc.c09-linear-factor-for-area-or-dropped-conversion-hop",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "prompt": {
+            "en": "Predict: A square plot is 1 km × 1 km (1 km²). Since 1 km = 1000 m, how many square metres (m²) fit inside 1 km²?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "1000 m × 1000 m = 1,000,000 m² (10⁶ m²)"
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "1000 m² (multiply by 1000 once)"
+                }
+              }
+            ]
+          },
+          "commitOnly": true
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Test the SI Unit & Conversion Lab on the number line: inspect how both sides of a square scale and how multi-hop conversions chain together."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "NumberLineBench",
+            "presetId": "unit-convert",
+            "requiredObservations": [
+              {
+                "controlId": "probeMode",
+                "value": "decimal-zoom"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Based on what you observed, which rule governs derived units and area / multi-hop conversions?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Derived units combine SI base units, area conversions square the linear factor (1000² = 10⁶), and multi-hop conversions multiply each step."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Area conversions use the same 1000× factor as length conversions."
+                },
+                "correct": false
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Convert BOTH the length and the width of the 1 km × 1 km square into metres before multiplying."
+            },
+            "concreteScaffold": {
+              "en": "1 km = 1000 m, so 1 km × 1 km = 1000 m × 1000 m = 1,000,000 m² = 10⁶ m²."
+            },
+            "conciseExplanation": {
+              "en": "Convert every dimension (squaring the factor for area) and multiply all conversion hops in sequence."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How many cm² are in a 1 m × 1 m square (given 1 m = 100 cm)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "10,000 cm² (100 cm × 100 cm)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "100 cm²"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.meas.unit-convert.check.ms5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.si-derived-and-unit-conversion.check",
+      "variantId": "ms5",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Consider the three units m/s, mg, and N. Which statement about SI base vs derived units is correct?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "N (newton) is a derived unit built from the base units kg, m, and s."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "m/s is one of the seven SI base units."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "mg is a new SI base unit created by the milli- prefix."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check each card on the SI Unit Lab: which ones combine multiple base units?"
+            },
+            "concreteScaffold": {
+              "en": "1 N = 1 kg·m/s² combines mass (kg), length (m), and time (s), making N a derived unit (m/s is also derived, and mg is a prefixed mass unit)."
+            },
+            "conciseExplanation": {
+              "en": "Derived SI units are formed by multiplying or dividing the seven base units."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: 1 newton (1 N) is built from which SI base units?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "kg, m, and s (1 kg·m/s²)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Only m (length)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "derived-newton",
+          "unitPick": 0,
+          "hideObsText": true,
+          "scenarioTitle": "SI Base vs Derived Units: Inspect m/s, mg, and N",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.unit-convert.check.ms6",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.si-derived-and-unit-conversion.check",
+      "variantId": "ms6",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A square plot of land measures 1 km on each side, so its area is 1 km². How many square metres (m²) is 1 km²?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "1,000,000 m² (1000 m × 1000 m)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "1,000 m², because 1 km = 1,000 m."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "10,000 m²."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Convert BOTH the length and the width of the 1 km × 1 km square into metres."
+            },
+            "concreteScaffold": {
+              "en": "1 km = 1,000 m along the top AND 1,000 m along the side, so area = 1,000 m × 1,000 m = 1,000,000 m²."
+            },
+            "conciseExplanation": {
+              "en": "When converting an area unit (km² -> m²), you square the linear factor: (1,000)² = 1,000,000."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: why is 1 km² NOT equal to 1,000 m²?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because BOTH length and width convert by 1,000 (1,000 × 1,000)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because 1 km is 10,000 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "km2-to-m2",
+          "sideKm": 1,
+          "hideObsText": true,
+          "scenarioTitle": "Area Conversion: 1 km × 1 km Square in m²",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.unit-convert.check.ms7",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.si-derived-and-unit-conversion.check",
+      "variantId": "ms7",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Given 1 N = 10⁵ dyne, how is a push of 2 N written in dynes?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "2 × 10⁵ dyne."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "2 × 10⁶ dyne."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "10⁵ dyne."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "If 1 N equals 10⁵ dyne, how many dynes equal 2 N?"
+            },
+            "concreteScaffold": {
+              "en": "Multiply the 2 N push by the unit factor (10⁵ dyne / 1 N): 2 × 10⁵ dyne."
+            },
+            "conciseExplanation": {
+              "en": "Converting a linear force unit scales the value directly by the conversion factor without changing the exponent of 10."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if 1 N = 10⁵ dyne, then 3 N equals..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "3 × 10⁵ dyne"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "10⁵ dyne"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "newton-dyne",
+          "forceN": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Force Conversion: Express 2 N in dynes",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.meas.unit-convert.check.ms8",
+      "cellKind": "check",
+      "forSkill": "phys.c09.meas.si-derived-and-unit-conversion",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.meas.si-derived-and-unit-conversion.check",
+      "variantId": "ms8",
+      "skills": [
+        "phys.c09.meas.si-derived-and-unit-conversion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Your school is 2 km from the bus stop. What is that distance in centimetres (cm)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "200,000 cm (2 km -> 2,000 m -> 200,000 cm)."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "2,000 cm."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "200 cm."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Convert in two clean hops: first km to m (× 1,000), then m to cm (× 100)."
+            },
+            "concreteScaffold": {
+              "en": "2 km = 2 × 1,000 m = 2,000 m; then 2,000 m × 100 cm/m = 200,000 cm."
+            },
+            "conciseExplanation": {
+              "en": "Chaining unit factors multiplies them: 1 km = 1,000 × 100 cm = 100,000 cm, so 2 km = 200,000 cm."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: how many metres are in 2 km before converting to cm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2,000 m"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "200 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "NumberLineBench",
+        "presetId": "unit-convert",
+        "params": {
+          "scenarioMode": "unit-convert",
+          "convCase": "km-to-cm",
+          "distKm": 2,
+          "hideObsText": true,
+          "scenarioTitle": "Two-Hop Conversion: 2 km -> m -> cm",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

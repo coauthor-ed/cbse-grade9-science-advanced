@@ -45,6 +45,31 @@
       "en": "Match the prefix to its meaning first: centi- = hundredth, kilo- = thousand. Then keep to units of length."
     }
   ],
-  "tags": ["unit-systems", "prefixes", "CGS", "MKS"],
-  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-12" }
+  "tags": [
+    "unit-systems",
+    "prefixes",
+    "CGS",
+    "MKS"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-12"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-measurement/pack.json",
+    "targetSkillId": "phys.c09.meas.units-and-scale-invariance",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "b": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+      "d": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-number-without-unit-or-smaller-count-means-shorter",
+    "returnCheckCellId": "phys.c09.meas.units-scale.check.ms3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js"
+    }
+  }
 }

@@ -72,6 +72,76 @@
         "title": "Strongest-machine-always rule",
         "killedBy": "TEM and SEM cost ₹20–50 lakh+, require a vacuum, hours of prep and dead specimens; for living cells or rapid > 0.2 µm checks, a light microscope is the right tool."
       }
+    },
+    {
+      "id": "stain-breaks-resolution",
+      "topic": "microscopy",
+      "en": "Adding dye stain sharpens sub-0.2 µm details and overcomes a light microscope's resolution limit",
+      "example": "Claiming blue dye stain will reveal sharp edges on a 100 nm virus under visible light",
+      "card": {
+        "title": "Stain-breaks-limit idea",
+        "killedBy": "Dye stain tints a 100 nm virus blur blue without shortening visible light's ~550 nm wavelength; stains add contrast on larger cells, not finer resolution."
+      }
+    },
+    {
+      "id": "add-lens-magnifications",
+      "topic": "microscopy",
+      "en": "Total magnification of a compound microscope equals the sum of the objective and eyepiece powers",
+      "example": "Adding a 40× objective and a 10× eyepiece to get 50× instead of 400×",
+      "card": {
+        "title": "Added-lens magnification",
+        "killedBy": "The eyepiece magnifies the already-enlarged intermediate image inside the tube, so the two lens stages multiply (40 × 10 = 400×), not add."
+      }
+    },
+    {
+      "id": "ignore-eyepiece-magnification",
+      "topic": "microscopy",
+      "en": "Total magnification is set by the objective lens power alone",
+      "example": "Reporting 40× total magnification when looking through a 10× eyepiece and a 40× objective",
+      "card": {
+        "title": "Objective-only magnification",
+        "killedBy": "The eyepiece is a second magnifying lens that enlarges the objective's intermediate image again, so both powers must be multiplied."
+      }
+    },
+    {
+      "id": "mm-to-um-factor-100",
+      "topic": "microscopy",
+      "en": "There are 100 micrometres in one millimetre",
+      "example": "Converting 24 mm to 2,400 µm instead of 24,000 µm",
+      "card": {
+        "title": "Hundred-micron millimetre",
+        "killedBy": "Milli (10⁻³) to micro (10⁻⁶) is a factor of 1,000, not 100, so 1 mm = 1,000 µm."
+      }
+    },
+    {
+      "id": "mm-to-um-divide",
+      "topic": "microscopy",
+      "en": "To convert millimetres to micrometres, divide by 1,000",
+      "example": "Converting 24 mm to 0.024 µm instead of 24,000 µm",
+      "card": {
+        "title": "Backwards mm-to-µm division",
+        "killedBy": "A micrometre is 1,000 times smaller than a millimetre, so the same length contains 1,000 times as many micrometres — multiply by 1,000."
+      }
+    },
+    {
+      "id": "real-size-multiplies-magnification",
+      "topic": "microscopy",
+      "en": "To find a specimen's real size from a magnified image, multiply the image size by total magnification",
+      "example": "Multiplying a 24,000 µm image by 400× to claim a real cheek cell is 9,600,000 µm wide",
+      "card": {
+        "title": "Multiply-for-real-size slip",
+        "killedBy": "Magnification enlarges the real specimen into the image, so working backwards from image to specimen means dividing by total magnification."
+      }
+    },
+    {
+      "id": "real-size-unconverted-mm",
+      "topic": "microscopy",
+      "en": "Dividing a millimetre image reading by total magnification directly yields micrometres",
+      "example": "Computing 24 mm ÷ 400 = 0.06 and reporting 0.06 µm instead of 60 µm",
+      "card": {
+        "title": "Unconverted-mm division",
+        "killedBy": "Dividing a millimetre reading by magnification leaves the answer in millimetres (0.06 mm = 60 µm); convert mm to µm before or after dividing."
+      }
     }
   ]
 }

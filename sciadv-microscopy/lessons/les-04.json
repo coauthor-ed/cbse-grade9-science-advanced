@@ -7,7 +7,7 @@
   },
   "blocks": [
     {
-      "blockRef": "blocks/L04/blk-l04-s01.json"
+      "blockRef": "blocks/L04/blk-l04-s01-socratic.json"
     },
     {
       "blockRef": "blocks/L04/blk-l04-s02.json"
@@ -71,6 +71,9 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-26T06:31:50.608Z"
-  }
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "socraticRepairMode": "socratic",
+  "chapterId": "sciadv-microscopy-ch1"
 }

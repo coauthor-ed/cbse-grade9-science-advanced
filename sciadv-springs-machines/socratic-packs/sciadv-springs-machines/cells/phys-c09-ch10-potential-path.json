@@ -1,0 +1,825 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch10.potential-path.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.gravitational-potential-energy-path-independence.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 60 kg student reaches a hostel roof 20 m high (g = 10 m/s^2), once by straight lift and once by zig-zag stairs. How do the two gains in gravitational potential energy compare?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Both are 12,000 J (Ep = mgh depends only on vertical height h = 20 m)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Larger by the stairs because the zig-zag stair path is much longer"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Larger by the lift because the motor pulls straight up"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compute Ep = m g h using only vertical height h = 20 m."
+            },
+            "concreteScaffold": {
+              "en": "m = 60 kg, g = 10 m/s^2, h = 20 m -> Ep = 60 x 10 x 20 = 12,000 J for BOTH paths."
+            },
+            "conciseExplanation": {
+              "en": "Horizontal stair treads are perpendicular to gravity (0 J work), so only vertical height h determines Ep = mgh."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does walking horizontally along a flat stair tread add gravitational potential energy?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (only vertical height h counts)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes, every metre adds mgh"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "60 kg Student to 20 m Roof: Lift vs Zig-Zag Stairs",
+          "pathCase": "lift-stairs",
+          "heightM": 20,
+          "massKg": 60,
+          "climbFrac": 0.65
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.gravitational-potential-energy-path-independence.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "The same box is pushed slowly onto a 1 m high shelf, first up a short steep ramp and then up a long gentle ramp. How does its gain in potential energy compare?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The same for both ramps, because both reach the same 1 m shelf height"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "More on the long gentle ramp because the box travels a longer distance"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "More on the steep ramp because the push is harder"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the final vertical height of the box on both ramps."
+            },
+            "concreteScaffold": {
+              "en": "Both end on the same 1 m shelf, so m g h is identical for both ramps."
+            },
+            "conciseExplanation": {
+              "en": "A gentler ramp uses less push force over a longer distance, keeping the total work mgh identical."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which height enters Ep = mgh?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Vertical height h (1 m)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Slanted ramp length L"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Short Steep Ramp vs Long Gentle Ramp to 1 m Shelf",
+          "pathCase": "steep-gentle-ramp",
+          "heightM": 1,
+          "massKg": 10,
+          "climbFrac": 0.65
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.gravitational-potential-energy-path-independence.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A box is pushed slowly up a smooth frictionless ramp instead of being lifted straight up to the same height. How does the work done against gravity compare?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The same: the ramp uses a smaller force over a proportionally longer distance"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "More work on the ramp because the distance along the plank is longer"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Less work on the ramp because it feels easier to push"
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether a smooth ramp reduces total energy needed or trades smaller force for longer distance."
+            },
+            "concreteScaffold": {
+              "en": "Force drops by h/L while distance grows by L/h, so Work = F_ramp x L = mgh (unchanged)."
+            },
+            "conciseExplanation": {
+              "en": "Simple machines reduce effort force, never the minimum work mgh needed to raise a load by height h."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a smooth ramp halves the needed push force, what happens to the distance you push?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The distance doubles (same work mgh)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The distance stays the same"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Smooth Ramp vs Vertical Lift to Same Height",
+          "pathCase": "steep-gentle-ramp",
+          "heightM": 2,
+          "massKg": 15,
+          "climbFrac": 0.6
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.gravitational-potential-energy-path-independence.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain why lifting a suitcase straight up 10 m and carrying it up a long zig-zag staircase to the same 10 m floor store the exact same gravitational potential energy."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "phys.c09.ch10.potential-path.sem.v4",
+              "prompt": "In your own words, explain why lifting a suitcase straight up 10 m and carrying it up a long zig-zag staircase to the same 10 m floor store the exact same gravitational potential energy.",
+              "rubric": [
+                {
+                  "id": "height-only",
+                  "concept": "Ep = mgh depends only on vertical height h",
+                  "keywords": [
+                    "height",
+                    "mgh",
+                    "vertical",
+                    "same"
+                  ],
+                  "weight": 0.6,
+                  "label": {
+                    "en": "Path-Independent Gravitational Potential Energy E_p = mgh"
+                  },
+                  "description": {
+                    "en": "Explains Path-Independent Gravitational Potential Energy E_p = mgh"
+                  },
+                  "accepted": [
+                    "Ep = mgh depends only on vertical height h; horizontal stair steps are perpendicular to gravity and add zero gravitational work.",
+                    "Gravitational potential energy is path-independent and equals mgh for any path between the same two heights.",
+                    "height mgh vertical same"
+                  ],
+                  "probe": {
+                    "en": "Connect Ep = mgh with the fact that horizontal treads are at 90° to vertical gravity."
+                  }
+                },
+                {
+                  "id": "horiz-zero",
+                  "concept": "Horizontal steps are perpendicular to gravity so they add zero gravitational work",
+                  "keywords": [
+                    "horizontal",
+                    "perpendicular",
+                    "zero",
+                    "path"
+                  ],
+                  "weight": 0.4,
+                  "label": {
+                    "en": "Path-Independent Gravitational Potential Energy E_p = mgh"
+                  },
+                  "description": {
+                    "en": "Explains Path-Independent Gravitational Potential Energy E_p = mgh"
+                  },
+                  "accepted": [
+                    "Ep = mgh depends only on vertical height h; horizontal stair steps are perpendicular to gravity and add zero gravitational work.",
+                    "Gravitational potential energy is path-independent and equals mgh for any path between the same two heights.",
+                    "horizontal perpendicular zero path"
+                  ],
+                  "probe": {
+                    "en": "Connect Ep = mgh with the fact that horizontal treads are at 90° to vertical gravity."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Ep = mgh depends only on vertical height h; horizontal stair steps are perpendicular to gravity and add zero gravitational work."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-path",
+                "label": {
+                  "en": "The zig-zag staircase stores more Ep because the path length is longer."
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              },
+              {
+                "id": "fb-perp",
+                "label": {
+                  "en": "Horizontal walking against gravity adds positive gravitational work on every tread."
+                },
+                "misconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet"
+                },
+                "dontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Connect Ep = mgh with the fact that horizontal treads are at 90° to vertical gravity."
+            },
+            "concreteScaffold": {
+              "en": "Only the vertical climb (10 m) counts in Ep = mgh; horizontal segments add 0 J against gravity."
+            },
+            "conciseExplanation": {
+              "en": "Gravitational potential energy is path-independent and equals mgh for any path between the same two heights."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does a longer zig-zag path to the same height increase mgh?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — Ep depends only on vertical height h"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Path Independence: Lift vs Zig-Zag Stairs",
+          "pathCase": "lift-stairs",
+          "heightM": 10,
+          "massKg": 20,
+          "climbFrac": 0.7
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us pinpoint the snag on gravitational potential energy and path length:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know Ep = mgh depends only on vertical height h, not path length."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought taking a longer zig-zag staircase or longer ramp stores more potential energy."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am unsure why horizontal treads along a staircase add zero work against gravity."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+                  "targetSkillId": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Vertical lift vs zig-zag staircase elevation to height h",
+                    "contextNote": "seeing why horizontal segments perpendicular to gravity contribute zero gravitational work"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply path-independent Ep = mgh back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the mechanics sandbox, both the straight lift and the longer zig-zag stairs carry 60 kg to the same 20 m roof. Predict how their Ep bars compare at the top:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-stairs",
+                "label": {
+                  "en": "The stairs bar ends higher because the path is longer"
+                }
+              },
+              {
+                "id": "p-equal",
+                "label": {
+                  "en": "Both Ep bars end at the exact same value (12,000 J)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Climb Progress slider to 1.0 in the mechanics sandbox and compare the Path 1 (Lift) and Path 2 (Stairs) Ep bars."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "potential-path",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why do a straight lift, a zig-zag staircase, and a gentle ramp to height h all give the same gravitational potential energy?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Gravitational potential energy Ep = mgh depends ONLY on vertical height change h, because horizontal motion is perpendicular to gravity."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Longer paths always store more gravitational potential energy."
+                },
+                "misconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the two Ep bars at the right of the bench when Climb Progress = 1.0."
+            },
+            "concreteScaffold": {
+              "en": "Both reach height h = 20 m, so both have Ep = 60 x 10 x 20 = 12,000 J."
+            },
+            "conciseExplanation": {
+              "en": "Only vertical displacement against gravity adds to Ep = mgh; path shape does not change mgh."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If two paths raise a 10 kg crate by 5 m (g = 10 m/s^2), what is Ep for the longer path?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "500 J (same mgh)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "More than 500 J"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.check.sm1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.potential-path.check",
+      "variantId": "sm1",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A box slides across a rough room floor from corner A to opposite corner B, with friction acting the whole way. Why is friction called a non-conservative force?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Because the work done against friction depends on the path length taken."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because friction destroys energy so total energy disappears."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Because friction does zero work on a closed round trip."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare sliding the box straight across the room (10 m) versus along a longer zig-zag path (16 m)."
+            },
+            "concreteScaffold": {
+              "en": "Friction always opposes motion along the path, so a longer path produces more heat and more work against friction."
+            },
+            "conciseExplanation": {
+              "en": "Gravity's work depends only on vertical height change (conservative), whereas friction's work depends on the path taken (non-conservative)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: taking a longer zig-zag path across a rough floor makes friction's energy loss..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "larger (depends on path length)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "identical (depends only on start and end)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "params": {
+          "scenarioMode": "potential-path",
+          "pathCase": "friction-vs-gravity",
+          "climbFrac": 0.65,
+          "hideObsText": true,
+          "scenarioTitle": "Short Diagonal vs Long Zig-Zag Path Across Rough Floor",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    },
+    {
+      "id": "phys.c09.ch10.potential-path.check.sm2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch10.potential-path.check",
+      "variantId": "sm2",
+      "skills": [
+        "phys.c09.ch10.gravitational-potential-energy-path-independence"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A cart rolls from a hill's summit to its base along different routes (short straight, long zig-zag, or dip) on either a smooth or rough track. Which choice gives the highest speed at the bottom?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The shortest straight route on the smooth surface: height fixes gravity's work, and a short smooth track loses least to friction."
+                }
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A long zig-zag smooth route, because gravity has more time to speed the cart up."
+                }
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Any route on any surface, because same height always gives the exact same speed."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Separate the two forces: gravity's work depends ONLY on vertical height h, while friction loss grows with roughness and path length."
+            },
+            "concreteScaffold": {
+              "en": "Every route gets the exact same mgh from gravity, so whichever route loses the least energy to friction keeps the most kinetic energy."
+            },
+            "conciseExplanation": {
+              "en": "The shortest straight route on the smooth surface minimises friction loss while keeping full gravitational gain mgh."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Quick check: if two routes drop the same vertical height h, gravity does..."
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "the same work mgh on both routes"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "more work on the longer zig-zag route"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "potential-path",
+        "params": {
+          "scenarioMode": "potential-path",
+          "pathCase": "hill-routes",
+          "climbFrac": 0.6,
+          "roughSurf": 0,
+          "hideObsText": true,
+          "scenarioTitle": "Hill Summit to Base: Route Length & Surface Friction",
+          "hideActions": true
+        },
+        "readOnly": true
+      }
+    }
+  ]
+}

@@ -5,8 +5,12 @@
   "markdownRef": "blocks/L06/blk-l06-s06.md",
   "simulation": {
     "src": "simulations/L06/GrowthDataScene.js",
-    "position": "right",
-    "fullWidth": true
+    "position": "right"
   },
-  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
 }

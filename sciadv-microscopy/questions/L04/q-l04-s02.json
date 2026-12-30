@@ -51,7 +51,7 @@
       "isCorrect": false,
       "whatIf": {
         "text": {
-          "en": "If resolution always rose with magnification, magnifying a light-microscope blur to 10,000× would clearly reveal a 100 nm virus — yet it stays one smudge."
+          "en": "If resolution always rose with magnification, magnifying a light-microscope blur to 10,000\u00d7 would clearly reveal a 100 nm virus \u2014 yet it stays one smudge."
         }
       },
       "feedback": {
@@ -105,5 +105,24 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-26T06:31:50.608Z"
+  },
+  "skills": [
+    "science.magnification-vs-resolution"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sciadv-microscopy/pack.json",
+    "targetSkillId": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+    "optionMisconceptions": {
+      "a": "bio.mc.c09-plant-cells-burst-in-pure-water",
+      "c": "bio.mc.c09-plant-cells-burst-in-pure-water",
+      "d": "bio.mc.c09-plant-cells-burst-in-pure-water"
+    },
+    "defaultMisconceptionId": "bio.mc.c09-plant-cells-burst-in-pure-water",
+    "returnCheckCellId": "bio.c09.ch05.turgor.check.mc1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "PathwayMetabolismBench": "simulations/workbenches/PathwayMetabolismBench.js"
+    }
   }
 }

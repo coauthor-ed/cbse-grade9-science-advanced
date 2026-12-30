@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "topicId": "pseudo-forces",
+  "difficulty": "medium",
+  "practice": "daily",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "confidence": true,
+  "skills": [
+    "gravitation-frames.real-forces-vs-inertia",
+    "gravitation-frames.bob-tilt-acceleration"
+  ],
+  "stem": {
+    "en": "A forward-moving metro brakes smoothly, and a ceiling strap tilts forward. From the platform, what horizontal force slows the strap?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Forward push from cabin air"
+      },
+      "isCorrect": false,
+      "misconception": "backward-push-in-accelerating-frame",
+      "feedback": {
+        "en": "Nothing pushes the strap forward; by inertia it kept moving ahead while the train slowed beneath the hook."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero; strap stays still inside"
+      },
+      "isCorrect": false,
+      "misconception": "still-in-bus-means-zero-net-force",
+      "feedback": {
+        "en": "From the platform, the strap slows down along with the train, so its net horizontal force cannot be zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Forward push keeping it moving"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Slowing down a forward-moving strap requires a backward net pull, not a forward force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Backward pull of tilted strap"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — leaning forward puts the strap ahead of its hook, so tension pulls upward and backward to slow it with the train."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Because the strap tilts forward ahead of its roof hook, the tension pulls backward to slow the strap down with the train."
+      },
+      "feedback": {
+        "en": "Correct — from the platform, only gravity down and the tilted strap pull act, giving the backward net force."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The braking cabin pushes forward on the strap with a real horizontal contact force."
+      },
+      "feedback": {
+        "en": "No real object pushes the strap forward; inertia explains why it swings ahead of the slowing hook."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Since the strap stops moving relative to the train, all real forces on it cancel from the platform."
+      },
+      "feedback": {
+        "en": "Sitting still inside a braking train means accelerating backward relative to the platform, so forces are unbalanced there."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When the forward-moving train brakes, the strap continues ahead by inertia until it leans forward from its hook. From the station platform, that backward-leaning strap pulls both up against weight and backward to decelerate the strap with the train."
+  },
+  "hints": [
+    {
+      "en": "Draw a line from the hanging strap back up to its roof hook — which horizontal way does tension pull?"
+    }
+  ],
+  "tags": [
+    "pseudo-forces",
+    "braking",
+    "inertial-frame"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

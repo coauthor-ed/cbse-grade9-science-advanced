@@ -1,0 +1,160 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "bio.c09.cell.osmosis-tonicity-compartments",
+      "title": {
+        "en": "Selective Permeability, Osmotic Tonicity & Eukaryotic Organelle Roles"
+      },
+      "ncertChapter": "c09-science-chapter-05",
+      "courseCrossLinks": [
+        "grade9/science/cells",
+        "adv-grade9-science/sciadv-microscopy"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that osmosis is net water diffusion across a selectively permeable plasma membrane from higher water concentration (hypotonic, dilute solute) toward lower water concentration (hypertonic, concentrated solute)\u2014causing animal cells to swell in hypotonic, stay unchanged in isotonic, and shrink in hypertonic media\u2014while membrane-bound eukaryotic organelles compartmentalise cellular chemistry"
+        },
+        "validWhen": {
+          "en": "living cells, deshelled eggs, or raisins immersed in aqueous solutions of non-penetrating solutes"
+        },
+        "dependsOnSkills": [
+          "bio.c09.ch05.respiratory-gas-diffusion-across-plasma-membrane",
+          "chem.c09.matter.latent-heat-phase-plateau"
+        ],
+        "dependsOnSummary": {
+          "en": "Tracks water's own free-molecule concentration gradient across selectively permeable lipid-protein membranes."
+        }
+      }
+    },
+    {
+      "id": "bio.c09.ch05.cell-wall-turgor-vs-plasmolysis-protection",
+      "title": {
+        "en": "Cellulose Cell Wall Turgor Pressure Resistance vs Hypertonic Plasmolysis"
+      },
+      "ncertChapter": "c09-science-chapter-05",
+      "courseCrossLinks": [
+        "grade9/science/cells",
+        "adv-grade9-science/sciadv-microscopy"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "bio.c09.cell.osmosis-tonicity-compartments",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that although unprotected animal RBCs lyse (burst) in pure hypotonic water, plant, fungal, and bacterial cells possess a rigid outer cell wall (cellulose in plants) exerting equal inward wall pressure against osmotic turgor swelling, whereas hypertonic salt/sugar draws water out to detach the protoplast from the wall (plasmolysis)"
+        },
+        "validWhen": {
+          "en": "comparing osmotic survival of walled plant/fungal/bacterial cells against wall-less animal cells"
+        },
+        "dependsOnSkills": [
+          "bio.c09.cell.osmosis-tonicity-compartments"
+        ],
+        "dependsOnSummary": {
+          "en": "Balances osmotic turgor inflow against rigid cellulose wall reaction and hypertonic protoplast shrinkage."
+        }
+      }
+    },
+    {
+      "id": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+      "title": {
+        "en": "Mitochondria (Cristae ATP Currency) & Plastids (Chloroplasts/Leucoplasts) Coexistence in Plants"
+      },
+      "ncertChapter": "c09-science-chapter-05",
+      "courseCrossLinks": [
+        "grade9/science/cells",
+        "adv-grade9-science/sciadv-microscopy"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "PathwayMetabolismBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "bio.c09.cell.osmosis-tonicity-compartments",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that both plant and animal cells possess double-membraned mitochondria (deeply folded inner cristae generating ATP energy currency) while only plant cells additionally carry plastids (chloroplasts for photosynthesis, chromoplasts, storage leucoplasts), and both mitochondria and plastids contain their own circular DNA and ribosomes"
+        },
+        "validWhen": {
+          "en": "comparing semi-autonomous energy organelles across plant and animal eukaryotic cells"
+        },
+        "dependsOnSkills": [
+          "bio.c09.cell.osmosis-tonicity-compartments",
+          "bio.c09.ch05.prokaryotic-nucleoid-vs-eukaryotic-nucleus"
+        ],
+        "dependsOnSummary": {
+          "en": "Separates chloroplast sugar synthesis from universal mitochondrial ATP generation in plant vs animal cells."
+        }
+      }
+    },
+    {
+      "id": "bio.c11.cell.chemiosmotic-atp-synthase",
+      "title": {
+        "en": "Class 11 Chemiosmotic Proton Gradient & Krebs Cycle"
+      },
+      "ncertChapter": "c11-biology-chapter-14",
+      "fidelityTier": 2,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 rule that mitochondria release ATP from glucose without Class 11 electron-transport kinetics"
+        },
+        "validWhen": {
+          "en": "solving Class 9 biology"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Class 9 cell biology"
+        }
+      }
+    }
+  ]
+}

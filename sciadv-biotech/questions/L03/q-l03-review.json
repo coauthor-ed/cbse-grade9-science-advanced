@@ -90,6 +90,19 @@
       "en": "For each case ask: who is doing the work, how specific is the worker, and how harsh are the conditions?"
     }
   ],
-  "tags": ["review", "selectivity", "biotechnology-applications"],
-  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)" }
+  "tags": [
+    "review",
+    "selectivity",
+    "biotechnology-applications"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "skills": [
+    "science.enzyme-specificity",
+    "science.enzyme-heat-denaturation"
+  ]
 }

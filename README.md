@@ -21,5 +21,7 @@ Once the Discover list is live, you can also find these courses in Discover.
 ## Licence
 CC-BY-4.0
 
+Third-party media (for example Wikimedia Commons photos) keep their own licence, shown in the credit next to the image; those licences take precedence for those files.
+
 ## Feedback
 Report problems at https://github.com/coauthor-ed/cbse-grade9-science-advanced/issues
