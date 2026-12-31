@@ -475,10 +475,10 @@
     "decision-problem"
   ],
   "authoring": {
-    "status": "ai-draft",
+    "status": "human-approved",
     "flags": [],
     "model": "gemini-3-pro",
-    "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedBy": "owner",
+    "reviewedAt": "2026-12-31T10:51:18Z"
   }
 }
